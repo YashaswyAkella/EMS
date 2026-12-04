@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMS: Empirical Marketing Strategy</title>
+<meta name="description" content="Synthetic raw datasets reconstructed from the methodology sections of the readings of a PhD seminar in marketing strategy, so students can build the variables and rerun the models themselves.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="index.html#paper-index">Papers</a><a href="make/index.html">Make a dataset</a><a href="index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="content">
+<section class="hero">
+<p class="eyebrow">PhD seminar · Marketing Strategy · Bocconi University</p>
+<h1>EMS: Empirical Marketing Strategy</h1>
+<p class="lede">See the raw data behind every reading. Each dataset is rebuilt from the paper's methodology section,
+so you can construct the variables and rerun the models yourself.</p>
+<p class="cta"><a class="btn" href="#paper-index">Browse the papers</a>
+<a class="btn ghost" href="make/index.html">Make a dataset from a paper</a>
+<a class="btn ghost" href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">View on GitHub</a>
+<a class="btn ghost" href="https://github.com/yashaswyakella/EMS/archive/refs/heads/main.zip">Download everything (ZIP)</a></p>
+<ul class="stats"><li><b>27</b>papers</li><li><b>289</b>raw files</li><li><b>4,560,449</b>rows of synthetic data</li></ul>
+</section><blockquote>
+<p>⚠️ <strong>Everything here is synthetic.</strong> The files mimic the <em>structure</em> of each paper's data (sources, units of
+observation, identifiers, variables, sample size, time span) and are calibrated so that the main analyses point in
+the paper's direction. They are <strong>not</strong> the authors' data, contain no real firms, people or brands, and results
+obtained from them are <strong>not</strong> replications and must not be cited as evidence.</p>
+</blockquote>
+<h2 id="why-this-exists">Why this exists</h2>
+<p>Language models now summarise a paper in seconds, so it is easy to &quot;cover&quot; a reading without ever working through
+it. The part a summary skips is the part a researcher most needs: how the authors turned messy raw sources into the
+variables in their tables. Marketing-strategy papers are also hard to replicate in class, because authors rarely
+share their data (much of it is licensed, proprietary or confidential).</p>
+<p>This repository rebuilds that missing piece for every paper on the reading list: a <strong>raw dataset that looks like
+what the authors started from</strong>, as described in their methodology section. The data are not cleaned or merged, and
+no variables are pre-built. To use them you have to read the paper closely: which sources were merged, on which
+keys, which filters were applied, how each construct was measured, and which model was estimated.</p>
+<h2 id="what-you-get-for-each-paper">What you get for each paper</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>README.md</code></td>
+<td>What the methodology section says about the data (with page and table pointers), the raw files, how to go from raw data to the paper's variables, the quirks you will meet, how the data were calibrated, and exercises</td>
+</tr>
+<tr>
+<td><code>data/*.csv</code></td>
+<td>The raw files, one per source the paper uses (e.g. a Compustat-like annual file, CRSP-like daily returns, item-level survey answers, coder ratings, basket line items)</td>
+</tr>
+<tr>
+<td><code>DATA_DICTIONARY.md</code></td>
+<td>Every variable in every file: description, units, type, missingness and summary statistics</td>
+</tr>
+<tr>
+<td><code>data/codebook.csv</code></td>
+<td>The same dictionary in machine-readable form</td>
+</tr>
+<tr>
+<td><code>generate.py</code></td>
+<td>The seeded script that produced the files, so every assumption is inspectable</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-use-it-in-the-seminar">How to use it in the seminar</h2>
+<ol>
+<li><strong>Read the paper first</strong>, especially the data, measures and model sections.</li>
+<li>Open the paper's folder. Before opening the CSVs, sketch how you expect the raw data to look, then compare.</li>
+<li><strong>Build the sample and the variables</strong> following the paper (the README's Section 3 tells you which files feed which
+construct, not how to code it).</li>
+<li><strong>Reproduce the descriptive table</strong> and <strong>estimate the main model</strong>. Compare signs with the paper and explain any
+differences.</li>
+<li>For the session summary, map every box in your <em>boxes-and-arrows</em> figure to the columns that measure it.</li>
+</ol>
+<p>Conceptual papers (frameworks, editorials, methods overviews) have no data of their own. Their folders hold an
+<strong>operationalisation dataset</strong>: the raw data you would need to test the paper's framework. Each of these READMEs
+says so at the top.</p>
+<h2 id="make-a-dataset-from-any-paper">Make a dataset from any paper</h2>
+<p>The website's <a href="https://yashaswyakella.github.io/EMS/make/">Make a dataset</a> page turns a paper's table of means,
+standard deviations and correlations into practice data with the same statistics. It works for any empirical paper,
+including papers that are not on the reading list.</p>
+<ol>
+<li><strong>Get the numbers.</strong> Paste the table from the PDF, open the PDF itself (it is read in your browser and never
+uploaded), or give the paper and the page's prompt to an AI chat and paste back its answer.</li>
+<li><strong>Check them</strong> against the paper in an editable grid, and set how each variable is spread: normal, skewed, many
+zeros, 0/1, count, rating scale or a bounded share.</li>
+<li><strong>Describe the sample:</strong> a cross-section, or a panel of units observed over time.</li>
+<li><strong>List the key results</strong> (optional): the outcome, the predictor and the sign the paper reports.</li>
+<li><strong>Make the file.</strong> Download <code>data.csv</code>, a codebook, the blueprint (to reload and edit later) and a README. The page
+sets the paper's statistics next to the file's and shows which of the paper's result signs follow from the
+correlations alone.</li>
+</ol>
+<p>These rows reproduce only what the table reports: there are no raw sources to merge and no interactions or lags
+built in. They are for practising estimation and checking a paper's numbers. The paper folders are where you
+practise building the data.</p>
+<p>If the PDF you open is one of the readings, the page recognises it by its title or DOI. It then lists the raw files
+already made for that paper and offers them as one ZIP, with a link to the paper's page.</p>
+<h2 id="paper-index">Paper index</h2>
+<section class="topic"><h3 id="1-exploring-the-field-of-marketing-strategy-sessions-12">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</h3><div class="cards">
+<a class="card" href="papers/01_exploring_the_field/a_rutz_watson_2019/index.html"><p class="title">Rutz &amp; Watson (2019): Endogeneity and Marketing Strategy Research</p><span class="badge">Conceptual</span><p class="meta">Unit: None: a methods review. Its one figure counts journal art… · 15 raw files · 116,461 rows</p></a>
+<a class="card" href="papers/01_exploring_the_field/b_rust_lemon_zeithaml_2004/index.html"><p class="title">Rust, Lemon &amp; Zeithaml (2004): Return on Marketing</p><span class="badge">Survey</span><p class="meta">Unit: Respondent × brand · 9 raw files · 4,494 rows</p></a>
+<a class="card" href="papers/01_exploring_the_field/c_gielens_steenkamp_2026/index.html"><p class="title">Gielens &amp; Steenkamp (2026): The Evolution of Marketing-Mix Effectiveness</p><span class="badge">Empirical</span><p class="meta">Unit: A &quot;brand&quot; is one brand in one category and one country, o… · 18 raw files · 816,222 rows</p></a>
+<a class="card" href="papers/01_exploring_the_field/d_katsikeas_et_al_2016/index.html"><p class="title">Katsikeas, Morgan, Leonidou &amp; Hult (2016): Assessing Performance Outcomes in Marketing</p><span class="badge">Content analysis</span><p class="meta">Unit: Published article · 6 raw files · 9,965 rows</p></a>
+<a class="card" href="papers/01_exploring_the_field/e_chandy_johar_moorman_roberts_2021/index.html"><p class="title">Chandy, Johar, Moorman &amp; Roberts (2021): Better Marketing for a Better World</p><span class="badge">Conceptual</span><p class="meta">Unit: None formally. The survey is analysed per respondent · 7 raw files · 199,175 rows</p></a>
+</div></section>
+<section class="topic"><h3 id="2-marketing-meets-wall-street--influencer-marketing-sessions-34">2. Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</h3><div class="cards">
+<a class="card" href="papers/02_marketing_meets_wall_street/a_srivastava_shervani_fahey_1998/index.html"><p class="title">Srivastava, Shervani &amp; Fahey (1998): Market-Based Assets and Shareholder Value</p><span class="badge">Conceptual</span><p class="meta">Unit: None, because the paper is conceptual. Here: a panel of 1… · 15 raw files · 119,016 rows</p></a>
+<a class="card" href="papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009/index.html"><p class="title">Tuli &amp; Bharadwaj (2009): Customer Satisfaction and Stock Returns Risk</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year · 9 raw files · 410,785 rows</p></a>
+<a class="card" href="papers/02_marketing_meets_wall_street/c_chakravarty_grewal_2016/index.html"><p class="title">Chakravarty &amp; Grewal (2016): Analyst Earning Forecasts and Advertising and R&amp;D Budgets</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-quarter: 515 technology manufacturers, 2001–2009, ab… · 13 raw files · 383,054 rows</p></a>
+<a class="card" href="papers/02_marketing_meets_wall_street/d_anderson_chandy_zia_2018/index.html"><p class="title">Anderson, Chandy &amp; Zia (2018): Pathways to Profits</p><span class="badge">Field experiment</span><p class="meta">Unit: Small business in Cape Town: 852 randomised · 10 raw files · 27,736 rows</p></a>
+<a class="card" href="papers/02_marketing_meets_wall_street/e_beichert_bayerl_goldenberg_lanz_2024/index.html"><p class="title">Beichert, Bayerl, Goldenberg &amp; Lanz (2024): Revenue Generation Through Influencer Marketing</p><span class="badge">Empirical</span><p class="meta">Unit: Sponsored Instagram feed posting with its own discount co… · 12 raw files · 101,272 rows</p></a>
+</div></section>
+<section class="topic"><h3 id="3-marketing-and-upper-echelons-sessions-56">3. Marketing and Upper Echelons (Sessions 5–6)</h3><div class="cards">
+<a class="card" href="papers/03_marketing_upper_echelons/a_nath_mahajan_2008/index.html"><p class="title">Nath &amp; Mahajan (2008): Chief Marketing Officers in Top Management Teams</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year for the CMO-presence models · 7 raw files · 60,189 rows</p></a>
+<a class="card" href="papers/03_marketing_upper_echelons/b_germann_ebbes_grewal_2015/index.html"><p class="title">Germann, Ebbes &amp; Grewal (2015): The Chief Marketing Officer Matters!</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year · 10 raw files · 72,840 rows</p></a>
+<a class="card" href="papers/03_marketing_upper_echelons/c_feng_morgan_rego_2015/index.html"><p class="title">Feng, Morgan &amp; Rego (2015): Marketing Department Power and Firm Performance</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year: 612 firms, 1993–2008 · 16 raw files · 400,268 rows</p></a>
+<a class="card" href="papers/03_marketing_upper_echelons/d_kashmiri_mahajan_2017/index.html"><p class="title">Kashmiri &amp; Mahajan (2017): CEOs' Political Ideologies, Innovation, Shareholder Value and Risk</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year: 421 US firms whose CEO took office in 2003–200… · 16 raw files · 212,440 rows</p></a>
+<a class="card" href="papers/03_marketing_upper_echelons/e_kumar_borah_sharma_akella_2021/index.html"><p class="title">Kumar, Borah, Sharma &amp; Akella (2021): CMO Discretion and Firms' Internationalization</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year: 297 firms with a CMO, 2007–2016, unbalanced · 9 raw files · 262,665 rows</p></a>
+</div></section>
+<section class="topic"><h3 id="4-innovation-sessions-78">4. Innovation (Sessions 7–8)</h3><div class="cards">
+<a class="card" href="papers/04_innovation/a_chandy_tellis_1998/index.html"><p class="title">Chandy &amp; Tellis (1998): Organizing for Radical Product Innovation</p><span class="badge">Survey</span><p class="meta">Unit: Strategic business unit · 2 raw files · 704 rows</p></a>
+<a class="card" href="papers/04_innovation/b_rubera_kirca_2012/index.html"><p class="title">Rubera &amp; Kirca (2012): Firm Innovativeness and Its Performance Outcomes</p><span class="badge">Meta-analysis</span><p class="meta">Unit: Effect size: the reliability-corrected, Fisher-z-transfor… · 4 raw files · 2,541 rows</p></a>
+<a class="card" href="papers/04_innovation/c_wies_moorman_2015/index.html"><p class="title">Wies &amp; Moorman (2015): Going Public</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year · 14 raw files · 139,521 rows</p></a>
+<a class="card" href="papers/04_innovation/d_sorescu_chandy_prabhu_2003/index.html"><p class="title">Sorescu, Chandy &amp; Prabhu (2003): Sources and Financial Consequences of Radical Innovation</p><span class="badge">Empirical</span><p class="meta">Unit: Firm-year for H1 · 15 raw files · 140,979 rows</p></a>
+<a class="card" href="papers/04_innovation/e_akella_kopalle_noble_nordfalt_grewal_2026/index.html"><p class="title">Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026): The Impact of Interdepartmental Distance on Joint Sales in Retail Stores</p><span class="badge">Empirical</span><p class="meta">Unit: Study 1: store × department pair × week · 10 raw files · 146,977 rows</p></a>
+<a class="card" href="papers/04_innovation/f_sorescu_spanjol_2008_optional/index.html"><p class="title">Sorescu &amp; Spanjol (2008): Innovation's Effect on Firm Value and Risk</p><span class="badge">Empirical</span><span class="badge optional">optional</span><p class="meta">Unit: Firm-calendar year: 153 consumer packaged goods · 11 raw files · 594,662 rows</p></a>
+</div></section>
+<section class="topic"><h3 id="5-digital-and-ai-enabled-strategies-sessions-910">5. Digital and AI-Enabled Strategies (Sessions 9–10)</h3><div class="cards">
+<a class="card" href="papers/05_digital_and_ai/a_grewal_satornino_davenport_guha_2024/index.html"><p class="title">Grewal, Satornino, Davenport &amp; Guha (2024): How generative AI is shaping the future of marketing</p><span class="badge">Conceptual</span><p class="meta">Unit: None: the paper analyses no data. Its framework classifie… · 6 raw files · 33,898 rows</p></a>
+<a class="card" href="papers/05_digital_and_ai/b_joshi_hanssens_2010/index.html"><p class="title">Joshi &amp; Hanssens (2010): The Direct and Indirect Effects of Advertising Spending on Firm Value</p><span class="badge">Empirical</span><p class="meta">Unit: firm-month · 11 raw files · 73,731 rows</p></a>
+<a class="card" href="papers/05_digital_and_ai/c_sridhar_germann_kang_grewal_2016/index.html"><p class="title">Sridhar, Germann, Kang &amp; Grewal (2016): Relating Online, Regional, and National Advertising to Firm Value</p><span class="badge">Empirical</span><p class="meta">Unit: firm-year · 4 raw files · 45,237 rows</p></a>
+<a class="card" href="papers/05_digital_and_ai/d_nam_kannan_2014/index.html"><p class="title">Nam &amp; Kannan (2014): The Informational Value of Social Tagging Networks</p><span class="badge">Empirical</span><p class="meta">Unit: Brand · 16 raw files · 101,658 rows</p></a>
+<a class="card" href="papers/05_digital_and_ai/e_tellis_macinnis_tirunillai_zhang_2019/index.html"><p class="title">Tellis, MacInnis, Tirunillai &amp; Zhang (2019): What Drives Virality (Sharing) of Online Digital Content?</p><span class="badge">Empirical</span><p class="meta">Unit: video ad · 11 raw files · 51,405 rows</p></a>
+<a class="card" href="papers/05_digital_and_ai/f_arora_chakraborty_nishimura_2025_optional/index.html"><p class="title">Arora, Chakraborty &amp; Nishimura (2025): AI–Human Hybrids for Marketing Research</p><span class="badge">Empirical</span><span class="badge optional">optional</span><p class="meta">Unit: Study 1: answer · 13 raw files · 32,554 rows</p></a>
+</div></section>
+<h2 id="getting-started">Getting started</h2>
+<p>Browse the papers and preview every raw file on the website, download single files there, or get everything
+(green <strong>Code</strong> button on GitHub → <em>Download ZIP</em>, or clone):</p>
+<pre><code class="language-bash">git clone https://github.com/yashaswyakella/EMS.git
+</code></pre>
+<p>The CSV files are already included; you only need Python to regenerate them.</p>
+<pre><code class="language-python"># Python
+import pandas as pd
+df = pd.read_csv(&quot;papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009/data/acsi_scores_wide.csv&quot;)
+</code></pre>
+<pre><code class="language-r"># R
+df &lt;- read.csv(&quot;papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009/data/acsi_scores_wide.csv&quot;)
+</code></pre>
+<pre><code class="language-stata">* Stata
+import delimited using &quot;papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009/data/acsi_scores_wide.csv&quot;, clear
+</code></pre>
+<p>To regenerate everything and check the repository (requires <code>numpy</code> and <code>pandas</code>):</p>
+<pre><code class="language-bash">pip install -r requirements.txt
+python build_all.py     # re-creates every data/ folder and refreshes the index above
+python check_all.py     # structure, documentation and file-size checks
+</code></pre>
+<h2 id="repository-layout">Repository layout</h2>
+<pre><code>├── papers/
+│   ├── 01_exploring_the_field/
+│   ├── 02_marketing_meets_wall_street/
+│   ├── 03_marketing_upper_echelons/
+│   ├── 04_innovation/
+│   └── 05_digital_and_ai/
+│       └── &lt;paper&gt;/            README.md · DATA_DICTIONARY.md · generate.py · data/ · index.html (web page)
+├── common/msdata.py            shared helpers (calendars, IDs, scales, codebook checks)
+├── templates/                  README and generator templates, methodology-to-data blueprint,
+│                               the Make-a-dataset page (make_page.html) and its AI prompt (make_ai_prompt.txt)
+├── assets/                     website style sheet and script; make-*.js runs the Make-a-dataset page
+│   └── vendor/                 pdf.js and Mermaid, copied in so the site needs no other server
+├── make/                       the Make-a-dataset page (built) and its example blueprint
+├── index.html                  website home page (built from this README)
+├── build_all.py                regenerate all data, the index and the website
+├── build_site.py               rebuild only the website
+├── check_all.py                validate every paper folder
+└── CONTRIBUTING.md             conventions for adding a paper
+</code></pre>
+<p>The website at <a href="https://yashaswyakella.github.io/EMS" target="_blank" rel="noopener">https://yashaswyakella.github.io/EMS</a> is this repository published with GitHub Pages: every paper
+folder has an <code>index.html</code> that shows its README, the first rows of each raw file and the data dictionary.</p>
+<h2 id="adding-a-paper">Adding a paper</h2>
+<p>See <a href="https://github.com/yashaswyakella/EMS/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>. In short: fill in the data blueprint in
+<a href="https://github.com/yashaswyakella/EMS/blob/main/templates/methodology_to_data_prompt.md" target="_blank" rel="noopener"><code>templates/methodology_to_data_prompt.md</code></a> from the paper's methodology
+section, copy <a href="https://github.com/yashaswyakella/EMS/blob/main/templates/generate_template.py" target="_blank" rel="noopener"><code>templates/generate_template.py</code></a> and
+<a href="https://github.com/yashaswyakella/EMS/blob/main/templates/README_template.md" target="_blank" rel="noopener"><code>templates/README_template.md</code></a> into a new folder, then run <code>python generate.py</code> and
+<code>python check_all.py</code>.</p>
+<h2 id="ground-rules">Ground rules</h2>
+<ul>
+<li>The papers themselves are <strong>not</strong> included (copyright). Get them through your library. A PDF opened on the
+<em>Make a dataset</em> page is read in your own browser and is never uploaded or saved. <code>check_all.py</code> fails if a PDF
+is found anywhere in the repository.</li>
+<li>Paper descriptions are paraphrased, with page and table references; survey items are described, not reproduced.</li>
+<li>All firms, brands, people and identifiers are fictitious. Industry codes, countries and media types are real
+categories.</li>
+</ul>
+<h2 id="citation-and-licence">Citation and licence</h2>
+<p>Code and synthetic data: MIT licence (see <a href="https://github.com/yashaswyakella/EMS/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>). The two libraries in <code>assets/vendor/</code> keep their own
+licences (pdf.js: Apache-2.0; Mermaid: MIT; see <a href="https://github.com/yashaswyakella/EMS/blob/main/assets/vendor/README.md" target="_blank" rel="noopener">assets/vendor/README.md</a>). If you use
+these materials, cite the repository (see <a href="https://github.com/yashaswyakella/EMS/blob/main/CITATION.cff" target="_blank" rel="noopener">CITATION.cff</a>) <strong>and the original papers</strong>.</p>
+
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="assets/ems.js"></script>
+</body>
+</html>
