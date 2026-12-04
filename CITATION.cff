@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these teaching datasets, please cite them as below, and always cite the original papers."
+title: "EMS: Empirical Marketing Strategy. Synthetic raw data behind the readings of a PhD seminar in marketing strategy"
+type: dataset
+authors:
+  - family-names: Akella
+    given-names: Yashaswy
+    affiliation: "Bocconi University"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+url: "https://yashaswyakella.github.io/EMS"
+repository-code: "https://github.com/yashaswyakella/EMS"
+keywords:
+  - marketing strategy
+  - empirical marketing
+  - teaching
+  - synthetic data
+  - replication
+  - PhD seminar
