@@ -1,0 +1,42 @@
+{
+ "ems_blueprint": 1,
+ "paper": {
+  "citation": "Sridhar, Germann, Kang & Grewal (2016), Journal of Marketing 80(4), 39-55",
+  "doi": "10.1509/jm.14.0231",
+  "table": "Table 3 (p. 48)"
+ },
+ "design": {"layout": "panel", "n": 6970, "units": 662, "periods": 12, "first_period": 2001,
+  "unit_label": "firm", "time_label": "year", "icc": 0.6, "persistence": 0.5},
+ "variables": [
+  {"name": "tobins_q", "label": "Tobin's q", "type": "lognormal", "mean": 1.53, "sd": 1.14, "min": 0, "source": "Table 3"},
+  {"name": "national_adv", "label": "National advertising, ln(1 + spend/sales)", "type": "zeros", "mean": 0.14, "sd": 0.24, "min": 0, "source": "Table 3"},
+  {"name": "regional_adv", "label": "Regional advertising, ln(1 + spend/sales)", "type": "zeros", "mean": 0.10, "sd": 0.17, "min": 0, "source": "Table 3"},
+  {"name": "online_adv", "label": "Online advertising, ln(1 + spend/sales)", "type": "zeros", "mean": 0.02, "sd": 0.07, "min": 0, "source": "Table 3"},
+  {"name": "total_assets", "label": "Total assets ($ millions)", "type": "lognormal", "mean": 8066.14, "sd": 26196.79, "min": 0, "source": "Table 3"},
+  {"name": "total_debt", "label": "Total debt ($ millions)", "type": "lognormal", "mean": 2303.97, "sd": 11654.09, "min": 0, "source": "Table 3"},
+  {"name": "fin_leverage", "label": "Financial leverage", "type": "normal", "mean": 0.55, "sd": 10.66, "source": "Table 3"},
+  {"name": "comp_intensity", "label": "Industry competitive intensity", "type": "lognormal", "mean": 0.90, "sd": 0.92, "min": 0, "source": "Table 3"},
+  {"name": "munificence", "label": "Industry munificence", "type": "normal", "mean": 0.01, "sd": 0.09, "source": "Table 3"}
+ ],
+ "correlations": [
+  [1],
+  [0.11, 1],
+  [0.13, 0.40, 1],
+  [0.09, 0.34, 0.21, 1],
+  [-0.10, 0.10, 0.00, 0.02, 1],
+  [-0.09, 0.09, 0.03, 0.02, 0.92, 1],
+  [0.00, -0.01, 0.00, 0.00, 0.02, 0.02, 1],
+  [0.09, 0.22, 0.11, 0.07, -0.02, 0.00, 0.00, 1],
+  [0.09, -0.03, -0.01, -0.02, 0.03, 0.02, 0.00, 0.03, 1]
+ ],
+ "results": [
+  {"outcome": "tobins_q", "predictor": "national_adv", "sign": "+", "note": "Table 5, Model 1 (positive, not significant at 5%)"},
+  {"outcome": "tobins_q", "predictor": "regional_adv", "sign": "+", "note": "Table 5, Model 1"},
+  {"outcome": "tobins_q", "predictor": "online_adv", "sign": "+", "note": "Table 5, Model 1"},
+  {"outcome": "tobins_q", "predictor": "national_adv × regional_adv", "sign": "-", "note": "Table 5, Model 1"},
+  {"outcome": "tobins_q", "predictor": "national_adv × online_adv", "sign": "-", "note": "Table 5, Model 1"},
+  {"outcome": "tobins_q", "predictor": "regional_adv × online_adv", "sign": "-", "note": "Table 5, Model 1"},
+  {"outcome": "tobins_q", "predictor": "total_assets", "sign": "-", "note": "Table 5, Model 1"}
+ ],
+ "settings": {"seed": 2027, "exact": true, "missing": true, "controls": "listed"}
+}
