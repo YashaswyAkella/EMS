@@ -33,6 +33,10 @@ keys, which filters were applied, how each construct was measured, and which mod
 | `data/codebook.csv` | The same dictionary in machine-readable form |
 | `generate.py` | The seeded script that produced the files, so every assumption is inspectable |
 
+Some paper pages end with a section *Real public data to try*, and their cards carry the tag *real data link*.
+The section points to real data that a public body or a publisher offers on its own pages, and gives the
+publisher's terms. Those data are not part of EMS: nothing from them is stored here.
+
 ## How to use it in the seminar
 
 1. **Read the paper first**, especially the data, measures and model sections.
@@ -205,9 +209,17 @@ section, copy [`templates/generate_template.py`](templates/generate_template.py)
 - Paper descriptions are paraphrased, with page and table references; survey items are described, not reproduced.
 - All firms, brands, people and identifiers are fictitious. Industry codes, countries and media types are real
   categories.
+- Real data are linked, never copied. A *Real public data to try* section links only to the publisher's own
+  pages and states the publisher's terms, with the date the links were checked. No real dataset is stored in
+  this repository or served by this site. `check_all.py` fails if such a section links anywhere but a publisher's
+  site on its list.
 
 ## Citation and licence
 
 Code and synthetic data: MIT licence (see [LICENSE](LICENSE)). The two libraries in `assets/vendor/` keep their own
 licences (pdf.js: Apache-2.0; Mermaid: MIT; see [assets/vendor/README.md](assets/vendor/README.md)). If you use
 these materials, cite the repository (see [CITATION.cff](CITATION.cff)) **and the original papers**.
+
+The MIT licence covers what is in this repository. It does not cover the real data that some paper pages link
+to: those stay with their publishers, under the publishers' own terms, which each page states next to
+the link.
