@@ -1,0 +1,125 @@
+<!-- Body of make/index.html. build_site.py wraps it in the site layout and fills in the example. -->
+<h1>Make a dataset from a paper</h1>
+<p class="mk-lede">Turn a paper's table of means, standard deviations and correlations into a practice dataset with the
+same statistics. Then see which of the paper's results those numbers alone reproduce, and which need the authors' model.</p>
+
+<div class="mk-notes">
+<p><strong>It all runs in your browser.</strong> A PDF you open is read on your own computer, by the open-source reader
+<a href="https://mozilla.github.io/pdf.js/">pdf.js</a> that comes with this site. It is never uploaded or saved, and
+this site holds no papers: bring your own copy.</p>
+<p><strong>The rows are synthetic.</strong> They share the paper's summary statistics, not its data. Use them to practise
+building and checking models. Never report results from them as findings.</p>
+</div>
+
+<section class="mk-step" id="step-numbers">
+<h2><span class="mk-num">1</span>Get the paper's numbers</h2>
+<div class="mk-tabs" role="tablist">
+<button type="button" role="tab" aria-selected="true" data-tab="paste">Paste a table</button>
+<button type="button" role="tab" aria-selected="false" data-tab="pdf">Open the PDF</button>
+<button type="button" role="tab" aria-selected="false" data-tab="ai">Ask an AI chat</button>
+<button type="button" role="tab" aria-selected="false" data-tab="file">Example or saved file</button>
+</div>
+
+<div class="mk-panel" data-panel="paste">
+<p>Copy the table of descriptive statistics and correlations from the PDF, Word or Excel, and paste it here. Row numbers,
+significance stars and dashes are fine, and rows may wrap. If the descriptives and the correlations are two separate
+tables, paste one after the other.</p>
+<textarea id="mk-paste" rows="9" spellcheck="false" placeholder="Variable        Mean    SD     1      2      3
+1. Tobin's q    1.53    1.14   1.00
+2. Advertising  .14     .24    .11    1.00
+…"></textarea>
+<p class="mk-row"><button type="button" class="btn" id="mk-parse">Read the table</button>
+<label class="mk-inline"><input type="checkbox" id="mk-merge"> add to the variables already in step 2</label></p>
+<div id="mk-parse-out" aria-live="polite"></div>
+</div>
+
+<div class="mk-panel" data-panel="pdf" hidden>
+<p>Choose the paper's PDF. The page lists its tables and the sample sizes it mentions. Pick the table of means, SDs and
+correlations; it is copied into <em>Paste a table</em>, where you can fix it before reading it.</p>
+<p>If the paper is one of the <a href="../papers/index.html">readings</a>, the page recognises it by its title or DOI
+and shows the raw data already made for it.</p>
+<p><input type="file" id="mk-pdf" accept="application/pdf,.pdf"></p>
+<div id="mk-pdf-out" aria-live="polite"></div>
+</div>
+
+<div class="mk-panel" data-panel="ai" hidden>
+<ol class="mk-steps">
+<li>Copy the prompt into an AI chat (ChatGPT, Claude, Gemini, …) and attach the paper.</li>
+<li>Paste the chat's whole answer in the second box and press <em>Use this answer</em>.</li>
+<li>Check every number in step 2 against the paper's table. Chats misread tables, and that check is the point of the exercise.</li>
+</ol>
+<textarea id="mk-ai-prompt" rows="9" readonly>EMS_AI_PROMPT</textarea>
+<p class="mk-row"><button type="button" class="btn ghost" id="mk-copy-prompt">Copy the prompt</button></p>
+<textarea id="mk-ai-answer" rows="7" spellcheck="false" placeholder="Paste the chat's answer here"></textarea>
+<p class="mk-row"><button type="button" class="btn" id="mk-ai-load">Use this answer</button></p>
+<div id="mk-ai-out" aria-live="polite"></div>
+</div>
+
+<div class="mk-panel" data-panel="file" hidden>
+<p><button type="button" class="btn" id="mk-example">Load the example</button> Sridhar, Germann, Kang &amp; Grewal (2016),
+Table 3: nine variables of a panel of 662 firms, 2001–2012, plus the signs of their main results. The hand-built EMS data
+for this paper are on <a href="../papers/05_digital_and_ai/c_sridhar_germann_kang_grewal_2016/index.html">its page</a>.</p>
+<p>Open a blueprint you saved earlier (<code>blueprint.json</code>): <input type="file" id="mk-bp-file" accept=".json,application/json"></p>
+<div id="mk-example-out" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="mk-step" id="step-check">
+<h2><span class="mk-num">2</span>Check the numbers against the paper</h2>
+<div class="mk-form mk-paper">
+<label>Paper <input type="text" id="mk-citation" placeholder="Authors (year), journal"></label>
+<label>Table <input type="text" id="mk-table" placeholder="Table 2, p. 7"></label>
+</div>
+<p class="note">Every cell can be edited; leave a cell empty when the paper does not report it. <em>Shape</em> sets how the values
+spread. <em>Auto</em> decides from the mean, SD, min and max, and shows its choice in grey. <em>Extra</em> is the number of scale
+points for a rating scale, or the share of zeros for “many zeros”.</p>
+<div class="table-scroll"><table class="mk-grid" id="mk-vars"></table></div>
+<p class="mk-row"><button type="button" class="btn ghost" id="mk-add-var">Add a variable</button>
+<button type="button" class="btn ghost" id="mk-clear">Start over</button></p>
+<h3>Correlations</h3>
+<p class="note">The lower triangle, in the order of the variables above. A blank cell means not reported and is treated as 0.</p>
+<div class="table-scroll"><table class="mk-corr" id="mk-corr"></table></div>
+</section>
+
+<section class="mk-step" id="step-sample">
+<h2><span class="mk-num">3</span>Describe the sample</h2>
+<div class="mk-form">
+<label>Layout <select id="mk-layout"><option value="cross">One row per unit (cross-section)</option><option value="panel">Units observed over time (panel)</option></select></label>
+<label>Rows (N) <input type="number" id="mk-n" min="3" max="200000" step="1" value="1000"></label>
+<label>Seed <input type="text" id="mk-seed" value="2027"></label>
+</div>
+<div id="mk-n-hints" class="mk-chips"></div>
+<div class="mk-form" id="mk-panel-fields" hidden>
+<label>Units <input type="number" id="mk-units" min="2" step="1"></label>
+<label>Periods per unit <input type="number" id="mk-periods" min="1" step="1"></label>
+<label>First period <input type="number" id="mk-first" step="1"></label>
+<label>A unit is a <input type="text" id="mk-unit-label" value="firm"></label>
+<label>A period is a <input type="text" id="mk-time-label" value="year"></label>
+<label>Share of variance between units <input type="number" id="mk-icc" min="0.05" max="0.95" step="0.05" value="0.6"></label>
+<label>Persistence from period to period <input type="number" id="mk-persist" min="0" max="0.95" step="0.05" value="0.5"></label>
+</div>
+<p class="note" id="mk-panel-note" hidden>Fewer rows than units × periods makes the panel unbalanced: units enter late or leave early.
+Tick <em>Fixed</em> in step 2 for variables that never change within a unit (industry, founding year).</p>
+<div class="mk-form mk-checks">
+<label class="mk-inline"><input type="checkbox" id="mk-exact" checked> Hit the means, SDs and correlations exactly (untick for a random sample)</label>
+<label class="mk-inline"><input type="checkbox" id="mk-missing" checked> Leave values missing so each variable keeps its own N</label>
+</div>
+</section>
+
+<section class="mk-step" id="step-results">
+<h2><span class="mk-num">4</span>The results to check <span class="mk-opt">(optional)</span></h2>
+<p class="note">List the paper's key effects: the outcome, the predictor and the sign the paper reports. For an interaction,
+write <code>a × b</code> (or <code>a * b</code>).</p>
+<div class="table-scroll"><table class="mk-grid" id="mk-results"></table></div>
+<p class="mk-row"><button type="button" class="btn ghost" id="mk-add-res">Add a result</button>
+<label class="mk-inline">Each regression includes <select id="mk-controls"><option value="listed">the predictors listed for that outcome</option><option value="all">all the other variables</option></select></label></p>
+</section>
+
+<section class="mk-step" id="step-make">
+<h2><span class="mk-num">5</span>Make the dataset</h2>
+<p class="mk-row"><button type="button" class="btn" id="mk-go">Make the dataset</button> <span id="mk-status" class="note" aria-live="polite"></span></p>
+<div id="mk-out" hidden></div>
+</section>
+
+<script type="application/json" id="mk-example-data">EMS_EXAMPLE_JSON</script>
+<script type="application/json" id="mk-paper-index">EMS_READING_LIST</script>

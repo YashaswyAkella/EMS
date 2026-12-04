@@ -1,0 +1,25 @@
+I am a PhD student. I want to simulate practice data that share the summary statistics of the attached paper. Read the paper's table of descriptive statistics and correlations, and return ONE JSON object in exactly this format:
+
+{
+  "paper": {"citation": "Authors (year), journal, volume(issue), pages", "doi": "", "table": "the table and page you used"},
+  "design": {"layout": "cross or panel", "n": 0, "units": null, "periods": null, "first_period": null,
+             "unit_label": "firm", "time_label": "year"},
+  "variables": [
+    {"name": "short_snake_case_name", "label": "the paper's name for the variable",
+     "mean": 0, "sd": 0, "min": null, "max": null, "n": null,
+     "type": "auto", "fixed_within_unit": false, "source": "Table 2, p. 7"}
+  ],
+  "correlations": [[1], [0.12, 1], [-0.05, 0.30, 1]],
+  "results": [{"outcome": "name", "predictor": "name, or name_a × name_b for an interaction", "sign": "+", "note": "Table 4, Model 2"}]
+}
+
+Rules:
+1. Copy every number exactly as printed in the paper. Use null for anything the paper does not report. Never estimate or invent a number.
+2. Keep the variables in the table's order. "correlations" is the lower triangle in that same order: one row per variable, ending with 1.
+3. Keep the table's units (percent stays percent, millions stay millions). "n" in a variable is its own number of observations, if the table reports it.
+4. "design": "n" is the number of observations behind the table. For panel data (units observed over time), give the number of units, the number of periods and the first period.
+5. "type": "binary" for 0/1 dummies; "count" for counts; "likert" for a single rating-scale item (put the scale's lowest and highest points in min and max); "lognormal" for positive, right-skewed amounts such as sales or assets; "zeros" for spending ratios with many zeros, such as R&D or advertising; "bounded" for shares between two limits; "normal" otherwise; "auto" if unsure.
+6. "fixed_within_unit": true only for panel variables that never change within a unit, such as industry or founding year.
+7. "results": the paper's main hypothesised effects, each with the sign the paper reports ("+", "-", or "0" for no significant effect).
+
+Give the JSON first. After it, list any numbers you were unsure about, with their page.
