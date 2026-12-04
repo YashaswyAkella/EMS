@@ -1,0 +1,7 @@
+# The CSV files and the website are already in the repository; these are needed only to rebuild them.
+# Data (python build_all.py)
+numpy>=1.23
+pandas>=1.5
+# Website (python build_site.py; build_all.py also runs it when these are installed)
+markdown-it-py[linkify]>=2.2
+mdit-py-plugins>=0.3
