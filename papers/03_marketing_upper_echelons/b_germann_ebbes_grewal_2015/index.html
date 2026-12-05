@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germann, Ebbes &amp; Grewal (2015): The Chief Marketing Officer Matters! · EMS</title>
+<meta name="description" content="Germann, Ebbes &amp; Grewal (2015): The Chief Marketing Officer Matters!. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">3. Marketing and Upper Echelons (Sessions 5–6)</a><span>›</span>Germann, Ebbes &amp; Grewal (2015)</nav>
+<article class="content">
+<h1>Germann, Ebbes &amp; Grewal (2015): The Chief Marketing Officer Matters!</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/03_marketing_upper_echelons/b_germann_ebbes_grewal_2015/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/03_marketing_upper_echelons/b_germann_ebbes_grewal_2015" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Germann, F., Ebbes, P., &amp; Grewal, R. (2015). The chief marketing officer matters! <em>Journal of Marketing, 79</em>(3), 1–22. <a href="https://doi.org/10.1509/jm.14.0244" target="_blank" rel="noopener">https://doi.org/10.1509/jm.14.0244</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Marketing and Upper Echelons (Sessions 5–6)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (Compustat, CRSP and hand-collected filings); panel, IV and control-function estimators</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Firm-year (Samples 1–4, 2000–2004 and 2000–2011); firm-month for the calendar-time portfolio behind Jensen's alpha</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>10 CSV files, 72,840 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrased, with pointers to the journal's page numbers. Read the paper itself before using the files.</p>
+<ul>
+<li><strong>Starting point:</strong> the paper re-examines Nath and Mahajan (2008, &quot;N&amp;M&quot;) and first tries to rebuild their sample: Compustat firms with at least $250 million in sales in 2002, no missing data on the model's factors (advertising and R&amp;D are the examples), and only the principal two-digit SIC codes that appear in N&amp;M's footnote 7 (p. 11). CMO presence follows N&amp;M: a top-management-team (TMT) member whose title contains the word marketing (p. 3).</li>
+<li><strong>Four samples (Table 1, p. 2; p. 11):</strong> Sample 1 = 123 firms in N&amp;M's industries, 2000–2004 (615 firm-years). Sample 2 = 155 firms, adding firms and principal SIC codes that N&amp;M had left out (the paper's examples are food, SIC 20; transportation equipment, 37; miscellaneous manufacturing, 39), 2000–2004 (775). Samples 3 and 4 extend Samples 1 and 2 to 2011 with the same firms (1,258 and 1,604 firm-years; p. 11). These files assume that the three example codes are the only additions.</li>
+<li><strong>Data sources:</strong> Compustat (screen, ratios, employees), company websites, 10-Ks and proxy statements from EDGAR, Bloomberg and Capital IQ for the TMT and CEO variables (p. 11); Compustat Segments for every primary two-digit SIC code a firm operates in, year by year (fn. 8, p. 8); CRSP and the Kenneth French data library for returns and factors (p. 16).</li>
+<li><strong>Descriptive facts worth checking against your build:</strong> CMO prevalence of 35% in 2000 and 37% in 2011, between 32% and 40% in every year; in Sample 4, 30% of firms never and 7% always have a CMO; in Sample 1, 41% never and 16% always (p. 11). Table 3 (p. 7) gives Sample 4 descriptives and correlations; Table 4 and Figure 1 (p. 13) give mean Tobin's q by year and CMO status.</li>
+<li><strong>Controls (p. 11; Table 7 note a):</strong> innovation, differentiation, corporate branding, total diversification, CEO tenure, outsider CEO, market concentration, ln employees, COO presence, ROA and sales growth (not when sales growth is the DV); year fixed effects in every model except between effects. N&amp;M's two TMT-experience variables are dropped (fn. 14).</li>
+<li><strong>Performance measures (pp. 12, 14–16):</strong> Tobin's q (focal); Jensen's alpha from a monthly-rebalanced, value-weighted calendar-time portfolio and a Fama–French three-factor model plus momentum; systematic and idiosyncratic risk from firm-year factor regressions on <em>daily</em> returns; sales growth as in N&amp;M. Ratios are taken relative to the median of the firm's principal two-digit SIC (Table 3 note; Table 4 note).</li>
+<li><strong>Instrument (p. 8, fn. 8–10):</strong> CMO prevalence among <em>sample</em> peers: for each primary two-digit SIC code of the firm, the share of the other sample firms in that code with a CMO, averaged over the firm's codes with the number of sample firms per code as weights (J = 44 codes). Footnote 9 drops thin peer groups as a check; footnote 16 uses principal codes only.</li>
+<li><strong>Models:</strong> nine estimators in four families (Table 2; pp. 4–10): OLS, between effects (N&amp;M's choice), random effects, fixed effects, OLS with lagged DV, 2SLS random effects, random effects with a control function, Hausman–Taylor and Blundell–Bond.</li>
+<li><strong>Outliers (pp. 13–14):</strong> four firms with lagged Tobin's q above 15 in 2000 (the 1999 dot-com spike) and one firm with an extreme 2000 sales-growth value.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/compustat_company.csv</code></td>
+<td>Compustat company header</td>
+<td>firm (all firms in the 13 industries)</td>
+<td>1,750</td>
+</tr>
+<tr>
+<td><code>data/compustat_funda_annual.csv</code></td>
+<td>Compustat Fundamentals Annual, 1999–2011</td>
+<td>firm-fiscal year</td>
+<td>15,430</td>
+</tr>
+<tr>
+<td><code>data/compustat_segments.csv</code></td>
+<td>Compustat historical segments, 2000–2011</td>
+<td>firm-year-source filing-segment</td>
+<td>6,958</td>
+</tr>
+<tr>
+<td><code>data/tmt_officer_listings.csv</code></td>
+<td>Executive officers in 10-Ks and proxy statements, 2000–2011</td>
+<td>firm-year-filing-executive</td>
+<td>20,109</td>
+</tr>
+<tr>
+<td><code>data/ceo_profiles.csv</code></td>
+<td>CEO dates from proxies, Bloomberg, Capital IQ</td>
+<td>firm-CEO spell</td>
+<td>467</td>
+</tr>
+<tr>
+<td><code>data/branding_codes.csv</code></td>
+<td>Branding strategy coded as in N&amp;M</td>
+<td>firm</td>
+<td>194</td>
+</tr>
+<tr>
+<td><code>data/crsp_monthly.csv</code></td>
+<td>CRSP monthly stock file, 1999–2011</td>
+<td>security-month</td>
+<td>27,423</td>
+</tr>
+<tr>
+<td><code>data/ccm_link.csv</code></td>
+<td>CRSP/Compustat link table</td>
+<td>firm-security link</td>
+<td>197</td>
+</tr>
+<tr>
+<td><code>data/ff3_factors_monthly.csv</code></td>
+<td>Fama–French three factors and risk-free rate</td>
+<td>month</td>
+<td>156</td>
+</tr>
+<tr>
+<td><code>data/momentum_factor_monthly.csv</code></td>
+<td>Momentum factor</td>
+<td>month</td>
+<td>156</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  FA[&quot;compustat_funda_annual + compustat_company&quot;] --&gt; SCR[&quot;2002 screen: sales and R&amp;D and advertising reported&quot;]
+  FA --&gt; RAT[&quot;q, innovation, differentiation, ROA, sales growth minus SIC2 medians; HHI; ln employees&quot;]
+  SEG[&quot;compustat_segments&quot;] --&gt; DIV[&quot;Total diversification&quot;]
+  SEG --&gt; CODES[&quot;Primary SIC2 codes per firm-year&quot;]
+  L[&quot;tmt_officer_listings&quot;] --&gt; CMO[&quot;CMO presence, COO presence&quot;]
+  P[&quot;ceo_profiles&quot;] --&gt; CEO[&quot;CEO tenure, outsider CEO&quot;]
+  BR[&quot;branding_codes&quot;] --&gt; BRD[&quot;Corporate branding&quot;]
+  CMO --&gt; IV[&quot;Peer CMO prevalence: leave-one-out, weighted over codes&quot;]
+  CODES --&gt; IV
+  SCR --&gt; S[&quot;Samples 1-4&quot;]
+  RAT --&gt; M[(&quot;Nine models: Tables 5-7&quot;)]
+  DIV --&gt; M
+  CEO --&gt; M
+  BRD --&gt; M
+  CMO --&gt; M
+  IV --&gt; M
+  S --&gt; M
+  CR[&quot;crsp_monthly + ccm_link + factor files&quot;] --&gt; A[(&quot;Calendar-time portfolio: Jensen's alpha&quot;)]
+  CMO --&gt; A
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>compustat_company.csv</code></h4><p class="desc">One row per firm in the Compustat extract (all firms in the 13 industries, not only the sample).</p><p class="facts">Mimics: Compustat company header (names synthetic) · One row = firm · 1,750 rows × 5 columns · 67 KB · <a href="data/compustat_company.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>conm</th><th>sic</th><th>first_fyear</th><th>last_fyear</th></tr></thead><tbody><tr><td>920001</td><td>FIRM 920001 CORP</td><td>7370</td><td>1999</td><td>2011</td></tr><tr><td>920002</td><td>FIRM 920002 INC</td><td>2860</td><td>1999</td><td>1999</td></tr><tr><td>920003</td><td>FIRM 920003 INC</td><td>2836</td><td>1999</td><td>2011</td></tr><tr><td>920004</td><td>FIRM 920004 CORP</td><td>3561</td><td>1999</td><td>2011</td></tr><tr><td>920005</td><td>FIRM 920005 INC</td><td>2670</td><td>2005</td><td>2011</td></tr><tr><td>920006</td><td>FIRM 920006 INC</td><td>3577</td><td>1999</td><td>2001</td></tr><tr><td>920007</td><td>FIRM 920007 CORP</td><td>3572</td><td>1999</td><td>2011</td></tr><tr><td>920008</td><td>FIRM 920008 INC</td><td>3559</td><td>1999</td><td>2007</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_funda_annual.csv</code></h4><p class="desc">One row per firm and fiscal year, 1999-2011, for every firm in the extract.</p><p class="facts">Mimics: Compustat Fundamentals Annual (industrial format, consolidated) · One row = firm-fiscal year · 15,430 rows × 15 columns · 1.51 MB · <a href="data/compustat_funda_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>datadate</th><th>fyr</th><th>sale</th><th>at</th><th>xrd</th><th>xad</th><th>emp</th><th>ni</th><th>prcc_f</th><th>csho</th><th>dltt</th><th>dlc</th><th>pstk</th></tr></thead><tbody><tr><td>920001</td><td>1999</td><td>1999-12-31</td><td>12</td><td>4709.914</td><td>5809.754</td><td>161.739</td><td>78.269</td><td>20.575</td><td>216.135</td><td>65.628</td><td>505.294</td><td>1056.812</td><td>315.105</td><td>116.195</td></tr><tr><td>920001</td><td>2000</td><td>2000-12-31</td><td>12</td><td>7227.798</td><td>9228.674</td><td>274.53</td><td>157.736</td><td>25.253</td><td>-513.287</td><td>71.001</td><td>512.542</td><td>1678.724</td><td>500.538</td><td>184.573</td></tr><tr><td>920001</td><td>2001</td><td>2001-12-31</td><td>12</td><td>5476.397</td><td>7221.997</td><td>141.493</td><td>121.917</td><td>22.263</td><td>-348.802</td><td>35.389</td><td>496.508</td><td>1313.703</td><td>391.701</td><td>144.44</td></tr><tr><td>920001</td><td>2002</td><td>2002-12-31</td><td>12</td><td>3884.467</td><td>4916.769</td><td>66.896</td><td>80.208</td><td>19.42</td><td>91.184</td><td>18.583</td><td>484.498</td><td>894.375</td><td>266.672</td><td>98.335</td></tr><tr><td>920001</td><td>2003</td><td>2003-12-31</td><td>12</td><td>4253.472</td><td>5974.795</td><td>211.162</td><td>92.973</td><td>19.848</td><td>116.981</td><td>24.723</td><td>477.261</td><td>1086.833</td><td>324.056</td><td>119.496</td></tr><tr><td>920001</td><td>2004</td><td>2004-12-31</td><td>12</td><td>4551.914</td><td>5660.33</td><td>317.288</td><td>74.445</td><td>22.229</td><td>594.775</td><td>15.191</td><td>474.303</td><td>1029.631</td><td>307.001</td><td>113.207</td></tr><tr><td>920001</td><td>2005</td><td>2005-12-31</td><td>12</td><td>4221.716</td><td>5062.055</td><td>269.024</td><td>81.892</td><td>20.716</td><td>70.659</td><td>4.869</td><td>495.854</td><td>920.803</td><td>274.552</td><td>101.241</td></tr><tr><td>920001</td><td>2006</td><td>2006-12-31</td><td>12</td><td>3906.513</td><td>5399.061</td><td>216.945</td><td>74.435</td><td>20.399</td><td>864.181</td><td>10.742</td><td>475.098</td><td>982.105</td><td>292.83</td><td>107.981</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_segments.csv</code></h4><p class="desc">One row per segment record: business (BUSSEG) and geographic (GEOSEG) segments of the candidate firms, 2000-2011, as first reported and, for many years, as restated in the following year's filing.</p><p class="facts">Mimics: Compustat Historical Segments · One row = firm-fiscal year-source filing-segment · 6,958 rows × 8 columns · 0.45 MB · <a href="data/compustat_segments.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>datadate</th><th>srcdate</th><th>stype</th><th>sid</th><th>snms</th><th>sics1</th><th>sales</th></tr></thead><tbody><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>BUSSEG</td><td>1</td><td>Distribution</td><td>7370</td><td>5499.994</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>BUSSEG</td><td>2</td><td>Components</td><td>7300</td><td>558.93</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>BUSSEG</td><td>3</td><td>Process Equipment</td><td>7820</td><td>179.231</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>BUSSEG</td><td>4</td><td>Energy Products</td><td>7399</td><td>792.207</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>GEOSEG</td><td>10</td><td>Latin America</td><td class="na"></td><td>1260.478</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>GEOSEG</td><td>11</td><td>North America</td><td class="na"></td><td>1403.143</td></tr><tr><td>920001</td><td>2000-12-31</td><td>2000-12-31</td><td>GEOSEG</td><td>12</td><td>Europe</td><td class="na"></td><td>4366.742</td></tr><tr><td>920001</td><td>2001-12-31</td><td>2001-12-31</td><td>BUSSEG</td><td>1</td><td>Distribution</td><td>7370</td><td>4137.446</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>tmt_officer_listings.csv</code></h4><p class="desc">One row per executive officer named in a firm's annual filing (10-K list of executive officers or proxy statement), fiscal years 2000-2011, for the firms that pass the Compustat screens.</p><p class="facts">Mimics: Executive-officer sections of 10-K filings and DEF 14A proxy statements on EDGAR (hand-collected) · One row = firm-fiscal year-filing-executive · 20,109 rows × 6 columns · 1.34 MB · <a href="data/tmt_officer_listings.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>filing_type</th><th>exec_id</th><th>listing_order</th><th>title</th></tr></thead><tbody><tr><td>920001</td><td>2000</td><td>10-K</td><td>300402</td><td>1</td><td>Chief Executive Officer</td></tr><tr><td>920001</td><td>2000</td><td>10-K</td><td>300404</td><td>2</td><td>Chief Operating Officer</td></tr><tr><td>920001</td><td>2000</td><td>10-K</td><td>300406</td><td>3</td><td>Executive Vice President and Chief Financial Officer</td></tr><tr><td>920001</td><td>2000</td><td>10-K</td><td>300405</td><td>4</td><td>Vice President, Marketing and Communications</td></tr><tr><td>920001</td><td>2000</td><td>10-K</td><td>300407</td><td>6</td><td>Vice President, Strategic Planning</td></tr><tr><td>920001</td><td>2000</td><td>10-K</td><td>300408</td><td>7</td><td>Executive Vice President and President, Distribution Division</td></tr><tr><td>920001</td><td>2001</td><td>10-K</td><td>300404</td><td>1</td><td>Chairman, President and Chief Executive Officer</td></tr><tr><td>920001</td><td>2001</td><td>10-K</td><td>300410</td><td>2</td><td>President and Chief Operating Officer</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ceo_profiles.csv</code></h4><p class="desc">One row per CEO spell of the candidate firms: when the person became and stopped being CEO, and when the person first joined the firm.</p><p class="facts">Mimics: CEO biographical information from proxy statements, Bloomberg and Capital IQ (hand-collected) · One row = firm-CEO · 467 rows × 9 columns · 27 KB · <a href="data/ceo_profiles.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>exec_id</th><th>ceo_start_year</th><th>ceo_start_month</th><th>ceo_end_year</th><th>ceo_end_month</th><th>joined_firm_year</th><th>founder</th><th>source</th></tr></thead><tbody><tr><td>920001</td><td>300402</td><td>1998</td><td>5</td><td>2001</td><td>7</td><td>1998</td><td>0</td><td>Bloomberg executive profile</td></tr><tr><td>920001</td><td>300404</td><td>2001</td><td>8</td><td class="na"></td><td class="na"></td><td>1981</td><td>0</td><td>Proxy statement</td></tr><tr><td>920003</td><td>301862</td><td>1999</td><td>9</td><td>2002</td><td>9</td><td>1999</td><td>0</td><td>Capital IQ professional record</td></tr><tr><td>920003</td><td>301863</td><td>2002</td><td>10</td><td>2003</td><td>3</td><td>1986</td><td>0</td><td>Capital IQ professional record</td></tr><tr><td>920003</td><td>301864</td><td>2003</td><td>4</td><td>2005</td><td>4</td><td>1991</td><td>0</td><td>Capital IQ professional record</td></tr><tr><td>920003</td><td>301865</td><td>2005</td><td>5</td><td>2006</td><td>2</td><td>1986</td><td>0</td><td>Capital IQ professional record</td></tr><tr><td>920003</td><td>301866</td><td>2006</td><td>3</td><td>2007</td><td>7</td><td>1985</td><td>0</td><td>Proxy statement</td></tr><tr><td>920003</td><td>301867</td><td>2007</td><td>8</td><td>2010</td><td>3</td><td>2007</td><td>0</td><td>Proxy statement</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>branding_codes.csv</code></h4><p class="desc">One row per candidate firm: branding strategy coded from company materials (one code per firm).</p><p class="facts">Mimics: Hand coding of branding strategy following Nath and Mahajan (2008) · One row = firm · 194 rows × 3 columns · 8 KB · <a href="data/branding_codes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>brand_code</th><th>main_source</th></tr></thead><tbody><tr><td>920001</td><td>corporate</td><td>10-K business description</td></tr><tr><td>920003</td><td>house_of_brands</td><td>10-K business description</td></tr><tr><td>920008</td><td>corporate</td><td>10-K business description</td></tr><tr><td>920010</td><td>mixed</td><td>10-K business description</td></tr><tr><td>920015</td><td>corporate</td><td>10-K business description</td></tr><tr><td>920017</td><td>house_of_brands</td><td>Company website</td></tr><tr><td>920047</td><td>house_of_brands</td><td>Analyst and media reports</td></tr><tr><td>920050</td><td>mixed</td><td>10-K business description</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_monthly.csv</code></h4><p class="desc">One row per security and month, January 1999 to December 2011, for the securities of the candidate firms.</p><p class="facts">Mimics: CRSP Monthly Stock File (msf) · One row = security-month · 27,423 rows × 5 columns · 1.12 MB · <a href="data/crsp_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>date</th><th>ret</th><th>prc</th><th>shrout</th></tr></thead><tbody><tr><td>71001</td><td>1999-01-29</td><td class="na"></td><td>16.2718</td><td>842141</td></tr><tr><td>71001</td><td>1999-02-26</td><td>0.09569</td><td>17.7856</td><td>842141</td></tr><tr><td>71001</td><td>1999-03-31</td><td>-0.029138</td><td>17.2255</td><td>842141</td></tr><tr><td>71001</td><td>1999-04-30</td><td>-0.164039</td><td>14.365</td><td>842141</td></tr><tr><td>71001</td><td>1999-05-31</td><td>0.003696</td><td>14.3831</td><td>842141</td></tr><tr><td>71001</td><td>1999-06-30</td><td>0.200443</td><td>17.2243</td><td>842141</td></tr><tr><td>71001</td><td>1999-07-30</td><td>0.004578</td><td>17.2612</td><td>842141</td></tr><tr><td>71001</td><td>1999-08-31</td><td>-0.100771</td><td>15.4842</td><td>842141</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ccm_link.csv</code></h4><p class="desc">One row per link between a Compustat firm and a CRSP security over a date range.</p><p class="facts">Mimics: CRSP/Compustat Merged link table (ccmxpf_linktable) · One row = firm-security link · 197 rows × 6 columns · 7 KB · <a href="data/ccm_link.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>lpermno</th><th>linktype</th><th>linkprim</th><th>linkdt</th><th>linkenddt</th></tr></thead><tbody><tr><td>920001</td><td>71175</td><td>LC</td><td>P</td><td>1999-01-01</td><td>E</td></tr><tr><td>920003</td><td>71182</td><td>LC</td><td>P</td><td>1999-01-01</td><td>E</td></tr><tr><td>920008</td><td>71032</td><td>LC</td><td>P</td><td>1999-01-01</td><td>2007-09-28</td></tr><tr><td>920010</td><td>71151</td><td>LC</td><td>P</td><td>1999-01-01</td><td>2011-05-31</td></tr><tr><td>920015</td><td>71122</td><td>LC</td><td>P</td><td>1999-01-01</td><td>E</td></tr><tr><td>920017</td><td>71049</td><td>LC</td><td>P</td><td>1999-01-01</td><td>E</td></tr><tr><td>920047</td><td>71068</td><td>LC</td><td>P</td><td>1999-01-01</td><td>E</td></tr><tr><td>920050</td><td>71083</td><td>LC</td><td>P</td><td>1999-06-01</td><td>E</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ff3_factors_monthly.csv</code></h4><p class="desc">One row per month, 1999-2011: market, size and value factors and the risk-free rate.</p><p class="facts">Mimics: Fama-French three-factor file (Kenneth French data library); values synthetic · One row = month · 156 rows × 5 columns · 4 KB · <a href="data/ff3_factors_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>yyyymm</th><th>mkt_rf</th><th>smb</th><th>hml</th><th>rf</th></tr></thead><tbody><tr><td>199901</td><td>-7.0</td><td>6.2</td><td>-8.7</td><td>0.38</td></tr><tr><td>199902</td><td>9.95</td><td>1.65</td><td>3.34</td><td>0.38</td></tr><tr><td>199903</td><td>-3.93</td><td>-2.39</td><td>-3.62</td><td>0.39</td></tr><tr><td>199904</td><td>-8.53</td><td>-1.31</td><td>2.98</td><td>0.4</td></tr><tr><td>199905</td><td>-7.66</td><td>4.43</td><td>-3.56</td><td>0.4</td></tr><tr><td>199906</td><td>11.21</td><td>3.83</td><td>-2.15</td><td>0.38</td></tr><tr><td>199907</td><td>-2.05</td><td>4.71</td><td>1.58</td><td>0.38</td></tr><tr><td>199908</td><td>2.09</td><td>1.9</td><td>2.46</td><td>0.38</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>momentum_factor_monthly.csv</code></h4><p class="desc">One row per month, 1999-2011: the momentum factor (a separate file in the data library).</p><p class="facts">Mimics: Momentum factor file (Kenneth French data library); values synthetic · One row = month · 156 rows × 2 columns · 2 KB · <a href="data/momentum_factor_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>yyyymm</th><th>mom</th></tr></thead><tbody><tr><td>199901</td><td>-2.84</td></tr><tr><td>199902</td><td>1.64</td></tr><tr><td>199903</td><td>2.53</td></tr><tr><td>199904</td><td>-2.94</td></tr><tr><td>199905</td><td>3.43</td></tr><tr><td>199906</td><td>-1.71</td></tr><tr><td>199907</td><td>-3.15</td></tr><tr><td>199908</td><td>-7.01</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Samples 1–4</td>
+<td>2002 sales of at least $250M with both <code>xrd</code> and <code>xad</code> reported; principal SIC2 (first two digits of <code>sic</code>) in N&amp;M's list (Sample 1/3) or also 20, 37, 39 (Sample 2/4); complete data on every variable in each year 2000–2004; Samples 3/4 then keep every complete firm-year to 2011</td>
+<td>p. 11; Table 1</td>
+</tr>
+<tr>
+<td>CMO presence</td>
+<td>Officer list of the firm-year (10-K or proxy): any title containing marketing. Decide how to treat abbreviations and combined titles</td>
+<td>p. 3; p. 11</td>
+</tr>
+<tr>
+<td>Tobin's q</td>
+<td>Follow N&amp;M; with these items, (<code>prcc_f</code> × <code>csho</code> + <code>pstk</code> + <code>dltt</code> + <code>dlc</code>) / <code>at</code>, minus the median of the principal SIC2 in that fiscal year over <strong>all</strong> firms in the extract</td>
+<td>p. 12; Table 3 note</td>
+</tr>
+<tr>
+<td>Innovation, differentiation</td>
+<td><code>xrd</code>/<code>sale</code> and <code>xad</code>/<code>sale</code> minus SIC2-year medians</td>
+<td>p. 11 (via N&amp;M pp. 71–72)</td>
+</tr>
+<tr>
+<td>ROA, sales growth</td>
+<td><code>ni</code>/<code>at</code>; <code>sale</code>/previous <code>sale</code> − 1 (consecutive fiscal years only); both minus SIC2-year medians</td>
+<td>pp. 11–12</td>
+</tr>
+<tr>
+<td>Market concentration</td>
+<td>HHI of sales shares within the principal SIC2 and year, on the 0–10,000 scale used in Table 3</td>
+<td>Table 3</td>
+</tr>
+<tr>
+<td>ln employees</td>
+<td>ln(<code>emp</code>), <code>emp</code> in thousands (Table 3 mean 2.16)</td>
+<td>Table 3</td>
+</tr>
+<tr>
+<td>Total diversification</td>
+<td>0/1: more than one business segment (original <code>BUSSEG</code> records)</td>
+<td>p. 11; Table 3</td>
+</tr>
+<tr>
+<td>CEO tenure, outsider CEO</td>
+<td>From <code>ceo_profiles</code>: the person who is CEO at the fiscal year-end; months since <code>ceo_start_*</code>; outsider = hired directly as CEO (<code>joined_firm_year</code> equals <code>ceo_start_year</code>)</td>
+<td>p. 11; Table 3 (tenure in months)</td>
+</tr>
+<tr>
+<td>COO presence, corporate branding</td>
+<td>Title containing chief operating officer; <code>brand_code</code> = corporate</td>
+<td>p. 11</td>
+</tr>
+<tr>
+<td>Lagged q</td>
+<td>Industry-adjusted q of the previous fiscal year (needs 1999 for 2000)</td>
+<td>Table 3; Table 6</td>
+</tr>
+<tr>
+<td>Peer CMO prevalence (IV)</td>
+<td>For each firm-year, the set of SIC2 codes of its business segments; for each code, the CMO share among the <em>other</em> Sample 4 firms present in that code; weighted average with code size (number of sample firms) as weights</td>
+<td>p. 8, fn. 8</td>
+</tr>
+<tr>
+<td>Models 1–7</td>
+<td>Pooled OLS, between, random and fixed effects, OLS with lagged q, 2SLS random effects (instrument: peer prevalence; first stage with SIC2 dummies), random effects plus control-function terms from a probit first stage</td>
+<td>pp. 4–10; fn. 10–11; Tables 5–6</td>
+</tr>
+<tr>
+<td>Jensen's alpha</td>
+<td>Map months to CMO status, form a value-weighted portfolio of CMO firms each month (lagged market caps from <code>prc</code> × <code>shrout</code>), regress its excess return on the four factors</td>
+<td>pp. 14–16</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>The Compustat files cover the whole industry universe</strong> (1,750 firms in 13 two-digit industries), because the medians and the HHI are computed over all firms. Only 194 firms pass the 2002 screen; most other large firms never report advertising.</li>
+<li><strong>Fiscal years:</strong> <code>fyear</code> follows the Compustat convention and seven different fiscal year-end months (<code>fyr</code>) appear; you need <code>datadate</code> to place a CEO succession or a stock-return month in the right fiscal year.</li>
+<li><strong>Near misses:</strong> 39 firms pass the 2002 screen but fail completeness (they enter Compustat after 2000, exit before 2004, skip advertising or R&amp;D in one year, have no officer list or no share price in one year, lack a CEO start date, or could not be coded for branding). Later gaps (2005–2011) only remove firm-years, which is why Sample 4 has 1,604 rather than 155 × 12 firm-years.</li>
+<li><strong>Officer lists:</strong> about 10% of firm-years come from both the 10-K and the proxy statement (deduplicate on <code>exec_id</code>); proxy titles abbreviate (Mktg., Exec., Sr.); marketing appears in combined titles (sales and marketing; marketing and communications). One title pattern names a <em>marketing services division</em> head: a literal reading of the rule counts it as a CMO (10 firm-years); decide and document.</li>
+<li><strong>CEO successions:</strong> when a CEO changes after the fiscal year-end but before the filing, the officer list already shows the successor. Take the CEO at the year-end from <code>ceo_profiles</code>. Start months are missing for some older spells; a few start years are missing.</li>
+<li><strong>Segments:</strong> business and geographic segments are mixed; many years appear twice (as first reported and as restated a year later, <code>srcdate</code> &gt; <code>datadate</code>); a few restated records carry a catch-all SIC ending in 99. Most firms operate in more than one SIC2 code and the codes change over time, which is what makes the instrument vary within firms.</li>
+<li><strong>Outliers:</strong> four small software or electronics firms have lagged q above 15 in 2000, one firm has a sales growth of about 2.4 in 2000, and one firm has a 2002 ROA of about −2.1 (compare Table 3's extremes and pp. 13–14).</li>
+<li><strong>Stock files:</strong> returns are decimals but the factors are in percent; the first month of a security has no return; about 1% of prices are negative (bid/ask averages); three firms have a second share class (<code>linkprim</code> = J) that you should not double count; open links end with E.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong> sample sizes of all four samples (123/155 firms; 615, 775, 1,258, 1,604 firm-years); yearly CMO prevalence of Sample 4 (.35 in 2000, .37 in 2011, .33 to .40 in between); never/always shares close to p. 11 (Sample 4: .27/.07; Sample 1: .46/.19); Table 3 means and SDs approximately (your build should give roughly: q .37 (1.25), median .16, max about 12.7; innovation −.02 (.07); differentiation .01 (.02); corporate branding .42; total diversification .45; CEO tenure 74 (62) months; outsider CEO .20; HHI 505 (484); ln employees 2.3 (1.2); COO .30; ROA .07 (.14); sales growth .02 (.21); lagged q .65 (2.9), max about 77); mean q higher for CMO firms in every year of Table 4.</li>
+<li><strong>Built-in relationships (direction only):</strong> a positive effect of CMO presence on Tobin's q; CMO appointments are more likely after bad transitory shocks to q (negative selection), so OLS and panel estimators understate the effect; an industry-level CMO &quot;fashion&quot; that moves peer prevalence and own CMO presence; q rises with innovation, differentiation, ROA and sales growth and falls with diversification. <strong>No CMO effect on sales growth.</strong></li>
+<li><strong>What the verification gives (Sample 4, our estimates on correctly built variables):</strong> OLS .24 (t = 4.3), between .29 (t = 1.3, ns), random effects .19 (4.0), fixed effects .18 (3.7), lagged-DV OLS .22 (4.6), 2SLS random effects .37 (3.3; first-stage t = 13), random effects with control function .26 (2.2); the paper's Table 6 has .26, .24 (ns), .24, .18, .17, .77 and .55. As in the paper, the IV estimate is larger than OLS and the between estimator is not significant. Sample 1: OLS .14 (ns) and between .05 (ns), as in Study 1; Sample 2 and 3 OLS significant. Sales growth: no CMO effect in any model (Table 7). Jensen's alpha of the CMO portfolio: .0065 per month (t = 2.2) vs .004 (t = 2.61).</li>
+<li><strong>Not matched / simplified (assumed):</strong> the IV estimate is about half the paper's; the CMO portfolio's alpha is not CMO-specific here (a portfolio of non-CMO firms earns a similar alpha, so a long-short portfolio shows nothing); no daily returns, so the two risk measures cannot be built; Hausman–Taylor and Blundell–Bond were not checked; the peer instrument here has 39 SIC2 codes, not 44; titles, CEO careers, industry structure and all levels (sales, prices, medians) are synthetic; officer lists are annual, so CMO entry and exit can only be dated by fiscal year (the paper's portfolio used the month a CMO arrived or left).</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read &quot;Samples and Measures&quot; (p. 11) and footnote 8 (p. 8). Write down, in order, every filter needed to go from the Compustat universe to Samples 1–4, and say which file each filter needs. Then build the samples. Do you get 123 and 155 firms and the firm-year counts of Table 1? Which filter removes the most near-miss firms?</li>
+<li><strong>Measure CMO presence</strong> from the officer lists. Compare a literal search for marketing with a search that also catches abbreviations, and decide what to do with the marketing-services-division title. Reproduce the prevalence path and the never/always shares on p. 11, and Table 4 / Figure 1 (p. 13).</li>
+<li><strong>Reproduce Table 3 and Models 1–5 of Table 6</strong> (pp. 7, 15). Which identifying assumption does each estimator make about the CMO variable (Table 2)? Why does the between estimator, N&amp;M's choice, have such a large standard error here?</li>
+<li><strong>Build the peer instrument</strong> exactly as p. 8 describes (leave-one-out, several SIC2 codes per firm, code-size weights). Estimate the first stage with and without SIC2 dummies (fn. 10), then 2SLS random effects and the control-function model (fn. 11). Repeat footnote 16's check with principal codes only. Argue for or against the exclusion restriction: what industry-level shock could move both peer CMO prevalence and q?</li>
+<li><strong>Stock-market evidence.</strong> Link CRSP to Compustat, assign each month to a fiscal year, and estimate the CMO portfolio's alpha (pp. 14–16). Then estimate a long-short portfolio (CMO minus non-CMO). Which of the two does the paper's description support, and why does the choice matter in these data?</li>
+<li><strong>Two papers, two conclusions.</strong> Put N&amp;M (2008; <a href="../a_nath_mahajan_2008/index.html"><code>../a_nath_mahajan_2008</code></a>) and this paper side by side: sample period and industries, unit of analysis (five-year firm averages vs firm-years), estimator and the variation it uses, treatment of endogeneity, outcome measures. Using your own estimates on both folders, show how much of the difference comes from (a) more years, (b) more industries and (c) the estimator. What would you need to see to call the CMO effect causal?</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>compustat_company.csv</code></summary><div class="inner">
+<p>One row per firm in the Compustat extract (all firms in the 13 industries, not only the sample).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat company header (names synthetic)</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 1,750 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key (links every file)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,750 distinct (920,001 … 921,750)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Synthetic company name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1750 distinct; most common: FIRM 920001 CORP (1), FIRM 921164 INC (1), FIRM 921175 INC (1)</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>Current (header) four-digit SIC code; its first two digits give the principal two-digit SIC</td>
+<td>SIC code</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>72 distinct (2,000 … 7,389)</td>
+</tr>
+<tr>
+<td><code>first_fyear</code></td>
+<td>First fiscal year with a record in compustat_funda_annual.csv</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,001.3, sd 3.674, range [1,999, 2,011]</td>
+</tr>
+<tr>
+<td><code>last_fyear</code></td>
+<td>Last fiscal year with a record in compustat_funda_annual.csv</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,009.1, sd 3.185, range [1,999, 2,011]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_funda_annual.csv</code></summary><div class="inner">
+<p>One row per firm and fiscal year, 1999-2011, for every firm in the extract.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Annual (industrial format, consolidated)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 15,430 × 15</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,750 distinct (920,001 … 921,750)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year (Compustat convention: years ending January-May belong to the previous year)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,005.0, sd 3.679, range [1,999, 2,011]</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1999-06-30 to 2012-05-31</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.222, sd 3.828, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 5,787.7, sd 19,253.3, range [0.032, 782,752.5]</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Total assets</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6,820.6, sd 24,433.7, range [0.032, 950,443.6]</td>
+</tr>
+<tr>
+<td><code>xrd</code></td>
+<td>Research and development expense; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>15.5%</td>
+<td>mean 1,381.6, sd 17,394.8, range [0.005, 823,089.3]</td>
+</tr>
+<tr>
+<td><code>xad</code></td>
+<td>Advertising expense; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>68.9%</td>
+<td>mean 203.3, sd 917.8, range [0.001, 25,126.3]</td>
+</tr>
+<tr>
+<td><code>emp</code></td>
+<td>Employees</td>
+<td>thousands</td>
+<td>float</td>
+<td>0</td>
+<td>mean 26.448, sd 68.928, range [0, 1,837.3]</td>
+</tr>
+<tr>
+<td><code>ni</code></td>
+<td>Net income</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 172.4, sd 3,201.6, range [-173,417.8, 128,604.3]</td>
+</tr>
+<tr>
+<td><code>prcc_f</code></td>
+<td>Share price at fiscal year-end</td>
+<td>USD</td>
+<td>float</td>
+<td>8.3%</td>
+<td>mean 20.756, sd 51.065, range [0.022, 2,166.5]</td>
+</tr>
+<tr>
+<td><code>csho</code></td>
+<td>Common shares outstanding</td>
+<td>millions</td>
+<td>float</td>
+<td>8.3%</td>
+<td>mean 1,917.4, sd 7,911.5, range [0.003, 151,052.5]</td>
+</tr>
+<tr>
+<td><code>dltt</code></td>
+<td>Long-term debt</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,069.0, sd 4,421.8, range [0, 211,188.0]</td>
+</tr>
+<tr>
+<td><code>dlc</code></td>
+<td>Debt in current liabilities</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 284.9, sd 929.7, range [0, 25,452.4]</td>
+</tr>
+<tr>
+<td><code>pstk</code></td>
+<td>Preferred stock (carrying value)</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 12.84, sd 123.6, range [0, 9,939.7]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_segments.csv</code></summary><div class="inner">
+<p>One row per segment record: business (BUSSEG) and geographic (GEOSEG) segments of the candidate firms, 2000-2011, as first reported and, for many years, as restated in the following year's filing.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Historical Segments</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year-source filing-segment</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>datadate</code>, <code>srcdate</code>, <code>stype</code>, <code>sid</code></li>
+<li><strong>Rows × columns:</strong> 6,958 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>194 distinct (920,001 … 921,749)</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end the segment data refer to</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2000-06-30 to 2012-05-31</td>
+</tr>
+<tr>
+<td><code>srcdate</code></td>
+<td>Fiscal year-end of the filing the record comes from (later than datadate = restated)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2000-06-30 to 2012-05-31</td>
+</tr>
+<tr>
+<td><code>stype</code></td>
+<td>Segment type</td>
+<td>BUSSEG = business segment; GEOSEG = geographic segment</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (BUSSEG … GEOSEG)</td>
+</tr>
+<tr>
+<td><code>sid</code></td>
+<td>Segment identifier within the firm (stable over time)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>9 distinct (1 … 12)</td>
+</tr>
+<tr>
+<td><code>snms</code></td>
+<td>Segment name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>30 distinct; most common: Controls (347), Asia Pacific (341), International (340)</td>
+</tr>
+<tr>
+<td><code>sics1</code></td>
+<td>Primary SIC code of the segment (business segments only)</td>
+<td>four-digit SIC</td>
+<td>integer</td>
+<td>23.8%</td>
+<td>mean 4,183.1, sd 1,737.0, range [800, 8,790]</td>
+</tr>
+<tr>
+<td><code>sales</code></td>
+<td>Segment sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 5,013.0, sd 21,640.6, range [1.202, 691,613.3]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>tmt_officer_listings.csv</code></summary><div class="inner">
+<p>One row per executive officer named in a firm's annual filing (10-K list of executive officers or proxy statement), fiscal years 2000-2011, for the firms that pass the Compustat screens.</p>
+<ul>
+<li><strong>Mimics:</strong> Executive-officer sections of 10-K filings and DEF 14A proxy statements on EDGAR (hand-collected)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year-filing-executive</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code>, <code>filing_type</code>, <code>exec_id</code></li>
+<li><strong>Rows × columns:</strong> 20,109 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>194 distinct (920,001 … 921,749)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year the filing covers</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,005.0, sd 3.3, range [2,000, 2,011]</td>
+</tr>
+<tr>
+<td><code>filing_type</code></td>
+<td>Filing the list was taken from</td>
+<td>10-K or DEF 14A</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (10-K … DEF 14A)</td>
+</tr>
+<tr>
+<td><code>exec_id</code></td>
+<td>Synthetic person identifier (stable across years and filings; links to ceo_profiles.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3,504 distinct (300,001 … 304,077)</td>
+</tr>
+<tr>
+<td><code>listing_order</code></td>
+<td>Order in which the officer is listed in the filing</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.867, sd 3.446, range [1, 19]</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td>Officer title as printed in the filing</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>201 distinct; most common: Vice President and Chief Information Officer (629), Vice President, Finance and Chief Financial Officer (597), Senior Vice President, Corporate Development (597)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ceo_profiles.csv</code></summary><div class="inner">
+<p>One row per CEO spell of the candidate firms: when the person became and stopped being CEO, and when the person first joined the firm.</p>
+<ul>
+<li><strong>Mimics:</strong> CEO biographical information from proxy statements, Bloomberg and Capital IQ (hand-collected)</li>
+<li><strong>Unit of observation:</strong> firm-CEO</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>exec_id</code></li>
+<li><strong>Rows × columns:</strong> 467 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>194 distinct (920,001 … 921,749)</td>
+</tr>
+<tr>
+<td><code>exec_id</code></td>
+<td>Person identifier (as in tmt_officer_listings.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>467 distinct (300,001 … 304,056)</td>
+</tr>
+<tr>
+<td><code>ceo_start_year</code></td>
+<td>Year the person became CEO of this firm (missing if not found)</td>
+<td></td>
+<td>integer</td>
+<td>0.9%</td>
+<td>mean 2,000.6, sd 6.77, range [1,969, 2,011]</td>
+</tr>
+<tr>
+<td><code>ceo_start_month</code></td>
+<td>Month the person became CEO (missing when the source gives only the year)</td>
+<td>1-12</td>
+<td>integer</td>
+<td>6.0%</td>
+<td>mean 6.025, sd 3.57, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>ceo_end_year</code></td>
+<td>Year the CEO spell ended (missing if still CEO at the end of the data or of the firm's records)</td>
+<td></td>
+<td>integer</td>
+<td>41.3%</td>
+<td>mean 2,004.9, sd 3.315, range [1,999, 2,011]</td>
+</tr>
+<tr>
+<td><code>ceo_end_month</code></td>
+<td>Month the CEO spell ended</td>
+<td>1-12</td>
+<td>integer</td>
+<td>41.3%</td>
+<td>mean 6.095, sd 3.693, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>joined_firm_year</code></td>
+<td>Year the person first joined the firm in any role (equal to ceo_start_year when hired as CEO)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,991.9, sd 10.644, range [1,950, 2,011]</td>
+</tr>
+<tr>
+<td><code>founder</code></td>
+<td>Person founded the firm</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.002</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Where the information was found</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: Proxy statement (207), Capital IQ professional record (123), Bloomberg executive profile (90)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>branding_codes.csv</code></summary><div class="inner">
+<p>One row per candidate firm: branding strategy coded from company materials (one code per firm).</p>
+<ul>
+<li><strong>Mimics:</strong> Hand coding of branding strategy following Nath and Mahajan (2008)</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 194 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>194 distinct (920,001 … 921,749)</td>
+</tr>
+<tr>
+<td><code>brand_code</code></td>
+<td>Branding strategy</td>
+<td>corporate; house_of_brands; mixed; insufficient_information</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (corporate … mixed)</td>
+</tr>
+<tr>
+<td><code>main_source</code></td>
+<td>Main material used for the code</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: 10-K business description (115), Company website (45), Analyst and media reports (34)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_monthly.csv</code></summary><div class="inner">
+<p>One row per security and month, January 1999 to December 2011, for the securities of the candidate firms.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP Monthly Stock File (msf)</li>
+<li><strong>Unit of observation:</strong> security-month</li>
+<li><strong>Unique key:</strong> <code>permno</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 27,423 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP-style security key (link to gvkey through ccm_link.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>197 distinct (71,001 … 71,200)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Last trading day of the month</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1999-01-29 to 2011-12-30</td>
+</tr>
+<tr>
+<td><code>ret</code></td>
+<td>Holding-period return including dividends; missing in a security's first month</td>
+<td>decimal</td>
+<td>float</td>
+<td>0.7%</td>
+<td>mean 0.002, sd 0.135, range [-0.518, 0.636]</td>
+</tr>
+<tr>
+<td><code>prc</code></td>
+<td>Closing price; a negative value is the bid/ask average when there was no trade</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 26.872, sd 83.247, range [-1,637.3, 2,993.4]</td>
+</tr>
+<tr>
+<td><code>shrout</code></td>
+<td>Shares outstanding</td>
+<td>thousands</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.58e+06, sd 5.19e+06, range [874, 70,094,530]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ccm_link.csv</code></summary><div class="inner">
+<p>One row per link between a Compustat firm and a CRSP security over a date range.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP/Compustat Merged link table (ccmxpf_linktable)</li>
+<li><strong>Unit of observation:</strong> firm-security link</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>lpermno</code>, <code>linkdt</code></li>
+<li><strong>Rows × columns:</strong> 197 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>194 distinct (920,001 … 921,749)</td>
+</tr>
+<tr>
+<td><code>lpermno</code></td>
+<td>Linked CRSP permno</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>197 distinct (71,001 … 71,200)</td>
+</tr>
+<tr>
+<td><code>linktype</code></td>
+<td>Link type</td>
+<td>LC = link research complete; LU = unresearched link</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: LC (177), LU (20)</td>
+</tr>
+<tr>
+<td><code>linkprim</code></td>
+<td>Primary-link marker</td>
+<td>P = primary; C = primary (Compustat); J = secondary share class</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: P (194), J (3)</td>
+</tr>
+<tr>
+<td><code>linkdt</code></td>
+<td>First date the link is valid</td>
+<td>YYYY-MM-DD</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>9 distinct (1999-01-01 … 2001-04-01)</td>
+</tr>
+<tr>
+<td><code>linkenddt</code></td>
+<td>Last date the link is valid</td>
+<td>YYYY-MM-DD, or E = still valid</td>
+<td>text</td>
+<td>0</td>
+<td>44 distinct; most common: E (113), 2011-02-28 (7), 2011-04-29 (5)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ff3_factors_monthly.csv</code></summary><div class="inner">
+<p>One row per month, 1999-2011: market, size and value factors and the risk-free rate.</p>
+<ul>
+<li><strong>Mimics:</strong> Fama-French three-factor file (Kenneth French data library); values synthetic</li>
+<li><strong>Unit of observation:</strong> month</li>
+<li><strong>Unique key:</strong> <code>yyyymm</code></li>
+<li><strong>Rows × columns:</strong> 156 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>yyyymm</code></td>
+<td>Month</td>
+<td>YYYYMM</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>156 distinct (199,901 … 201,112)</td>
+</tr>
+<tr>
+<td><code>mkt_rf</code></td>
+<td>Market return minus the risk-free rate</td>
+<td>percent per month</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.628, sd 6.239, range [-17.39, 16.39]</td>
+</tr>
+<tr>
+<td><code>smb</code></td>
+<td>Small-minus-big size factor</td>
+<td>percent per month</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.311, sd 2.861, range [-8.4, 8.56]</td>
+</tr>
+<tr>
+<td><code>hml</code></td>
+<td>High-minus-low book-to-market factor</td>
+<td>percent per month</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.187, sd 3.081, range [-8.7, 7.53]</td>
+</tr>
+<tr>
+<td><code>rf</code></td>
+<td>One-month risk-free rate</td>
+<td>percent per month</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.208, sd 0.162, range [0, 0.51]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>momentum_factor_monthly.csv</code></summary><div class="inner">
+<p>One row per month, 1999-2011: the momentum factor (a separate file in the data library).</p>
+<ul>
+<li><strong>Mimics:</strong> Momentum factor file (Kenneth French data library); values synthetic</li>
+<li><strong>Unit of observation:</strong> month</li>
+<li><strong>Unique key:</strong> <code>yyyymm</code></li>
+<li><strong>Rows × columns:</strong> 156 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>yyyymm</code></td>
+<td>Month</td>
+<td>YYYYMM</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>156 distinct (199,901 … 201,112)</td>
+</tr>
+<tr>
+<td><code>mom</code></td>
+<td>Momentum (up-minus-down) factor</td>
+<td>percent per month</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.467, sd 4.119, range [-9.45, 12.08]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../a_nath_mahajan_2008/index.html"><span class="label">← Previous</span>Nath &amp; Mahajan (2008)</a>
+<a href="../c_feng_morgan_rego_2015/index.html" style="text-align:right"><span class="label">Next →</span>Feng, Morgan &amp; Rego (2015)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

@@ -1,0 +1,1436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feng, Morgan &amp; Rego (2015): Marketing Department Power and Firm Performance · EMS</title>
+<meta name="description" content="Feng, Morgan &amp; Rego (2015): Marketing Department Power and Firm Performance. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">3. Marketing and Upper Echelons (Sessions 5–6)</a><span>›</span>Feng, Morgan &amp; Rego (2015)</nav>
+<article class="content">
+<h1>Feng, Morgan &amp; Rego (2015): Marketing Department Power and Firm Performance</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/03_marketing_upper_echelons/c_feng_morgan_rego_2015/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/03_marketing_upper_echelons/c_feng_morgan_rego_2015" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Feng, H., Morgan, N. A., &amp; Rego, L. L. (2015). Marketing department power and firm performance. <em>Journal of Marketing, 79</em>(5), 1–20.</td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Marketing and Upper Echelons (Sessions 5–6)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (ExecuComp, Compustat, CRSP, USPTO) plus a small validation survey; a title-based power index, stochastic-frontier capability scores and a dynamic panel (system GMM)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Firm-year: 612 firms, 1993–2008 (7,977 firm-years; 7,114 after first differences and the consecutive-years rule)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>16 CSV files, 400,268 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrased, with pointers to the journal's page numbers. Read the paper itself before using the files.</p>
+<ul>
+<li><strong>Sample (p. 6):</strong> a random draw of 1,000 firms from ExecuComp, which starts in 1992. Combining ExecuComp with Compustat, CRSP and USPTO data and dropping firm-years with missing data leaves 612 firms and 7,977 firm-years over 1993–2008. First differences cost one year per firm (at most 7,365), and keeping only firms with at least four consecutive years leaves 7,114 observations, the N of Table 3. Compustat data for 2009–2011 are added only to build the forward-looking dependent variables. The 612 firms span 60 two-digit and 165 three-digit SIC industries (Appendix A, p. 15).</li>
+<li><strong>Marketing department power (pp. 6–7; Appendix B, p. 16):</strong> all titles of every executive listed in the TMT, firm by firm and year by year (50,631 titles), are screened by two coders for marketing-related activity terms; 835 titles qualify (agreement above 80%; footnote 4 explains why sales-only titles are left out). Mean TMT size is 6.06 (SD 1.38; footnote 3). Five indicators per firm-year: (1) share of TMT members with a marketing title; (2) marketing executives' pay as a share of total TMT pay; (3) the level of the most senior marketing executive (president = 6, EVP = 5, SVP = 4, VP = 3, other = 2, none = 1; Appendix B treats &quot;chief ... officer&quot; titles as the top level); (4) the summed levels of all marketing executives; (5) the number of marketing responsibilities in their titles. For hypothesis testing every indicator is expressed relative to the industry-year average of the firm's primary SIC (p. 7). A principal-component factor analysis gives one factor (item correlations .83–.97, 92% of variance, loadings of at least .93), and the saved Bartlett score is rescaled to 1–100 (p. 7).</li>
+<li><strong>Validation of the power measure:</strong> face validity with illustrative firms (Appendix C) and a follow-up survey of 175 senior managers in 80 sample firms, of whom 72 in 43 firms answered (41%; 15 firms with two or more respondents). Firms above versus below the median of the measure are compared on established survey scales of marketing's power and influence (p. 7; Appendix D, p. 17).</li>
+<li><strong>Marketing capabilities (pp. 7–8; Appendix E, pp. 17–18):</strong> two input–output stochastic frontiers estimated by industry and year. Long-run, brand-building capability: the output is the market-based asset, the residual of a regression of ln Tobin's q on ln R&amp;D/sales, ln patents, ln management quality and industry dummies; the inputs are current and lagged advertising/sales and SG&amp;A/sales and the stock of trademarks. Short-run, leveraging capability: the output is ln cash flow; the inputs are current and lagged advertising and SG&amp;A, trademarks and the market-based asset interacted with firm size. Management quality comes from a most-admired-companies survey where available and is proxied by total TMT pay otherwise (footnote 8). The inverse of each firm-year's inefficiency is rescaled to 1–100. Firms on published brand-value and sales-force lists score higher (Appendix F, p. 18).</li>
+<li><strong>Performance and controls (p. 8):</strong> ROA = income before extraordinary items / total assets, taken one year ahead, ROA(t+1); TSR = abnormal stock return against the Fama–French–Carhart four-factor model (footnote 5), averaged over t+1 to t+3. Controls: competitive intensity as the HHI of all firms' market shares in the industry, firm size (total assets) and the number of SBUs from the segment file (pp. 8–9).</li>
+<li><strong>Models (pp. 9–10):</strong> levels equations with a lagged dependent variable and first-difference equations, estimated by system GMM with lags from t−2 on as instruments and industry and year dummies; skewed variables are logged and the data are winsorized at 1% (p. 10). M1 = power → performance; M2 = power → capabilities; M3 = all together (Table 3, p. 11). Mediation is tested with bootstrapped indirect effects (pp. 12–13).</li>
+<li><strong>Numbers to check your build against:</strong> Table 1 (correlations, p. 8), Table 2 (descriptives, p. 9), Table 3 (p. 11) and the growth curve of the &quot;absolute&quot; (not industry-adjusted) measure (Figure 2; pp. 10 and 12).</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/execucomp_anncomp.csv</code></td>
+<td>ExecuComp annual compensation, 1992–2008</td>
+<td>executive-firm-year</td>
+<td>66,813</td>
+</tr>
+<tr>
+<td><code>data/compustat_company.csv</code></td>
+<td>Compustat company header</td>
+<td>firm (the 1,000 frame firms)</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td><code>data/compustat_funda_annual.csv</code></td>
+<td>Compustat Fundamentals Annual, 1991–2011</td>
+<td>firm-fiscal year</td>
+<td>16,036</td>
+</tr>
+<tr>
+<td><code>data/compustat_universe_sales.csv</code></td>
+<td>Compustat sales of every firm in the frame's three-digit industries, 1992–2008</td>
+<td>firm-fiscal year</td>
+<td>57,044</td>
+</tr>
+<tr>
+<td><code>data/compustat_segments.csv</code></td>
+<td>Compustat business segments, 1992–2008</td>
+<td>segment record</td>
+<td>43,524</td>
+</tr>
+<tr>
+<td><code>data/crsp_monthly.csv</code></td>
+<td>CRSP monthly stock file, 1992–2012</td>
+<td>security-month</td>
+<td>184,032</td>
+</tr>
+<tr>
+<td><code>data/ccm_link.csv</code></td>
+<td>CRSP/Compustat link table</td>
+<td>link</td>
+<td>975</td>
+</tr>
+<tr>
+<td><code>data/ff3_factors_monthly.csv</code></td>
+<td>Fama–French three factors and risk-free rate</td>
+<td>month</td>
+<td>252</td>
+</tr>
+<tr>
+<td><code>data/momentum_factor_monthly.csv</code></td>
+<td>Momentum factor</td>
+<td>month</td>
+<td>252</td>
+</tr>
+<tr>
+<td><code>data/uspto_assignee_firm_match.csv</code></td>
+<td>USPTO assignees matched to firms</td>
+<td>assignee</td>
+<td>1,569</td>
+</tr>
+<tr>
+<td><code>data/uspto_assignee_year_counts.csv</code></td>
+<td>Patent grants and trademark registrations/cancellations</td>
+<td>assignee-year (active years only)</td>
+<td>21,600</td>
+</tr>
+<tr>
+<td><code>data/uspto_trademarks_in_force_1991.csv</code></td>
+<td>Opening stock of live trademarks</td>
+<td>assignee</td>
+<td>1,569</td>
+</tr>
+<tr>
+<td><code>data/admired_companies_ratings.csv</code></td>
+<td>Most-admired-companies survey, management quality</td>
+<td>company-year</td>
+<td>4,915</td>
+</tr>
+<tr>
+<td><code>data/validation_survey_contacts.csv</code></td>
+<td>Validation survey mailing list</td>
+<td>contact</td>
+<td>175</td>
+</tr>
+<tr>
+<td><code>data/validation_survey_responses.csv</code></td>
+<td>Validation survey answers (multi-item scales)</td>
+<td>respondent</td>
+<td>72</td>
+</tr>
+<tr>
+<td><code>data/external_rankings.csv</code></td>
+<td>Brand-value and sales-force rankings</td>
+<td>list entry</td>
+<td>440</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  EC[&quot;execucomp_anncomp&quot;] --&gt; T[&quot;Code titles: marketing terms, rank, responsibilities&quot;]
+  T --&gt; I[&quot;Five power indicators per firm-year&quot;]
+  CO[&quot;compustat_company&quot;] --&gt; IY[&quot;Industry-year averages (primary SIC2)&quot;]
+  I --&gt; IY --&gt; MDP[&quot;MDP: PCA, Bartlett score, rescale 1-100&quot;]
+  FA[&quot;compustat_funda_annual&quot;] --&gt; ROA[&quot;ROA(t+1), size, q, ratios, cash flow&quot;]
+  US[&quot;uspto_* files&quot;] --&gt; TM[&quot;Trademark stock, patents&quot;]
+  AM[&quot;admired_companies_ratings + TMT pay&quot;] --&gt; MQ[&quot;Management quality&quot;]
+  ROA --&gt; MBA[&quot;MBA = residual of ln q&quot;]
+  TM --&gt; MBA
+  MQ --&gt; MBA
+  MBA --&gt; LR[&quot;LR capability: SFE by industry-year&quot;]
+  ROA --&gt; SR[&quot;SR capability: SFE on ln cash flow&quot;]
+  TM --&gt; LR
+  TM --&gt; SR
+  MBA --&gt; SR
+  CR[&quot;crsp_monthly + ccm_link + factor files&quot;] --&gt; TSR[&quot;Four-factor abnormal return, TSR(t+1~3)&quot;]
+  SG[&quot;compustat_segments&quot;] --&gt; SBU[&quot;Number of SBUs&quot;]
+  UN[&quot;compustat_universe_sales&quot;] --&gt; HHI[&quot;HHI&quot;]
+  MDP --&gt; M[(&quot;Table 3: M1-M3, first differences, GMM&quot;)]
+  LR --&gt; M
+  SR --&gt; M
+  TSR --&gt; M
+  ROA --&gt; M
+  SBU --&gt; M
+  HHI --&gt; M
+  SV[&quot;validation_survey_*&quot;] --&gt; V[&quot;Appendix D: high vs low MDP&quot;]
+  MDP --&gt; V
+  RK[&quot;external_rankings&quot;] --&gt; F[&quot;Appendix F: capability validity&quot;]
+  LR --&gt; F
+  SR --&gt; F
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>execucomp_anncomp.csv</code></h4><p class="desc">One row per executive listed for a frame firm and fiscal year, 1992-2008: all 1,000 randomly drawn ExecuComp firms, including the 388 that later drop out for missing data.</p><p class="facts">Mimics: ExecuComp annual compensation file (titles and identifiers synthetic; names omitted) · One row = executive-firm-year · 66,813 rows × 6 columns · 4.07 MB · <a href="data/execucomp_anncomp.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>year</th><th>execid</th><th>titleann</th><th>tdc1</th><th>ceoann</th></tr></thead><tbody><tr><td>940005</td><td>1992</td><td>13219</td><td>Chairman and Chief Executive Officer</td><td>1081.445</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13220</td><td>CFO &amp; Treasurer</td><td>855.556</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13221</td><td>Chief Information Officer</td><td>408.043</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13222</td><td>Executive Vice President, Supply Chain</td><td>885.447</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13223</td><td>SR VICE PRES, ENGINEERING</td><td>892.456</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13224</td><td>Senior Vice President, Engineering</td><td>238.454</td><td class="na"></td></tr><tr><td>940005</td><td>1992</td><td>13225</td><td>Vice Chairman</td><td>760.748</td><td class="na"></td></tr><tr><td>940005</td><td>1993</td><td>13219</td><td>Chairman and Chief Executive Officer</td><td>759.707</td><td>CEO</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_company.csv</code></h4><p class="desc">One row per frame firm (the 1,000 ExecuComp firms).</p><p class="facts">Mimics: Compustat company header (names synthetic) · One row = firm · 1,000 rows × 3 columns · 31 KB · <a href="data/compustat_company.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>conm</th><th>sic</th></tr></thead><tbody><tr><td>940005</td><td>FIRM 940005 INC</td><td>1350</td></tr><tr><td>940012</td><td>FIRM 940012 HOLDINGS INC</td><td>5671</td></tr><tr><td>940020</td><td>FIRM 940020 INC</td><td>1229</td></tr><tr><td>940023</td><td>FIRM 940023 INC</td><td>3552</td></tr><tr><td>940025</td><td>FIRM 940025 GROUP INC</td><td>5989</td></tr><tr><td>940028</td><td>FIRM 940028 CO</td><td>2650</td></tr><tr><td>940030</td><td>FIRM 940030 HOLDINGS INC</td><td>6733</td></tr><tr><td>940031</td><td>FIRM 940031 GROUP INC</td><td>2360</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_funda_annual.csv</code></h4><p class="desc">One row per frame firm and fiscal year while the firm is in Compustat, 1991-2011 (the 1991 year feeds the lagged inputs; 2009-2011 feed the forward performance measures).</p><p class="facts">Mimics: Compustat Fundamentals Annual (industrial format, consolidated) · One row = firm-fiscal year · 16,036 rows × 16 columns · 1.74 MB · <a href="data/compustat_funda_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>datadate</th><th>fyr</th><th>sale</th><th>at</th><th>ib</th><th>oancf</th><th>xsga</th><th>xad</th><th>xrd</th><th>prcc_f</th><th>csho</th><th>dltt</th><th>dlc</th><th>pstk</th></tr></thead><tbody><tr><td>940005</td><td>1991</td><td>1991-12-31</td><td>12</td><td>26.854</td><td>122.682</td><td>2.807</td><td>2.779</td><td>1.704</td><td>0.023</td><td class="na"></td><td>40.085</td><td>2.497</td><td>9.991</td><td>2.498</td><td>0.0</td></tr><tr><td>940005</td><td>1992</td><td>1992-12-31</td><td>12</td><td>22.42</td><td>116.614</td><td>1.293</td><td>2.876</td><td>1.373</td><td>0.023</td><td class="na"></td><td>41.72</td><td>2.615</td><td>9.497</td><td>2.374</td><td>0.0</td></tr><tr><td>940005</td><td>1993</td><td>1993-12-31</td><td>12</td><td>21.272</td><td>110.126</td><td>11.853</td><td>2.329</td><td>1.463</td><td>0.015</td><td class="na"></td><td>29.008</td><td>3.592</td><td>8.969</td><td>2.242</td><td>0.0</td></tr><tr><td>940005</td><td>1994</td><td>1994-12-31</td><td>12</td><td>30.33</td><td>136.836</td><td>5.066</td><td>3.618</td><td>1.9</td><td>0.021</td><td class="na"></td><td>19.524</td><td>5.504</td><td>11.144</td><td>2.786</td><td>0.0</td></tr><tr><td>940005</td><td>1995</td><td>1995-12-31</td><td>12</td><td>28.703</td><td>147.174</td><td>-0.948</td><td>2.7</td><td>1.983</td><td>0.025</td><td class="na"></td><td>18.991</td><td>6.674</td><td>11.986</td><td>2.996</td><td>0.0</td></tr><tr><td>940005</td><td>1996</td><td>1996-12-31</td><td>12</td><td>33.69</td><td>161.816</td><td>-0.387</td><td>3.56</td><td>2.381</td><td>0.031</td><td class="na"></td><td>28.412</td><td>5.818</td><td>13.178</td><td>3.295</td><td>0.0</td></tr><tr><td>940005</td><td>1997</td><td>1997-12-31</td><td>12</td><td>30.514</td><td>147.873</td><td>-1.977</td><td>3.166</td><td>1.941</td><td>0.026</td><td class="na"></td><td>46.831</td><td>3.585</td><td>12.043</td><td>3.011</td><td>0.0</td></tr><tr><td>940005</td><td>1998</td><td>1998-12-31</td><td>12</td><td>32.724</td><td>147.099</td><td>0.31</td><td>3.476</td><td>2.029</td><td>0.023</td><td class="na"></td><td>55.729</td><td>2.928</td><td>11.98</td><td>2.995</td><td>0.0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_universe_sales.csv</code></h4><p class="desc">Net sales of every Compustat firm in the three-digit SIC industries where frame firms operate, 1992-2008: the frame firms plus all other listed firms of those industries.</p><p class="facts">Mimics: Compustat Fundamentals Annual, industry-wide extract · One row = firm-fiscal year · 57,044 rows × 4 columns · 1.44 MB · <a href="data/compustat_universe_sales.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>sic</th><th>sale</th></tr></thead><tbody><tr><td>940001</td><td>1999</td><td>3721</td><td>613.05</td></tr><tr><td>940001</td><td>2000</td><td>3721</td><td>645.377</td></tr><tr><td>940001</td><td>2001</td><td>3722</td><td>735.506</td></tr><tr><td>940001</td><td>2002</td><td>3725</td><td>684.923</td></tr><tr><td>940001</td><td>2003</td><td>3725</td><td>596.808</td></tr><tr><td>940001</td><td>2004</td><td>3720</td><td>860.548</td></tr><tr><td>940001</td><td>2005</td><td>3721</td><td>1033.445</td></tr><tr><td>940001</td><td>2006</td><td>3722</td><td>1077.994</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_segments.csv</code></h4><p class="desc">One row per business segment record of the frame firms, fiscal years 1992-2008, as first reported and, for some years, as restated in the following year's filing.</p><p class="facts">Mimics: Compustat Segments (business segments) · One row = segment record · 43,524 rows × 7 columns · 2.22 MB · <a href="data/compustat_segments.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>datadate</th><th>srcdate</th><th>stype</th><th>sid</th><th>sics1</th><th>sales</th></tr></thead><tbody><tr><td>940005</td><td>1992-12-31</td><td>1992-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>22.42</td></tr><tr><td>940005</td><td>1993-12-31</td><td>1993-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>21.272</td></tr><tr><td>940005</td><td>1994-12-31</td><td>1994-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>30.33</td></tr><tr><td>940005</td><td>1995-12-31</td><td>1995-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>28.703</td></tr><tr><td>940005</td><td>1996-12-31</td><td>1996-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>33.69</td></tr><tr><td>940005</td><td>1997-12-31</td><td>1997-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>30.514</td></tr><tr><td>940005</td><td>1997-12-31</td><td>1998-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>30.164</td></tr><tr><td>940005</td><td>1998-12-31</td><td>1998-12-31</td><td>BUSSEG</td><td>1</td><td>1350</td><td>32.724</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_monthly.csv</code></h4><p class="desc">Monthly holding-period returns of the frame firms' common stock while listed, 1992-2012.</p><p class="facts">Mimics: CRSP monthly stock file (msf) · One row = security-month · 184,032 rows × 3 columns · 4.49 MB · <a href="data/crsp_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>date</th><th>ret</th></tr></thead><tbody><tr><td>81936</td><td>1992-01-31</td><td>-0.0485</td></tr><tr><td>81936</td><td>1992-02-28</td><td>-0.0347</td></tr><tr><td>81936</td><td>1992-03-31</td><td>0.0612</td></tr><tr><td>81936</td><td>1992-04-30</td><td>0.2566</td></tr><tr><td>81936</td><td>1992-05-29</td><td>-0.282</td></tr><tr><td>81936</td><td>1992-06-30</td><td>0.2654</td></tr><tr><td>81936</td><td>1992-07-31</td><td>0.0</td></tr><tr><td>81936</td><td>1992-08-31</td><td>0.1914</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ccm_link.csv</code></h4><p class="desc">Links between Compustat firm keys and CRSP securities (25 frame firms have no link).</p><p class="facts">Mimics: CRSP/Compustat Merged link table · One row = link record · 975 rows × 6 columns · 34 KB · <a href="data/ccm_link.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>lpermno</th><th>linktype</th><th>linkprim</th><th>linkdt</th><th>linkenddt</th></tr></thead><tbody><tr><td>940005</td><td>81639</td><td>LC</td><td>P</td><td>1992-01-01</td><td>E</td></tr><tr><td>940012</td><td>81750</td><td>LC</td><td>P</td><td>1992-01-01</td><td>E</td></tr><tr><td>940020</td><td>81011</td><td>LC</td><td>P</td><td>1992-01-01</td><td>E</td></tr><tr><td>940023</td><td>81296</td><td>LC</td><td>P</td><td>1996-01-01</td><td>2001-12-31</td></tr><tr><td>940025</td><td>81295</td><td>LC</td><td>P</td><td>2005-01-01</td><td>2008-12-31</td></tr><tr><td>940028</td><td>81868</td><td>LC</td><td>P</td><td>1992-01-01</td><td>E</td></tr><tr><td>940030</td><td>81458</td><td>LC</td><td>P</td><td>1992-01-01</td><td>1999-12-31</td></tr><tr><td>940031</td><td>81372</td><td>LC</td><td>P</td><td>1992-01-01</td><td>E</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ff3_factors_monthly.csv</code></h4><p class="desc">Monthly Fama-French three factors and the risk-free rate, 1992-2012 (synthetic values).</p><p class="facts">Mimics: Fama-French research factors (monthly) · One row = month · 252 rows × 5 columns · 7 KB · <a href="data/ff3_factors_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>yyyymm</th><th>mkt_rf</th><th>smb</th><th>hml</th><th>rf</th></tr></thead><tbody><tr><td>199201</td><td>2.24</td><td>-0.32</td><td>-3.7</td><td>0.26</td></tr><tr><td>199202</td><td>-2.04</td><td>1.01</td><td>-1.6</td><td>0.3</td></tr><tr><td>199203</td><td>0.37</td><td>-0.11</td><td>-2.15</td><td>0.29</td></tr><tr><td>199204</td><td>-1.87</td><td>-2.69</td><td>0.52</td><td>0.28</td></tr><tr><td>199205</td><td>-2.99</td><td>1.59</td><td>0.5</td><td>0.29</td></tr><tr><td>199206</td><td>5.06</td><td>1.37</td><td>3.83</td><td>0.27</td></tr><tr><td>199207</td><td>0.26</td><td>3.14</td><td>-1.92</td><td>0.32</td></tr><tr><td>199208</td><td>-2.89</td><td>2.23</td><td>-3.62</td><td>0.31</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>momentum_factor_monthly.csv</code></h4><p class="desc">Monthly momentum factor, 1992-2012 (synthetic values).</p><p class="facts">Mimics: Carhart / Fama-French momentum factor (monthly) · One row = month · 252 rows × 2 columns · 3 KB · <a href="data/momentum_factor_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>yyyymm</th><th>mom</th></tr></thead><tbody><tr><td>199201</td><td>-0.56</td></tr><tr><td>199202</td><td>5.09</td></tr><tr><td>199203</td><td>6.23</td></tr><tr><td>199204</td><td>5.44</td></tr><tr><td>199205</td><td>-6.08</td></tr><tr><td>199206</td><td>-1.67</td></tr><tr><td>199207</td><td>-2.61</td></tr><tr><td>199208</td><td>-7.47</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>uspto_assignee_firm_match.csv</code></h4><p class="desc">Patent and trademark owners (assignees) matched to frame firms; a firm can own through several assignees, and 60 frame firms have no match.</p><p class="facts">Mimics: Assignee-to-firm name match built from USPTO records · One row = assignee · 1,569 rows × 3 columns · 50 KB · <a href="data/uspto_assignee_firm_match.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>assignee_id</th><th>assignee_name</th><th>gvkey</th></tr></thead><tbody><tr><td>A300001</td><td>FIRM 942872</td><td>942872</td></tr><tr><td>A300002</td><td>FIRM 940621</td><td>940621</td></tr><tr><td>A300003</td><td>FIRM 940621 BRANDS LLC</td><td>940621</td></tr><tr><td>A300004</td><td>FIRM 943138</td><td>943138</td></tr><tr><td>A300005</td><td>FIRM 943138 BRANDS LLC</td><td>943138</td></tr><tr><td>A300006</td><td>FIRM 945407</td><td>945407</td></tr><tr><td>A300007</td><td>FIRM 945407 BRANDS LLC</td><td>945407</td></tr><tr><td>A300008</td><td>FIRM 945407 TECHNOLOGIES</td><td>945407</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>uspto_assignee_year_counts.csv</code></h4><p class="desc">Yearly patent grants, trademark registrations and trademark cancellations or expirations per assignee, 1992-2008; assignee-years with no activity are not listed.</p><p class="facts">Mimics: USPTO patent grant and trademark case files, counted by assignee and year · One row = assignee-year · 21,600 rows × 5 columns · 0.41 MB · <a href="data/uspto_assignee_year_counts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>assignee_id</th><th>year</th><th>patents_granted</th><th>tm_registered</th><th>tm_cancelled_or_expired</th></tr></thead><tbody><tr><td>A300001</td><td>1993</td><td>0</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>1994</td><td>0</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>1995</td><td>0</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>1996</td><td>0</td><td>2</td><td>0</td></tr><tr><td>A300001</td><td>1998</td><td>0</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>1999</td><td>1</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>2001</td><td>0</td><td>1</td><td>0</td></tr><tr><td>A300001</td><td>2002</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>uspto_trademarks_in_force_1991.csv</code></h4><p class="desc">Registered trademarks each assignee held at the end of 1991 (the opening stock).</p><p class="facts">Mimics: USPTO trademark case files, stock of live registrations · One row = assignee · 1,569 rows × 2 columns · 16 KB · <a href="data/uspto_trademarks_in_force_1991.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>assignee_id</th><th>tm_in_force_1991</th></tr></thead><tbody><tr><td>A300001</td><td>4</td></tr><tr><td>A300002</td><td>4</td></tr><tr><td>A300003</td><td>0</td></tr><tr><td>A300004</td><td>41</td></tr><tr><td>A300005</td><td>24</td></tr><tr><td>A300006</td><td>1</td></tr><tr><td>A300007</td><td>0</td></tr><tr><td>A300008</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>admired_companies_ratings.csv</code></h4><p class="desc">Peer ratings of the quality of management for the larger frame firms that the survey covers, 1993-2008 (not every firm, not every year).</p><p class="facts">Mimics: Most-admired-companies survey, quality-of-management attribute · One row = company-year · 4,915 rows × 3 columns · 0.12 MB · <a href="data/admired_companies_ratings.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>company</th><th>year</th><th>mgmt_quality</th></tr></thead><tbody><tr><td>Firm 942872 Cos.</td><td>1993</td><td>6.167</td></tr><tr><td>Firm 942872</td><td>1995</td><td>5.831</td></tr><tr><td>Firm 942872 Group</td><td>1996</td><td>5.552</td></tr><tr><td>Firm 942872</td><td>1997</td><td>6.435</td></tr><tr><td>Firm 942872</td><td>1998</td><td>5.733</td></tr><tr><td>Firm 942872</td><td>2000</td><td>6.379</td></tr><tr><td>Firm 942872</td><td>2002</td><td>5.562</td></tr><tr><td>Firm 942872</td><td>2004</td><td>5.767</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>validation_survey_contacts.csv</code></h4><p class="desc">The 175 senior managers in 80 sample firms who were asked to take the validation survey, with a flag for those who answered.</p><p class="facts">Mimics: Survey mailing list (synthetic) · One row = contact · 175 rows × 4 columns · 7 KB · <a href="data/validation_survey_contacts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>contact_id</th><th>gvkey</th><th>role</th><th>responded</th></tr></thead><tbody><tr><td>S001</td><td>940012</td><td>Chief Financial Officer</td><td>1</td></tr><tr><td>S002</td><td>940012</td><td>Senior Marketing Executive</td><td>0</td></tr><tr><td>S003</td><td>942692</td><td>Senior Marketing Executive</td><td>0</td></tr><tr><td>S004</td><td>942692</td><td>Head of Strategy</td><td>0</td></tr><tr><td>S005</td><td>942565</td><td>Head of Strategy</td><td>1</td></tr><tr><td>S006</td><td>942565</td><td>Chief Executive Officer</td><td>1</td></tr><tr><td>S007</td><td>942565</td><td>Chief Operating Officer</td><td>1</td></tr><tr><td>S008</td><td>943005</td><td>Chief Financial Officer</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>validation_survey_responses.csv</code></h4><p class="desc">Answers of the 72 respondents (43 firms) to the validation survey; multi-item scales on 7-point agreement scales, a few items unanswered.</p><p class="facts">Mimics: Validation survey responses (items synthetic; see the paper's Appendix D for the scales) · One row = respondent · 72 rows × 17 columns · 4 KB · <a href="data/validation_survey_responses.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>contact_id</th><th>gvkey</th><th>response_date</th><th>mkt_function_rank</th><th>exec_power_1</th><th>exec_power_2</th><th>exec_power_3</th><th>dept_influence_1</th><th>dept_influence_2</th><th>dept_influence_3</th><th>dept_influence_4</th><th>dept_respect_1</th><th>dept_respect_2</th><th>dept_respect_3</th><th>tmt_influence_1</th><th>tmt_influence_2</th><th>tmt_influence_3</th></tr></thead><tbody><tr><td>S001</td><td>940012</td><td>2009-05-20</td><td>2</td><td>7</td><td>7</td><td>7</td><td>7</td><td>7</td><td>7.0</td><td>6</td><td>7</td><td>7.0</td><td>7</td><td>6.0</td><td>7</td><td>7</td></tr><tr><td>S005</td><td>942565</td><td>2009-04-18</td><td>4</td><td>6</td><td>6</td><td>5</td><td>6</td><td>6</td><td>6.0</td><td>7</td><td>3</td><td>6.0</td><td>4</td><td class="na"></td><td>7</td><td>5</td></tr><tr><td>S006</td><td>942565</td><td>2009-05-16</td><td>4</td><td>7</td><td>7</td><td>7</td><td>4</td><td>3</td><td>5.0</td><td>4</td><td>4</td><td>4.0</td><td>5</td><td>5.0</td><td>7</td><td>6</td></tr><tr><td>S007</td><td>942565</td><td>2009-04-08</td><td>3</td><td>5</td><td>6</td><td>6</td><td>5</td><td>4</td><td>6.0</td><td>5</td><td>5</td><td>3.0</td><td>4</td><td>4.0</td><td>6</td><td>4</td></tr><tr><td>S010</td><td>944447</td><td>2009-06-20</td><td>4</td><td>6</td><td>7</td><td>7</td><td>7</td><td>6</td><td>6.0</td><td>7</td><td>5</td><td>6.0</td><td>6</td><td>7.0</td><td>6</td><td>7</td></tr><tr><td>S011</td><td>944447</td><td>2009-05-02</td><td>2</td><td>4</td><td>4</td><td>6</td><td>5</td><td>5</td><td>4.0</td><td>4</td><td>6</td><td>7.0</td><td>6</td><td>5.0</td><td>6</td><td>7</td></tr><tr><td>S012</td><td>944447</td><td>2009-05-19</td><td>4</td><td>7</td><td>5</td><td>6</td><td>5</td><td>5</td><td>6.0</td><td>4</td><td>5</td><td>4.0</td><td>6</td><td>6.0</td><td>6</td><td>6</td></tr><tr><td>S013</td><td>940095</td><td>2009-04-01</td><td>2</td><td>7</td><td>6</td><td>7</td><td>6</td><td>6</td><td>6.0</td><td>7</td><td>6</td><td class="na"></td><td>6</td><td>5.0</td><td>6</td><td>7</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>external_rankings.csv</code></h4><p class="desc">Two published rankings used to check the capability scores: a top-30 list of the most valuable brands (2001-2008) and a top-20 list of the best sales forces (1999-2008). Only frame firms that appear on a list are included.</p><p class="facts">Mimics: Annual brand-value and sales-force rankings (synthetic) · One row = list entry · 440 rows × 4 columns · 17 KB · <a href="data/external_rankings.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>ranking</th><th>year</th><th>rank</th><th>company</th></tr></thead><tbody><tr><td>most_valuable_brands</td><td>2001</td><td>1</td><td>Firm 946776</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>2</td><td>Firm 946716</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>3</td><td>Firm 943811</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>4</td><td>Firm 946724</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>5</td><td>Firm 941929</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>6</td><td>Firm 944908</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>7</td><td>Firm 945871</td></tr><tr><td>most_valuable_brands</td><td>2001</td><td>8</td><td>Firm 941438</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sample</td>
+<td>Frame = the 1,000 firms in <code>compustat_company</code>. Keep firm-years 1993–2008 with every variable available (including ROA(t+1) and TSR(t+1~3)); take first differences within runs of consecutive years; apply the four-consecutive-years rule</td>
+<td>p. 6; Table 3 note</td>
+</tr>
+<tr>
+<td>TMT and marketing titles</td>
+<td>Every <code>execid</code> listed for the firm-year is a TMT member. A title is marketing-related if it contains a marketing activity term (marketing, brand, advertising, communications, customer, merchandising, and the others Appendix B lists); sales-only titles are not</td>
+<td>pp. 6–7; fn. 3–4; Appendix B</td>
+</tr>
+<tr>
+<td>Five power indicators</td>
+<td>(1) marketing titles / TMT size; (2) <code>tdc1</code> of marketing executives / total TMT <code>tdc1</code>; (3) highest rank (6 to 1, none = 1); (4) sum of ranks; (5) number of distinct marketing terms in the marketing titles</td>
+<td>p. 7</td>
+</tr>
+<tr>
+<td>Marketing department power (MDP)</td>
+<td>Express each indicator relative to its primary-SIC2 industry-year average; principal-component factor; Bartlett scores; rescale to 1–100. The &quot;absolute&quot; version skips the industry adjustment</td>
+<td>p. 7; pp. 10, 12 (Figure 2)</td>
+</tr>
+<tr>
+<td>Market-based asset (MBA)</td>
+<td>Residual of ln q on ln(1 + R&amp;D/sales), ln(1 + patents), ln management quality and SIC2 dummies. q = (<code>prcc_f</code> × <code>csho</code> + <code>dltt</code> + <code>dlc</code> + <code>pstk</code>) / <code>at</code> (assumed: the paper names Tobin's q but gives no formula)</td>
+<td>Appendix E</td>
+</tr>
+<tr>
+<td>Trademarks, patents</td>
+<td>Sum the assignees of each firm; trademark stock = 1991 opening stock + cumulative registrations − cumulative cancellations; patents = grants in the year</td>
+<td>Appendix E</td>
+</tr>
+<tr>
+<td>Management quality</td>
+<td><code>mgmt_quality</code> matched by company name and year; otherwise total TMT <code>tdc1</code> (footnote 8); standardize both before mixing them</td>
+<td>Appendix E, fn. 8</td>
+</tr>
+<tr>
+<td>LR and SR capabilities</td>
+<td>Stochastic frontiers (Appendix E: normal noise and a non-negative, truncated-normal inefficiency; half-normal is the special case with zero mean): MBA on ln ADS(t, t−1), ln SGAS(t, t−1), ln trademarks; ln <code>oancf</code> on ln <code>xad</code>(t, t−1), ln <code>xsga</code>(t, t−1), ln trademarks, MBA × size; industry dummies; inefficiency by Jondrow et al.; invert and rescale to 1–100</td>
+<td>pp. 7–8; Appendix E</td>
+</tr>
+<tr>
+<td>ROA(t+1)</td>
+<td>100 × <code>ib</code> / <code>at</code> of the next fiscal year</td>
+<td>p. 8</td>
+</tr>
+<tr>
+<td>TSR(t+1~3)</td>
+<td>Monthly excess return minus the four-factor prediction (factor loadings from each firm's time series), cumulated over the months of each fiscal year (summing or compounding is your choice), then averaged over t+1 to t+3</td>
+<td>p. 8; fn. 5</td>
+</tr>
+<tr>
+<td>Controls</td>
+<td>Size = ln <code>at</code>; SBUs = number of business segments in the original filing; HHI = Σ (sales share)² over all firms of the three-digit industry in <code>compustat_universe_sales</code> (industry level assumed)</td>
+<td>pp. 8–9</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>Differences of ROA(t+1), TSR(t+1~3), LR and SR on differences of MDP, capabilities and controls, lagged DV instrumented by deeper lags (system GMM in the paper)</td>
+<td>pp. 9–10; Table 3</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Survey scale means by firm, compared between firms above and below the median MDP; capability scores of firms on versus off the published lists</td>
+<td>p. 7; Appendices D and F</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>The frame, not the sample.</strong> Every file covers the 1,000 frame firms. The 388 that drop out do so for different reasons: no advertising in Compustat (the most common), no SG&amp;A (mostly utilities and financial firms), no CRSP link, no USPTO match, or ExecuComp data for one year only. Some sample firms also have gaps, so runs of consecutive years start and end at different points.</li>
+<li><strong>Titles are messy.</strong> Proxy titles mix abbreviations (Mktg., Sr. VP, EVP, Comm., Dev.), upper case, &quot;&amp;&quot; for &quot;and&quot; and dashes. Combined titles (sales and marketing; marketing and communications) count; a sales-only title does not; Appendix B also lists terms (investor relations, business development, public affairs) that some would not call marketing. Chief-officer marketing titles take the top level. A few <code>tdc1</code> values are missing, and in 1992–1993 the <code>ceoann</code> flag is blank for about a quarter of CEOs (find them from the title).</li>
+<li><strong>Industry-year scaling is ambiguous.</strong> &quot;Relative to the industry-year average&quot; can mean a ratio or a difference. With the ratio, industry-years in which no firm lists a marketing executive produce 0/0 for three indicators; decide how to treat them. The two readings give very different 1–100 distributions (section 5).</li>
+<li><strong>Fiscal years.</strong> Six fiscal year-end months appear. Fiscal years ending January–May belong to the previous <code>fyear</code>, so the stock months of fiscal 2011 run into 2012 for those firms (CRSP here runs to 2012). Returns are decimals, factors are in percent, a new listing has no return in its first month, and a handful of extreme monthly returns sit in the file (Table 2's TSR maximum is above 1,500%).</li>
+<li><strong>TSR definition.</strong> Footnote 5 writes the abnormal return as the excess return minus the factor model; whether the firm's intercept is also removed is not clear from the printed formula. Try both.</li>
+<li><strong>USPTO data.</strong> Firms own trademarks and patents through one to three assignees; trademark counts are flows, so the stock must be cumulated from the 1991 opening stock; assignee-years without activity are not listed (they are zeros, not missing).</li>
+<li><strong>Most-admired ratings</strong> cover only larger firms and not every year, and the company names carry suffixes (Group, Holdings, Cos.) that a naive merge will miss.</li>
+<li><strong>Segments</strong> include records restated in the next year's filing (<code>srcdate</code> later than <code>datadate</code>): count SBUs on the original filing.</li>
+<li><strong>Logs of zeros and negatives.</strong> R&amp;D is not reported by most firms in some industries, patents are often zero, and a few firms (outside the sample) report negative operating cash flow; decide how ln(·) treats them before estimating the frontiers.</li>
+<li><strong>Outliers.</strong> A few firm-years have large write-offs (ROA far below −100%, as Table 2's minimum); winsorize as the paper does (p. 10).</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong> the frame of 1,000 ExecuComp firms; 612 sample firms in 60 two-digit industries; 7,977 complete firm-years, 7,365 after first differences and 7,114 after the consecutive-years rule (applied to the differenced observations, an assumption: reading it as four years in levels gives 7,294 here); mean TMT size 6.08 (SD 1.24; fn. 3: 6.06, 1.38); marketing titles are 1.6% of the sample firms' titles (835 of 50,631 = 1.65%); marketing presence rises over time (Figure 2); Table 2 for ROA (3.8, SD 23.6, median 5.0; paper 3.85, 18.0, 5.33), TSR (−11.1, 61.5; paper −10.4, 67.7), SBUs (2.9, 1.9; paper 2.8, 2.4), HHI (.21, .16, median .155; paper .18, .12, .156) and assets (median $1.9 billion, mean $7.0 billion; paper $1.06 and $8.4 billion); the survey design (175 contacts, 72 respondents, 43 firms, 41%, 15 firms with two or more respondents) and its Appendix D means (for example rank of the marketing function 5.37 vs 6.27, paper 5.38 vs 6.45).</li>
+<li><strong>Built-in relationships (direction only, all assumed):</strong> a latent marketing presence drives the number, rank, responsibilities and pay of marketing executives; marketing power lowers the inefficiency of both capabilities; changes in LR capability lower and changes in SR capability raise next year's ROA, while power itself has a small direct cost; LR capability raises abnormal returns and power raises them directly; between firms, LR goes with higher and SR with slightly lower ROA (Table 1). Management quality, trademarks and patents enter the q and cash-flow equations as Appendix E assumes.</li>
+<li><strong>What the verification gives</strong> (our first-difference 2SLS with the lagged DV instrumented by its t−1 level, year dummies, firm-clustered SEs, MDP as the ratio reading; Table 3's estimates in brackets): M1 ROA: MDP +.077 (t = 4.9) [.164**]; M1 TSR: MDP +.179 (2.4) [.483***]; M2: MDP → LR +.130 (4.1) [.123***], MDP → SR +.133 (7.6) [.104***]; M3 ROA: MDP +.026 (1.9, ns) [.057, ns], LR −.057 (−5.3) [−.146***], SR +.411 (22.9) [.418**]; M3 TSR: MDP +.164 (2.2) [.452**], LR +.187 (4.5) [.554**], SR −.070 (−1.0, ns) [−.380, ns]. The signs and the pattern of significance hold for three other seeds. The validation survey splits 9 high vs 34 low firms when &quot;high&quot; means an absolute MDP above the median of the 43 responding firms (most of them tie at the floor), and every scale is higher in the high group; firms on the brand list score higher on LR (87.6 vs 83.4) and firms on the sales-force list higher on SR (95.2 vs 89.7).</li>
+<li><strong>Not matched / simplified (assumed):</strong> the 1–100 MDP has mean 5.5 (SD 6.2) under the ratio reading and 37.5 (7.3) under the difference reading, against 9.9 (9.0) in Table 2; the capability scores from a pooled frontier are far more skewed than Table 2's (LR 83.5 vs 63.9; SR 89.8 vs 53.3), which depends on the frontier specification and on rescaling; the absolute MDP grows .30 points per year (Figure 2: .506); the size coefficients of Table 3 are not reproduced; Table 1's correlations are only roughly matched (MDP–LR .09 vs .035; LR–SR .20 vs .277; size–SR −.16 vs −.167); system GMM, the mediation bootstrap and the robustness checks (p. 13) were not run; the HHI level (three-digit SIC) and all industry parameters, titles, pay levels and return factors are synthetic.</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first, then rebuild the sample.</strong> Read the &quot;Data&quot; paragraphs on p. 6 and the note to Table 3. Write down every condition a firm-year must meet, and which file each one needs. Starting from the 1,000 frame firms, reproduce 612 firms and 7,977 / 7,365 / 7,114 firm-years. Which reason removes the most frame firms, and which reading of &quot;at least four consecutive years&quot; reproduces 7,114?</li>
+<li><strong>Code the titles.</strong> Using Appendix B and footnote 4, write your own dictionary of marketing activity terms and a rule for the six levels. Have two people code the distinct titles independently and compute their agreement (the paper reports above 80%). How many marketing titles do you find, and how sensitive is the count to abbreviations, sales-only titles and the investor-relations / business-development terms?</li>
+<li><strong>From indicators to a 1–100 index.</strong> Build the five indicators, scale them by the industry-year average both as a ratio and as a difference, run the principal-component factor analysis and rescale the Bartlett scores. Compare item correlations, explained variance and loadings with p. 7, and the mean and SD with Table 2. Why does a min–max rescaling make the mean so sensitive to a handful of extreme firm-years? Then rebuild Figure 2 with the absolute version.</li>
+<li><strong>Capabilities as frontier residuals.</strong> Following Appendix E, estimate the MBA regression and the two stochastic frontiers, first pooled with industry dummies and then by industry and year as the paper does. Compute inefficiencies, invert and rescale them, and check them against the published lists (Appendix F). What is lost when a capability is defined as the distance to a frontier estimated on 5–20 firms per industry-year?</li>
+<li><strong>Table 3 and mediation.</strong> Build ROA(t+1) and the four-factor TSR(t+1~3) (footnote 5; decide on the intercept), winsorize at 1%, take first differences and estimate M1–M3 with the lagged dependent variable instrumented by deeper lags (pp. 9–10). Compare signs and significance with Table 3. Then bootstrap the indirect effects of MDP through LR and SR (pp. 12–13). What would full mediation look like in M3, and how could measurement error in the capability scores make a direct effect of MDP appear?</li>
+<li><strong>Three ways to measure marketing at the top.</strong> Compare this paper with Nath and Mahajan (2008; <a href="../a_nath_mahajan_2008/index.html"><code>../a_nath_mahajan_2008</code></a>) and Germann, Ebbes and Grewal (2015; <a href="../b_germann_ebbes_grewal_2015/index.html"><code>../b_germann_ebbes_grewal_2015</code></a>): the construct (CMO presence vs department power), its measurement (one dummy vs five title- and pay-based indicators), the sample and period, the outcome (q vs ROA and abnormal returns), the estimator and the variation it uses (between, within, first differences), and the validation offered. Using the validation survey here, discuss whether an index on which most firm-years tie at the floor can separate firms; what would you need to measure to reconcile the three papers' conclusions?</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>execucomp_anncomp.csv</code></summary><div class="inner">
+<p>One row per executive listed for a frame firm and fiscal year, 1992-2008: all 1,000 randomly drawn ExecuComp firms, including the 388 that later drop out for missing data.</p>
+<ul>
+<li><strong>Mimics:</strong> ExecuComp annual compensation file (titles and identifiers synthetic; names omitted)</li>
+<li><strong>Unit of observation:</strong> executive-firm-year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>year</code>, <code>execid</code></li>
+<li><strong>Rows × columns:</strong> 66,813 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key (links every file)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,000 distinct (940,005 … 946,845)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Fiscal year of the proxy data</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,000.6, sd 4.665, range [1,992, 2,008]</td>
+</tr>
+<tr>
+<td><code>execid</code></td>
+<td>Synthetic executive identifier; stays the same while the person keeps the same seat</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>15,525 distinct (10,001 … 25,720)</td>
+</tr>
+<tr>
+<td><code>titleann</code></td>
+<td>Title as printed in the proxy statement: abbreviations, upper case and punctuation vary</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1177 distinct; most common: Chief Information Officer (1858), Treasurer (1840), Group President, Industrial Products (1711)</td>
+</tr>
+<tr>
+<td><code>tdc1</code></td>
+<td>Total compensation (salary, bonus, stock and option awards, other pay); missing for a few executives</td>
+<td>USD thousands</td>
+<td>float</td>
+<td>1.4%</td>
+<td>mean 2,895.6, sd 3,333.1, range [80.541, 181,828.0]</td>
+</tr>
+<tr>
+<td><code>ceoann</code></td>
+<td>'CEO' for the executive who was CEO during the year, blank otherwise (left blank for some CEOs in 1992-1993)</td>
+<td></td>
+<td>text</td>
+<td>83.9%</td>
+<td>1 distinct; most common: CEO (10781)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_company.csv</code></summary><div class="inner">
+<p>One row per frame firm (the 1,000 ExecuComp firms).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat company header (names synthetic)</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 1,000 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,000 distinct (940,005 … 946,845)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Synthetic company name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1000 distinct; most common: FIRM 940005 INC (1), FIRM 944677 CORP (1), FIRM 944591 GROUP INC (1)</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>Primary four-digit SIC code; the first two digits give the industry of Appendix A and the first three the three-digit industry</td>
+<td>SIC code</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>476 distinct (144 … 9,991)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_funda_annual.csv</code></summary><div class="inner">
+<p>One row per frame firm and fiscal year while the firm is in Compustat, 1991-2011 (the 1991 year feeds the lagged inputs; 2009-2011 feed the forward performance measures).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Annual (industrial format, consolidated)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 16,036 × 16</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,000 distinct (940,005 … 946,845)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year (Compustat convention: years ending January-May belong to the previous year)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,001.3, sd 5.691, range [1,991, 2,011]</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1991-06-30 to 2012-05-31</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 10.191, sd 3.41, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7,358.0, sd 27,391.6, range [3.21, 570,908.4]</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Total assets</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7,194.1, sd 18,891.8, range [14.943, 504,572.8]</td>
+</tr>
+<tr>
+<td><code>ib</code></td>
+<td>Income before extraordinary items</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 410.3, sd 4,984.6, range [-439,844.4, 113,741.4]</td>
+</tr>
+<tr>
+<td><code>oancf</code></td>
+<td>Net cash flow from operating activities (can be negative)</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 398.8, sd 1,252.9, range [-3,135.9, 40,696.8]</td>
+</tr>
+<tr>
+<td><code>xsga</code></td>
+<td>Selling, general and administrative expense; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>3.5%</td>
+<td>mean 1,530.6, sd 6,074.4, range [1.002, 159,161.5]</td>
+</tr>
+<tr>
+<td><code>xad</code></td>
+<td>Advertising expense; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>18.0%</td>
+<td>mean 187.3, sd 883.9, range [0.01, 39,747.0]</td>
+</tr>
+<tr>
+<td><code>xrd</code></td>
+<td>Research and development expense; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>57.1%</td>
+<td>mean 377.9, sd 970.0, range [0.011, 16,262.1]</td>
+</tr>
+<tr>
+<td><code>prcc_f</code></td>
+<td>Share price at fiscal year-end</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 42.511, sd 17.9, range [15.677, 94.841]</td>
+</tr>
+<tr>
+<td><code>csho</code></td>
+<td>Common shares outstanding</td>
+<td>millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 238.4, sd 722.8, range [0.066, 16,172.4]</td>
+</tr>
+<tr>
+<td><code>dltt</code></td>
+<td>Long-term debt</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,808.3, sd 5,040.8, range [1.619, 150,106.2]</td>
+</tr>
+<tr>
+<td><code>dlc</code></td>
+<td>Debt in current liabilities</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 452.1, sd 1,260.2, range [0.405, 37,526.5]</td>
+</tr>
+<tr>
+<td><code>pstk</code></td>
+<td>Preferred stock (carrying value)</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7.167, sd 45.942, range [0, 1,017.8]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_universe_sales.csv</code></summary><div class="inner">
+<p>Net sales of every Compustat firm in the three-digit SIC industries where frame firms operate, 1992-2008: the frame firms plus all other listed firms of those industries.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Annual, industry-wide extract</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 57,044 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key (frame firms and other Compustat firms)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6,845 distinct (940,001 … 946,845)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,001.5, sd 4.498, range [1,992, 2,008]</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>Primary four-digit SIC code</td>
+<td>SIC code</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>924 distinct (140 … 9,999)</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2,586.7, sd 13,093.7, range [1.933, 570,908.4]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_segments.csv</code></summary><div class="inner">
+<p>One row per business segment record of the frame firms, fiscal years 1992-2008, as first reported and, for some years, as restated in the following year's filing.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Segments (business segments)</li>
+<li><strong>Unit of observation:</strong> segment record</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>datadate</code>, <code>srcdate</code>, <code>sid</code></li>
+<li><strong>Rows × columns:</strong> 43,524 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,000 distinct (940,005 … 946,845)</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end the segment data describe</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1992-06-30 to 2009-05-31</td>
+</tr>
+<tr>
+<td><code>srcdate</code></td>
+<td>Date of the filing the record comes from; later than datadate for restated data</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1992-06-30 to 2009-05-31</td>
+</tr>
+<tr>
+<td><code>stype</code></td>
+<td>Segment type (BUSSEG = business segment)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1 distinct; most common: BUSSEG (43524)</td>
+</tr>
+<tr>
+<td><code>sid</code></td>
+<td>Segment identifier within the firm</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>14 distinct (1 … 14)</td>
+</tr>
+<tr>
+<td><code>sics1</code></td>
+<td>Primary SIC code of the segment</td>
+<td>SIC code</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4,540.3, sd 1,924.2, range [100, 9,997]</td>
+</tr>
+<tr>
+<td><code>sales</code></td>
+<td>Segment sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2,387.7, sd 9,735.3, range [0.033, 526,327.8]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_monthly.csv</code></summary><div class="inner">
+<p>Monthly holding-period returns of the frame firms' common stock while listed, 1992-2012.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP monthly stock file (msf)</li>
+<li><strong>Unit of observation:</strong> security-month</li>
+<li><strong>Unique key:</strong> <code>permno</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 184,032 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP permanent security identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>975 distinct (81,001 … 81,975)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Last trading day of the month</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1992-01-31 to 2012-12-31</td>
+</tr>
+<tr>
+<td><code>ret</code></td>
+<td>Holding-period return including dividends; missing in a new listing's first month</td>
+<td>decimal</td>
+<td>float</td>
+<td>0.2%</td>
+<td>mean -0.002, sd 0.164, range [-0.95, 3.201]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ccm_link.csv</code></summary><div class="inner">
+<p>Links between Compustat firm keys and CRSP securities (25 frame firms have no link).</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP/Compustat Merged link table</li>
+<li><strong>Unit of observation:</strong> link record</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>lpermno</code></li>
+<li><strong>Rows × columns:</strong> 975 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>975 distinct (940,005 … 946,845)</td>
+</tr>
+<tr>
+<td><code>lpermno</code></td>
+<td>Linked CRSP permno</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>975 distinct (81,001 … 81,975)</td>
+</tr>
+<tr>
+<td><code>linktype</code></td>
+<td>Link type (LC = researched and confirmed, LU = unresearched)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: LC (905), LU (70)</td>
+</tr>
+<tr>
+<td><code>linkprim</code></td>
+<td>Primary link flag (P = primary)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1 distinct; most common: P (975)</td>
+</tr>
+<tr>
+<td><code>linkdt</code></td>
+<td>First date the link is valid</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1992-01-01 to 2005-01-01</td>
+</tr>
+<tr>
+<td><code>linkenddt</code></td>
+<td>Last date the link is valid; 'E' = still active</td>
+<td>YYYY-MM-DD or E</td>
+<td>text</td>
+<td>0</td>
+<td>20 distinct; most common: E (586), 2010-12-31 (65), 2008-12-31 (61)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ff3_factors_monthly.csv</code></summary><div class="inner">
+<p>Monthly Fama-French three factors and the risk-free rate, 1992-2012 (synthetic values).</p>
+<ul>
+<li><strong>Mimics:</strong> Fama-French research factors (monthly)</li>
+<li><strong>Unit of observation:</strong> month</li>
+<li><strong>Unique key:</strong> <code>yyyymm</code></li>
+<li><strong>Rows × columns:</strong> 252 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>yyyymm</code></td>
+<td>Month</td>
+<td>YYYYMM</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>252 distinct (199,201 … 201,212)</td>
+</tr>
+<tr>
+<td><code>mkt_rf</code></td>
+<td>Market return minus the risk-free rate</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.367, sd 4.158, range [-13, 12.59]</td>
+</tr>
+<tr>
+<td><code>smb</code></td>
+<td>Small-minus-big size factor</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.606, sd 3.038, range [-6.88, 11.05]</td>
+</tr>
+<tr>
+<td><code>hml</code></td>
+<td>High-minus-low value factor</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.298, sd 2.856, range [-8.24, 9.4]</td>
+</tr>
+<tr>
+<td><code>rf</code></td>
+<td>One-month risk-free rate</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.253, sd 0.166, range [0, 0.53]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>momentum_factor_monthly.csv</code></summary><div class="inner">
+<p>Monthly momentum factor, 1992-2012 (synthetic values).</p>
+<ul>
+<li><strong>Mimics:</strong> Carhart / Fama-French momentum factor (monthly)</li>
+<li><strong>Unit of observation:</strong> month</li>
+<li><strong>Unique key:</strong> <code>yyyymm</code></li>
+<li><strong>Rows × columns:</strong> 252 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>yyyymm</code></td>
+<td>Month</td>
+<td>YYYYMM</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>252 distinct (199,201 … 201,212)</td>
+</tr>
+<tr>
+<td><code>mom</code></td>
+<td>Winners-minus-losers momentum factor</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.544, sd 4.517, range [-10.73, 13.26]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>uspto_assignee_firm_match.csv</code></summary><div class="inner">
+<p>Patent and trademark owners (assignees) matched to frame firms; a firm can own through several assignees, and 60 frame firms have no match.</p>
+<ul>
+<li><strong>Mimics:</strong> Assignee-to-firm name match built from USPTO records</li>
+<li><strong>Unit of observation:</strong> assignee</li>
+<li><strong>Unique key:</strong> <code>assignee_id</code></li>
+<li><strong>Rows × columns:</strong> 1,569 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>assignee_id</code></td>
+<td>Synthetic assignee identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,569 distinct (A300001 … A301569)</td>
+</tr>
+<tr>
+<td><code>assignee_name</code></td>
+<td>Assignee name as registered (synthetic)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1569 distinct; most common: FIRM 942872 (1), FIRM 940667 BRANDS LLC (1), FIRM 945835 (1)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Matched firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>940 distinct (940,005 … 946,845)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>uspto_assignee_year_counts.csv</code></summary><div class="inner">
+<p>Yearly patent grants, trademark registrations and trademark cancellations or expirations per assignee, 1992-2008; assignee-years with no activity are not listed.</p>
+<ul>
+<li><strong>Mimics:</strong> USPTO patent grant and trademark case files, counted by assignee and year</li>
+<li><strong>Unit of observation:</strong> assignee-year</li>
+<li><strong>Unique key:</strong> <code>assignee_id</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 21,600 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>assignee_id</code></td>
+<td>Assignee identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,563 distinct (A300001 … A301569)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year of the grant, registration or cancellation</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,000.3, sd 4.882, range [1,992, 2,008]</td>
+</tr>
+<tr>
+<td><code>patents_granted</code></td>
+<td>Utility patents granted</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.812, sd 9.537, range [0, 228]</td>
+</tr>
+<tr>
+<td><code>tm_registered</code></td>
+<td>Trademarks registered</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.804, sd 3.572, range [0, 56]</td>
+</tr>
+<tr>
+<td><code>tm_cancelled_or_expired</code></td>
+<td>Registered trademarks cancelled or expired</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.337, sd 1.959, range [0, 30]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>uspto_trademarks_in_force_1991.csv</code></summary><div class="inner">
+<p>Registered trademarks each assignee held at the end of 1991 (the opening stock).</p>
+<ul>
+<li><strong>Mimics:</strong> USPTO trademark case files, stock of live registrations</li>
+<li><strong>Unit of observation:</strong> assignee</li>
+<li><strong>Unique key:</strong> <code>assignee_id</code></li>
+<li><strong>Rows × columns:</strong> 1,569 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>assignee_id</code></td>
+<td>Assignee identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,569 distinct (A300001 … A301569)</td>
+</tr>
+<tr>
+<td><code>tm_in_force_1991</code></td>
+<td>Live registered trademarks at the end of 1991</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 15.902, sd 23.13, range [0, 293]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>admired_companies_ratings.csv</code></summary><div class="inner">
+<p>Peer ratings of the quality of management for the larger frame firms that the survey covers, 1993-2008 (not every firm, not every year).</p>
+<ul>
+<li><strong>Mimics:</strong> Most-admired-companies survey, quality-of-management attribute</li>
+<li><strong>Unit of observation:</strong> company-year</li>
+<li><strong>Unique key:</strong> <code>company</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 4,915 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>company</code></td>
+<td>Company name as printed by the survey (not a firm key; suffixes vary)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,179 distinct (Firm 940012 … Firm 946845 Cos.)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Survey year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,000.8, sd 4.461, range [1,993, 2,008]</td>
+</tr>
+<tr>
+<td><code>mgmt_quality</code></td>
+<td>Average peer rating of the quality of management</td>
+<td>0-10 scale</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.366, sd 0.853, range [3.663, 9.06]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>validation_survey_contacts.csv</code></summary><div class="inner">
+<p>The 175 senior managers in 80 sample firms who were asked to take the validation survey, with a flag for those who answered.</p>
+<ul>
+<li><strong>Mimics:</strong> Survey mailing list (synthetic)</li>
+<li><strong>Unit of observation:</strong> contact</li>
+<li><strong>Unique key:</strong> <code>contact_id</code></li>
+<li><strong>Rows × columns:</strong> 175 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>contact_id</code></td>
+<td>Synthetic contact identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>175 distinct (S001 … S175)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>80 distinct (940,012 … 946,633)</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>Position of the contact</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: Chief Financial Officer (28), Head of Human Resources (27), Head of Strategy (25)</td>
+</tr>
+<tr>
+<td><code>responded</code></td>
+<td>1 if the contact returned the questionnaire</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.411</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>validation_survey_responses.csv</code></summary><div class="inner">
+<p>Answers of the 72 respondents (43 firms) to the validation survey; multi-item scales on 7-point agreement scales, a few items unanswered.</p>
+<ul>
+<li><strong>Mimics:</strong> Validation survey responses (items synthetic; see the paper's Appendix D for the scales)</li>
+<li><strong>Unit of observation:</strong> respondent</li>
+<li><strong>Unique key:</strong> <code>contact_id</code></li>
+<li><strong>Rows × columns:</strong> 72 × 17</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>contact_id</code></td>
+<td>Contact identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>72 distinct (S001 … S172)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>43 distinct (940,012 … 946,633)</td>
+</tr>
+<tr>
+<td><code>response_date</code></td>
+<td>Date the questionnaire came back</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2009-03-01 to 2009-06-27</td>
+</tr>
+<tr>
+<td><code>mkt_function_rank</code></td>
+<td>Rank of the marketing function among the firm's functions by influence (1 = most influential)</td>
+<td>1-8</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.444, sd 1.005, range [1, 6]</td>
+</tr>
+<tr>
+<td><code>exec_power_1</code></td>
+<td>Power of the top marketing executive, item 1</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.236, sd 1.261, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>exec_power_2</code></td>
+<td>Power of the top marketing executive, item 2</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.972, sd 1.463, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>exec_power_3</code></td>
+<td>Power of the top marketing executive, item 3</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.083, sd 1.184, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>dept_influence_1</code></td>
+<td>Marketing department influence on strategic decisions, item 1</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.139, sd 1.293, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>dept_influence_2</code></td>
+<td>Marketing department influence on strategic decisions, item 2</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.278, sd 1.302, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>dept_influence_3</code></td>
+<td>Marketing department influence on strategic decisions, item 3</td>
+<td>1-7</td>
+<td>integer</td>
+<td>4.2%</td>
+<td>mean 4.29, sd 1.426, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>dept_influence_4</code></td>
+<td>Marketing department influence on strategic decisions, item 4</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.25, sd 1.422, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>dept_respect_1</code></td>
+<td>Respect for the marketing department, item 1</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.583, sd 1.361, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>dept_respect_2</code></td>
+<td>Respect for the marketing department, item 2</td>
+<td>1-7</td>
+<td>integer</td>
+<td>6.9%</td>
+<td>mean 4.373, sd 1.486, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>dept_respect_3</code></td>
+<td>Respect for the marketing department, item 3</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.722, sd 1.376, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>tmt_influence_1</code></td>
+<td>Marketing's influence within the top management team, item 1</td>
+<td>1-7</td>
+<td>integer</td>
+<td>4.2%</td>
+<td>mean 5.464, sd 1.183, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>tmt_influence_2</code></td>
+<td>Marketing's influence within the top management team, item 2</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.667, sd 1.113, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>tmt_influence_3</code></td>
+<td>Marketing's influence within the top management team, item 3</td>
+<td>1-7</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.444, sd 1.266, range [2, 7]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>external_rankings.csv</code></summary><div class="inner">
+<p>Two published rankings used to check the capability scores: a top-30 list of the most valuable brands (2001-2008) and a top-20 list of the best sales forces (1999-2008). Only frame firms that appear on a list are included.</p>
+<ul>
+<li><strong>Mimics:</strong> Annual brand-value and sales-force rankings (synthetic)</li>
+<li><strong>Unit of observation:</strong> list entry</li>
+<li><strong>Unique key:</strong> <code>ranking</code>, <code>year</code>, <code>rank</code></li>
+<li><strong>Rows × columns:</strong> 440 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ranking</code></td>
+<td>Which list (most_valuable_brands or best_sales_force)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (best_sales_force … most_valuable_brands)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Year of the list</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,004.0, sd 2.622, range [1,999, 2,008]</td>
+</tr>
+<tr>
+<td><code>rank</code></td>
+<td>Position on the list among frame firms</td>
+<td>rank</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>30 distinct (1 … 30)</td>
+</tr>
+<tr>
+<td><code>company</code></td>
+<td>Company name as printed on the list (not a firm key)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>119 distinct; most common: Firm 943811 (14), Firm 944908 (14), Firm 942416 (14)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../b_germann_ebbes_grewal_2015/index.html"><span class="label">← Previous</span>Germann, Ebbes &amp; Grewal (2015)</a>
+<a href="../d_kashmiri_mahajan_2017/index.html" style="text-align:right"><span class="label">Next →</span>Kashmiri &amp; Mahajan (2017)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>
