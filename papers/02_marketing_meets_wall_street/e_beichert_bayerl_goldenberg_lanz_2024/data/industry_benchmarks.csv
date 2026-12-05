@@ -1,0 +1,11 @@
+followers_from,followers_to,reach_share_feed_post,price_per_1000_followers_eur,source
+1000,2499,0.362,16.22,synthetic industry benchmark report (median of reported rates)
+2500,4999,0.329,14.38,synthetic industry benchmark report (median of reported rates)
+5000,9999,0.302,12.96,synthetic industry benchmark report (median of reported rates)
+10000,24999,0.274,11.48,synthetic industry benchmark report (median of reported rates)
+25000,49999,0.249,10.18,synthetic industry benchmark report (median of reported rates)
+50000,99999,0.229,9.17,synthetic industry benchmark report (median of reported rates)
+100000,249999,0.208,8.13,synthetic industry benchmark report (median of reported rates)
+250000,499999,0.189,7.21,synthetic industry benchmark report (median of reported rates)
+500000,999999,0.174,6.49,synthetic industry benchmark report (median of reported rates)
+1000000,1999999,0.16,5.85,synthetic industry benchmark report (median of reported rates)

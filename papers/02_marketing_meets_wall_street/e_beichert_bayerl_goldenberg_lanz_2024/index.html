@@ -1,0 +1,1567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beichert, Bayerl, Goldenberg &amp; Lanz (2024): Revenue Generation Through Influencer Marketing · EMS</title>
+<meta name="description" content="Beichert, Bayerl, Goldenberg &amp; Lanz (2024): Revenue Generation Through Influencer Marketing. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">2. Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</a><span>›</span>Beichert, Bayerl, Goldenberg &amp; Lanz (2024)</nav>
+<article class="content">
+<h1>Beichert, Bayerl, Goldenberg &amp; Lanz (2024): Revenue Generation Through Influencer Marketing</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/02_marketing_meets_wall_street/e_beichert_bayerl_goldenberg_lanz_2024/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/02_marketing_meets_wall_street/e_beichert_bayerl_goldenberg_lanz_2024" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Beichert, M., Bayerl, A., Goldenberg, J., &amp; Lanz, A. (2024). Revenue generation through influencer marketing. <em>Journal of Marketing, 88</em>(4), 40–63. <a href="https://doi.org/10.1177/00222429231217471" target="_blank" rel="noopener">https://doi.org/10.1177/00222429231217471</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary sales data from influencer-specific discount codes, linked to Instagram and third-party data, plus three field studies. <strong>Built from the open-access full text of the article. The web appendices (A–L) were not available, so the reach and cost imputation and the field-study details are assumptions. Check them against the paper's Data section and web appendices.</strong></td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Sponsored Instagram feed posting with its own discount code: 2,808 postings by 1,698 influencers, codes created 2018–2021. Field studies: 319 influencers who posted stories in three campaigns</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>12 CSV files, 101,272 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>This folder was built from the open-access full text of the article. Page numbers are journal pages. The paper refers to twelve web appendices (A–L) that we could not consult. Anything they specify is an assumption here: the manager survey (A), the example comments (C), how reach and payment were inferred (E–F), the robustness checks and matching (H–I) and the field-study material (J–L).</p>
+<ul>
+<li><strong>Source (p. 46):</strong> a large European direct-to-consumer fashion firm (not named) provided influencer-specific discount codes created 2018–2021. Each code was shared in one sponsored Instagram feed posting, so there are 2,808 codes, 2,808 postings and 1,698 influencers. Influencers are invited on a rolling basis according to product fit. Handing out codes and payments is mostly automated for small accounts and handled personally for macro-influencers.</li>
+<li><strong>Totals (pp. 40, 46, 50):</strong> the codes attribute 1,881,533 sold products (called &quot;purchases&quot; in the abstract) worth more than €17 million.</li>
+<li><strong>Outcomes (p. 46; Table 2, p. 48):</strong> three ROI metrics chosen in a survey of influencer-marketing managers: revenue per follower, revenue per reach and return on influencer spend, ROIS = (revenue − cost) / cost. Reach and payment are not in the firm's data. They are inferred from industry sources. Page 46 works through one nano and one macro posting, which implies that about 29% vs 19% of followers were reached and that the fee was about €13 vs €7.5 per 1,000 followers. We used these two examples to set the synthetic rate card.</li>
+<li><strong>Independent variable and tiers (pp. 46–47; Table 2):</strong> followers on the day of the sponsored posting, ranging from 1,219 to 1,399,480. Influencers are split at the quartiles: nano = bottom quartile (up to 8,496), macro = top quartile (from 49,845), micro = the middle half.</li>
+<li><strong>Mediators (p. 47; Table 2, p. 48):</strong> <em>follower engagement</em> = likes + comments on the five postings before the sponsored one, divided by followers. <em>Influencer engagement</em> = the influencer's replies on the same five postings, divided by followers. Both are a mean over a mean: the five time-varying follower counts go into the denominator.</li>
+<li><strong>Controls (p. 49; Table 2, pp. 48–49):</strong> 30 controls. Influencer: following, media count, days on platform, interest in the focal brand, sponsored postings, tone of previous postings, beauty score. Follower: age, female, Caucasian, fashion focus, home-country focus, geographic overlap, sponsored vs nonsponsored engagement, activity. Posting: likes, comments, replies, discount, length, tone, visual complexity, balance, clarity, sharpness, face shown. Timing: campaign area, weekend, time of day, time of year.</li>
+<li><strong>Model (pp. 49–50; Figure 3; Table 3, p. 52; Appendix C, pp. 59–60):</strong> first an OLS total-effect model of log revenue per follower on log followers and all controls. Then a parallel mediation with both engagement measures as mediators and bootstrapped indirect effects (1,000 resamples). Both are repeated with revenue per reach and ROIS. Appendix C lists the logged variables and notes that likes were dropped because of collinearity.</li>
+<li><strong>Robustness (p. 51):</strong> 12 robustness checks, propensity-score matching (Web Appendices H–I), and a check that the average item price is similar across tiers (€27.16–€28.15).</li>
+<li><strong>Text analysis (pp. 52–53; Table 4):</strong> follower comments and influencer replies on the five earlier postings (570,603 comments and 136,714 replies in 16 languages) were translated and scored with LIWC-22, using per-posting medians. LIWC categories are regressed on log followers. Language style matching (LSM) is built from eight function-word categories with the formula on p. 53.</li>
+<li><strong>Field studies (pp. 53–55; Table 5, p. 54; Appendix D, p. 61):</strong> three Instagram story campaigns run through two influencer-marketing platforms (Germany for Studies 1–2, the UK for Study 3). Only the bottom and top 25% of each platform's influencers were invited, and slots went first come, first served. Study 3 required at least 10,000 followers, because only those accounts could use swipe-up links. Influencers were paid in store vouchers. Sales were tracked with influencer-specific codes (Studies 1–2) or links (Study 3), and reach came from screenshots of the influencers' insights. The analysis compares mean revenue per follower between low and high tiers.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/code_registry.csv</code></td>
+<td>Firm's discount-code register</td>
+<td>discount code</td>
+<td>2,975</td>
+</tr>
+<tr>
+<td><code>data/influencer_crm.csv</code></td>
+<td>Firm's influencer-relations system</td>
+<td>influencer</td>
+<td>1,774</td>
+</tr>
+<tr>
+<td><code>data/shop_sales_daily.csv</code></td>
+<td>Online-shop orders aggregated by code and day</td>
+<td>code × day</td>
+<td>17,523</td>
+</tr>
+<tr>
+<td><code>data/instagram_posts.csv</code></td>
+<td>Posting data from a social-media data provider: postings that shared a code and the earlier postings</td>
+<td>feed posting</td>
+<td>20,892</td>
+</tr>
+<tr>
+<td><code>data/profile_snapshots.csv</code></td>
+<td>Profile snapshot on the posting day</td>
+<td>posting that shared a code</td>
+<td>2,853</td>
+</tr>
+<tr>
+<td><code>data/audience_reports.csv</code></td>
+<td>Audience-analytics report</td>
+<td>posting that shared a code</td>
+<td>2,853</td>
+</tr>
+<tr>
+<td><code>data/image_features.csv</code></td>
+<td>Image-analysis output</td>
+<td>posting that shared a code</td>
+<td>2,853</td>
+</tr>
+<tr>
+<td><code>data/comment_liwc.csv</code></td>
+<td>LIWC-22 scores of translated comments and replies</td>
+<td>earlier posting × author group</td>
+<td>34,046</td>
+</tr>
+<tr>
+<td><code>data/industry_benchmarks.csv</code></td>
+<td>Industry rate card for reach and fees (assumed)</td>
+<td>follower bracket</td>
+<td>10</td>
+</tr>
+<tr>
+<td><code>data/field_outreach.csv</code></td>
+<td>Platform outreach logs, Studies 1–3</td>
+<td>invited influencer</td>
+<td>15,051</td>
+</tr>
+<tr>
+<td><code>data/field_campaign.csv</code></td>
+<td>Campaign records and insights screenshots</td>
+<td>influencer with a slot</td>
+<td>382</td>
+</tr>
+<tr>
+<td><code>data/field_orders.csv</code></td>
+<td>Orders through the field-study codes and links</td>
+<td>order</td>
+<td>60</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  REG[code_registry] --&gt; S[&quot;sample: 2,808 codes, 1,698 influencers&quot;]
+  SHOP[shop_sales_daily] --&gt; REV[revenue per code]
+  POSTS[instagram_posts] --&gt; F[followers on posting day]
+  POSTS --&gt; MED[follower and influencer engagement, five earlier postings]
+  BENCH[industry_benchmarks] --&gt; RC[reach and cost]
+  REV --&gt; DV[revenue per follower, per reach, ROIS]
+  F --&gt; DV
+  RC --&gt; DV
+  PROF[profile_snapshots] --&gt; CT[30 controls]
+  AUD[audience_reports] --&gt; CT
+  IMG[image_features] --&gt; CT
+  CRM[influencer_crm] --&gt; CT
+  POSTS --&gt; CT
+  S --&gt; M[(total effect and parallel mediation, Table 3)]
+  DV --&gt; M
+  F --&gt; M
+  MED --&gt; M
+  CT --&gt; M
+  LIWC[comment_liwc] --&gt; T4[(LIWC regressions and LSM, Table 4)]
+  FO[field_outreach] --&gt; FS[(field studies, Table 5)]
+  FC[field_campaign] --&gt; FS
+  FOR[field_orders] --&gt; FS
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>code_registry.csv</code></h4><p class="desc">One row per discount code in the firm's code system, exported before any filtering: codes shared by influencers in 2018-2021, codes created in early 2022, codes that were never posted and internal test codes.</p><p class="facts">Mimics: Firm's discount-code register (p. 46) · One row = discount code · 2,975 rows × 8 columns · 0.19 MB · <a href="data/code_registry.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>code_id</th><th>code</th><th>influencer_id</th><th>code_type</th><th>created_date</th><th>discount_pct</th><th>campaign_area</th><th>post_id</th></tr></thead><tbody><tr><td>C00001</td><td>2WGAL20</td><td>INF1097</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>Nordic</td><td>P001406</td></tr><tr><td>C00002</td><td>43Y5830</td><td>INF0033</td><td>influencer</td><td>2018-01-02</td><td>30</td><td>Mediterranean</td><td>P002037</td></tr><tr><td>C00003</td><td>AJ4LQ20</td><td>INF1571</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>Benelux</td><td>P000788</td></tr><tr><td>C00004</td><td>BWFP225</td><td>INF1382</td><td>influencer</td><td>2018-01-02</td><td>25</td><td>Nordic</td><td>P001572</td></tr><tr><td>C00005</td><td>C7TQS20</td><td>INF1620</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>Other</td><td>P002726</td></tr><tr><td>C00006</td><td>K49JQ20</td><td>INF1635</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>Mediterranean</td><td>P000455</td></tr><tr><td>C00007</td><td>KQEM620</td><td>INF0376</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>DACH</td><td>P000953</td></tr><tr><td>C00008</td><td>LG8VD20</td><td>INF0726</td><td>influencer</td><td>2018-01-02</td><td>20</td><td>Other</td><td>P001472</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>influencer_crm.csv</code></h4><p class="desc">One row per influencer in the firm's influencer-relations system, including influencers whose codes were never posted or who only joined in 2022.</p><p class="facts">Mimics: Firm's influencer CRM export · One row = influencer · 1,774 rows × 6 columns · 96 KB · <a href="data/influencer_crm.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>influencer_id</th><th>home_country</th><th>onboarding_date</th><th>handled_by</th><th>followers_at_onboarding</th><th>beauty_score_profile</th></tr></thead><tbody><tr><td>INF0001</td><td>DE</td><td>2019-07-01</td><td>platform (automated)</td><td>1172</td><td>2.018</td></tr><tr><td>INF0002</td><td>ES</td><td>2017-12-13</td><td>platform (automated)</td><td>3055</td><td>1.804</td></tr><tr><td>INF0003</td><td>BE</td><td>2021-04-23</td><td>platform (automated)</td><td>45917</td><td>2.192</td></tr><tr><td>INF0004</td><td>DE</td><td>2019-11-17</td><td>platform (automated)</td><td>37583</td><td>1.656</td></tr><tr><td>INF0005</td><td>DE</td><td>2018-11-27</td><td>platform (automated)</td><td>14709</td><td>2.437</td></tr><tr><td>INF0006</td><td>DE</td><td>2019-12-04</td><td>platform (automated)</td><td>35986</td><td>1.911</td></tr><tr><td>INF0007</td><td>NL</td><td>2020-01-15</td><td>account manager</td><td>218319</td><td>2.898</td></tr><tr><td>INF0008</td><td>NO</td><td>2018-04-11</td><td>platform (automated)</td><td>9527</td><td>2.123</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>shop_sales_daily.csv</code></h4><p class="desc">One row per discount code and day with at least one order placed with that code. Covers every code in the register, including codes outside the study window, unposted codes and internal codes.</p><p class="facts">Mimics: Online-shop order export aggregated by code and order date (p. 46) · One row = code-day · 17,523 rows × 7 columns · 0.75 MB · <a href="data/shop_sales_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>code</th><th>order_date</th><th>orders</th><th>units</th><th>gross_merch_value_eur</th><th>discount_eur</th><th>net_revenue_eur</th></tr></thead><tbody><tr><td>BWFP225</td><td>2018-01-02</td><td>1</td><td>7</td><td>126.47</td><td>31.62</td><td>94.85</td></tr><tr><td>KQEM620</td><td>2018-01-02</td><td>1</td><td>6</td><td>129.51</td><td>25.9</td><td>103.61</td></tr><tr><td>KQEM620</td><td>2018-01-04</td><td>1</td><td>4</td><td>145.7</td><td>29.14</td><td>116.56</td></tr><tr><td>BWFP225</td><td>2018-01-07</td><td>1</td><td>5</td><td>202.36</td><td>50.59</td><td>151.77</td></tr><tr><td>KQEM620</td><td>2018-01-08</td><td>140</td><td>581</td><td>26316.86</td><td>5263.37</td><td>21053.49</td></tr><tr><td>PQFD620</td><td>2018-01-08</td><td>1</td><td>2</td><td>40.46</td><td>8.09</td><td>32.37</td></tr><tr><td>BWFP225</td><td>2018-01-09</td><td>12</td><td>52</td><td>1860.28</td><td>465.07</td><td>1395.21</td></tr><tr><td>KQEM620</td><td>2018-01-09</td><td>63</td><td>269</td><td>10990.74</td><td>2198.15</td><td>8792.59</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>instagram_posts.csv</code></h4><p class="desc">One row per Instagram feed posting collected for the influencers: every posting that shared a code (focal) and the earlier postings scraped back from each focal posting (organic postings and other brands' paid partnerships).</p><p class="facts">Mimics: Instagram posting data from a social-media data provider (pp. 46-47; Table 2) · One row = Instagram feed posting · 20,892 rows × 11 columns · 1.30 MB · <a href="data/instagram_posts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>post_id</th><th>influencer_id</th><th>posted_at_local</th><th>focal_code_post</th><th>paid_partnership_label</th><th>followers_at_post</th><th>likes</th><th>comments</th><th>replies_by_influencer</th><th>caption_chars</th><th>caption_tone_liwc</th></tr></thead><tbody><tr><td>Q002840</td><td>INF0001</td><td>2019-08-31 16:07</td><td>0</td><td>0</td><td>1220</td><td>450</td><td>35</td><td>5</td><td>116</td><td>99.0</td></tr><tr><td>Q002841</td><td>INF0001</td><td>2019-08-31 19:58</td><td>0</td><td>0</td><td>1221</td><td>527</td><td>57</td><td>6</td><td>643</td><td>70.94</td></tr><tr><td>Q002842</td><td>INF0001</td><td>2019-09-02 12:41</td><td>0</td><td>0</td><td>1214</td><td>340</td><td>21</td><td>3</td><td>157</td><td>84.24</td></tr><tr><td>Q002843</td><td>INF0001</td><td>2019-09-02 16:45</td><td>0</td><td>0</td><td>1234</td><td>396</td><td>37</td><td>10</td><td>234</td><td>54.22</td></tr><tr><td>Q002844</td><td>INF0001</td><td>2019-09-07 06:49</td><td>0</td><td>0</td><td>1223</td><td>314</td><td>27</td><td>16</td><td>66</td><td>70.58</td></tr><tr><td>Q002845</td><td>INF0001</td><td>2019-09-07 12:41</td><td>0</td><td>0</td><td>1216</td><td>749</td><td>173</td><td>9</td><td>735</td><td>79.16</td></tr><tr><td>P000447</td><td>INF0001</td><td>2019-09-08 18:59</td><td>1</td><td>1</td><td>1219</td><td>487</td><td>97</td><td>1</td><td>83</td><td>95.02</td></tr><tr><td>Q005685</td><td>INF0002</td><td>2018-02-01 05:01</td><td>0</td><td>0</td><td>4174</td><td>956</td><td>49</td><td>11</td><td>100</td><td>54.41</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>profile_snapshots.csv</code></h4><p class="desc">One row per focal posting: the influencer's profile as captured by the data provider on the posting day.</p><p class="facts">Mimics: Profile snapshot from a social-media data provider (Table 2) · One row = focal posting · 2,853 rows × 7 columns · 0.13 MB · <a href="data/profile_snapshots.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>post_id</th><th>snapshot_date</th><th>following</th><th>media_count</th><th>first_post_date</th><th>n_sponsored_posts</th><th>n_posts_mentioning_brand</th></tr></thead><tbody><tr><td>P000001</td><td>2020-04-30</td><td>1499</td><td>1636</td><td>2011-08-15</td><td>562</td><td>22</td></tr><tr><td>P000002</td><td>2018-08-02</td><td>1944</td><td>478</td><td>2011-11-17</td><td>48</td><td>3</td></tr><tr><td>P000003</td><td>2020-05-03</td><td>1317</td><td>215</td><td>2016-02-28</td><td>369</td><td>3</td></tr><tr><td>P000004</td><td>2019-01-29</td><td>2109</td><td>2695</td><td>2016-12-14</td><td>22</td><td>14</td></tr><tr><td>P000005</td><td>2018-11-13</td><td>984</td><td>1820</td><td>2016-02-01</td><td>113</td><td>4</td></tr><tr><td>P000006</td><td>2020-11-20</td><td>2134</td><td>1181</td><td>2014-05-18</td><td>172</td><td>9</td></tr><tr><td>P000007</td><td>2019-07-03</td><td>1194</td><td>2269</td><td>2017-01-08</td><td>113</td><td>1</td></tr><tr><td>P000008</td><td>2021-01-27</td><td>2820</td><td>43</td><td>2017-11-04</td><td>6</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>audience_reports.csv</code></h4><p class="desc">One row per focal posting: follower demographics and activity from the latest audience report pulled before the posting.</p><p class="facts">Mimics: Audience-analytics report from an influencer-marketing tool (Table 2) · One row = focal posting · 2,853 rows × 9 columns · 0.16 MB · <a href="data/audience_reports.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>post_id</th><th>report_date</th><th>follower_mean_age</th><th>share_female</th><th>share_caucasian</th><th>share_home_country</th><th>fashion_interest_rank</th><th>geo_concentration_gini</th><th>follower_activity_score</th></tr></thead><tbody><tr><td>P000001</td><td>2020-04-22</td><td>29.8</td><td>0.379</td><td>0.761</td><td>0.418</td><td>2</td><td>0.399</td><td>0.388</td></tr><tr><td>P000002</td><td>2018-08-02</td><td>26.4</td><td>0.659</td><td>0.791</td><td>0.322</td><td>2</td><td>0.374</td><td>0.608</td></tr><tr><td>P000003</td><td>2020-04-25</td><td>22.5</td><td>0.446</td><td>0.733</td><td>0.389</td><td>1</td><td>0.531</td><td>0.86</td></tr><tr><td>P000004</td><td>2019-01-25</td><td>24.3</td><td>0.768</td><td>0.782</td><td>0.392</td><td>1</td><td>0.45</td><td>0.398</td></tr><tr><td>P000005</td><td>2018-11-10</td><td>26.9</td><td>0.346</td><td>0.885</td><td>0.386</td><td>1</td><td>0.299</td><td>0.747</td></tr><tr><td>P000006</td><td>2020-11-19</td><td>25.3</td><td>0.478</td><td>0.748</td><td>0.302</td><td>3</td><td>0.393</td><td>0.503</td></tr><tr><td>P000007</td><td>2019-06-29</td><td>22.9</td><td>0.488</td><td>0.88</td><td>0.0</td><td>2</td><td>0.453</td><td>0.704</td></tr><tr><td>P000008</td><td>2021-01-23</td><td>24.0</td><td>0.576</td><td>0.809</td><td>0.344</td><td>1</td><td>0.51</td><td>0.739</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>image_features.csv</code></h4><p class="desc">One row per focal posting: metrics computed from the posted image.</p><p class="facts">Mimics: Image-analysis output for the sponsored posting (Table 2) · One row = focal posting · 2,853 rows × 6 columns · 0.10 MB · <a href="data/image_features.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>post_id</th><th>file_size_kb</th><th>visual_balance</th><th>colour_clarity</th><th>sharpness</th><th>n_faces</th></tr></thead><tbody><tr><td>P000001</td><td>219.1</td><td>90.95</td><td>0.244</td><td>1702.9</td><td>2</td></tr><tr><td>P000002</td><td>95.3</td><td>113.27</td><td>0.163</td><td>1977.4</td><td>1</td></tr><tr><td>P000003</td><td>282.9</td><td>86.66</td><td>0.289</td><td>1489.8</td><td>0</td></tr><tr><td>P000004</td><td>155.5</td><td>98.01</td><td>0.889</td><td>1697.8</td><td>1</td></tr><tr><td>P000005</td><td>115.5</td><td>112.4</td><td>0.604</td><td>1192.1</td><td>1</td></tr><tr><td>P000006</td><td>409.2</td><td>110.03</td><td>0.493</td><td>5758.6</td><td>1</td></tr><tr><td>P000007</td><td>204.2</td><td>116.45</td><td>0.5</td><td>373.3</td><td>1</td></tr><tr><td>P000008</td><td>243.6</td><td>110.51</td><td>0.31</td><td>1418.4</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>comment_liwc.csv</code></h4><p class="desc">One row per earlier posting and author group: LIWC-22 scores (median over texts) of the translated follower comments or of the influencer's replies. Postings without any comment or reply have no row.</p><p class="facts">Mimics: LIWC-22 output on translated comments and replies (pp. 52-53; Table 4) · One row = earlier posting x author group · 34,046 rows × 20 columns · 3.40 MB · <a href="data/comment_liwc.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>post_id</th><th>author_group</th><th>n_texts</th><th>wc</th><th>wps</th><th>tone</th><th>authentic</th><th>ppron</th><th>social</th><th>affect</th><th>emo_pos</th><th>affiliation</th><th>netspeak</th><th>prep</th><th>article</th><th>auxverb</th><th>adverb</th><th>conj</th><th>ipron</th><th>negate</th></tr></thead><tbody><tr><td>Q000001</td><td>followers</td><td>21</td><td>6.2</td><td>4.8</td><td>82.0</td><td>42.6</td><td>6.1</td><td>14.3</td><td>11.4</td><td>7.2</td><td>3.9</td><td>7.6</td><td>3.61</td><td>1.99</td><td>4.0</td><td>2.57</td><td>2.18</td><td>2.07</td><td>0.73</td></tr><tr><td>Q000002</td><td>followers</td><td>5</td><td>5.6</td><td>5.4</td><td>79.6</td><td>32.6</td><td>6.1</td><td>10.0</td><td>12.4</td><td>6.8</td><td>2.1</td><td>9.7</td><td>4.85</td><td>3.29</td><td>3.12</td><td>2.28</td><td>4.27</td><td>2.64</td><td>1.24</td></tr><tr><td>Q000002</td><td>influencer</td><td>1</td><td>8.6</td><td>5.2</td><td>64.7</td><td>1.0</td><td>3.4</td><td>11.7</td><td>24.5</td><td>13.8</td><td>3.3</td><td>6.4</td><td>2.28</td><td>2.6</td><td>2.64</td><td>3.93</td><td>4.8</td><td>1.41</td><td>0.5</td></tr><tr><td>Q000003</td><td>followers</td><td>10</td><td>6.1</td><td>3.8</td><td>77.0</td><td>24.2</td><td>3.3</td><td>13.1</td><td>9.5</td><td>6.2</td><td>2.0</td><td>5.5</td><td>4.9</td><td>2.08</td><td>2.44</td><td>4.31</td><td>3.28</td><td>1.85</td><td>0.68</td></tr><tr><td>Q000003</td><td>influencer</td><td>1</td><td>8.6</td><td>5.4</td><td>65.9</td><td>1.0</td><td>2.3</td><td>13.3</td><td>9.9</td><td>16.8</td><td>4.8</td><td>8.1</td><td>1.99</td><td>2.33</td><td>3.42</td><td>2.93</td><td>3.6</td><td>2.87</td><td>0.63</td></tr><tr><td>Q000004</td><td>followers</td><td>16</td><td>6.1</td><td>5.4</td><td>68.8</td><td>25.1</td><td>6.2</td><td>7.9</td><td>17.9</td><td>6.4</td><td>2.7</td><td>6.6</td><td>4.25</td><td>2.98</td><td>2.94</td><td>2.31</td><td>2.55</td><td>2.17</td><td>1.21</td></tr><tr><td>Q000004</td><td>influencer</td><td>5</td><td>8.4</td><td>4.3</td><td>82.5</td><td>78.9</td><td>10.7</td><td>13.5</td><td>31.8</td><td>9.4</td><td>3.3</td><td>4.5</td><td>2.21</td><td>3.06</td><td>2.44</td><td>5.47</td><td>3.75</td><td>2.4</td><td>0.52</td></tr><tr><td>Q000005</td><td>followers</td><td>29</td><td>5.7</td><td>4.4</td><td>68.7</td><td>35.5</td><td>6.4</td><td>14.3</td><td>8.9</td><td>8.4</td><td>2.1</td><td>4.2</td><td>4.69</td><td>3.41</td><td>3.19</td><td>2.49</td><td>2.1</td><td>1.93</td><td>0.98</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>industry_benchmarks.csv</code></h4><p class="desc">One row per follower bracket of an industry benchmark report: typical reach share of a feed posting and typical fee per 1,000 followers.</p><p class="facts">Mimics: Industry sources used to infer reach and payment (p. 46; the paper's Web Appendices E-F were not consulted) · One row = follower bracket · 10 rows × 5 columns · 1 KB · <a href="data/industry_benchmarks.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>followers_from</th><th>followers_to</th><th>reach_share_feed_post</th><th>price_per_1000_followers_eur</th><th>source</th></tr></thead><tbody><tr><td>1000</td><td>2499</td><td>0.362</td><td>16.22</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>2500</td><td>4999</td><td>0.329</td><td>14.38</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>5000</td><td>9999</td><td>0.302</td><td>12.96</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>10000</td><td>24999</td><td>0.274</td><td>11.48</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>25000</td><td>49999</td><td>0.249</td><td>10.18</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>50000</td><td>99999</td><td>0.229</td><td>9.17</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>100000</td><td>249999</td><td>0.208</td><td>8.13</td><td>synthetic industry benchmark report (median of reported rates)</td></tr><tr><td>250000</td><td>499999</td><td>0.189</td><td>7.21</td><td>synthetic industry benchmark report (median of reported rates)</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>field_outreach.csv</code></h4><p class="desc">One row per influencer invited through an influencer-marketing platform in the three field studies, with the response.</p><p class="facts">Mimics: Platform outreach logs, Studies 1-3 (pp. 54-55; Table 5; Appendix D) · One row = invited influencer · 15,051 rows × 7 columns · 0.70 MB · <a href="data/field_outreach.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>study</th><th>tier</th><th>contact_id</th><th>followers_at_contact</th><th>contacted_date</th><th>response</th><th>response_date</th></tr></thead><tbody><tr><td>1</td><td>low</td><td>S1L00001</td><td>777</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr><tr><td>1</td><td>low</td><td>S1L00002</td><td>645</td><td>2020-06-09</td><td>declined</td><td>2020-06-13</td></tr><tr><td>1</td><td>low</td><td>S1L00003</td><td>883</td><td>2020-06-09</td><td>declined</td><td>2020-06-09</td></tr><tr><td>1</td><td>low</td><td>S1L00004</td><td>818</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr><tr><td>1</td><td>low</td><td>S1L00005</td><td>920</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr><tr><td>1</td><td>low</td><td>S1L00006</td><td>439</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr><tr><td>1</td><td>low</td><td>S1L00007</td><td>768</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr><tr><td>1</td><td>low</td><td>S1L00008</td><td>941</td><td>2020-06-09</td><td>no response</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>field_campaign.csv</code></h4><p class="desc">One row per influencer who got a campaign slot: tracking ID, whether the story was posted, followers, story views from the insights screenshot (if one was sent) and the agreed payment.</p><p class="facts">Mimics: Platform campaign records and insights screenshots (Table 5; Appendix D) · One row = influencer with a slot · 382 rows × 11 columns · 22 KB · <a href="data/field_campaign.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>study</th><th>tier</th><th>contact_id</th><th>tracking_id</th><th>posted_story</th><th>story_posted_at</th><th>followers_at_posting</th><th>story_views_screenshot</th><th>compensation</th><th>currency</th><th>commission_pct</th></tr></thead><tbody><tr><td>1</td><td>low</td><td>S1L00016</td><td>FNQ3F1</td><td>1</td><td>2020-06-11 11:57</td><td>1496</td><td>286</td><td>20</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00053</td><td>WL2W21</td><td>1</td><td>2020-06-12 00:38</td><td>2026</td><td>286</td><td>20</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00111</td><td>C3KYY1</td><td>1</td><td>2020-06-11 18:04</td><td>995</td><td>233</td><td>10</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00120</td><td>6W8VD1</td><td>1</td><td>2020-06-11 05:11</td><td>962</td><td>138</td><td>10</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00146</td><td>G3ML81</td><td>1</td><td>2020-06-12 06:38</td><td>908</td><td>175</td><td>10</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00152</td><td>79KNS1</td><td>1</td><td>2020-06-13 15:51</td><td>366</td><td>87</td><td>10</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00185</td><td>KFA9N1</td><td>0</td><td class="na"></td><td>1069</td><td class="na"></td><td>20</td><td>EUR</td><td>0</td></tr><tr><td>1</td><td>low</td><td>S1L00208</td><td>3F8M81</td><td>1</td><td>2020-06-11 02:18</td><td>630</td><td>266</td><td>10</td><td>EUR</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>field_orders.csv</code></h4><p class="desc">One row per order placed through a field-study tracking code or link.</p><p class="facts">Mimics: Shop order export for the field-study tracking codes (pp. 54-55) · One row = order · 60 rows × 7 columns · 2 KB · <a href="data/field_orders.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>order_id</th><th>study</th><th>tracking_id</th><th>order_date</th><th>units</th><th>revenue</th><th>currency</th></tr></thead><tbody><tr><td>FO0001</td><td>1</td><td>45XQA1</td><td>2020-06-11</td><td>1</td><td>72.72</td><td>EUR</td></tr><tr><td>FO0002</td><td>1</td><td>C3KYY1</td><td>2020-06-11</td><td>2</td><td>45.89</td><td>EUR</td></tr><tr><td>FO0003</td><td>1</td><td>G2AUW1</td><td>2020-06-11</td><td>1</td><td>43.98</td><td>EUR</td></tr><tr><td>FO0004</td><td>1</td><td>WL2W21</td><td>2020-06-11</td><td>1</td><td>30.9</td><td>EUR</td></tr><tr><td>FO0005</td><td>1</td><td>3W3KQ1</td><td>2020-06-12</td><td>3</td><td>64.55</td><td>EUR</td></tr><tr><td>FO0006</td><td>1</td><td>6W8VD1</td><td>2020-06-12</td><td>2</td><td>64.18</td><td>EUR</td></tr><tr><td>FO0007</td><td>1</td><td>DD2NX1</td><td>2020-06-12</td><td>2</td><td>30.19</td><td>EUR</td></tr><tr><td>FO0008</td><td>1</td><td>JG4941</td><td>2020-06-12</td><td>1</td><td>67.29</td><td>EUR</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sample</td>
+<td><code>code_registry</code>: <code>code_type == &quot;influencer&quot;</code>, <code>created_date</code> in 2018–2021, non-empty <code>post_id</code>. Check that every code has sales in <code>shop_sales_daily</code>.</td>
+<td>p. 46</td>
+</tr>
+<tr>
+<td>Revenue</td>
+<td>Sum <code>net_revenue_eur</code> over the code's rows in <code>shop_sales_daily</code>. The paper counts all sales made with the code, so decide (and report) whether you use a sales window.</td>
+<td>p. 46</td>
+</tr>
+<tr>
+<td>Followers</td>
+<td><code>followers_at_post</code> of the posting that shared the code (<code>post_id</code> starting with P)</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>Nano / micro / macro</td>
+<td>Quartiles of followers across the 2,808 postings</td>
+<td>pp. 46–47</td>
+</tr>
+<tr>
+<td>Revenue per follower</td>
+<td>revenue / followers</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>Revenue per reach</td>
+<td>revenue / (followers × <code>reach_share_feed_post</code> of the follower's bracket in <code>industry_benchmarks</code>)</td>
+<td>Table 2; Web Appendix E (not consulted)</td>
+</tr>
+<tr>
+<td>ROIS</td>
+<td>(revenue − cost) / cost, with cost = followers / 1,000 × <code>price_per_1000_followers_eur</code> of the bracket</td>
+<td>Table 2; Web Appendix F (not consulted)</td>
+</tr>
+<tr>
+<td>Follower engagement</td>
+<td>For each posting that shared a code, take the influencer's five most recent earlier postings without the paid-partnership label. Divide the sum of likes + comments by the sum of <code>followers_at_post</code>.</td>
+<td>p. 47; Table 2</td>
+</tr>
+<tr>
+<td>Influencer engagement</td>
+<td>Sum of <code>replies_by_influencer</code> over the sum of followers, on the same five postings (left unlogged; see Section 4)</td>
+<td>p. 47; Table 2</td>
+</tr>
+<tr>
+<td>Tone of previous postings</td>
+<td>Mean <code>caption_tone_liwc</code> of the same five postings</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>Days on platform</td>
+<td><code>snapshot_date − first_post_date</code> (<code>profile_snapshots</code>)</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>Sponsored vs nonsponsored comparison</td>
+<td>follower engagement − (likes + comments) / followers of the sponsored posting</td>
+<td>Table 2, p. 49</td>
+</tr>
+<tr>
+<td>Other controls</td>
+<td><code>profile_snapshots</code> (following, media count, brand mentions, sponsored postings); <code>influencer_crm</code> (beauty score); <code>audience_reports</code>; the sponsored posting's row in <code>instagram_posts</code> (likes, comments, replies, caption length, tone); <code>discount_pct</code> and <code>campaign_area</code> from <code>code_registry</code>; <code>image_features</code> (n_faces &gt; 0 = face shown); weekend, time of day and season from <code>posted_at_local</code></td>
+<td>p. 49; Table 2 and its note</td>
+</tr>
+<tr>
+<td>Logs</td>
+<td>log revenue per follower, followers, follower engagement, following, media count, brand interest, caption length, sharpness; log(1 + x) for sponsored postings, comments and replies (our choice, because these have zeros); likes left out</td>
+<td>Appendix C notes, p. 60</td>
+</tr>
+<tr>
+<td>Total effect and mediation</td>
+<td>OLS: (1) log RPF on log followers + controls; (2A) log FE on the same; (2B) influencer engagement on the same; (3) log RPF on log followers + both mediators + controls. Indirect effects are a1·b1 and a2·b2, with bootstrap CIs. Repeat with revenue per reach and ROIS (Models 2–3).</td>
+<td>pp. 49–50; Figure 3; Table 3</td>
+</tr>
+<tr>
+<td>Table 4</td>
+<td>Regress each LIWC category in <code>comment_liwc</code> on the log followers of the earlier posting, separately for <code>author_group</code> = followers and influencer</td>
+<td>pp. 52–53; Table 4</td>
+</tr>
+<tr>
+<td>LSM</td>
+<td>For each function-word category c (ppron, ipron, article, prep, auxverb, adverb, conj, negate): 1 − abs(influencer − followers) / (influencer + followers + 0.0001). Average over the eight categories, then by influencer and tier.</td>
+<td>p. 53</td>
+</tr>
+<tr>
+<td>Field-study ROI</td>
+<td>Keep influencers in <code>field_campaign</code> with <code>posted_story == 1</code>. Revenue = sum of <code>field_orders.revenue</code> by <code>tracking_id</code>, and 0 when there are no orders. RPF = revenue / <code>followers_at_posting</code>. Compare low vs high tier within each study.</td>
+<td>pp. 54–55; Table 5</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>The register holds more than the sample.</strong> It also has 45 codes created in early 2022, 110 codes that were never posted (36 of them still have sales, because codes leak) and 12 internal test codes (prefix TEST, 50% off, no influencer). If you filter only on dates or only on <code>post_id</code>, your N will not be 2,808.</li>
+<li><strong>Codes carry their discount.</strong> The code string ends with the discount percentage, and <code>discount_pct</code> in the register is the value to use.</li>
+<li><strong>Sales are code × day totals, not orders.</strong> About 1% of orders come before the posting day, because some codes are shared before the feed posting. About 6% of codes keep selling for months afterwards. About 85% of revenue arrives within a week of the posting. The paper does not state a window.</li>
+<li><strong>Gross vs net.</strong> <code>gross_merch_value_eur − discount_eur = net_revenue_eur</code>. We assume the paper's revenue is net of the discount.</li>
+<li><strong>Every code in the sample sold at least once.</strong> About 27% sold exactly one order, so revenue per follower is never zero and its log is defined. The paper's Table 2 shows a minimum of 0, which is presumably rounding.</li>
+<li><strong>One file for all postings.</strong> <code>instagram_posts</code> mixes postings that shared a code (P…) with earlier postings (Q…). About 6% of the earlier postings are other brands' paid partnerships, which you must skip. Up to six nonsponsored earlier postings were scraped per sponsored posting, so you must choose the five most recent before it. When an influencer has several codes, earlier windows can overlap.</li>
+<li><strong>Followers change over time.</strong> The five earlier postings have different follower counts, so &quot;mean over mean&quot; (p. 47) is not the same as averaging the five engagement rates.</li>
+<li><strong>Stale and irrelevant fields.</strong> <code>followers_at_onboarding</code> in the CRM is recorded once and never updated, so do not use it as the independent variable. <code>handled_by</code> is not a variable in the paper.</li>
+<li><strong>Timing of third-party reports.</strong> Audience reports are pulled up to ten days before the posting.</li>
+<li><strong>Units.</strong> <code>file_size_kb</code> is in kilobytes, while Table 2 reports visual complexity as about 2×10⁻⁵, so the paper must have rescaled it in a way it does not state.</li>
+<li><strong>LIWC rows.</strong> Earlier postings with no comments (or no replies) have no row. LIWC scores are medians over very different numbers of texts (<code>n_texts</code>).</li>
+<li><strong>Rate card.</strong> <code>industry_benchmarks</code> gives bracket values, not a formula. Decide whether to use the bracket value or interpolate, and note that the paper's own method (Web Appendices E–F) is unknown to us.</li>
+<li><strong>Field-study funnel.</strong> The outreach log has four outcomes. The number accepted matches Appendix D (70/73, 70/70, 56/43 low/high). Not all who accepted posted: the posted counts match Table 5 (68/70, 60/54, 36/31). Insights screenshots exist only for 68/19, 60/54 and 24/23 influencers, and <code>story_views_screenshot</code> is empty otherwise. Influencers without orders do not appear in <code>field_orders</code>. Study 3 is in GBP and adds a 10% commission.</li>
+<li><strong>Inconsistencies in the paper worth discussing:</strong>
+<ul>
+<li>(a) 1,881,533 products for &quot;over €17 million&quot; works out to about €9 per product, but p. 51 reports item prices of €27–28 and footnote 1 (p. 47) reports €110–119 per buyer. Multiplying the Table 2 tier means also gives only about €9 million. We matched Table 2, the item price and revenue per buyer: about €8.6 million, 309,000 units and 73,500 orders.</li>
+<li>(b) Median followers is 19,004 in the text (p. 46) but 19,044 in Table 2.</li>
+<li>(c) The 95% CI reported for the follower-engagement indirect effect, [−.171, −.135], does not contain its point estimate of −.133 (p. 50).</li>
+<li>(d) The Appendix C note lists influencer engagement as logged, but its coefficients (a2 = −.001, b2 = 30.9) only make sense for the raw ratio, so we treat it as unlogged.</li>
+<li>(e) Field-study compensation differs between Table 5 (Study 1: €20/€60; Study 2: €30/€60) and Appendix D (Study 1: €10 or €20 / €30 or €60; Study 2: €20/€60). Our file follows Appendix D.</li>
+<li>(f) The nano example on p. 47 has a follower engagement of .0019, far below the nano mean of .147 in Table 2.</li>
+<li>(g) Visual complexity: see Units above.</li>
+</ul>
+</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched exactly:</strong> 2,808 codes and postings, 1,698 influencers, codes created 2018–2021, the follower range (1,219–1,399,480), and the field-study counts by study and tier (contacted, accepted, posted, insights reported; Appendix D and Table 5).</li>
+<li><strong>Matched approximately (Table 2, pp. 46–49, 51, 53–55):</strong>
+<ul>
+<li>Followers: quartiles 7,922 / 19,201 / 47,846 (paper 8,496 / 19,044 / 49,845) and mean 52,809 (52,849).</li>
+<li>Follower engagement: mean .090 and median .066 (.088, .063); nano .150 vs macro .056 (.147, .058).</li>
+<li>Influencer engagement: mean .00098 (.001).</li>
+<li>Revenue per follower: mean .140 and median .030 (.117, .030); nano .30, micro .10, macro .06 (.265, .080, .049).</li>
+<li>Revenue per reach: median .117 (.117). ROIS: median 1.78 and mean 10.3 (1.66, 8.55).</li>
+<li>Controls: most are within about 10% of the Table 2 means and medians. The exception is replies to the sponsored posting (mean 14 vs 17).</li>
+<li>Revenue per buyer €114–117 (€110–119). Revenue per item €27.1–28.1 (€27.16–28.15).</li>
+</ul>
+</li>
+<li><strong>Verification.</strong> We rebuilt the variables from the raw files as in Section 3 and estimated the paper's models (throwaway script, not in the repository).</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estimate</th>
+<th>Paper</th>
+<th>These data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total effect of log followers on log revenue per follower (Table 3)</td>
+<td>−.453</td>
+<td>−.431</td>
+</tr>
+<tr>
+<td>a1: log followers → log follower engagement</td>
+<td>−.251</td>
+<td>−.241</td>
+</tr>
+<tr>
+<td>a2: log followers → influencer engagement</td>
+<td>−.001</td>
+<td>−.0007</td>
+</tr>
+<tr>
+<td>Direct effect of log followers</td>
+<td>−.297</td>
+<td>−.282</td>
+</tr>
+<tr>
+<td>b1: log follower engagement → log RPF</td>
+<td>.531</td>
+<td>.501</td>
+</tr>
+<tr>
+<td>b2: influencer engagement → log RPF</td>
+<td>30.9</td>
+<td>38.2 (t = 2.4)</td>
+</tr>
+<tr>
+<td>Indirect effect via follower / influencer engagement / total</td>
+<td>−.133 / −.023 / −.156</td>
+<td>−.121 / −.028 / −.149</td>
+</tr>
+<tr>
+<td>Bootstrap 95% CI, total indirect</td>
+<td>[−.163, −.107]</td>
+<td>[−.178, −.117]</td>
+</tr>
+<tr>
+<td>Model 2 (revenue per reach): total / direct</td>
+<td>−.332 / −.175</td>
+<td>−.312 / −.164</td>
+</tr>
+<tr>
+<td>Model 3 (ROIS): total / direct</td>
+<td>−.303 / −.147</td>
+<td>−.283 / −.135</td>
+</tr>
+<tr>
+<td>Total-effect model R² / residual SE</td>
+<td>.319 / 1.393</td>
+<td>.336 / 1.382</td>
+</tr>
+<tr>
+<td>Table 4, follower comments on log followers</td>
+<td>negative for all reported categories</td>
+<td>all ten negative</td>
+</tr>
+<tr>
+<td>Table 4, influencer replies</td>
+<td>tone and social negative; positive emotion, affiliation, netspeak positive; others not significant</td>
+<td>same pattern (others not significant at 5%)</td>
+</tr>
+<tr>
+<td>LSM nano / micro / macro (p. 53)</td>
+<td>.886 / .868 / .855</td>
+<td>.885 / .870 / .857</td>
+</tr>
+<tr>
+<td>Field RPF low vs high, Study 1 / 2 / 3</td>
+<td>.008 vs .00007 / .007 vs .0001 / .001 vs .00006</td>
+<td>.0087 vs .00007 / .0065 vs .00011 / .0010 vs .00005</td>
+</tr>
+<tr>
+<td>Field Welch test, low &gt; high</td>
+<td>p &lt; .001 in all three</td>
+<td>p = .0008 / .0001 / .0002</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Robustness across seeds.</strong> Across 30 seeds of the main data, the signs of the total, direct and indirect effects, a1, b1 and Models 2–3 matched the paper 30/30 times. b2 was positive 29/30 times but significant at 5% only 13/30 times. The influencer-engagement path is the fragile part, as in the paper, where it carries only about 15% of the indirect effect.</li>
+<li><strong>Built-in relationships (direction only).</strong> Larger accounts have lower follower engagement. Revenue per follower rises with follower and influencer engagement and also falls directly with followers. Influencers have a persistent component in revenue per follower. Revenue is lumpy: whole orders of about €115, with at least one order per code. Small accounts' followers write longer, more personal and more &quot;social&quot; comments. The influencers' replies match their followers' function-word style less as the account grows (LSM falls with followers).</li>
+<li><strong>Not matched / assumed.</strong> Everything about reach and cost (bracket rate card fitted to the two worked examples on p. 46). The structure of the firm's register, CRM and shop export. Sales timing and leaks. The number of codes outside the sample. How earlier postings were scraped. LIWC levels and spreads. The control variables' effects on revenue (Appendix C was not matched coefficient by coefficient). The tails of the sponsored vs nonsponsored comparison (ours run from −1.0 to .38; the paper's from −.27 to .84). Total revenue and units (see Section 4). Field-study order counts, order values, response dates and story views. The field studies use their own random seed because each cell has only 2–17 orders.</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read pp. 46–47 and Table 2. For each of the three ROI metrics, list the inputs and say whether each one is observed in the firm's data or inferred. Which file here plays the role of the inferred inputs, and what would you need from Web Appendices E–F to replace it?</li>
+<li><strong>Build the sample.</strong> Starting from <code>code_registry</code> and <code>shop_sales_daily</code>, reproduce 2,808 codes and 1,698 influencers. Decide what to do with 2022 codes, unposted codes that have sales, test codes and sales long after the posting. Then show how mean revenue per follower and the quartile cut-offs (p. 47) change with a 30-day sales window.</li>
+<li><strong>Construct the mediators</strong> as on p. 47: the five most recent nonsponsored earlier postings, mean over mean. Compute two wrong versions, an average of the five ratios and a version that keeps other brands' paid partnerships. How far do the tier means of follower engagement move from Table 2?</li>
+<li><strong>Estimate Table 3.</strong> Run the total-effect model and steps 2A, 2B and 3, and bootstrap the indirect effects with 1,000 resamples. Then resample influencers rather than postings, since many influencers have several codes. Do the CIs on p. 50 survive? Draw Figure 3 and label each box and arrow with the columns that measure it.</li>
+<li><strong>Push further.</strong> The controls include the sponsored posting's own likes, comments and replies and the sponsored vs nonsponsored comparison, all measured after the posting went live. Re-estimate the total effect without these post-treatment controls and discuss which estimate answers the manager's question, &quot;nano or macro?&quot;. Then change the rate card (for example, make fees fall faster with followers): at what fee schedule would ROIS stop favouring nano-influencers?</li>
+<li><strong>Text and field.</strong> Reproduce Table 4 and the LSM values (p. 53) from <code>comment_liwc</code>. Then reproduce the field-study comparison (pp. 54–55). Include influencers with no orders, compute RPF by study and tier, and run Welch tests. Finally, compute revenue per reach from the insights screenshots. Only 19 of 70 high-tier influencers in Study 1 sent one. What selection problem does this create, and how would you handle it?</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic (main data seed 20270213, field studies seed 20270241). Runs in a few seconds and requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>code_registry.csv</code></summary><div class="inner">
+<p>One row per discount code in the firm's code system, exported before any filtering: codes shared by influencers in 2018-2021, codes created in early 2022, codes that were never posted and internal test codes.</p>
+<ul>
+<li><strong>Mimics:</strong> Firm's discount-code register (p. 46)</li>
+<li><strong>Unit of observation:</strong> discount code</li>
+<li><strong>Unique key:</strong> <code>code_id</code></li>
+<li><strong>Rows × columns:</strong> 2,975 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code_id</code></td>
+<td>Register row ID (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,975 distinct (C00001 … C02975)</td>
+</tr>
+<tr>
+<td><code>code</code></td>
+<td>Code typed at checkout: five random characters plus the discount in percent; internal codes start with TEST</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,975 distinct (22HKT20 … ZZDW415)</td>
+</tr>
+<tr>
+<td><code>influencer_id</code></td>
+<td>Influencer the code was issued to (empty for internal test codes)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0.4%</td>
+<td>1,774 distinct (INF0001 … INF1774)</td>
+</tr>
+<tr>
+<td><code>code_type</code></td>
+<td>Type of code</td>
+<td>influencer / internal test</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: influencer (2963), internal test (12)</td>
+</tr>
+<tr>
+<td><code>created_date</code></td>
+<td>Date the code was created in the shop system</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2018-01-02 to 2022-03-14</td>
+</tr>
+<tr>
+<td><code>discount_pct</code></td>
+<td>Discount the code gives on the order</td>
+<td>percent</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 20.509, sd 4.088, range [15, 50]</td>
+</tr>
+<tr>
+<td><code>campaign_area</code></td>
+<td>Market area the campaign was booked for (empty for internal codes)</td>
+<td>Benelux / DACH / Mediterranean / Nordic / Other</td>
+<td>text</td>
+<td>0.4%</td>
+<td>5 distinct; most common: DACH (1167), Benelux (583), Mediterranean (463)</td>
+</tr>
+<tr>
+<td><code>post_id</code></td>
+<td>Sponsored feed posting that shared the code (join to instagram_posts); empty if never posted</td>
+<td></td>
+<td>identifier/code</td>
+<td>4.1%</td>
+<td>2,853 distinct (P000001 … P002853)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>influencer_crm.csv</code></summary><div class="inner">
+<p>One row per influencer in the firm's influencer-relations system, including influencers whose codes were never posted or who only joined in 2022.</p>
+<ul>
+<li><strong>Mimics:</strong> Firm's influencer CRM export</li>
+<li><strong>Unit of observation:</strong> influencer</li>
+<li><strong>Unique key:</strong> <code>influencer_id</code></li>
+<li><strong>Rows × columns:</strong> 1,774 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>influencer_id</code></td>
+<td>Synthetic influencer ID</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,774 distinct (INF0001 … INF1774)</td>
+</tr>
+<tr>
+<td><code>home_country</code></td>
+<td>Country the influencer lives in</td>
+<td>ISO 3166-1 alpha-2</td>
+<td>text</td>
+<td>0</td>
+<td>20 distinct; most common: DE (499), NL (210), BE (138)</td>
+</tr>
+<tr>
+<td><code>onboarding_date</code></td>
+<td>Date the influencer was registered</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2017-12-09 to 2022-02-27</td>
+</tr>
+<tr>
+<td><code>handled_by</code></td>
+<td>Who manages the relationship</td>
+<td>account manager / platform (automated)</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: platform (automated) (1482), account manager (292)</td>
+</tr>
+<tr>
+<td><code>followers_at_onboarding</code></td>
+<td>Followers recorded at registration and never updated</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 43,757.8, sd 97,964.4, range [900, 1,343,788]</td>
+</tr>
+<tr>
+<td><code>beauty_score_profile</code></td>
+<td>Facial-attractiveness score of the profile photo from an image model (Table 2 'beauty score')</td>
+<td>score, about 1.2-3.4; higher = more attractive</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.171, sd 0.328, range [1.213, 3.258]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>shop_sales_daily.csv</code></summary><div class="inner">
+<p>One row per discount code and day with at least one order placed with that code. Covers every code in the register, including codes outside the study window, unposted codes and internal codes.</p>
+<ul>
+<li><strong>Mimics:</strong> Online-shop order export aggregated by code and order date (p. 46)</li>
+<li><strong>Unit of observation:</strong> code-day</li>
+<li><strong>Unique key:</strong> <code>code</code>, <code>order_date</code></li>
+<li><strong>Rows × columns:</strong> 17,523 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td>Discount code entered at checkout (join to code_registry.code)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,901 distinct (22HKT20 … ZZ3Q220)</td>
+</tr>
+<tr>
+<td><code>order_date</code></td>
+<td>Date the orders were placed</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2018-01-02 to 2023-01-02</td>
+</tr>
+<tr>
+<td><code>orders</code></td>
+<td>Orders placed with the code that day</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.236, sd 18.094, range [1, 977]</td>
+</tr>
+<tr>
+<td><code>units</code></td>
+<td>Items in those orders</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 17.799, sd 76.322, range [1, 4,101]</td>
+</tr>
+<tr>
+<td><code>gross_merch_value_eur</code></td>
+<td>Value of the items before the code discount</td>
+<td>EUR</td>
+<td>float</td>
+<td>0</td>
+<td>mean 614.6, sd 2,713.8, range [7.32, 156,321.5]</td>
+</tr>
+<tr>
+<td><code>discount_eur</code></td>
+<td>Discount granted through the code</td>
+<td>EUR</td>
+<td>float</td>
+<td>0</td>
+<td>mean 121.9, sd 513.2, range [1.55, 23,448.2]</td>
+</tr>
+<tr>
+<td><code>net_revenue_eur</code></td>
+<td>Revenue after the discount (gross minus discount)</td>
+<td>EUR</td>
+<td>float</td>
+<td>0</td>
+<td>mean 492.8, sd 2,212.7, range [3.66, 132,873.3]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>instagram_posts.csv</code></summary><div class="inner">
+<p>One row per Instagram feed posting collected for the influencers: every posting that shared a code (focal) and the earlier postings scraped back from each focal posting (organic postings and other brands' paid partnerships).</p>
+<ul>
+<li><strong>Mimics:</strong> Instagram posting data from a social-media data provider (pp. 46-47; Table 2)</li>
+<li><strong>Unit of observation:</strong> Instagram feed posting</li>
+<li><strong>Unique key:</strong> <code>post_id</code></li>
+<li><strong>Rows × columns:</strong> 20,892 × 11</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>post_id</code></td>
+<td>Posting ID: P... = posting that shared a code, Q... = earlier posting</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>20,892 distinct (P000001 … Q018039)</td>
+</tr>
+<tr>
+<td><code>influencer_id</code></td>
+<td>Influencer who published the posting</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,710 distinct (INF0001 … INF1774)</td>
+</tr>
+<tr>
+<td><code>posted_at_local</code></td>
+<td>Publication time in the influencer's local time</td>
+<td>YYYY-MM-DD HH:MM</td>
+<td>date</td>
+<td>0</td>
+<td>2017-11-01 20:57 to 2022-03-27 17:36</td>
+</tr>
+<tr>
+<td><code>focal_code_post</code></td>
+<td>Posting shared one of the firm's discount codes</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.137</td>
+</tr>
+<tr>
+<td><code>paid_partnership_label</code></td>
+<td>Posting carries the paid-partnership label (sponsored by any brand)</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.188</td>
+</tr>
+<tr>
+<td><code>followers_at_post</code></td>
+<td>Followers on the day of the posting</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 52,949.8, sd 114,415.8, range [1,163, 1,399,480]</td>
+</tr>
+<tr>
+<td><code>likes</code></td>
+<td>Likes on the posting</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3,108.1, sd 10,048.5, range [18, 316,572]</td>
+</tr>
+<tr>
+<td><code>comments</code></td>
+<td>Comments written by other users</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 41.42, sd 65.553, range [0, 1,617]</td>
+</tr>
+<tr>
+<td><code>replies_by_influencer</code></td>
+<td>Replies the influencer wrote under the posting</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 10.078, sd 13.018, range [0, 187]</td>
+</tr>
+<tr>
+<td><code>caption_chars</code></td>
+<td>Length of the caption</td>
+<td>characters</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 288.9, sd 278.3, range [8, 3,590]</td>
+</tr>
+<tr>
+<td><code>caption_tone_liwc</code></td>
+<td>LIWC tone of the caption</td>
+<td>0-100</td>
+<td>float</td>
+<td>0</td>
+<td>mean 53.983, sd 19.301, range [1, 99]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>profile_snapshots.csv</code></summary><div class="inner">
+<p>One row per focal posting: the influencer's profile as captured by the data provider on the posting day.</p>
+<ul>
+<li><strong>Mimics:</strong> Profile snapshot from a social-media data provider (Table 2)</li>
+<li><strong>Unit of observation:</strong> focal posting</li>
+<li><strong>Unique key:</strong> <code>post_id</code></li>
+<li><strong>Rows × columns:</strong> 2,853 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>post_id</code></td>
+<td>Focal posting the snapshot belongs to</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,853 distinct (P000001 … P002853)</td>
+</tr>
+<tr>
+<td><code>snapshot_date</code></td>
+<td>Date of the snapshot</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2018-01-08 to 2022-03-27</td>
+</tr>
+<tr>
+<td><code>following</code></td>
+<td>Accounts the influencer follows</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,074.1, sd 1,100.3, range [15, 7,502]</td>
+</tr>
+<tr>
+<td><code>media_count</code></td>
+<td>Postings on the profile so far</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 718.4, sd 779.3, range [13, 5,962]</td>
+</tr>
+<tr>
+<td><code>first_post_date</code></td>
+<td>Date of the account's first posting</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2007-09-26 to 2021-12-31</td>
+</tr>
+<tr>
+<td><code>n_sponsored_posts</code></td>
+<td>Sponsored postings the influencer had published so far</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 119.4, sd 206.4, range [0, 1,615]</td>
+</tr>
+<tr>
+<td><code>n_posts_mentioning_brand</code></td>
+<td>Earlier postings that mention the focal brand</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 10.238, sd 13.507, range [1, 128]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>audience_reports.csv</code></summary><div class="inner">
+<p>One row per focal posting: follower demographics and activity from the latest audience report pulled before the posting.</p>
+<ul>
+<li><strong>Mimics:</strong> Audience-analytics report from an influencer-marketing tool (Table 2)</li>
+<li><strong>Unit of observation:</strong> focal posting</li>
+<li><strong>Unique key:</strong> <code>post_id</code></li>
+<li><strong>Rows × columns:</strong> 2,853 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>post_id</code></td>
+<td>Focal posting the report belongs to</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,853 distinct (P000001 … P002853)</td>
+</tr>
+<tr>
+<td><code>report_date</code></td>
+<td>Date the report was pulled</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2017-12-29 to 2022-03-25</td>
+</tr>
+<tr>
+<td><code>follower_mean_age</code></td>
+<td>Average age of the followers</td>
+<td>years</td>
+<td>float</td>
+<td>0</td>
+<td>mean 26.725, sd 2.722, range [20, 35.5]</td>
+</tr>
+<tr>
+<td><code>share_female</code></td>
+<td>Share of female followers</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.602, sd 0.165, range [0.074, 0.962]</td>
+</tr>
+<tr>
+<td><code>share_caucasian</code></td>
+<td>Share of followers classified as Caucasian</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.819, sd 0.081, range [0.476, 0.965]</td>
+</tr>
+<tr>
+<td><code>share_home_country</code></td>
+<td>Share of followers living in the influencer's home country</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.393, sd 0.168, range [0, 0.936]</td>
+</tr>
+<tr>
+<td><code>fashion_interest_rank</code></td>
+<td>Rank of fashion among the followers' interests</td>
+<td>1 = top interest, 10 = lowest</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.523, sd 0.856, range [1, 8]</td>
+</tr>
+<tr>
+<td><code>geo_concentration_gini</code></td>
+<td>Geographic concentration of the followers around the influencer</td>
+<td>Gini, 0 = spread out, 1 = concentrated</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.468, sd 0.104, range [0.102, 0.725]</td>
+</tr>
+<tr>
+<td><code>follower_activity_score</code></td>
+<td>Provider's score of how active the followers are (liking, commenting, time on platform)</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.666, sd 0.157, range [0.12, 0.96]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>image_features.csv</code></summary><div class="inner">
+<p>One row per focal posting: metrics computed from the posted image.</p>
+<ul>
+<li><strong>Mimics:</strong> Image-analysis output for the sponsored posting (Table 2)</li>
+<li><strong>Unit of observation:</strong> focal posting</li>
+<li><strong>Unique key:</strong> <code>post_id</code></li>
+<li><strong>Rows × columns:</strong> 2,853 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>post_id</code></td>
+<td>Focal posting the image belongs to</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,853 distinct (P000001 … P002853)</td>
+</tr>
+<tr>
+<td><code>file_size_kb</code></td>
+<td>Size of the image file, the paper's proxy for visual complexity</td>
+<td>kilobytes</td>
+<td>float</td>
+<td>0</td>
+<td>mean 203.9, sd 92.929, range [52.1, 818.7]</td>
+</tr>
+<tr>
+<td><code>visual_balance</code></td>
+<td>Symmetry-based balance measure (Euclidean distance)</td>
+<td>index</td>
+<td>float</td>
+<td>0</td>
+<td>mean 114.8, sd 21.153, range [32, 177]</td>
+</tr>
+<tr>
+<td><code>colour_clarity</code></td>
+<td>How clear (vs. dull) the colours are</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.445, sd 0.182, range [0.021, 0.945]</td>
+</tr>
+<tr>
+<td><code>sharpness</code></td>
+<td>Amount of detail in the image</td>
+<td>index</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2,245.7, sd 1,801.3, range [122.3, 15,269]</td>
+</tr>
+<tr>
+<td><code>n_faces</code></td>
+<td>Faces detected in the image</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.97, sd 0.583, range [0, 2]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>comment_liwc.csv</code></summary><div class="inner">
+<p>One row per earlier posting and author group: LIWC-22 scores (median over texts) of the translated follower comments or of the influencer's replies. Postings without any comment or reply have no row.</p>
+<ul>
+<li><strong>Mimics:</strong> LIWC-22 output on translated comments and replies (pp. 52-53; Table 4)</li>
+<li><strong>Unit of observation:</strong> earlier posting x author group</li>
+<li><strong>Unique key:</strong> <code>post_id</code>, <code>author_group</code></li>
+<li><strong>Rows × columns:</strong> 34,046 × 20</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>post_id</code></td>
+<td>Earlier posting (Q...) the texts were written under</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>18,018 distinct (Q000001 … Q018039)</td>
+</tr>
+<tr>
+<td><code>author_group</code></td>
+<td>Who wrote the texts</td>
+<td>followers / influencer</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (followers … influencer)</td>
+</tr>
+<tr>
+<td><code>n_texts</code></td>
+<td>Comments or replies analysed</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 25.075, sd 49.665, range [1, 1,617]</td>
+</tr>
+<tr>
+<td><code>wc</code></td>
+<td>Word count</td>
+<td>words per text (median)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.712, sd 1.157, range [1.9, 13.3]</td>
+</tr>
+<tr>
+<td><code>wps</code></td>
+<td>Words per sentence</td>
+<td>median over texts</td>
+<td>float</td>
+<td>0</td>
+<td>mean 5.579, sd 0.918, range [1, 11]</td>
+</tr>
+<tr>
+<td><code>tone</code></td>
+<td>Emotional tone</td>
+<td>0-100</td>
+<td>float</td>
+<td>0</td>
+<td>mean 76.78, sd 8.219, range [19.3, 99]</td>
+</tr>
+<tr>
+<td><code>authentic</code></td>
+<td>Authenticity</td>
+<td>0-100</td>
+<td>float</td>
+<td>0</td>
+<td>mean 37.072, sd 20.998, range [1, 99]</td>
+</tr>
+<tr>
+<td><code>ppron</code></td>
+<td>Personal pronouns</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 9.353, sd 4.84, range [0, 42.2]</td>
+</tr>
+<tr>
+<td><code>social</code></td>
+<td>Social processes</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 17.338, sd 4.46, range [0, 42]</td>
+</tr>
+<tr>
+<td><code>affect</code></td>
+<td>Affect</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 12.847, sd 6.988, range [0, 65.7]</td>
+</tr>
+<tr>
+<td><code>emo_pos</code></td>
+<td>Positive emotion</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 9.492, sd 2.332, range [0, 22.1]</td>
+</tr>
+<tr>
+<td><code>affiliation</code></td>
+<td>Affiliation</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 3.581, sd 1.066, range [0, 9.5]</td>
+</tr>
+<tr>
+<td><code>netspeak</code></td>
+<td>Internet slang and emoticons</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.496, sd 2.051, range [0, 18.4]</td>
+</tr>
+<tr>
+<td><code>prep</code></td>
+<td>Prepositions (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.543, sd 3.121, range [0.5, 50.41]</td>
+</tr>
+<tr>
+<td><code>article</code></td>
+<td>Articles (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.443, sd 1.147, range [0.15, 14.66]</td>
+</tr>
+<tr>
+<td><code>auxverb</code></td>
+<td>Auxiliary verbs (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4.584, sd 2.143, range [0.15, 34.98]</td>
+</tr>
+<tr>
+<td><code>adverb</code></td>
+<td>Adverbs (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 3.446, sd 1.702, range [0.24, 45.7]</td>
+</tr>
+<tr>
+<td><code>conj</code></td>
+<td>Conjunctions (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.85, sd 1.393, range [0.23, 36.61]</td>
+</tr>
+<tr>
+<td><code>ipron</code></td>
+<td>Impersonal pronouns (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.524, sd 1.294, range [0.13, 42.95]</td>
+</tr>
+<tr>
+<td><code>negate</code></td>
+<td>Negations (function word)</td>
+<td>% of words (median over texts)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.762, sd 0.359, range [0.1, 9.09]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>industry_benchmarks.csv</code></summary><div class="inner">
+<p>One row per follower bracket of an industry benchmark report: typical reach share of a feed posting and typical fee per 1,000 followers.</p>
+<ul>
+<li><strong>Mimics:</strong> Industry sources used to infer reach and payment (p. 46; the paper's Web Appendices E-F were not consulted)</li>
+<li><strong>Unit of observation:</strong> follower bracket</li>
+<li><strong>Unique key:</strong> <code>followers_from</code></li>
+<li><strong>Rows × columns:</strong> 10 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>followers_from</code></td>
+<td>Lower bound of the bracket</td>
+<td>followers</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>10 distinct (1,000 … 1,000,000)</td>
+</tr>
+<tr>
+<td><code>followers_to</code></td>
+<td>Upper bound of the bracket</td>
+<td>followers</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 394,249, sd 647,338.6, range [2,499, 1,999,999]</td>
+</tr>
+<tr>
+<td><code>reach_share_feed_post</code></td>
+<td>Typical share of followers who see a feed posting</td>
+<td>0-1</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.248, sd 0.068, range [0.16, 0.362]</td>
+</tr>
+<tr>
+<td><code>price_per_1000_followers_eur</code></td>
+<td>Typical fee for one feed posting per 1,000 followers</td>
+<td>EUR</td>
+<td>float</td>
+<td>0</td>
+<td>mean 10.207, sd 3.495, range [5.85, 16.22]</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Source label</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1 distinct; most common: synthetic industry benchmark report (median of reported rates) (10)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>field_outreach.csv</code></summary><div class="inner">
+<p>One row per influencer invited through an influencer-marketing platform in the three field studies, with the response.</p>
+<ul>
+<li><strong>Mimics:</strong> Platform outreach logs, Studies 1-3 (pp. 54-55; Table 5; Appendix D)</li>
+<li><strong>Unit of observation:</strong> invited influencer</li>
+<li><strong>Unique key:</strong> <code>contact_id</code></li>
+<li><strong>Rows × columns:</strong> 15,051 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>study</code></td>
+<td>Field study</td>
+<td>1, 2, 3</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.917, sd 0.583, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>tier</code></td>
+<td>Follower tier invited</td>
+<td>low = bottom 25%, high = top 25% of the platform's influencers</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: low (7554), high (7497)</td>
+</tr>
+<tr>
+<td><code>contact_id</code></td>
+<td>Platform contact ID (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>15,051 distinct (S1H01473 … S3L13874)</td>
+</tr>
+<tr>
+<td><code>followers_at_contact</code></td>
+<td>Followers when invited</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 32,893.6, sd 35,787.4, range [364, 396,387]</td>
+</tr>
+<tr>
+<td><code>contacted_date</code></td>
+<td>Date of the invitation</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2020-06-09 to 2021-05-18</td>
+</tr>
+<tr>
+<td><code>response</code></td>
+<td>Response</td>
+<td>accepted / accepted - slots full / declined / no response</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: no response (11891), declined (2650), accepted (382)</td>
+</tr>
+<tr>
+<td><code>response_date</code></td>
+<td>Date of the response (empty if none)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>79.0%</td>
+<td>2020-06-09 to 2021-06-08</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>field_campaign.csv</code></summary><div class="inner">
+<p>One row per influencer who got a campaign slot: tracking ID, whether the story was posted, followers, story views from the insights screenshot (if one was sent) and the agreed payment.</p>
+<ul>
+<li><strong>Mimics:</strong> Platform campaign records and insights screenshots (Table 5; Appendix D)</li>
+<li><strong>Unit of observation:</strong> influencer with a slot</li>
+<li><strong>Unique key:</strong> <code>contact_id</code></li>
+<li><strong>Rows × columns:</strong> 382 × 11</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>study</code></td>
+<td>Field study</td>
+<td>1, 2, 3</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.885, sd 0.789, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>tier</code></td>
+<td>Follower tier</td>
+<td>low / high</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: low (196), high (186)</td>
+</tr>
+<tr>
+<td><code>contact_id</code></td>
+<td>Platform contact ID (join to field_outreach)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>382 distinct (S1H01479 … S3L13858)</td>
+</tr>
+<tr>
+<td><code>tracking_id</code></td>
+<td>Tracking code (Studies 1-2) or tracking link (Study 3) given to the influencer</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>382 distinct (245PK1 … lnk-yzn28)</td>
+</tr>
+<tr>
+<td><code>posted_story</code></td>
+<td>Influencer posted the campaign story (Study 3: the first of three stories)</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.835</td>
+</tr>
+<tr>
+<td><code>story_posted_at</code></td>
+<td>Time the (first) story went live; empty if not posted</td>
+<td>YYYY-MM-DD HH:MM</td>
+<td>date</td>
+<td>16.5%</td>
+<td>2020-06-11 00:41 to 2021-06-26 20:22</td>
+</tr>
+<tr>
+<td><code>followers_at_posting</code></td>
+<td>Followers on the posting day</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 31,088.5, sd 32,903.1, range [366, 148,124]</td>
+</tr>
+<tr>
+<td><code>story_views_screenshot</code></td>
+<td>Story views from the insights screenshot; empty if no screenshot was sent</td>
+<td>count</td>
+<td>integer</td>
+<td>35.1%</td>
+<td>mean 2,139.7, sd 2,620.5, range [82, 17,965]</td>
+</tr>
+<tr>
+<td><code>compensation</code></td>
+<td>Value of the store voucher given as compensation (amounts follow Appendix D; Table 5 differs)</td>
+<td>units of <code>currency</code></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 158.7, sd 258.3, range [10, 850]</td>
+</tr>
+<tr>
+<td><code>currency</code></td>
+<td>Currency of fee and revenue</td>
+<td>EUR / GBP</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: EUR (283), GBP (99)</td>
+</tr>
+<tr>
+<td><code>commission_pct</code></td>
+<td>Commission on revenue through the link (Study 3)</td>
+<td>percent</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.592, sd 4.387, range [0, 10]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>field_orders.csv</code></summary><div class="inner">
+<p>One row per order placed through a field-study tracking code or link.</p>
+<ul>
+<li><strong>Mimics:</strong> Shop order export for the field-study tracking codes (pp. 54-55)</li>
+<li><strong>Unit of observation:</strong> order</li>
+<li><strong>Unique key:</strong> <code>order_id</code></li>
+<li><strong>Rows × columns:</strong> 60 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>order_id</code></td>
+<td>Order ID (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>60 distinct (FO0001 … FO0060)</td>
+</tr>
+<tr>
+<td><code>study</code></td>
+<td>Field study</td>
+<td>1, 2, 3</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.967, sd 0.758, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>tracking_id</code></td>
+<td>Tracking code or link used (join to field_campaign)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>56 distinct (3W3KQ1 … lnk-yhpx3)</td>
+</tr>
+<tr>
+<td><code>order_date</code></td>
+<td>Date of the order</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2020-06-11 to 2021-06-15</td>
+</tr>
+<tr>
+<td><code>units</code></td>
+<td>Items in the order</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.85, sd 0.936, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>revenue</code></td>
+<td>Order revenue</td>
+<td>units of <code>currency</code></td>
+<td>float</td>
+<td>0</td>
+<td>mean 40.802, sd 14.849, range [19.12, 72.72]</td>
+</tr>
+<tr>
+<td><code>currency</code></td>
+<td>Currency</td>
+<td>EUR / GBP</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: EUR (44), GBP (16)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../d_anderson_chandy_zia_2018/index.html"><span class="label">← Previous</span>Anderson, Chandy &amp; Zia (2018)</a>
+<a href="../../03_marketing_upper_echelons/a_nath_mahajan_2008/index.html" style="text-align:right"><span class="label">Next →</span>Nath &amp; Mahajan (2008)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>
