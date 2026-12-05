@@ -1,0 +1,253 @@
+event_id,gvkey,entry_date,market,entrant_type,entrant_scale
+CE0001,900058,2006-01-12,Apparel and footwear,foreign competitor,small
+CE0002,900022,2006-02-13,Restaurants,adjacent incumbent,small
+CE0003,900151,2006-02-22,Consumer electronics,new entrant,small
+CE0004,900129,2006-03-05,Telecom services,private label,small
+CE0005,900013,2006-03-13,Restaurants,new entrant,small
+CE0006,900059,2006-04-22,Food and beverages,new entrant,small
+CE0007,900124,2006-05-08,Food and beverages,adjacent incumbent,small
+CE0008,900152,2006-05-09,Food and beverages,adjacent incumbent,small
+CE0009,900105,2006-05-23,Household and personal care,new entrant,large
+CE0010,900158,2006-06-07,Cable and satellite TV,new entrant,small
+CE0011,900008,2006-07-21,Software and online services,foreign competitor,large
+CE0012,900105,2006-07-24,Household and personal care,new entrant,small
+CE0013,900137,2006-08-11,Food and beverages,adjacent incumbent,large
+CE0014,900160,2006-08-15,Food and beverages,new entrant,large
+CE0015,900150,2006-09-15,Software and online services,adjacent incumbent,large
+CE0016,900114,2006-09-22,Telecom services,new entrant,large
+CE0017,900145,2006-10-12,Consumer electronics,foreign competitor,small
+CE0018,900109,2006-11-03,Consumer electronics,private label,large
+CE0019,900113,2006-11-03,Food and beverages,foreign competitor,small
+CE0020,900148,2006-11-19,Food and beverages,foreign competitor,small
+CE0021,900092,2006-12-08,Restaurants,adjacent incumbent,large
+CE0022,900039,2006-12-21,Cable and satellite TV,adjacent incumbent,large
+CE0023,900112,2007-01-09,Telecom services,new entrant,small
+CE0024,900069,2007-01-11,Food and beverages,new entrant,small
+CE0025,900094,2007-02-08,Software and online services,new entrant,small
+CE0026,900144,2007-02-09,Restaurants,adjacent incumbent,large
+CE0027,900044,2007-02-13,Food and beverages,foreign competitor,large
+CE0028,900043,2007-02-14,Cable and satellite TV,adjacent incumbent,large
+CE0029,900007,2007-02-19,Consumer electronics,foreign competitor,small
+CE0030,900017,2007-03-07,Household and personal care,adjacent incumbent,small
+CE0031,900144,2007-03-12,Restaurants,adjacent incumbent,small
+CE0032,900043,2007-04-30,Cable and satellite TV,private label,small
+CE0033,900043,2007-05-02,Cable and satellite TV,adjacent incumbent,large
+CE0034,900124,2007-05-11,Food and beverages,adjacent incumbent,small
+CE0035,900019,2007-05-16,Software and online services,adjacent incumbent,small
+CE0036,900136,2007-06-04,Household and personal care,new entrant,large
+CE0037,900128,2007-06-08,Restaurants,private label,small
+CE0038,900096,2007-06-09,Restaurants,adjacent incumbent,small
+CE0039,900051,2007-07-11,Household and personal care,new entrant,small
+CE0040,900070,2007-07-20,Cable and satellite TV,private label,small
+CE0041,900080,2007-07-30,Food and beverages,new entrant,small
+CE0042,900046,2007-08-07,Consumer electronics,adjacent incumbent,small
+CE0043,900112,2007-08-11,Telecom services,adjacent incumbent,small
+CE0044,900014,2007-09-11,Software and online services,private label,small
+CE0045,900085,2007-09-17,Software and online services,foreign competitor,small
+CE0046,900010,2007-10-10,Household and personal care,adjacent incumbent,large
+CE0047,900019,2007-10-11,Software and online services,private label,large
+CE0048,900055,2007-10-14,Restaurants,new entrant,small
+CE0049,900102,2007-11-01,Household and personal care,new entrant,small
+CE0050,900133,2007-11-11,Telecom services,foreign competitor,small
+CE0051,900030,2007-11-25,Food and beverages,private label,small
+CE0052,900110,2007-11-27,Consumer electronics,new entrant,large
+CE0053,900043,2007-12-20,Cable and satellite TV,new entrant,small
+CE0054,900042,2007-12-21,Food and beverages,adjacent incumbent,small
+CE0055,900034,2007-12-25,Consumer electronics,adjacent incumbent,small
+CE0056,900158,2007-12-26,Cable and satellite TV,adjacent incumbent,small
+CE0057,900105,2008-01-09,Household and personal care,new entrant,large
+CE0058,900043,2008-02-02,Cable and satellite TV,private label,small
+CE0059,900154,2008-02-13,Apparel and footwear,adjacent incumbent,small
+CE0060,900043,2008-02-15,Cable and satellite TV,new entrant,small
+CE0061,900136,2008-02-24,Household and personal care,adjacent incumbent,small
+CE0062,900134,2008-03-05,Telecom services,adjacent incumbent,small
+CE0063,900123,2008-03-08,Household and personal care,private label,small
+CE0064,900130,2008-04-07,Household and personal care,new entrant,small
+CE0065,900150,2008-04-18,Software and online services,private label,small
+CE0066,900087,2008-04-23,Telecom services,new entrant,small
+CE0067,900029,2008-05-04,Software and online services,adjacent incumbent,small
+CE0068,900115,2008-05-07,Food and beverages,private label,small
+CE0069,900010,2008-05-27,Household and personal care,private label,small
+CE0070,900137,2008-06-12,Food and beverages,foreign competitor,small
+CE0071,900157,2008-07-11,Household and personal care,foreign competitor,small
+CE0072,900083,2008-07-14,Software and online services,new entrant,small
+CE0073,900076,2008-08-10,Software and online services,foreign competitor,small
+CE0074,900025,2008-08-13,Food and beverages,new entrant,large
+CE0075,900034,2008-08-18,Consumer electronics,private label,small
+CE0076,900052,2008-09-18,Telecom services,adjacent incumbent,large
+CE0077,900080,2008-10-21,Food and beverages,new entrant,small
+CE0078,900118,2008-10-21,Consumer electronics,private label,large
+CE0079,900087,2008-10-29,Telecom services,adjacent incumbent,large
+CE0080,900129,2008-11-28,Telecom services,new entrant,small
+CE0081,900136,2008-12-13,Household and personal care,adjacent incumbent,small
+CE0082,900126,2009-01-25,Household and personal care,adjacent incumbent,small
+CE0083,900135,2009-02-07,Telecom services,adjacent incumbent,small
+CE0084,900007,2009-03-12,Consumer electronics,adjacent incumbent,small
+CE0085,900013,2009-03-15,Restaurants,private label,small
+CE0086,900061,2009-03-22,Cable and satellite TV,foreign competitor,large
+CE0087,900050,2009-03-23,Food and beverages,new entrant,large
+CE0088,900011,2009-04-11,Telecom services,new entrant,small
+CE0089,900023,2009-04-12,Cable and satellite TV,foreign competitor,small
+CE0090,900130,2009-04-14,Household and personal care,foreign competitor,small
+CE0091,900088,2009-04-28,Household and personal care,adjacent incumbent,small
+CE0092,900078,2009-05-05,Cable and satellite TV,private label,small
+CE0093,900012,2009-07-24,Apparel and footwear,adjacent incumbent,small
+CE0094,900095,2009-08-02,Consumer electronics,adjacent incumbent,large
+CE0095,900148,2009-08-12,Food and beverages,foreign competitor,large
+CE0096,900073,2009-09-02,Cable and satellite TV,foreign competitor,small
+CE0097,900012,2009-09-04,Apparel and footwear,new entrant,small
+CE0098,900133,2009-09-10,Telecom services,adjacent incumbent,small
+CE0099,900084,2009-09-15,Cable and satellite TV,foreign competitor,large
+CE0100,900046,2009-09-22,Consumer electronics,private label,large
+CE0101,900013,2009-10-10,Restaurants,foreign competitor,small
+CE0102,900045,2009-10-18,Cable and satellite TV,adjacent incumbent,small
+CE0103,900061,2009-11-25,Cable and satellite TV,foreign competitor,small
+CE0104,900053,2009-11-27,Household and personal care,new entrant,large
+CE0105,900148,2009-12-06,Food and beverages,adjacent incumbent,small
+CE0106,900153,2009-12-07,Apparel and footwear,new entrant,small
+CE0107,900046,2009-12-08,Consumer electronics,foreign competitor,small
+CE0108,900113,2010-01-20,Food and beverages,new entrant,large
+CE0109,900033,2010-01-30,Food and beverages,private label,large
+CE0110,900010,2010-02-12,Household and personal care,private label,small
+CE0111,900130,2010-02-15,Household and personal care,foreign competitor,small
+CE0112,900041,2010-03-19,Food and beverages,adjacent incumbent,large
+CE0113,900020,2010-03-23,Food and beverages,new entrant,large
+CE0114,900056,2010-04-21,Cable and satellite TV,new entrant,large
+CE0115,900106,2010-06-23,Telecom services,private label,small
+CE0116,900013,2010-07-11,Restaurants,new entrant,small
+CE0117,900006,2010-07-25,Consumer electronics,foreign competitor,large
+CE0118,900053,2010-08-09,Household and personal care,new entrant,small
+CE0119,900066,2010-09-04,Software and online services,private label,large
+CE0120,900067,2010-10-08,Food and beverages,adjacent incumbent,small
+CE0121,900055,2010-11-01,Restaurants,foreign competitor,small
+CE0122,900102,2010-11-14,Household and personal care,foreign competitor,small
+CE0123,900052,2010-11-19,Telecom services,private label,large
+CE0124,900046,2011-01-07,Consumer electronics,adjacent incumbent,small
+CE0125,900110,2011-01-15,Consumer electronics,new entrant,small
+CE0126,900107,2011-01-22,Household and personal care,private label,large
+CE0127,900143,2011-02-07,Cable and satellite TV,new entrant,large
+CE0128,900082,2011-02-19,Consumer electronics,private label,large
+CE0129,900071,2011-03-21,Telecom services,foreign competitor,small
+CE0130,900009,2011-03-22,Cable and satellite TV,adjacent incumbent,large
+CE0131,900090,2011-05-03,Household and personal care,new entrant,small
+CE0132,900076,2011-05-19,Software and online services,private label,large
+CE0133,900020,2011-06-17,Food and beverages,foreign competitor,small
+CE0134,900066,2011-06-25,Software and online services,adjacent incumbent,large
+CE0135,900141,2011-08-24,Telecom services,adjacent incumbent,large
+CE0136,900152,2011-10-20,Food and beverages,foreign competitor,small
+CE0137,900089,2011-11-12,Food and beverages,adjacent incumbent,small
+CE0138,900004,2011-11-29,Household and personal care,private label,small
+CE0139,900158,2011-12-03,Cable and satellite TV,new entrant,large
+CE0140,900037,2011-12-21,Apparel and footwear,foreign competitor,small
+CE0141,900013,2012-01-11,Restaurants,adjacent incumbent,large
+CE0142,900104,2012-01-28,Restaurants,adjacent incumbent,large
+CE0143,900097,2012-02-22,Restaurants,private label,small
+CE0144,900037,2012-04-21,Apparel and footwear,new entrant,large
+CE0145,900036,2012-04-25,Household and personal care,new entrant,small
+CE0146,900125,2012-06-19,Consumer electronics,new entrant,small
+CE0147,900022,2012-08-02,Restaurants,new entrant,large
+CE0148,900147,2012-08-02,Apparel and footwear,private label,small
+CE0149,900070,2012-08-04,Cable and satellite TV,new entrant,small
+CE0150,900115,2012-09-03,Food and beverages,new entrant,small
+CE0151,900049,2012-11-16,Telecom services,new entrant,large
+CE0152,900066,2012-11-18,Software and online services,new entrant,large
+CE0153,900002,2012-11-24,Food and beverages,foreign competitor,small
+CE0154,900137,2012-11-24,Food and beverages,foreign competitor,large
+CE0155,900084,2012-11-27,Cable and satellite TV,new entrant,small
+CE0156,900025,2012-11-29,Food and beverages,foreign competitor,large
+CE0157,900099,2012-12-10,Software and online services,foreign competitor,large
+CE0158,900141,2013-02-04,Telecom services,adjacent incumbent,small
+CE0159,900117,2013-04-12,Apparel and footwear,adjacent incumbent,small
+CE0160,900078,2013-04-18,Cable and satellite TV,adjacent incumbent,small
+CE0161,900049,2013-04-27,Telecom services,foreign competitor,large
+CE0162,900088,2013-05-01,Household and personal care,foreign competitor,small
+CE0163,900010,2013-05-08,Household and personal care,private label,small
+CE0164,900105,2013-08-04,Household and personal care,foreign competitor,small
+CE0165,900115,2013-08-06,Food and beverages,new entrant,small
+CE0166,900131,2013-08-30,Software and online services,foreign competitor,large
+CE0167,900094,2013-08-31,Software and online services,foreign competitor,large
+CE0168,900113,2013-10-21,Food and beverages,new entrant,small
+CE0169,900146,2013-10-24,Telecom services,new entrant,small
+CE0170,900015,2013-12-07,Telecom services,private label,small
+CE0171,900108,2013-12-08,Telecom services,private label,small
+CE0172,900018,2014-01-24,Household and personal care,foreign competitor,large
+CE0173,900133,2014-02-10,Telecom services,adjacent incumbent,small
+CE0174,900076,2014-02-28,Software and online services,adjacent incumbent,small
+CE0175,900050,2014-03-07,Food and beverages,private label,small
+CE0176,900112,2014-06-25,Telecom services,private label,small
+CE0177,900051,2014-07-12,Household and personal care,new entrant,small
+CE0178,900014,2014-07-15,Software and online services,adjacent incumbent,small
+CE0179,900021,2014-09-24,Household and personal care,foreign competitor,large
+CE0180,900117,2014-11-22,Apparel and footwear,new entrant,large
+CE0181,900023,2014-12-17,Cable and satellite TV,foreign competitor,small
+CE0182,900052,2015-02-24,Telecom services,new entrant,small
+CE0183,900159,2015-02-25,Software and online services,adjacent incumbent,large
+CE0184,900003,2015-03-06,Apparel and footwear,private label,small
+CE0185,900024,2015-03-13,Restaurants,new entrant,small
+CE0186,900120,2015-03-17,Restaurants,adjacent incumbent,small
+CE0187,900037,2015-03-23,Apparel and footwear,new entrant,large
+CE0188,900049,2015-05-17,Telecom services,foreign competitor,large
+CE0189,900079,2015-07-25,Cable and satellite TV,new entrant,large
+CE0190,900083,2015-07-28,Software and online services,private label,small
+CE0191,900110,2015-07-28,Consumer electronics,new entrant,large
+CE0192,900016,2015-07-29,Telecom services,foreign competitor,large
+CE0193,900021,2015-08-08,Household and personal care,new entrant,small
+CE0194,900056,2015-08-18,Cable and satellite TV,new entrant,small
+CE0195,900035,2015-10-08,Restaurants,foreign competitor,small
+CE0196,900159,2015-11-03,Software and online services,private label,large
+CE0197,900131,2016-04-13,Software and online services,private label,small
+CE0198,900146,2016-04-18,Telecom services,foreign competitor,large
+CE0199,900018,2016-04-29,Household and personal care,foreign competitor,large
+CE0200,900012,2016-05-01,Apparel and footwear,private label,large
+CE0201,900131,2016-05-01,Software and online services,foreign competitor,large
+CE0202,900115,2016-05-08,Food and beverages,adjacent incumbent,small
+CE0203,900091,2016-05-12,Food and beverages,new entrant,large
+CE0204,900084,2016-06-21,Cable and satellite TV,new entrant,small
+CE0205,900113,2016-07-18,Food and beverages,new entrant,small
+CE0206,900037,2016-07-29,Apparel and footwear,new entrant,small
+CE0207,900024,2016-09-13,Restaurants,new entrant,small
+CE0208,900103,2016-09-15,Software and online services,private label,small
+CE0209,900030,2016-11-01,Food and beverages,foreign competitor,small
+CE0210,900021,2016-11-04,Household and personal care,new entrant,large
+CE0211,900067,2016-11-12,Food and beverages,new entrant,small
+CE0212,900075,2016-11-24,Apparel and footwear,foreign competitor,large
+CE0213,900110,2017-02-12,Consumer electronics,adjacent incumbent,small
+CE0214,900033,2017-02-20,Food and beverages,private label,large
+CE0215,900072,2017-02-24,Food and beverages,adjacent incumbent,small
+CE0216,900111,2017-03-14,Telecom services,adjacent incumbent,large
+CE0217,900100,2017-03-17,Restaurants,adjacent incumbent,large
+CE0218,900048,2017-04-12,Cable and satellite TV,adjacent incumbent,large
+CE0219,900034,2017-05-28,Consumer electronics,foreign competitor,large
+CE0220,900114,2017-07-10,Telecom services,private label,small
+CE0221,900126,2017-07-15,Household and personal care,private label,large
+CE0222,900006,2017-07-16,Consumer electronics,private label,small
+CE0223,900027,2017-07-19,Household and personal care,new entrant,small
+CE0224,900077,2017-09-09,Cable and satellite TV,adjacent incumbent,small
+CE0225,900091,2017-09-09,Food and beverages,new entrant,large
+CE0226,900006,2017-09-19,Consumer electronics,adjacent incumbent,small
+CE0227,900035,2017-10-31,Restaurants,foreign competitor,small
+CE0228,900132,2017-12-16,Apparel and footwear,private label,small
+CE0229,900041,2017-12-21,Food and beverages,new entrant,small
+CE0230,900027,2018-02-05,Household and personal care,foreign competitor,large
+CE0231,900150,2018-02-16,Software and online services,adjacent incumbent,small
+CE0232,900013,2018-02-19,Restaurants,foreign competitor,small
+CE0233,900054,2018-02-24,Household and personal care,foreign competitor,small
+CE0234,900098,2018-02-28,Apparel and footwear,private label,small
+CE0235,900107,2018-03-07,Household and personal care,private label,small
+CE0236,900093,2018-03-21,Food and beverages,new entrant,small
+CE0237,900146,2018-03-25,Telecom services,private label,small
+CE0238,900154,2018-04-17,Apparel and footwear,adjacent incumbent,small
+CE0239,900045,2018-04-29,Cable and satellite TV,foreign competitor,small
+CE0240,900110,2018-05-10,Consumer electronics,new entrant,small
+CE0241,900068,2018-06-09,Restaurants,private label,large
+CE0242,900106,2018-09-17,Telecom services,new entrant,large
+CE0243,900072,2018-09-22,Food and beverages,new entrant,small
+CE0244,900135,2018-10-12,Telecom services,new entrant,small
+CE0245,900087,2018-10-28,Telecom services,adjacent incumbent,small
+CE0246,900083,2018-10-30,Software and online services,foreign competitor,small
+CE0247,900028,2018-12-03,Telecom services,private label,small
+CE0248,900118,2018-12-14,Consumer electronics,private label,small
+CE0249,900117,2018-12-15,Apparel and footwear,new entrant,small
+CE0250,900098,2019-03-02,Apparel and footwear,private label,large
+CE0251,900155,2019-03-06,Apparel and footwear,adjacent incumbent,small
+CE0252,900014,2019-03-08,Software and online services,adjacent incumbent,large

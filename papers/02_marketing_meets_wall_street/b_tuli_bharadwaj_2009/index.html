@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuli &amp; Bharadwaj (2009): Customer Satisfaction and Stock Returns Risk · EMS</title>
+<meta name="description" content="Tuli &amp; Bharadwaj (2009): Customer Satisfaction and Stock Returns Risk. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">2. Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</a><span>›</span>Tuli &amp; Bharadwaj (2009)</nav>
+<article class="content">
+<h1>Tuli &amp; Bharadwaj (2009): Customer Satisfaction and Stock Returns Risk</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/02_marketing_meets_wall_street/b_tuli_bharadwaj_2009" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Tuli, K. R., &amp; Bharadwaj, S. G. (2009). Customer satisfaction and stock returns risk. <em>Journal of Marketing, 73</em>(6), 184–197. <a href="https://doi.org/10.1509/jmkg.73.6.184" target="_blank" rel="noopener">https://doi.org/10.1509/jmkg.73.6.184</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (ACSI + CRSP + Compustat + Fama–French factors)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Firm-year, where the &quot;year&quot; is the four quarters to which a firm's ACSI score refers</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>9 CSV files, 410,785 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<ul>
+<li><strong>Data sources:</strong> firm-level scores from the American Customer Satisfaction Index (pp. 187–188); daily stock returns from CRSP; the value-weighted market, SMB, HML, the risk-free rate and the momentum factor from Kenneth French's data library (p. 188 and footnote 3); quarterly Compustat for the control variables, defined with legacy item numbers in the Appendix (p. 195).</li>
+<li><strong>Sample frame and period:</strong> ACSI-covered firms whose shares trade on NYSE, AMEX or NASDAQ (p. 187); scores released from the fourth quarter of 1994 to the fourth quarter of 2006 (p. 188). ACSI releases each sector once a year, but in different quarters (durables in Q2, retail in Q4; p. 188).</li>
+<li><strong>Sample construction / filters:</strong> only firms with at least three years of satisfaction scores, because the models use changes and lagged changes (p. 188). The four risk measures come from Fama–French three-factor regressions on the daily returns of the four quarters for which satisfaction is measured (Eq. 1–5, p. 187). Quarterly Compustat data are aligned with the annual ACSI data following Jacobson and Mizik (p. 188).</li>
+<li><strong>Final sample:</strong> 1,318 firm-year observations (= 1,318 first-stage regressions) from 29 two-digit SIC industries, utilities being the largest group with 255 (p. 188, Table 1); 1,162 first differences (Table 2, p. 189); 806 observations from 129 firms in the GMM models (Table 3, p. 191). On average the three-factor model explains 21% of the return variance (p. 188).</li>
+<li><strong>Key measures:</strong> see Section 3.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/acsi_scores_wide.csv</code></td>
+<td>ACSI score tables as published on the web (wide)</td>
+<td>published entity (company, brand or &quot;All Others&quot;)</td>
+<td>223</td>
+</tr>
+<tr>
+<td><code>data/acsi_release_schedule.csv</code></td>
+<td>ACSI release calendar</td>
+<td>sector × ACSI year</td>
+<td>78</td>
+</tr>
+<tr>
+<td><code>data/crsp_daily.csv</code></td>
+<td>CRSP daily stock file (<code>permno</code>, <code>date</code>, <code>ret</code>)</td>
+<td>security × trading day</td>
+<td>358,232</td>
+</tr>
+<tr>
+<td><code>data/crsp_stocknames.csv</code></td>
+<td>CRSP name/exchange history</td>
+<td>security × name period</td>
+<td>185</td>
+</tr>
+<tr>
+<td><code>data/ccm_link.csv</code></td>
+<td>CRSP/Compustat Merged link table</td>
+<td>link period</td>
+<td>187</td>
+</tr>
+<tr>
+<td><code>data/compustat_company.csv</code></td>
+<td>Compustat company header</td>
+<td>firm</td>
+<td>1,076</td>
+</tr>
+<tr>
+<td><code>data/compustat_quarterly.csv</code></td>
+<td>Compustat Fundamentals Quarterly</td>
+<td>firm × fiscal quarter × format</td>
+<td>43,242</td>
+</tr>
+<tr>
+<td><code>data/ff_factors_daily.csv</code></td>
+<td>French data library, daily factors (percent)</td>
+<td>trading day</td>
+<td>3,781</td>
+</tr>
+<tr>
+<td><code>data/vol_index_daily.csv</code></td>
+<td>Implied-volatility index (VIX-style)</td>
+<td>trading day</td>
+<td>3,781</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  A[&quot;acsi_scores_wide&quot;] --&gt; CS[&quot;log ACSI score (firm-year)&quot;]
+  S[&quot;acsi_release_schedule&quot;] --&gt; W[&quot;ACSI-year window (4 quarters)&quot;]
+  CO[&quot;compustat_company&quot;] --&gt; G[&quot;gvkey (name match)&quot;]
+  CS --&gt; G
+  G --&gt; L[&quot;ccm_link + crsp_stocknames: permno, exchange&quot;]
+  L --&gt; R[&quot;daily FF3 regressions: beta, downside beta, idiosyncratic and downside idiosyncratic risk&quot;]
+  D[&quot;crsp_daily&quot;] --&gt; R
+  F[&quot;ff_factors_daily&quot;] --&gt; R
+  W --&gt; R
+  Q[&quot;compustat_quarterly&quot;] --&gt; X[&quot;leverage, R&amp;D/assets, ROA, log assets, dividend yield, current ratio, SIC4 HHI&quot;]
+  W --&gt; X
+  R --&gt; M[(&quot;first-difference GMM, Eq. 6-9&quot;)]
+  CS --&gt; M
+  X --&gt; M
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>acsi_scores_wide.csv</code></h4><p class="desc">One row per published entity in an ACSI-style score table (company, brand or 'All Others'), one column per year, as on the index's website.</p><p class="facts">Mimics: American Customer Satisfaction Index company scores (wide web table) · One row = published entity · 223 rows × 18 columns · 21 KB · <a href="data/acsi_scores_wide.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sector</th><th>industry</th><th>company</th><th>parent_company</th><th>y1994</th><th>y1995</th><th>y1996</th><th>y1997</th><th>y1998</th><th>y1999</th><th>y2000</th><th>y2001</th><th>y2002</th><th>y2003</th><th>y2004</th><th>y2005</th><th>y2006</th><th>prev_year_pct_change</th></tr></thead><tbody><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>Firm 0038 Corporation</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>NM</td><td>79</td><td>76</td><td>79</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>Firm 0047 Inc.</td><td class="na"></td><td>NM</td><td>75</td><td>73</td><td>73</td><td>70</td><td>68</td><td>71</td><td>68</td><td>73</td><td>73</td><td>74</td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>Firm 0083 Company</td><td class="na"></td><td>75</td><td>75</td><td>76</td><td>78</td><td>76</td><td>75</td><td>72</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>Firm 0085 Inc.</td><td class="na"></td><td>73</td><td>72</td><td>70</td><td>67</td><td>69</td><td>75</td><td>74</td><td>71</td><td>69</td><td>68</td><td>71</td><td>72</td><td>69</td><td>-4.2</td></tr><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>Firm 0118 Company</td><td class="na"></td><td>80</td><td>78</td><td>77</td><td>78</td><td>76</td><td>82</td><td>76</td><td>78</td><td>75</td><td>75</td><td>73</td><td>74</td><td>77</td><td>4.1</td></tr><tr><td>Finance &amp; Insurance</td><td>Banks</td><td>All Others</td><td class="na"></td><td>73</td><td>73</td><td>72</td><td>71</td><td>71</td><td>71</td><td>72</td><td>72</td><td>71</td><td>71</td><td>71</td><td>71</td><td>71</td><td>0.0</td></tr><tr><td>Finance &amp; Insurance</td><td>Life Insurance</td><td>Firm 0002 Corp.</td><td class="na"></td><td>81</td><td>82</td><td>85</td><td>86</td><td>84</td><td>82</td><td>85</td><td>83</td><td>77</td><td>76</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>Finance &amp; Insurance</td><td>Life Insurance</td><td>Firm 0021 Corp.</td><td class="na"></td><td>78</td><td>78</td><td>74</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>acsi_release_schedule.csv</code></h4><p class="desc">Release date of each sector's scores in each ACSI year.</p><p class="facts">Mimics: ACSI release calendar (sector-specific release quarters) · One row = sector-year · 78 rows × 3 columns · 3 KB · <a href="data/acsi_release_schedule.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sector</th><th>acsi_year</th><th>release_date</th></tr></thead><tbody><tr><td>Manufacturing/Nondurables</td><td>1994</td><td>1994-11-18</td></tr><tr><td>Manufacturing/Nondurables</td><td>1995</td><td>1995-08-16</td></tr><tr><td>Manufacturing/Nondurables</td><td>1996</td><td>1996-08-15</td></tr><tr><td>Manufacturing/Nondurables</td><td>1997</td><td>1997-08-24</td></tr><tr><td>Manufacturing/Nondurables</td><td>1998</td><td>1998-08-22</td></tr><tr><td>Manufacturing/Nondurables</td><td>1999</td><td>1999-08-17</td></tr><tr><td>Manufacturing/Nondurables</td><td>2000</td><td>2000-08-08</td></tr><tr><td>Manufacturing/Nondurables</td><td>2001</td><td>2001-08-19</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_daily.csv</code></h4><p class="desc">Daily holding-period returns for the securities of ACSI firms, extracted only around the firms' ACSI windows to keep the file small.</p><p class="facts">Mimics: CRSP daily stock file (dsf), permno/date/ret · One row = security-trading day · 358,232 rows × 3 columns · 9.08 MB · <a href="data/crsp_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>date</th><th>ret</th></tr></thead><tbody><tr><td>90001</td><td>1993-10-01</td><td>-0.0022</td></tr><tr><td>90001</td><td>1993-10-04</td><td>-0.01525</td></tr><tr><td>90001</td><td>1993-10-05</td><td>0.00631</td></tr><tr><td>90001</td><td>1993-10-06</td><td>0.01601</td></tr><tr><td>90001</td><td>1993-10-07</td><td>-0.00364</td></tr><tr><td>90001</td><td>1993-10-08</td><td>0.00725</td></tr><tr><td>90001</td><td>1993-10-11</td><td>-0.00107</td></tr><tr><td>90001</td><td>1993-10-12</td><td>0.005</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_stocknames.csv</code></h4><p class="desc">Name/exchange history of each security; one row per period with constant attributes.</p><p class="facts">Mimics: CRSP stocknames / msenames · One row = security-name period · 185 rows × 8 columns · 11 KB · <a href="data/crsp_stocknames.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>namedt</th><th>nameenddt</th><th>comnam</th><th>shrcls</th><th>exchcd</th><th>shrcd</th><th>siccd</th></tr></thead><tbody><tr><td>90001</td><td>1993-01-04</td><td>2006-06-23</td><td>FIRM 0045 HOLDINGS INC</td><td class="na"></td><td>1</td><td>10</td><td>5331</td></tr><tr><td>90002</td><td>1993-01-04</td><td>1999-09-22</td><td>FIRM 0034 INDUSTRIES INC</td><td class="na"></td><td>3</td><td>11</td><td>3651</td></tr><tr><td>90003</td><td>1993-01-04</td><td>2004-12-03</td><td>FIRM 0057 GROUP INC</td><td class="na"></td><td>2</td><td>11</td><td>2052</td></tr><tr><td>90004</td><td>1993-01-04</td><td>2003-11-06</td><td>FIRM 0008 &amp; CO INC</td><td class="na"></td><td>1</td><td>11</td><td>2086</td></tr><tr><td>90006</td><td>1993-01-04</td><td>2007-06-29</td><td>FIRM 0114 HOLDINGS INC</td><td class="na"></td><td>1</td><td>10</td><td>2086</td></tr><tr><td>90007</td><td>1996-08-27</td><td>2007-06-29</td><td>FIRM 0097 CO</td><td class="na"></td><td>1</td><td>11</td><td>4911</td></tr><tr><td>90008</td><td>1993-01-04</td><td>2007-06-29</td><td>FIRM 0152 GROUP INC</td><td class="na"></td><td>1</td><td>11</td><td>3577</td></tr><tr><td>90009</td><td>1993-01-04</td><td>2004-12-06</td><td>FIRM 0020 CO</td><td class="na"></td><td>1</td><td>10</td><td>2080</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ccm_link.csv</code></h4><p class="desc">Links between Compustat gvkeys and CRSP permnos with validity dates.</p><p class="facts">Mimics: CRSP/Compustat Merged link history (ccmxpf_linktable) · One row = link period · 187 rows × 6 columns · 7 KB · <a href="data/ccm_link.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>lpermno</th><th>linktype</th><th>linkprim</th><th>linkdt</th><th>linkenddt</th></tr></thead><tbody><tr><td>900001</td><td>90123</td><td>LU</td><td>P</td><td>1993-01-04</td><td>2000-03-13</td></tr><tr><td>900002</td><td class="na"></td><td>NR</td><td>C</td><td>1990-01-01</td><td>1997-11-17</td></tr><tr><td>900002</td><td>90109</td><td>LC</td><td>P</td><td>1997-11-18</td><td class="na"></td></tr><tr><td>900003</td><td>90060</td><td>LU</td><td>P</td><td>1993-01-04</td><td class="na"></td></tr><tr><td>900004</td><td>90157</td><td>LC</td><td>P</td><td>1993-01-04</td><td>1999-04-19</td></tr><tr><td>900005</td><td>90071</td><td>LC</td><td>P</td><td>1993-01-04</td><td>2004-04-28</td></tr><tr><td>900006</td><td>90113</td><td>LC</td><td>P</td><td>1993-01-04</td><td>1996-02-20</td></tr><tr><td>900007</td><td>90115</td><td>LU</td><td>P</td><td>1993-01-04</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_company.csv</code></h4><p class="desc">Header information for every Compustat firm in the extract (ACSI firms and other firms in the same SIC4 industries).</p><p class="facts">Mimics: Compustat company file (header SIC) · One row = firm · 1,076 rows × 4 columns · 37 KB · <a href="data/compustat_company.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>conm</th><th>sic</th><th>fic</th></tr></thead><tbody><tr><td>900001</td><td>FIRM 0059 GROUP INC</td><td>2844</td><td>USA</td></tr><tr><td>900002</td><td>FIRM 0075 INC</td><td>5411</td><td>USA</td></tr><tr><td>900003</td><td>FIRM 0062 HOLDINGS INC</td><td>5399</td><td>USA</td></tr><tr><td>900004</td><td>FIRM 0089 CO</td><td>2911</td><td>USA</td></tr><tr><td>900005</td><td>FIRM 0144 CO</td><td>4931</td><td>USA</td></tr><tr><td>900006</td><td>FIRM 0072 INC</td><td>3021</td><td>USA</td></tr><tr><td>900007</td><td>FIRM 0011 INDUSTRIES INC</td><td>4731</td><td>USA</td></tr><tr><td>900008</td><td>FIRM 0161 INC</td><td>4931</td><td>USA</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_quarterly.csv</code></h4><p class="desc">Fiscal-quarter accounting items for ACSI firms and all other firms in their SIC4 industries; legacy DATA item numbers used in the paper's Appendix are given in brackets.</p><p class="facts">Mimics: Compustat Fundamentals Quarterly (fundq) · One row = firm-fiscal quarter (x format) · 43,242 rows × 18 columns · 5.19 MB · <a href="data/compustat_quarterly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>datadate</th><th>fyearq</th><th>fqtr</th><th>fyr</th><th>datacqtr</th><th>datafqtr</th><th>indfmt</th><th>saleq</th><th>xrdq</th><th>oibdpq</th><th>atq</th><th>actq</th><th>lctq</th><th>dlttq</th><th>cshoq</th><th>prccq</th><th>dvy</th></tr></thead><tbody><tr><td>900001</td><td>1993-03-31</td><td>1993</td><td>3</td><td>6</td><td>1993Q1</td><td>1993Q3</td><td>INDL</td><td>511.018</td><td>15.593</td><td>85.628</td><td>1826.039</td><td>946.021</td><td>381.586</td><td>220.926</td><td>186.701</td><td>33.898</td><td>38.033</td></tr><tr><td>900001</td><td>1993-06-30</td><td>1993</td><td>4</td><td>6</td><td>1993Q2</td><td>1993Q4</td><td>INDL</td><td>585.227</td><td>16.235</td><td>106.881</td><td>1925.374</td><td>1020.998</td><td>419.655</td><td>248.946</td><td>184.503</td><td>36.221</td><td>75.618</td></tr><tr><td>900001</td><td>1993-09-30</td><td>1994</td><td>1</td><td>6</td><td>1993Q3</td><td>1994Q1</td><td>INDL</td><td>532.786</td><td>14.258</td><td>87.112</td><td>1945.444</td><td>976.825</td><td>412.938</td><td>245.599</td><td>185.523</td><td>37.598</td><td>41.918</td></tr><tr><td>900001</td><td>1993-12-31</td><td>1994</td><td>2</td><td>6</td><td>1993Q4</td><td>1994Q2</td><td>INDL</td><td>559.302</td><td>14.32</td><td>94.328</td><td>2011.327</td><td>1085.559</td><td>434.917</td><td>259.598</td><td>186.763</td><td>40.858</td><td>84.116</td></tr><tr><td>900001</td><td>1994-03-31</td><td>1994</td><td>3</td><td>6</td><td>1994Q1</td><td>1994Q3</td><td>INDL</td><td>616.953</td><td>16.562</td><td class="na"></td><td>2100.552</td><td>1180.399</td><td>454.652</td><td>276.143</td><td>186.525</td><td>39.1</td><td>126.26</td></tr><tr><td>900001</td><td>1994-06-30</td><td>1994</td><td>4</td><td>6</td><td>1994Q2</td><td>1994Q4</td><td>INDL</td><td>637.04</td><td>20.183</td><td>102.999</td><td>2186.477</td><td>1210.351</td><td>478.302</td><td>298.673</td><td>187.825</td><td>40.241</td><td>168.698</td></tr><tr><td>900001</td><td>1994-09-30</td><td>1995</td><td>1</td><td>6</td><td>1994Q3</td><td>1995Q1</td><td>INDL</td><td>694.583</td><td>20.111</td><td>85.5</td><td>2306.366</td><td>1313.796</td><td>497.324</td><td>306.621</td><td>191.626</td><td>45.335</td><td>52.206</td></tr><tr><td>900001</td><td>1994-12-31</td><td>1995</td><td>2</td><td>6</td><td>1994Q4</td><td>1995Q2</td><td>INDL</td><td>723.978</td><td>19.958</td><td>103.194</td><td>2350.71</td><td>1366.008</td><td>512.483</td><td>301.58</td><td>190.887</td><td>29.569</td><td>104.21</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ff_factors_daily.csv</code></h4><p class="desc">Daily factor returns and risk-free rate in the layout of the Fama-French data library.</p><p class="facts">Mimics: Kenneth French data library: daily 3 factors + momentum · One row = trading day · 3,781 rows × 6 columns · 0.18 MB · <a href="data/ff_factors_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>date</th><th>mkt_rf</th><th>smb</th><th>hml</th><th>rf</th><th>umd</th></tr></thead><tbody><tr><td>1993-01-01</td><td>-1.1952</td><td>-0.188</td><td>0.3762</td><td>0.0123</td><td>0.7319</td></tr><tr><td>1993-01-04</td><td>-0.971</td><td>1.2265</td><td>0.9181</td><td>0.0123</td><td>-1.8561</td></tr><tr><td>1993-01-05</td><td>0.4366</td><td>-0.0024</td><td>-0.132</td><td>0.0123</td><td>-0.9412</td></tr><tr><td>1993-01-06</td><td>1.3727</td><td>-0.2461</td><td>-0.2101</td><td>0.0123</td><td>-0.9957</td></tr><tr><td>1993-01-07</td><td>-0.2586</td><td>-0.0172</td><td>-0.1856</td><td>0.0123</td><td>0.0856</td></tr><tr><td>1993-01-08</td><td>0.0917</td><td>0.4665</td><td>-0.0281</td><td>0.0123</td><td>0.2945</td></tr><tr><td>1993-01-11</td><td>-0.0738</td><td>0.4686</td><td>0.0733</td><td>0.0123</td><td>0.4975</td></tr><tr><td>1993-01-12</td><td>-0.0745</td><td>0.1267</td><td>0.6222</td><td>0.0123</td><td>1.3251</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>vol_index_daily.csv</code></h4><p class="desc">Daily close of an implied-volatility index, for the aggregate-volatility robustness check.</p><p class="facts">Mimics: Option-implied volatility index on the US market (VIX-style) · One row = trading day · 3,781 rows × 2 columns · 63 KB · <a href="data/vol_index_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>date</th><th>vol_index</th></tr></thead><tbody><tr><td>1993-01-01</td><td>13.39</td></tr><tr><td>1993-01-04</td><td>15.03</td></tr><tr><td>1993-01-05</td><td>14.81</td></tr><tr><td>1993-01-06</td><td>13.29</td></tr><tr><td>1993-01-07</td><td>13.74</td></tr><tr><td>1993-01-08</td><td>13.68</td></tr><tr><td>1993-01-11</td><td>13.76</td></tr><tr><td>1993-01-12</td><td>13.91</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer satisfaction</td>
+<td>Reshape <code>acsi_scores_wide</code> to long (one row per entity-year), treat <code>NM</code> as missing, drop <code>All Others</code>, combine brand rows into their <code>parent_company</code> and renamed rows into one firm, match names to <code>compustat_company.conm</code> after normalising them (case, punctuation, legal suffixes), take the natural log</td>
+<td>p. 187</td>
+</tr>
+<tr>
+<td>ACSI-year window</td>
+<td>For each sector-year take the quarter of <code>release_date</code> in <code>acsi_release_schedule</code>; the window is the four calendar quarters ending with that quarter (our reading of &quot;the four quarters for which satisfaction is measured&quot;)</td>
+<td>pp. 187–188</td>
+</tr>
+<tr>
+<td>Security identifier</td>
+<td><code>gvkey</code> → <code>lpermno</code> in <code>ccm_link</code> (link types LC/LU, primary links P/C, link valid at the window end); keep securities with <code>exchcd</code> 1–3 in <code>crsp_stocknames</code> on that date</td>
+<td>pp. 187–188</td>
+</tr>
+<tr>
+<td>Systematic risk (β)</td>
+<td>Within each window, regress the daily excess return <code>100*ret - rf</code> on <code>mkt_rf</code>, <code>smb</code>, <code>hml</code>; β is the <code>mkt_rf</code> slope</td>
+<td>Eq. 1–3, p. 187</td>
+</tr>
+<tr>
+<td>Idiosyncratic risk</td>
+<td>Standard deviation of the residuals of that regression (daily, in percent)</td>
+<td>Eq. 1, p. 187; Table 2</td>
+</tr>
+<tr>
+<td>Downside systematic risk</td>
+<td>Same regression on the days with <code>mkt_rf &lt; 0</code> only</td>
+<td>Eq. 4, p. 187</td>
+</tr>
+<tr>
+<td>Downside idiosyncratic risk</td>
+<td>Standard deviation of the residuals of the regression run on the days on which the firm's excess return is negative</td>
+<td>Eq. 5, p. 187</td>
+</tr>
+<tr>
+<td>Leverage</td>
+<td><code>dlttq / (dlttq + prccq * cshoq)</code></td>
+<td>Appendix, p. 195 (DATA51, DATA14, DATA61)</td>
+</tr>
+<tr>
+<td>R&amp;D intensity</td>
+<td><code>xrdq / atq</code> (sum R&amp;D over the window's four quarters; decide what to do when <code>xrdq</code> is missing)</td>
+<td>Appendix (DATA4/DATA44)</td>
+</tr>
+<tr>
+<td>Return on assets</td>
+<td><code>oibdpq / atq</code> (sum over the window)</td>
+<td>Appendix (DATA21/DATA44)</td>
+</tr>
+<tr>
+<td>Firm size</td>
+<td><code>log(atq)</code></td>
+<td>Appendix (DATA44)</td>
+</tr>
+<tr>
+<td>Dividend payout</td>
+<td>cash dividends / (<code>prccq * cshoq</code>); <code>dvy</code> is year-to-date, so de-cumulate it within fiscal years before summing the window's quarters</td>
+<td>Appendix (DATA89)</td>
+</tr>
+<tr>
+<td>Liquidity</td>
+<td><code>actq / lctq</code></td>
+<td>Appendix (DATA40/DATA49)</td>
+</tr>
+<tr>
+<td>Competitive intensity</td>
+<td>Herfindahl index of <code>saleq</code> across <strong>all</strong> firms with the same four-digit <code>sic</code> in <code>compustat_company</code></td>
+<td>Appendix (DATA2)</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>First differences of all variables, lagged change of the dependent variable, year dummies; Arellano–Bond GMM with lagged levels as instruments for the lagged dependent variable, satisfaction and R&amp;D</td>
+<td>Eq. 6–15, pp. 189–190; Table 3</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Wide web table.</strong> One column per year (<code>y1994</code> … <code>y2006</code>), scores stored as text, <code>NM</code> for &quot;listed but not measured&quot;, plus a derived <code>prev_year_pct_change</code> column you should not use as data.</li>
+<li><strong>Rows that are not firms.</strong> <code>All Others</code> aggregates in every industry; brand-level rows for three automakers (the parent is given in <code>parent_company</code>; the paper does not say how brand scores were combined); five firms appear under two names after a rename.</li>
+<li><strong>Entities you cannot link.</strong> Sixteen entities have no US listing (private, mutual, cooperative or foreign firms): no gvkey, no permno. Fourteen listed firms have only one or two years of scores (three-year rule). Four firms were scored before their IPO, so their first windows have almost no returns; decide on a minimum number of trading days per window.</li>
+<li><strong>Names never match exactly.</strong> ACSI (&quot;Firm 0042 Inc.&quot;, &quot;The Firm 0042 Company&quot;), Compustat (&quot;FIRM 0042 HOLDINGS INC&quot;) and CRSP spell names differently.</li>
+<li><strong>Sector-specific timing.</strong> Release quarters differ by sector. The 1994 baseline is released in Q4 1994 for every sector (assumed), so for sectors released in Q1–Q3 the 1994 and 1995 windows overlap.</li>
+<li><strong>Units differ across sources.</strong> CRSP <code>ret</code> is a decimal; the French factors and <code>rf</code> are in percent.</li>
+<li><strong>Restricted extract.</strong> <code>crsp_daily</code> holds each permno only from one quarter before its first ACSI window to the end of its last one; a few returns are missing. Weekdays only (holidays are not removed).</li>
+<li><strong>Links and listings change over time.</strong> <code>ccm_link</code> has <code>NR</code> rows without a permno (before an IPO) and three firms with a second share class (<code>linkprim = J</code>, <code>shrcls = B</code>) whose returns are also in <code>crsp_daily</code>; some firms move from NASDAQ to NYSE during the sample; two firms are ADRs (<code>shrcd = 31</code>, foreign <code>fic</code>). The paper only states the exchange filter, so the ADR decision is yours.</li>
+<li><strong>Industry codes disagree.</strong> CRSP <code>siccd</code> differs from Compustat <code>sic</code> for some firms; <code>sic</code> is stored as a number, so 0100 appears as <code>100</code>.</li>
+<li><strong>Compustat quarterly.</strong> Fiscal years end in January (most retailers), March, June, September or December, so fiscal quarters must be mapped to calendar windows (<code>datadate</code> or <code>datacqtr</code>); <code>dvy</code> is year-to-date; <code>xrdq</code> is missing (not zero) for firms that do not report R&amp;D; banks and insurers have no <code>actq</code>/<code>lctq</code> and an extra <code>indfmt = FS</code> duplicate of every quarter (keep <code>INDL</code>); <code>prccq</code> is missing before the IPO; a few items are missing at random.</li>
+<li><strong>The HHI needs the whole industry.</strong> <code>compustat_quarterly</code> includes about 900 non-ACSI firms that share a four-digit SIC with an ACSI firm; they matter only for the Herfindahl index.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong> the period (ACSI years 1994–2006) and the industry composition of Table 1 exactly: the correctly filtered sample has 1,318 firm-years from 156 firms in the 29 SIC2 industries of Table 1, and 1,162 first differences (Table 2). Means (SDs) from our own construction of the variables, with Table 2 in brackets: β 0.90 (0.47) [.91 (.45)]; downside β 0.86 (0.58) [.91 (.55)]; idiosyncratic risk 1.75 (1.06) [1.80 (1.07)]; downside idiosyncratic risk 1.24 (0.75) [1.24 (.81)]; log satisfaction 4.33 (0.09) [4.32 (.09)]; leverage 0.25 (0.23) [.28 (.23)]; R&amp;D/assets 0.014 (0.056) [.01 (.04)]; ROA 0.13 (0.08) [.13 (.08)]; log assets 9.58 (1.50) [9.65 (1.45)]; dividends 0.028 (0.032) [.03 (.04)]; liquidity 1.32 (0.84) [1.25 (.69)]; HHI 0.21 (0.15) [.19 (.19)]. The year-to-year correlation of log satisfaction is about .92 (the paper reports .91, p. 192). Changes: SD of Δβ 0.43 [.44], Δdownside β 0.63 [.66], Δidiosyncratic 0.82 [.81], Δdownside idiosyncratic 0.61 [.74], Δlog satisfaction 0.039 [.04].</li>
+<li><strong>Built-in relationships (direction only):</strong> within a firm, a rise in (latent) satisfaction lowers the beta of down-market days strongly and the beta of up-market days less, so both overall and downside beta fall (H1a, H1b), and it lowers idiosyncratic volatility (H2a, H2b); rising book leverage raises beta and volatility, rising profitability lowers volatility. Between firms, satisfaction is negatively related to the risk measures, leverage and size, and positively to profitability and dividends (Table 2 signs). Our check on correctly built variables: first-difference regressions with the lagged change, controls and year dummies give ΔlogCS coefficients of −1.1, −2.0, −2.3 and −1.7 (OLS) and −0.6, −1.4, −2.5 and −2.0 (one-step Arellano–Bond GMM) for β, downside β, idiosyncratic and downside idiosyncratic risk; Table 3 reports −1.88, −3.76, −3.42 and −2.31. All signs agree; the beta coefficient is the least precise.</li>
+<li><strong>Not matched / simplified (assumed):</strong> firms per industry, all industry parameters, the release quarters other than durables and retail, the Q4 release of the 1994 baseline, and every quirk listed above. Raw correlations between Δsatisfaction and the Δrisk measures are about −.10 to −.12, stronger than in Table 2 (−.05 to −.07). Several change statistics of the controls in Table 2 look inconsistent with their level statistics (e.g. a dividend-change SD of .34 against a level SD of .04, a mean ROA change of .07) and were not targeted. If missing R&amp;D stays missing, the GMM sample is about 620 observations from 124 firms instead of 806 from 129 firms. Average three-factor R² is about .28 (paper .21). There are no I/B/E/S data (the analyst-dispersion check in Table 4 cannot be done) and no daily prices (use <code>prccq</code> for the $2 filter).</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read &quot;Measures&quot; and &quot;Data Collection&quot; (pp. 187–188) and the Appendix (p. 195). For each of the four risk measures, write down exactly which trading days enter its regression, and what &quot;the four quarters for which satisfaction is measured&quot; means once you look at <code>acsi_release_schedule.csv</code>. Which alternative definitions of the window are defensible?</li>
+<li><strong>Build the sample.</strong> Reshape the ACSI table, match names to gvkeys, link to permnos with date-valid primary links, apply the exchange filter and the three-year rule. Compare your firm-years by two-digit SIC with Table 1 (p. 188). Document how many rows each step removes and what you decided about brands, renamed firms, ADRs, pre-IPO years and the overlapping 1994 windows.</li>
+<li><strong>Construct the variables</strong> in Section 3 and reproduce the level and change panels of Table 2 (p. 189). Which of Table 2's change statistics can you reproduce, and which seem to have been computed differently?</li>
+<li><strong>Estimate the main model</strong> (Eq. 6–9, pp. 189–190), first by OLS in first differences with the lagged change and year dummies, then by Arellano–Bond GMM with the instruments described on p. 190. Compare signs and magnitudes with Table 3 (p. 191). Why is the OLS coefficient on the lagged change so negative?</li>
+<li><strong>Push further.</strong> Re-run the main models with the robustness variants in Table 4 (p. 192): the Carhart model (<code>umd</code>), the Ang et al. model with the daily change in <code>vol_index</code> as an extra factor, dropping the top and bottom 5% of residuals, dropping observations with a price below $2, and (footnote 4) dropping SIC 37, 59, 73 and 49. Then change the window to end one quarter before the release and see whether the conclusions move.</li>
+<li><strong>Boxes and arrows.</strong> Draw the paper's model (satisfaction → four risk measures, with the controls) and label each box with the column(s) in these files that measure it.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>acsi_scores_wide.csv</code></summary><div class="inner">
+<p>One row per published entity in an ACSI-style score table (company, brand or 'All Others'), one column per year, as on the index's website.</p>
+<ul>
+<li><strong>Mimics:</strong> American Customer Satisfaction Index company scores (wide web table)</li>
+<li><strong>Unit of observation:</strong> published entity</li>
+<li><strong>Unique key:</strong> <code>sector</code>, <code>industry</code>, <code>company</code></li>
+<li><strong>Rows × columns:</strong> 223 × 18</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sector</code></td>
+<td>ACSI-style economic sector (determines the release quarter)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (Finance &amp; Insurance … Transportation, Communications &amp; Utilities)</td>
+</tr>
+<tr>
+<td><code>industry</code></td>
+<td>ACSI-style industry (not the same as the SIC code)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>28 distinct (Airlines … Wireless Telephone Service)</td>
+</tr>
+<tr>
+<td><code>company</code></td>
+<td>Name as published; differs from Compustat/CRSP spelling (legal suffixes, 'The', renames)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>196 distinct (All Others … The Firm 0134 Inc.)</td>
+</tr>
+<tr>
+<td><code>parent_company</code></td>
+<td>For brand-level rows only: the parent firm's published name (blank otherwise)</td>
+<td></td>
+<td>text</td>
+<td>96.9%</td>
+<td>3 distinct; most common: Firm 0135 (3), Firm 0117 (2), Firm 0067 (2)</td>
+</tr>
+<tr>
+<td><code>y1994</code></td>
+<td>Published score for 1994 (baseline, released Q4 1994); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>43.9%</td>
+<td>29 distinct; most common: 74 (12), 73 (12), 81 (11)</td>
+</tr>
+<tr>
+<td><code>y1995</code></td>
+<td>Published score for 1995 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>33.6%</td>
+<td>30 distinct; most common: 79 (11), 74 (11), 70 (10)</td>
+</tr>
+<tr>
+<td><code>y1996</code></td>
+<td>Published score for 1996 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>28.3%</td>
+<td>31 distinct; most common: 73 (14), 75 (13), 77 (11)</td>
+</tr>
+<tr>
+<td><code>y1997</code></td>
+<td>Published score for 1997 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>22.0%</td>
+<td>31 distinct; most common: 71 (11), 72 (11), 78 (11)</td>
+</tr>
+<tr>
+<td><code>y1998</code></td>
+<td>Published score for 1998 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>18.8%</td>
+<td>31 distinct; most common: 73 (14), 67 (12), 76 (12)</td>
+</tr>
+<tr>
+<td><code>y1999</code></td>
+<td>Published score for 1999 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>22.0%</td>
+<td>29 distinct; most common: 75 (15), 77 (13), 80 (13)</td>
+</tr>
+<tr>
+<td><code>y2000</code></td>
+<td>Published score for 2000 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>23.3%</td>
+<td>30 distinct; most common: 76 (20), 81 (11), 73 (10)</td>
+</tr>
+<tr>
+<td><code>y2001</code></td>
+<td>Published score for 2001 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>25.1%</td>
+<td>32 distinct; most common: 76 (14), 73 (13), 80 (9)</td>
+</tr>
+<tr>
+<td><code>y2002</code></td>
+<td>Published score for 2002 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>30.0%</td>
+<td>32 distinct; most common: 73 (12), 70 (12), 79 (10)</td>
+</tr>
+<tr>
+<td><code>y2003</code></td>
+<td>Published score for 2003 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>37.2%</td>
+<td>32 distinct; most common: 74 (11), 77 (10), 76 (9)</td>
+</tr>
+<tr>
+<td><code>y2004</code></td>
+<td>Published score for 2004 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>45.3%</td>
+<td>33 distinct; most common: 74 (9), 81 (8), 73 (8)</td>
+</tr>
+<tr>
+<td><code>y2005</code></td>
+<td>Published score for 2005 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>52.5%</td>
+<td>30 distinct; most common: 77 (9), 73 (8), 78 (7)</td>
+</tr>
+<tr>
+<td><code>y2006</code></td>
+<td>Published score for 2006 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered</td>
+<td>integer 0-100 stored as text, or NM</td>
+<td>text</td>
+<td>64.1%</td>
+<td>28 distinct; most common: 77 (8), 75 (8), 83 (6)</td>
+</tr>
+<tr>
+<td><code>prev_year_pct_change</code></td>
+<td>Published % change 2005 to 2006 (derived column on the web table)</td>
+<td>percent</td>
+<td>float</td>
+<td>67.3%</td>
+<td>mean -0.096, sd 3.049, range [-6.2, 8.4]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>acsi_release_schedule.csv</code></summary><div class="inner">
+<p>Release date of each sector's scores in each ACSI year.</p>
+<ul>
+<li><strong>Mimics:</strong> ACSI release calendar (sector-specific release quarters)</li>
+<li><strong>Unit of observation:</strong> sector-year</li>
+<li><strong>Unique key:</strong> <code>sector</code>, <code>acsi_year</code></li>
+<li><strong>Rows × columns:</strong> 78 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sector</code></td>
+<td>ACSI-style economic sector</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (Finance &amp; Insurance … Transportation, Communications &amp; Utilities)</td>
+</tr>
+<tr>
+<td><code>acsi_year</code></td>
+<td>Year label of the scores (column yYYYY in acsi_scores_wide.csv)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,000, sd 3.766, range [1,994, 2,006]</td>
+</tr>
+<tr>
+<td><code>release_date</code></td>
+<td>Date the sector's scores were published</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1994-11-18 to 2006-11-19</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_daily.csv</code></summary><div class="inner">
+<p>Daily holding-period returns for the securities of ACSI firms, extracted only around the firms' ACSI windows to keep the file small.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP daily stock file (dsf), permno/date/ret</li>
+<li><strong>Unit of observation:</strong> security-trading day</li>
+<li><strong>Unique key:</strong> <code>permno</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 358,232 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP-style permanent security number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>173 distinct (90,001 … 90,180)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Trading date (weekdays; holidays are not removed)</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1993-10-01 to 2006-12-29</td>
+</tr>
+<tr>
+<td><code>ret</code></td>
+<td>Holding-period return including dividends; missing on a few days</td>
+<td>decimal (0.01 = 1%)</td>
+<td>float</td>
+<td>0.0%</td>
+<td>mean 0.000639, sd 0.024, range [-0.561, 0.612]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_stocknames.csv</code></summary><div class="inner">
+<p>Name/exchange history of each security; one row per period with constant attributes.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP stocknames / msenames</li>
+<li><strong>Unit of observation:</strong> security-name period</li>
+<li><strong>Unique key:</strong> <code>permno</code>, <code>namedt</code></li>
+<li><strong>Rows × columns:</strong> 185 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP-style permanent security number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>173 distinct (90,001 … 90,180)</td>
+</tr>
+<tr>
+<td><code>namedt</code></td>
+<td>First date the row is valid</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>27 distinct (1993-01-04 … 2002-09-26)</td>
+</tr>
+<tr>
+<td><code>nameenddt</code></td>
+<td>Last date the row is valid</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1995-04-20 to 2007-06-29</td>
+</tr>
+<tr>
+<td><code>comnam</code></td>
+<td>Company name on CRSP</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>170 distinct; most common: FIRM 0105 INDUSTRIES INC (2), FIRM 0132 CORP (2), FIRM 0151 INDUSTRIES INC (2)</td>
+</tr>
+<tr>
+<td><code>shrcls</code></td>
+<td>Share class (A/B) for firms with two listed classes; blank otherwise</td>
+<td></td>
+<td>text</td>
+<td>96.8%</td>
+<td>2 distinct; most common: A (3), B (3)</td>
+</tr>
+<tr>
+<td><code>exchcd</code></td>
+<td>Exchange code</td>
+<td>1 = NYSE, 2 = AMEX, 3 = NASDAQ</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.654, sd 0.853, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>shrcd</code></td>
+<td>Share code</td>
+<td>10/11 = ordinary common shares, 31 = ADR</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 11, sd 2.137, range [10, 31]</td>
+</tr>
+<tr>
+<td><code>siccd</code></td>
+<td>SIC code according to CRSP (can differ from Compustat's)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4,413.3, sd 1,585.9, range [100, 9,997]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ccm_link.csv</code></summary><div class="inner">
+<p>Links between Compustat gvkeys and CRSP permnos with validity dates.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP/Compustat Merged link history (ccmxpf_linktable)</li>
+<li><strong>Unit of observation:</strong> link period</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>linkdt</code>, <code>linkprim</code></li>
+<li><strong>Rows × columns:</strong> 187 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>170 distinct (900,001 … 900,170)</td>
+</tr>
+<tr>
+<td><code>lpermno</code></td>
+<td>Linked CRSP permno (blank for 'NR' rows)</td>
+<td></td>
+<td>integer</td>
+<td>7.5%</td>
+<td>mean 90,090.9, sd 52.056, range [90,001, 90,180]</td>
+</tr>
+<tr>
+<td><code>linktype</code></td>
+<td>Link type</td>
+<td>LC/LU = usable links, NR = no CRSP security in that period</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: LC (106), LU (67), NR (14)</td>
+</tr>
+<tr>
+<td><code>linkprim</code></td>
+<td>Primary-link flag</td>
+<td>P = primary, C = primary (Compustat), J = secondary class</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3 distinct (C … P)</td>
+</tr>
+<tr>
+<td><code>linkdt</code></td>
+<td>First date of the link</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>16 distinct (1990-01-01 … 2002-09-26)</td>
+</tr>
+<tr>
+<td><code>linkenddt</code></td>
+<td>Last date of the link (blank = still active at the end of the data)</td>
+<td></td>
+<td>date</td>
+<td>39.0%</td>
+<td>1995-04-20 to 2006-06-30</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_company.csv</code></summary><div class="inner">
+<p>Header information for every Compustat firm in the extract (ACSI firms and other firms in the same SIC4 industries).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat company file (header SIC)</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 1,076 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,076 distinct (900,001 … 901,126)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Company name (Compustat spelling, upper case)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1076 distinct; most common: FIRM 0059 GROUP INC (1), FIRM 2554 CORP (1), FIRM 2540 INDUSTRIES INC (1)</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>55 distinct (100 … 9,997)</td>
+</tr>
+<tr>
+<td><code>fic</code></td>
+<td>Country of incorporation (ISO-3)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: USA (1074), DEU (1), JPN (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_quarterly.csv</code></summary><div class="inner">
+<p>Fiscal-quarter accounting items for ACSI firms and all other firms in their SIC4 industries; legacy DATA item numbers used in the paper's Appendix are given in brackets.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Quarterly (fundq)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal quarter (x format)</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>datadate</code>, <code>indfmt</code></li>
+<li><strong>Rows × columns:</strong> 43,242 × 18</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,076 distinct (900,001 … 901,126)</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal quarter-end date</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1993-01-31 to 2006-12-31</td>
+</tr>
+<tr>
+<td><code>fyearq</code></td>
+<td>Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,999.6, sd 3.957, range [1,992, 2,007]</td>
+</tr>
+<tr>
+<td><code>fqtr</code></td>
+<td>Fiscal quarter</td>
+<td>1-4</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.5, sd 1.118, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.497, sd 3.97, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>datacqtr</code></td>
+<td>Calendar quarter the fiscal quarter is assigned to (synthetic rule: the quarter holding most of its months)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>57 distinct; most common: 2003Q2 (824), 2003Q4 (823), 2003Q3 (823)</td>
+</tr>
+<tr>
+<td><code>datafqtr</code></td>
+<td>Fiscal year and quarter label</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>59 distinct; most common: 2003Q3 (821), 2003Q2 (821), 2003Q1 (820)</td>
+</tr>
+<tr>
+<td><code>indfmt</code></td>
+<td>Industry format of the record</td>
+<td>INDL = industrial, FS = financial services duplicate</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (FS … INDL)</td>
+</tr>
+<tr>
+<td><code>saleq</code></td>
+<td>Sales/turnover, quarterly [DATA2]</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 3,542.8, sd 7,895.8, range [10.43, 135,116.4]</td>
+</tr>
+<tr>
+<td><code>xrdq</code></td>
+<td>R&amp;D expense, quarterly [DATA4]; missing when not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>23.8%</td>
+<td>mean 71.54, sd 266.6, range [0, 4,560.5]</td>
+</tr>
+<tr>
+<td><code>oibdpq</code></td>
+<td>Operating income before depreciation, quarterly [DATA21]</td>
+<td>USD millions</td>
+<td>float</td>
+<td>1.2%</td>
+<td>mean 272.8, sd 1,880.9, range [-44,701.7, 30,250.7]</td>
+</tr>
+<tr>
+<td><code>atq</code></td>
+<td>Total assets [DATA44]</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0.6%</td>
+<td>mean 34,965.3, sd 159,370.6, range [57.991, 3.35e+06]</td>
+</tr>
+<tr>
+<td><code>actq</code></td>
+<td>Current assets [DATA40]; missing for banks and insurers</td>
+<td>USD millions</td>
+<td>float</td>
+<td>15.6%</td>
+<td>mean 3,389.9, sd 6,427.6, range [8.119, 76,514.2]</td>
+</tr>
+<tr>
+<td><code>lctq</code></td>
+<td>Current liabilities [DATA49]; missing for banks and insurers</td>
+<td>USD millions</td>
+<td>float</td>
+<td>15.3%</td>
+<td>mean 2,879.7, sd 5,351.5, range [8.238, 82,293.5]</td>
+</tr>
+<tr>
+<td><code>dlttq</code></td>
+<td>Long-term debt [DATA51]</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0.5%</td>
+<td>mean 6,426.2, sd 26,314.7, range [0, 539,090.4]</td>
+</tr>
+<tr>
+<td><code>cshoq</code></td>
+<td>Common shares outstanding [DATA61]</td>
+<td>millions of shares</td>
+<td>float</td>
+<td>0</td>
+<td>mean 770.4, sd 2,021.7, range [0.61, 64,938.2]</td>
+</tr>
+<tr>
+<td><code>prccq</code></td>
+<td>Closing share price at quarter end [DATA14]</td>
+<td>USD</td>
+<td>float</td>
+<td>0.3%</td>
+<td>mean 88.401, sd 1,040.5, range [0.011, 64,596.8]</td>
+</tr>
+<tr>
+<td><code>dvy</code></td>
+<td>Cash dividends, YEAR-TO-DATE within the fiscal year [DATA89]</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0.8%</td>
+<td>mean 448.2, sd 3,122.2, range [0, 169,070.0]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ff_factors_daily.csv</code></summary><div class="inner">
+<p>Daily factor returns and risk-free rate in the layout of the Fama-French data library.</p>
+<ul>
+<li><strong>Mimics:</strong> Kenneth French data library: daily 3 factors + momentum</li>
+<li><strong>Unit of observation:</strong> trading day</li>
+<li><strong>Unique key:</strong> <code>date</code></li>
+<li><strong>Rows × columns:</strong> 3,781 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>date</code></td>
+<td>Trading date</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1993-01-01 to 2007-06-29</td>
+</tr>
+<tr>
+<td><code>mkt_rf</code></td>
+<td>Value-weighted market return minus the risk-free rate</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.035, sd 1.024, range [-11.023, 7.04]</td>
+</tr>
+<tr>
+<td><code>smb</code></td>
+<td>Small-minus-big size factor</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.002, sd 0.546, range [-2.681, 4.864]</td>
+</tr>
+<tr>
+<td><code>hml</code></td>
+<td>High-minus-low book-to-market factor</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.021, sd 0.528, range [-2.779, 2.817]</td>
+</tr>
+<tr>
+<td><code>rf</code></td>
+<td>Daily risk-free rate (one-month T-bill)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.015, sd 0.006, range [0.004, 0.024]</td>
+</tr>
+<tr>
+<td><code>umd</code></td>
+<td>Momentum factor (up minus down)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.026, sd 0.771, range [-5.469, 9.798]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>vol_index_daily.csv</code></summary><div class="inner">
+<p>Daily close of an implied-volatility index, for the aggregate-volatility robustness check.</p>
+<ul>
+<li><strong>Mimics:</strong> Option-implied volatility index on the US market (VIX-style)</li>
+<li><strong>Unit of observation:</strong> trading day</li>
+<li><strong>Unique key:</strong> <code>date</code></li>
+<li><strong>Rows × columns:</strong> 3,781 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>date</code></td>
+<td>Trading date</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>1993-01-01 to 2007-06-29</td>
+</tr>
+<tr>
+<td><code>vol_index</code></td>
+<td>Index level (annualised implied volatility)</td>
+<td>percentage points</td>
+<td>float</td>
+<td>0</td>
+<td>mean 19.229, sd 8.825, range [6.01, 63.97]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../a_srivastava_shervani_fahey_1998/index.html"><span class="label">← Previous</span>Srivastava, Shervani &amp; Fahey (1998)</a>
+<a href="../c_chakravarty_grewal_2016/index.html" style="text-align:right"><span class="label">Next →</span>Chakravarty &amp; Grewal (2016)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

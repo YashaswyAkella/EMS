@@ -1,0 +1,144 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,160,0,,,,,"160 distinct (900,001 … 900,160)"
+compustat_company.csv,conm,Synthetic company name,,text,160,0,,,,,"160 distinct; most common: FIRM 5214 GROUP INC (1), FIRM 5122 GROUP INC (1), FIRM 5138 GROUP INC (1)"
+compustat_company.csv,sic,"Standard Industrial Classification code (real codes, synthetic firms)",4-digit SIC,identifier/code,160,0,,,,,"14 distinct (2,033 … 7,372)"
+compustat_company.csv,fyr_current,Current fiscal-year-end month,1-12,integer,160,0,10.275,2.8855528230028358,3.0,12.0,"mean 10.275, sd 2.886, range [3, 12]"
+compustat_company.csv,ipodate,IPO date for firms that listed after 2005; empty otherwise,YYYY-MM-DD,date,160,132,,,,,2006-01-15 to 2012-12-15
+compustat_quarterly.csv,gvkey,Firm key,,identifier/code,8883,0,,,,,"160 distinct (900,001 … 900,160)"
+compustat_quarterly.csv,datadate,Fiscal quarter end,YYYY-MM-DD,date,8883,0,,,,,2005-03-31 to 2019-12-31
+compustat_quarterly.csv,fyearq,Fiscal year (Compustat convention: years ending January-May belong to the previous year),,integer,8883,0,2012.036361589553,4.268637099745562,2004.0,2020.0,"mean 2,012.0, sd 4.269, range [2,004, 2,020]"
+compustat_quarterly.csv,fqtr,Fiscal quarter,1-4,integer,8883,0,2.4987053923224134,1.1179451221351222,1.0,4.0,"mean 2.499, sd 1.118, range [1, 4]"
+compustat_quarterly.csv,fyr,Fiscal-year-end month,1-12,integer,8883,0,10.276258020938872,2.868664275195047,3.0,12.0,"mean 10.276, sd 2.869, range [3, 12]"
+compustat_quarterly.csv,rdq,Earnings announcement date,YYYY-MM-DD,date,8883,0,,,,,2005-04-25 to 2020-03-19
+compustat_quarterly.csv,saleq,Net sales,USD millions,float,8883,0,1260.734107171001,2166.9817947155375,10.924,22063.245,"mean 1,260.7, sd 2,167.0, range [10.924, 22,063.2]"
+compustat_quarterly.csv,cogsq,Cost of goods sold,USD millions,float,8883,0,653.8781191039063,1171.0757576980677,7.516,12505.426,"mean 653.9, sd 1,171.1, range [7.516, 12,505.4]"
+compustat_quarterly.csv,xsgaq,"Selling, general and administrative expense (includes advertising)",USD millions,float,8883,0,342.91786040752004,611.0646489305665,2.541,7069.05,"mean 342.9, sd 611.1, range [2.541, 7,069.1]"
+compustat_quarterly.csv,dpq,Depreciation and amortisation,USD millions,float,8883,0,45.55507261060452,68.23152439008126,0.237,589.968,"mean 45.555, sd 68.232, range [0.237, 590.0]"
+compustat_quarterly.csv,oiadpq,Operating income after depreciation,USD millions,float,8883,0,218.383055836992,485.820829515423,-87.892,9219.0,"mean 218.4, sd 485.8, range [-87.892, 9,219]"
+compustat_quarterly.csv,niq,Net income,USD millions,float,8883,0,143.71381695373185,340.4728230506748,-85.922,6593.291,"mean 143.7, sd 340.5, range [-85.922, 6,593.3]"
+compustat_quarterly.csv,invtq,Inventories (missing for some service firms),USD millions,float,8883,736,324.36441745427766,750.4747448278501,0.449,7117.531,"mean 324.4, sd 750.5, range [0.449, 7,117.5]"
+compustat_quarterly.csv,rectq,Receivables,USD millions,float,8883,0,526.970300686705,998.5642084138663,4.572,15468.066,"mean 527.0, sd 998.6, range [4.572, 15,468.1]"
+compustat_quarterly.csv,apq,Accounts payable,USD millions,float,8883,0,318.99086873803896,548.1285091095999,4.04,5990.201,"mean 319.0, sd 548.1, range [4.04, 5,990.2]"
+compustat_quarterly.csv,atq,Total assets,USD millions,float,8883,0,6612.323553078915,10540.183554163108,41.13,141474.795,"mean 6,612.3, sd 10,540.2, range [41.13, 141,474.8]"
+compustat_quarterly.csv,ltq,Total liabilities,USD millions,float,8883,0,3549.810211077339,5406.795763587963,18.948,68012.316,"mean 3,549.8, sd 5,406.8, range [18.948, 68,012.3]"
+compustat_quarterly.csv,ceqq,Common equity,USD millions,float,8883,0,3062.5133465045587,5220.695781018145,22.181,73462.479,"mean 3,062.5, sd 5,220.7, range [22.181, 73,462.5]"
+compustat_quarterly.csv,ppentq,"Net property, plant and equipment",USD millions,float,8883,0,1864.2680757626927,2860.8918382076336,7.403,22635.967,"mean 1,864.3, sd 2,860.9, range [7.403, 22,636.0]"
+compustat_quarterly.csv,cshoq,Common shares outstanding (empty before the IPO),millions,float,8883,150,213.46481392419557,478.89638170034806,1.32,6547.63,"mean 213.5, sd 478.9, range [1.32, 6,547.6]"
+compustat_quarterly.csv,prccq,Share price at quarter end (empty before the IPO),USD,float,8883,150,64.94802347417841,87.97070345577121,1.225,1924.243,"mean 64.948, sd 87.971, range [1.225, 1,924.2]"
+compustat_quarterly.csv,oancfy,"Operating cash flow, fiscal year to date",USD millions,float,8883,112,458.5324730361418,1013.5862278107294,-469.08,20376.161,"mean 458.5, sd 1,013.6, range [-469.1, 20,376.2]"
+compustat_quarterly.csv,capxy,"Capital expenditure, fiscal year to date",USD millions,float,8883,112,191.51562284802188,337.580578035871,0.494,4628.581,"mean 191.5, sd 337.6, range [0.494, 4,628.6]"
+compustat_annual.csv,gvkey,Firm key,,identifier/code,2165,0,,,,,"160 distinct (900,001 … 900,160)"
+compustat_annual.csv,datadate,Fiscal year end,YYYY-MM-DD,date,2165,0,,,,,2005-12-31 to 2019-12-31
+compustat_annual.csv,fyear,Fiscal year,,integer,2165,0,2012.042494226328,4.186065837460429,2005.0,2019.0,"mean 2,012.0, sd 4.186, range [2,005, 2,019]"
+compustat_annual.csv,fyr,Fiscal-year-end month,1-12,integer,2165,0,10.356581986143187,2.826034129885869,3.0,12.0,"mean 10.357, sd 2.826, range [3, 12]"
+compustat_annual.csv,sale,Net sales,USD millions,float,2165,0,4999.826809237875,8453.473427009207,44.191,73235.912,"mean 4,999.8, sd 8,453.5, range [44.191, 73,235.9]"
+compustat_annual.csv,xad,Advertising expense (missing when not disclosed),USD millions,float,2165,770,244.44734623655916,495.86667112590635,1.116,4141.947,"mean 244.4, sd 495.9, range [1.116, 4,141.9]"
+compustat_annual.csv,xrd,R&D expense (missing when not disclosed),USD millions,float,2165,746,267.86278858350954,589.1710346081436,2.909,8788.309,"mean 267.9, sd 589.2, range [2.909, 8,788.3]"
+compustat_annual.csv,emp,Employees,thousands,float,2165,0,17.07634133949192,29.685287070201486,0.129,327.304,"mean 17.076, sd 29.685, range [0.129, 327.3]"
+compustat_annual.csv,at,Total assets,USD millions,float,2165,0,6720.433367667437,10552.594041221384,41.13,132589.561,"mean 6,720.4, sd 10,552.6, range [41.13, 132,589.6]"
+compustat_annual.csv,ceq,Common equity,USD millions,float,2165,0,3115.8538572748266,5232.398302769844,22.181,68848.715,"mean 3,115.9, sd 5,232.4, range [22.181, 68,848.7]"
+ccm_link.csv,gvkey,Firm key,,identifier/code,164,0,,,,,"160 distinct (900,001 … 900,160)"
+ccm_link.csv,lpermno,Linked security key (permno),,identifier/code,164,0,,,,,"164 distinct (90,001 … 90,164)"
+ccm_link.csv,linktype,Link type,LC / LU,text,164,0,,,,,"2 distinct; most common: LC (106), LU (58)"
+ccm_link.csv,linkprim,Primary link flag,P,text,164,0,,,,,1 distinct; most common: P (164)
+ccm_link.csv,linkdt,First date the link is valid,YYYY-MM-DD,date,164,0,,,,,1990-01-01 to 2016-07-01
+ccm_link.csv,linkenddt,Last date the link is valid; empty = still valid,YYYY-MM-DD,date,164,140,,,,,2009-04-30 to 2018-10-31
+crsp_monthly.csv,permno,Synthetic CRSP-style security key,,identifier/code,29356,0,,,,,"164 distinct (90,001 … 90,164)"
+crsp_monthly.csv,date,Month end,YYYY-MM-DD,date,29356,0,,,,,2003-01-31 to 2019-12-31
+crsp_monthly.csv,ret,Holding-period return including dividends,decimal,float,29356,164,0.011135898191285283,0.10594812365770953,-0.47857,0.92224,"mean 0.011, sd 0.106, range [-0.479, 0.922]"
+crsp_monthly.csv,prc,Price at month end (not adjusted for splits),USD,float,29356,0,62.00032824635509,82.51289830330282,1.156,1924.243,"mean 62, sd 82.513, range [1.156, 1,924.2]"
+crsp_monthly.csv,shrout,Shares outstanding,thousands,integer,29356,0,211350.76236544488,471662.2466568626,1320.0,6547630.0,"mean 211,350.8, sd 471,662.2, range [1,320, 6,547,630]"
+ff_factors_monthly.csv,date,Month end,YYYY-MM-DD,date,204,0,,,,,2003-01-31 to 2019-12-31
+ff_factors_monthly.csv,mkt_rf,Market excess return,percent,float,204,0,1.0035784313725489,3.6690009430261243,-8.88,10.99,"mean 1.004, sd 3.669, range [-8.88, 10.99]"
+ff_factors_monthly.csv,smb,Size factor,percent,float,204,0,0.5858823529411764,2.304297913202738,-5.39,7.4,"mean 0.586, sd 2.304, range [-5.39, 7.4]"
+ff_factors_monthly.csv,hml,Value factor,percent,float,204,0,0.053970588235294145,2.9003482751830494,-7.79,8.09,"mean 0.054, sd 2.9, range [-7.79, 8.09]"
+ff_factors_monthly.csv,rf,One-month risk-free rate,percent,float,204,0,0.11764705882352941,0.12051757405595083,0.01,0.35,"mean 0.118, sd 0.121, range [0.01, 0.35]"
+brand_ownership.csv,brand_id,Synthetic brand key,,identifier/code,405,0,,,,,353 distinct (BR0001 … BR0353)
+brand_ownership.csv,brand_name,Synthetic brand name,,text,405,0,,,,,"353 distinct; most common: BRAND 6442 (3), BRAND 1967 (3), BRAND 1293 (2)"
+brand_ownership.csv,category,Category the brand competes in,,text,405,0,,,,,"8 distinct; most common: Food and beverages (82), Household and personal care (71), Consumer electronics (53)"
+brand_ownership.csv,gvkey,Owner firm; empty when the owner is outside the sample,,identifier/code,405,40,,,,,"160 distinct (900,001 … 900,160)"
+brand_ownership.csv,owned_from,Start of the spell; empty = owned before the panel starts,YYYY-MM-DD,identifier/code,405,353,,,,,11 distinct (2009-01-01 … 2019-01-01)
+brand_ownership.csv,owned_to,End of the spell; empty = still owned,YYYY-MM-DD,date,405,353,,,,,2008-12-31 to 2018-12-31
+brand_ownership.csv,owner_note,Comment on the ownership spell,,text,405,365,,,,,1 distinct; most common: acquired by a company outside the sample (40)
+brand_tracker_annual.csv,brand_id,Brand key,,identifier/code,5163,0,,,,,353 distinct (BR0001 … BR0353)
+brand_tracker_annual.csv,survey_year,Survey wave,,integer,5163,0,2012.12376525276,4.2940610709571185,2005.0,2019.0,"mean 2,012.1, sd 4.294, range [2,005, 2,019]"
+brand_tracker_annual.csv,fieldwork_month,Month of fieldwork,3-5,integer,5163,0,3.986829362773581,0.8124258255021066,3.0,5.0,"mean 3.987, sd 0.812, range [3, 5]"
+brand_tracker_annual.csv,n_respondents,Category buyers interviewed,count,integer,5163,0,946.4772419136161,316.8354427873593,400.0,1499.0,"mean 946.5, sd 316.8, range [400, 1,499]"
+brand_tracker_annual.csv,n_buyers,"Respondents who bought the brand in the last 12 months (base for satisfaction, repeat intent, NPS)",count,integer,5163,0,149.36374201045905,96.14241512139544,30.0,779.0,"mean 149.4, sd 96.142, range [30, 779]"
+brand_tracker_annual.csv,aware_pct,Aided awareness,percent of respondents,float,5163,0,71.07363935696301,13.442253136120055,24.0,98.4,"mean 71.074, sd 13.442, range [24, 98.4]"
+brand_tracker_annual.csv,bought_12m_pct,Bought in the last 12 months,percent of respondents,float,5163,0,15.85719542901414,8.355395078963898,1.6,62.2,"mean 15.857, sd 8.355, range [1.6, 62.2]"
+brand_tracker_annual.csv,repeat_intent_pct,Will buy the brand again,percent of buyers,float,5163,0,64.31748983149332,13.43666497486228,12.8,96.1,"mean 64.317, sd 13.437, range [12.8, 96.1]"
+brand_tracker_annual.csv,quality_mean,Perceived quality,"mean, 1-10",float,5163,0,6.608278132868487,0.8189228512527865,3.85,9.54,"mean 6.608, sd 0.819, range [3.85, 9.54]"
+brand_tracker_annual.csv,value_mean,Value for money,"mean, 1-10",float,5163,0,6.233201626961068,0.8648328360944227,3.01,9.5,"mean 6.233, sd 0.865, range [3.01, 9.5]"
+brand_tracker_annual.csv,satisfaction_mean,Overall satisfaction among buyers (scale in satisfaction_scale),mean,float,5163,0,5.4165388340112335,1.7440154854128707,2.5,9.32,"mean 5.417, sd 1.744, range [2.5, 9.32]"
+brand_tracker_annual.csv,satisfaction_scale,Answer scale used that wave,"1-5 until 2011, 1-10 from 2012",text,5163,0,,,,,"2 distinct; most common: 1-10 (2821), 1-5 (2342)"
+brand_tracker_annual.csv,nps,Net promoter score among buyers,-100 to 100,float,5163,0,12.132713538640324,22.081701716447757,-73.1,83.2,"mean 12.133, sd 22.082, range [-73.1, 83.2]"
+channel_partner_survey.csv,response_id,Response ID,,identifier/code,7804,0,,,,,"7,804 distinct (CP00001 … CP07804)"
+channel_partner_survey.csv,survey_year,Survey year,,integer,7804,0,2012.1009738595592,4.221024627279122,2005.0,2019.0,"mean 2,012.1, sd 4.221, range [2,005, 2,019]"
+channel_partner_survey.csv,gvkey,Supplier rated,,identifier/code,7804,0,,,,,"83 distinct (900,001 … 900,160)"
+channel_partner_survey.csv,partner_type,Type of partner,,text,7804,0,,,,,"5 distinct; most common: grocery chain (2225), specialty retailer (1684), mass merchant (1638)"
+channel_partner_survey.csv,partner_size,Partner size band,small / medium / large,text,7804,0,,,,,"3 distinct; most common: medium (3087), small (2377), large (2340)"
+channel_partner_survey.csv,trust,We trust this supplier to act in our interest,1 = strongly disagree ... 7 = strongly agree,integer,7804,0,4.530753459764224,1.1517900955259797,1.0,7.0,"mean 4.531, sd 1.152, range [1, 7]"
+channel_partner_survey.csv,commitment,We want to keep working with this supplier for the long term,1 = strongly disagree ... 7 = strongly agree,integer,7804,0,4.307534597642235,1.1664011872197377,1.0,7.0,"mean 4.308, sd 1.166, range [1, 7]"
+channel_partner_survey.csv,info_sharing,This supplier shares sales and planning information with us,1 = strongly disagree ... 7 = strongly agree,integer,7804,0,4.498077908764736,1.240262400697968,1.0,7.0,"mean 4.498, sd 1.24, range [1, 7]"
+channel_partner_survey.csv,auto_replenishment,Orders from this supplier are replenished automatically (EDI/VMI),Yes / No / Don't know,text,7804,0,,,,,"3 distinct; most common: No (3996), Yes (3501), Don't know (307)"
+channel_partner_survey.csv,pct_volume_on_promotion,Share of the supplier's volume we sell on promotion (answers rounded by respondents),percent,integer,7804,0,30.080727831881088,11.86773589968108,-0.0,70.0,"mean 30.081, sd 11.868, range [0, 70]"
+channel_partner_survey.csv,shelf_share_pct,Supplier's share of our shelf space in its category,percent,float,7804,0,12.40839313172732,7.792721790984478,0.9,61.1,"mean 12.408, sd 7.793, range [0.9, 61.1]"
+channel_partner_survey.csv,expand_assortment,We plan to list more of this supplier's products next year,1 = strongly disagree ... 7 = strongly agree,integer,7804,0,4.109174782162993,1.2546457604891188,1.0,7.0,"mean 4.109, sd 1.255, range [1, 7]"
+manager_survey.csv,response_id,Response ID,,identifier/code,165,0,,,,,165 distinct (KI0001 … KI0165)
+manager_survey.csv,gvkey,Firm of the informant,,identifier/code,165,0,,,,,"125 distinct (900,001 … 900,159)"
+manager_survey.csv,survey_date,Date the questionnaire was completed,YYYY-MM-DD,date,165,0,,,,,2012-03-01 to 2012-06-28
+manager_survey.csv,respondent_role,Informant's position,,text,165,0,,,,,"5 distinct; most common: VP marketing (54), CMO (54), Brand director (21)"
+manager_survey.csv,years_in_firm,Informant's tenure,years,integer,165,0,13.115151515151515,7.056743929422391,1.0,24.0,"mean 13.115, sd 7.057, range [1, 24]"
+manager_survey.csv,conv1,Our customer and partner relationships let us move quickly on new market opportunities,1 = strongly disagree ... 7 = strongly agree,integer,165,5,4.39375,1.3509692537316684,1.0,7.0,"mean 4.394, sd 1.351, range [1, 7]"
+manager_survey.csv,conv2,We can turn what we know about customers into offers they value,1 = strongly disagree ... 7 = strongly agree,integer,165,5,4.21875,1.226909370643808,1.0,7.0,"mean 4.219, sd 1.227, range [1, 7]"
+manager_survey.csv,conv3,Our relationships help us neutralise competitors' moves,1 = strongly disagree ... 7 = strongly agree,integer,165,2,4.355828220858895,1.308476550760472,1.0,7.0,"mean 4.356, sd 1.308, range [1, 7]"
+manager_survey.csv,rare1,Few competitors have relationships with customers like ours,1 = strongly disagree ... 7 = strongly agree,integer,165,6,4.056603773584905,1.2285902336679038,1.0,7.0,"mean 4.057, sd 1.229, range [1, 7]"
+manager_survey.csv,rare2,Our knowledge of customers is unusual in this industry,1 = strongly disagree ... 7 = strongly agree,integer,165,7,4.018987341772152,1.1809071272334881,1.0,7.0,"mean 4.019, sd 1.181, range [1, 7]"
+manager_survey.csv,rare3_r,Several competitors have very similar customer relationships (reverse-worded),1 = strongly disagree ... 7 = strongly agree,integer,165,6,4.150943396226415,1.2075117172966252,1.0,7.0,"mean 4.151, sd 1.208, range [1, 7]"
+manager_survey.csv,inim1,It would take a rival many years to build relationships like ours,1 = strongly disagree ... 7 = strongly agree,integer,165,3,4.0246913580246915,1.2607333825644613,1.0,7.0,"mean 4.025, sd 1.261, range [1, 7]"
+manager_survey.csv,inim2,Our customer knowledge is hard for others to copy,1 = strongly disagree ... 7 = strongly agree,integer,165,5,4.10625,1.1847929256750138,1.0,7.0,"mean 4.106, sd 1.185, range [1, 7]"
+manager_survey.csv,inim3,Rivals who tried to copy our relationships have failed,1 = strongly disagree ... 7 = strongly agree,integer,165,1,3.981707317073171,1.2258592127633106,1.0,7.0,"mean 3.982, sd 1.226, range [1, 7]"
+manager_survey.csv,nsub1,There is no other way for rivals to reach our customers as effectively,1 = strongly disagree ... 7 = strongly agree,integer,165,5,3.81875,1.191541863544298,1.0,7.0,"mean 3.819, sd 1.192, range [1, 7]"
+manager_survey.csv,nsub2_r,Rivals can get the same results with different resources (reverse-worded),1 = strongly disagree ... 7 = strongly agree,integer,165,4,3.900621118012422,1.194806307231946,1.0,7.0,"mean 3.901, sd 1.195, range [1, 7]"
+manager_survey.csv,nsub3,Nothing a rival owns could replace what our relationships do for us,1 = strongly disagree ... 7 = strongly agree,integer,165,3,3.8395061728395063,1.2255741726866998,1.0,7.0,"mean 3.84, sd 1.226, range [1, 7]"
+manager_survey.csv,know1,We know how our customers' needs will change,1 = strongly disagree ... 7 = strongly agree,integer,165,3,4.41358024691358,1.2641500310381872,2.0,7.0,"mean 4.414, sd 1.264, range [2, 7]"
+manager_survey.csv,know2,We collect and share competitor intelligence systematically,1 = strongly disagree ... 7 = strongly agree,integer,165,4,4.3229813664596275,1.1758108078686036,2.0,7.0,"mean 4.323, sd 1.176, range [2, 7]"
+manager_survey.csv,know3,We understand our channel partners' economics,1 = strongly disagree ... 7 = strongly agree,integer,165,4,4.509316770186335,1.2202356966092671,2.0,7.0,"mean 4.509, sd 1.22, range [2, 7]"
+manager_survey.csv,know4,We anticipate how our industry will evolve,1 = strongly disagree ... 7 = strongly agree,integer,165,6,4.408805031446541,1.0978335194510231,2.0,7.0,"mean 4.409, sd 1.098, range [2, 7]"
+manager_survey.csv,stock_customer,Strength of our customer relationships compared with rivals,1 = much weaker ... 7 = much stronger,integer,165,5,4.30625,1.1546835173142602,2.0,7.0,"mean 4.306, sd 1.155, range [2, 7]"
+manager_survey.csv,flow_customer,Over the last three years our customer relationships have...,1 = weakened a lot ... 7 = strengthened a lot,integer,165,5,3.93125,1.2240867472446038,1.0,7.0,"mean 3.931, sd 1.224, range [1, 7]"
+manager_survey.csv,mr_budget_pct,Share of the marketing budget spent on market research and customer analytics,percent,float,165,0,6.525454545454547,3.108008038753739,2.1,18.9,"mean 6.525, sd 3.108, range [2.1, 18.9]"
+customer_kpis_quarterly.csv,gvkey,Firm key,,identifier/code,9645,0,,,,,"61 distinct (900,008 … 900,159)"
+customer_kpis_quarterly.csv,period_end,Calendar quarter end the metric refers to,YYYY-MM-DD,identifier/code,9645,0,,,,,60 distinct (2005-03-31 … 2019-12-31)
+customer_kpis_quarterly.csv,metric,Metric,subscribers_end / churn / arpu,identifier/code,9645,0,,,,,3 distinct (arpu … subscribers_end)
+customer_kpis_quarterly.csv,value,Value as disclosed,see unit,float,9645,0,2911.1145349922235,9523.14459990969,0.59,189737.9,"mean 2,911.1, sd 9,523.1, range [0.59, 189,737.9]"
+customer_kpis_quarterly.csv,unit,Unit of value,thousands / percent / USD per month,text,9645,0,,,,,"3 distinct; most common: percent (3236), USD per month (3218), thousands (3191)"
+customer_kpis_quarterly.csv,definition_note,Firm's own definition (churn is monthly for some firms and quarterly for others; some switch),,text,9645,0,,,,,"4 distinct; most common: average revenue per subscriber per month (3218), paying subscribers at period end (3191), average monthly churn (1933)"
+customer_kpis_quarterly.csv,source_doc,Filing the value was taken from,10-Q / 10-K,text,9645,0,,,,,"2 distinct; most common: 10-Q (7245), 10-K (2400)"
+product_launches.csv,launch_id,Launch ID,,identifier/code,1783,0,,,,,"1,783 distinct (L00001 … L01783)"
+product_launches.csv,gvkey,Launching firm,,identifier/code,1783,0,,,,,"156 distinct (900,001 … 900,160)"
+product_launches.csv,brand_id,"Parent brand (empty for new brands, which the brand tracker does not cover)",,identifier/code,1783,386,,,,,321 distinct (BR0001 … BR0353)
+product_launches.csv,launch_date,Launch date,YYYY-MM-DD,date,1783,0,,,,,2005-01-01 to 2018-12-26
+product_launches.csv,launch_type,Type of launch,line extension / brand extension / new brand,text,1783,0,,,,,"3 distinct; most common: line extension (947), brand extension (450), new brand (386)"
+product_launches.csv,category,Category,,text,1783,0,,,,,"8 distinct; most common: Food and beverages (544), Household and personal care (353), Software and online services (248)"
+product_launches.csv,alliance_id,Co-branding or co-marketing deal the launch was part of (join to alliances); empty if none,,identifier/code,1783,1651,,,,,99 distinct (AL0001 … AL0573)
+product_launches.csv,discontinued_date,Date the product was withdrawn; empty if still sold at the end of tracking,YYYY-MM-DD,date,1783,1243,,,,,2005-11-11 to 2020-01-27
+launch_sales_monthly.csv,launch_id,Launch ID,,identifier/code,52290,0,,,,,"1,783 distinct (L00001 … L01783)"
+launch_sales_monthly.csv,month,Calendar month,YYYY-MM,text,52290,0,,,,,"180 distinct; most common: 2011-03 (362), 2011-04 (360), 2011-06 (359)"
+launch_sales_monthly.csv,months_since_launch,Months since the launch month,0 = launch month,integer,52290,0,15.575023905144388,10.141918035016726,0.0,35.0,"mean 15.575, sd 10.142, range [0, 35]"
+launch_sales_monthly.csv,units_thousands,Units sold (or activations for subscription products),thousands,float,52290,0,31.169552495697076,55.049199366622304,0.0,1065.7,"mean 31.17, sd 55.049, range [0, 1,065.7]"
+launch_sales_monthly.csv,acv_distribution_pct,All-commodity-volume weighted distribution; empty for products not sold through retailers,percent,float,52290,14312,68.36600136921375,19.89000799567417,3.3,98.2,"mean 68.366, sd 19.89, range [3.3, 98.2]"
+alliances.csv,alliance_id,Alliance ID,,identifier/code,577,0,,,,,577 distinct (AL0001 … AL0577)
+alliances.csv,gvkey,Announcing sample firm,,identifier/code,577,0,,,,,"155 distinct (900,001 … 900,160)"
+alliances.csv,announce_date,Announcement date,YYYY-MM-DD,date,577,0,,,,,2006-01-16 to 2019-03-28
+alliances.csv,deal_type,Type of deal,,text,577,0,,,,,"5 distinct; most common: co-branding (156), co-marketing (144), international distribution (120)"
+alliances.csv,exclusive,Deal is exclusive,"1 = yes, 0 = no",binary 0/1,577,0,,,,,share = 1: 0.307
+alliances.csv,partner_gvkey,"Partner, if it is also a sample firm; empty otherwise",,identifier/code,577,443,,,,,"86 distinct (900,001 … 900,157)"
+alliances.csv,n_countries,Countries covered (international distribution deals only),count,integer,577,457,13.641666666666667,7.0398575154284915,2.0,25.0,"mean 13.642, sd 7.04, range [2, 25]"
+competitor_entries.csv,event_id,Event ID,,identifier/code,252,0,,,,,252 distinct (CE0001 … CE0252)
+competitor_entries.csv,gvkey,Incumbent sample firm affected,,identifier/code,252,0,,,,,"131 distinct (900,002 … 900,160)"
+competitor_entries.csv,entry_date,Date the entry was announced or the entrant launched,YYYY-MM-DD,date,252,0,,,,,2006-01-12 to 2019-03-08
+competitor_entries.csv,market,Market entered,,text,252,0,,,,,"8 distinct; most common: Food and beverages (46), Household and personal care (40), Telecom services (36)"
+competitor_entries.csv,entrant_type,Type of entrant,,text,252,0,,,,,"4 distinct; most common: new entrant (77), adjacent incumbent (67), foreign competitor (56)"
+competitor_entries.csv,entrant_scale,Size of the entry,small / large,text,252,0,,,,,"2 distinct; most common: small (166), large (86)"

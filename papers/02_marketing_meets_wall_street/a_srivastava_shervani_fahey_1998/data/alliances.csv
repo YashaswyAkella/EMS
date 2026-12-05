@@ -1,0 +1,578 @@
+alliance_id,gvkey,announce_date,deal_type,exclusive,partner_gvkey,n_countries
+AL0401,900112,2006-01-16,co-branding,0,,
+AL0064,900019,2006-01-19,international distribution,1,900035,23
+AL0454,900127,2006-01-20,retail partnership,0,,
+AL0288,900082,2006-02-09,co-branding,0,900126,
+AL0284,900081,2006-02-10,technology licensing,1,900102,
+AL0210,900060,2006-02-13,international distribution,1,,22
+AL0201,900059,2006-02-22,international distribution,0,,8
+AL0576,900160,2006-03-07,international distribution,0,,22
+AL0181,900052,2006-03-09,co-marketing,0,,
+AL0115,900034,2006-03-10,co-marketing,1,,
+AL0112,900033,2006-03-24,co-marketing,0,,
+AL0498,900141,2006-03-24,international distribution,1,900136,2
+AL0192,900056,2006-03-29,co-branding,0,,
+AL0230,900069,2006-04-06,retail partnership,0,900135,
+AL0131,900039,2006-04-21,co-marketing,1,,
+AL0439,900123,2006-04-27,co-branding,1,,
+AL0258,900075,2006-05-05,co-marketing,0,,
+AL0253,900075,2006-05-08,international distribution,1,,6
+AL0394,900111,2006-05-12,co-branding,0,,
+AL0507,900144,2006-05-17,co-branding,0,900128,
+AL0418,900116,2006-05-19,co-branding,0,,
+AL0259,900076,2006-05-31,co-marketing,0,,
+AL0229,900069,2006-06-06,co-branding,0,,
+AL0395,900112,2006-06-06,international distribution,0,900043,5
+AL0561,900157,2006-06-06,technology licensing,0,900105,
+AL0404,900112,2006-06-20,international distribution,0,,17
+AL0204,900059,2006-06-22,technology licensing,1,,
+AL0549,900154,2006-07-07,international distribution,0,900016,3
+AL0367,900105,2006-07-11,international distribution,0,,5
+AL0240,900072,2006-07-12,co-branding,0,900067,
+AL0441,900124,2006-07-19,retail partnership,1,,
+AL0410,900113,2006-07-25,co-marketing,0,,
+AL0393,900111,2006-07-28,co-marketing,0,,
+AL0522,900146,2006-08-04,technology licensing,0,,
+AL0125,900037,2006-08-10,retail partnership,0,900028,
+AL0548,900153,2006-08-10,co-marketing,1,,
+AL0292,900083,2006-08-23,international distribution,0,900103,15
+AL0427,900118,2006-09-04,co-branding,0,,
+AL0341,900097,2006-09-11,international distribution,0,900078,10
+AL0536,900149,2006-09-15,retail partnership,0,,
+AL0143,900043,2006-09-20,co-marketing,1,,
+AL0304,900087,2006-09-20,international distribution,0,,24
+AL0194,900056,2006-10-10,co-branding,1,,
+AL0307,900087,2006-10-23,co-branding,0,,
+AL0220,900066,2006-10-26,international distribution,0,,12
+AL0254,900075,2006-10-26,retail partnership,1,,
+AL0105,900029,2006-11-03,international distribution,0,,16
+AL0473,900133,2006-11-15,co-branding,0,900095,
+AL0460,900127,2006-11-16,co-branding,0,900130,
+AL0451,900125,2006-11-20,international distribution,0,900117,23
+AL0104,900029,2006-11-23,technology licensing,0,,
+AL0140,900043,2006-12-15,co-marketing,1,900121,
+AL0326,900092,2006-12-19,international distribution,1,,7
+AL0117,900035,2007-01-10,co-marketing,0,,
+AL0368,900105,2007-01-12,technology licensing,0,,
+AL0373,900106,2007-02-06,international distribution,0,,24
+AL0400,900112,2007-02-16,technology licensing,0,,
+AL0190,900056,2007-03-05,co-branding,0,,
+AL0032,900008,2007-03-09,international distribution,1,,2
+AL0265,900078,2007-03-13,retail partnership,0,,
+AL0523,900146,2007-03-16,technology licensing,0,,
+AL0137,900042,2007-03-29,co-marketing,0,,
+AL0267,900078,2007-04-05,technology licensing,1,,
+AL0161,900047,2007-04-06,co-branding,1,,
+AL0525,900146,2007-04-06,co-branding,0,,
+AL0202,900059,2007-04-13,retail partnership,0,,
+AL0273,900079,2007-04-18,co-branding,0,,
+AL0481,900135,2007-05-07,co-branding,0,900125,
+AL0159,900047,2007-05-14,international distribution,0,,16
+AL0250,900075,2007-06-08,co-branding,1,,
+AL0551,900154,2007-06-08,co-branding,0,900155,
+AL0006,900001,2007-06-15,international distribution,0,,23
+AL0193,900056,2007-06-25,co-marketing,0,,
+AL0003,900001,2007-06-28,co-branding,0,900033,
+AL0535,900148,2007-07-06,co-marketing,1,,
+AL0572,900160,2007-07-12,co-marketing,0,900010,
+AL0438,900122,2007-07-13,co-marketing,0,,
+AL0574,900160,2007-07-13,co-branding,0,,
+AL0513,900144,2007-07-16,co-branding,0,,
+AL0511,900144,2007-07-20,co-marketing,0,900103,
+AL0531,900147,2007-08-10,retail partnership,0,,
+AL0035,900010,2007-09-07,co-branding,1,,
+AL0402,900112,2007-09-18,technology licensing,1,900138,
+AL0564,900158,2007-09-18,technology licensing,0,900081,
+AL0334,900095,2007-10-12,co-marketing,0,,
+AL0541,900150,2007-11-05,technology licensing,0,,
+AL0225,900068,2007-11-06,technology licensing,1,,
+AL0329,900092,2007-11-12,co-branding,0,,
+AL0142,900043,2007-11-13,co-branding,0,,
+AL0364,900103,2007-11-14,international distribution,0,,9
+AL0480,900134,2007-11-22,co-marketing,0,,
+AL0063,900019,2007-11-23,technology licensing,1,,
+AL0150,900044,2007-11-23,co-branding,0,900134,
+AL0069,900020,2007-12-11,co-branding,0,,
+AL0366,900104,2007-12-12,technology licensing,1,,
+AL0227,900068,2007-12-13,technology licensing,0,,
+AL0262,900077,2007-12-19,international distribution,0,900151,6
+AL0046,900013,2007-12-25,international distribution,0,900154,15
+AL0141,900043,2007-12-31,technology licensing,0,,
+AL0328,900092,2008-01-04,technology licensing,1,900068,
+AL0435,900122,2008-01-11,technology licensing,0,,
+AL0530,900147,2008-01-11,international distribution,0,900142,5
+AL0333,900094,2008-01-16,co-marketing,0,,
+AL0437,900122,2008-01-18,retail partnership,1,,
+AL0290,900083,2008-01-21,technology licensing,0,,
+AL0316,900090,2008-01-22,co-marketing,0,,
+AL0526,900146,2008-01-28,co-branding,0,,
+AL0568,900158,2008-02-06,co-marketing,0,,
+AL0355,900099,2008-02-14,technology licensing,1,,
+AL0399,900112,2008-02-15,co-branding,1,,
+AL0465,900130,2008-02-15,co-branding,1,,
+AL0565,900158,2008-02-19,co-branding,1,,
+AL0311,900089,2008-02-27,international distribution,0,900149,25
+AL0476,900134,2008-03-07,retail partnership,0,900154,
+AL0567,900158,2008-03-20,co-marketing,0,,
+AL0371,900106,2008-03-31,technology licensing,0,,
+AL0122,900037,2008-04-11,co-branding,0,900142,
+AL0571,900160,2008-04-16,co-marketing,0,900057,
+AL0001,900001,2008-04-25,co-branding,0,,
+AL0475,900133,2008-05-29,technology licensing,0,,
+AL0569,900159,2008-07-04,technology licensing,0,,
+AL0347,900099,2008-07-07,technology licensing,1,,
+AL0552,900154,2008-07-11,international distribution,0,,14
+AL0172,900051,2008-07-16,international distribution,1,,23
+AL0382,900109,2008-07-28,co-marketing,0,,
+AL0312,900089,2008-08-11,co-branding,1,,
+AL0518,900145,2008-08-14,co-branding,1,,
+AL0175,900051,2008-09-05,technology licensing,0,,
+AL0067,900020,2008-09-12,co-marketing,1,,
+AL0298,900085,2008-09-12,co-branding,0,,
+AL0160,900047,2008-09-19,co-branding,1,900055,
+AL0045,900013,2008-09-26,technology licensing,0,900026,
+AL0469,900131,2008-09-26,co-marketing,0,900034,
+AL0028,900007,2008-10-16,international distribution,1,,22
+AL0162,900048,2008-10-17,co-branding,0,,
+AL0516,900145,2008-10-23,retail partnership,1,,
+AL0327,900092,2008-10-28,co-marketing,0,,
+AL0271,900079,2008-11-12,co-branding,1,,
+AL0386,900110,2008-11-14,retail partnership,0,,
+AL0213,900062,2008-11-20,international distribution,1,,22
+AL0478,900134,2008-11-21,international distribution,0,,13
+AL0205,900059,2008-12-05,co-marketing,0,,
+AL0361,900102,2008-12-10,co-marketing,0,,
+AL0330,900092,2008-12-30,international distribution,1,,6
+AL0042,900012,2009-01-06,international distribution,1,,15
+AL0420,900116,2009-01-08,retail partnership,0,,
+AL0025,900006,2009-01-09,technology licensing,0,,
+AL0158,900046,2009-01-09,international distribution,0,,21
+AL0462,900129,2009-01-20,co-branding,0,,
+AL0464,900130,2009-01-20,co-marketing,1,,
+AL0207,900060,2009-01-21,co-marketing,0,900134,
+AL0145,900044,2009-01-23,co-branding,1,,
+AL0242,900073,2009-02-10,co-branding,1,,
+AL0370,900105,2009-02-13,co-branding,1,900120,
+AL0357,900100,2009-02-20,international distribution,0,,18
+AL0466,900130,2009-02-23,co-branding,1,,
+AL0493,900139,2009-03-06,co-branding,0,,
+AL0085,900024,2009-03-20,co-marketing,0,,
+AL0266,900078,2009-03-27,co-branding,0,,
+AL0336,900096,2009-04-15,technology licensing,1,,
+AL0065,900020,2009-04-27,co-branding,0,,
+AL0034,900010,2009-04-30,co-branding,1,900144,
+AL0020,900005,2009-05-12,technology licensing,0,900111,
+AL0299,900086,2009-05-14,international distribution,0,,16
+AL0164,900049,2009-05-22,technology licensing,0,900047,
+AL0275,900079,2009-05-28,co-marketing,1,,
+AL0375,900107,2009-05-29,international distribution,0,900110,12
+AL0515,900145,2009-05-29,co-marketing,1,,
+AL0362,900102,2009-06-19,co-branding,0,,
+AL0517,900145,2009-06-19,international distribution,1,,5
+AL0479,900134,2009-06-29,co-branding,1,,
+AL0004,900001,2009-07-15,international distribution,1,900010,13
+AL0080,900022,2009-07-16,international distribution,0,,20
+AL0349,900099,2009-07-17,retail partnership,1,,
+AL0442,900124,2009-08-05,co-marketing,0,,
+AL0417,900116,2009-08-07,co-branding,1,,
+AL0320,900090,2009-08-10,retail partnership,0,,
+AL0350,900099,2009-08-11,co-branding,0,,
+AL0470,900132,2009-08-11,retail partnership,1,,
+AL0383,900110,2009-08-14,co-marketing,0,,
+AL0474,900133,2009-08-17,co-branding,1,,
+AL0497,900141,2009-08-18,co-branding,1,,
+AL0212,900062,2009-08-26,international distribution,0,,22
+AL0222,900066,2009-08-31,technology licensing,0,900063,
+AL0070,900021,2009-09-11,co-marketing,0,,
+AL0200,900058,2009-09-11,co-marketing,1,,
+AL0039,900012,2009-10-14,retail partnership,1,,
+AL0297,900085,2009-10-30,international distribution,0,,12
+AL0009,900002,2009-11-23,co-branding,0,900121,
+AL0512,900144,2009-11-25,co-marketing,0,,
+AL0129,900039,2009-11-27,co-marketing,0,,
+AL0155,900046,2009-11-30,retail partnership,0,,
+AL0179,900051,2009-12-10,co-branding,1,,
+AL0365,900104,2009-12-14,international distribution,0,,14
+AL0508,900144,2009-12-22,technology licensing,1,,
+AL0154,900046,2009-12-25,co-branding,0,,
+AL0130,900039,2009-12-30,co-marketing,0,,
+AL0138,900042,2009-12-30,international distribution,0,,9
+AL0282,900081,2010-01-05,co-branding,1,900120,
+AL0487,900137,2010-01-06,co-branding,1,900151,
+AL0219,900066,2010-01-07,co-marketing,1,,
+AL0406,900112,2010-01-08,co-marketing,0,,
+AL0241,900073,2010-01-15,international distribution,0,,20
+AL0221,900066,2010-01-22,technology licensing,0,,
+AL0416,900116,2010-02-02,co-marketing,0,,
+AL0239,900072,2010-02-05,technology licensing,1,,
+AL0372,900106,2010-02-05,co-branding,1,,
+AL0086,900025,2010-02-15,retail partnership,0,900021,
+AL0077,900021,2010-02-16,international distribution,0,,13
+AL0203,900059,2010-02-19,co-marketing,0,,
+AL0510,900144,2010-02-25,co-branding,0,,
+AL0066,900020,2010-02-26,retail partnership,0,,
+AL0216,900065,2010-03-09,co-branding,0,,
+AL0247,900074,2010-03-22,technology licensing,0,900098,
+AL0566,900158,2010-03-23,co-marketing,1,900073,
+AL0554,900154,2010-04-15,co-marketing,0,,
+AL0337,900096,2010-05-14,international distribution,1,900038,3
+AL0135,900041,2010-05-24,international distribution,0,,9
+AL0244,900073,2010-05-28,co-branding,0,,
+AL0335,900095,2010-06-04,international distribution,0,,24
+AL0102,900028,2010-06-16,co-marketing,1,,
+AL0015,900003,2010-06-25,co-branding,1,,
+AL0411,900113,2010-07-06,technology licensing,0,,
+AL0218,900066,2010-07-21,co-marketing,1,,
+AL0363,900102,2010-07-22,co-marketing,0,,
+AL0188,900055,2010-07-23,international distribution,0,,6
+AL0381,900109,2010-07-26,retail partnership,0,900155,
+AL0413,900114,2010-07-30,international distribution,0,,3
+AL0514,900145,2010-08-10,co-marketing,0,900079,
+AL0340,900096,2010-08-12,co-marketing,0,,
+AL0456,900127,2010-08-23,co-branding,0,,
+AL0198,900058,2010-08-30,international distribution,0,,4
+AL0111,900032,2010-08-31,co-branding,0,,
+AL0026,900007,2010-09-16,international distribution,0,900073,6
+AL0211,900061,2010-09-27,co-marketing,0,,
+AL0369,900105,2010-10-18,co-branding,1,,
+AL0101,900028,2010-10-19,co-branding,0,,
+AL0494,900140,2010-10-20,co-marketing,1,900113,
+AL0534,900147,2010-10-22,international distribution,1,,14
+AL0339,900096,2010-11-10,international distribution,1,,25
+AL0087,900025,2010-11-12,co-branding,0,,
+AL0315,900090,2010-11-25,retail partnership,0,,
+AL0506,900143,2010-12-07,co-marketing,1,,
+AL0555,900155,2010-12-13,co-branding,1,,
+AL0097,900028,2010-12-24,technology licensing,1,,
+AL0030,900008,2011-01-17,technology licensing,0,,
+AL0449,900125,2011-01-21,international distribution,0,,22
+AL0156,900046,2011-01-25,co-marketing,0,900119,
+AL0157,900046,2011-02-23,international distribution,0,,7
+AL0103,900029,2011-03-25,international distribution,0,,4
+AL0325,900091,2011-05-06,international distribution,0,900123,18
+AL0342,900097,2011-05-16,co-marketing,1,,
+AL0457,900127,2011-06-10,co-marketing,0,,
+AL0109,900032,2011-06-24,co-branding,0,,
+AL0234,900070,2011-07-22,international distribution,0,,5
+AL0398,900112,2011-07-28,co-marketing,0,,
+AL0027,900007,2011-07-29,international distribution,1,900078,11
+AL0509,900144,2011-08-09,technology licensing,1,,
+AL0414,900114,2011-08-11,international distribution,0,,24
+AL0123,900037,2011-08-19,technology licensing,0,,
+AL0553,900154,2011-08-26,co-marketing,0,,
+AL0501,900142,2011-08-30,retail partnership,1,,
+AL0379,900108,2011-09-09,co-branding,0,,
+AL0195,900056,2011-09-14,co-marketing,0,,
+AL0173,900051,2011-09-22,retail partnership,1,900001,
+AL0133,900039,2011-11-04,co-marketing,0,,
+AL0556,900155,2011-11-07,co-marketing,1,,
+AL0005,900001,2011-11-18,co-marketing,1,,
+AL0012,900002,2011-11-25,retail partnership,0,,
+AL0058,900018,2011-12-09,retail partnership,0,,
+AL0283,900081,2011-12-16,co-marketing,0,,
+AL0434,900122,2011-12-16,co-branding,0,,
+AL0120,900036,2011-12-23,co-branding,0,,
+AL0167,900050,2011-12-30,co-marketing,1,,
+AL0356,900100,2011-12-30,technology licensing,0,,
+AL0053,900015,2012-01-10,co-marketing,0,900148,
+AL0076,900021,2012-01-12,international distribution,1,,3
+AL0306,900087,2012-01-30,co-branding,1,900072,
+AL0024,900006,2012-02-10,retail partnership,0,,
+AL0029,900007,2012-02-17,international distribution,0,,3
+AL0310,900088,2012-02-28,co-marketing,0,,
+AL0255,900075,2012-03-08,co-marketing,0,,
+AL0017,900004,2012-03-09,co-branding,0,,
+AL0436,900122,2012-03-09,co-branding,1,,
+AL0013,900002,2012-03-16,international distribution,0,,3
+AL0558,900155,2012-03-29,technology licensing,0,,
+AL0502,900142,2012-03-30,co-branding,0,,
+AL0128,900038,2012-04-24,retail partnership,0,,
+AL0100,900028,2012-04-26,co-marketing,0,,
+AL0296,900085,2012-04-30,international distribution,0,900134,11
+AL0309,900088,2012-05-04,co-branding,0,,
+AL0246,900074,2012-05-11,technology licensing,0,900034,
+AL0048,900015,2012-05-18,co-marketing,0,,
+AL0074,900021,2012-05-22,technology licensing,0,,
+AL0170,900050,2012-05-25,international distribution,0,,17
+AL0224,900068,2012-05-25,international distribution,1,900127,5
+AL0249,900074,2012-05-31,co-branding,0,,
+AL0018,900005,2012-06-27,co-marketing,1,900125,
+AL0542,900150,2012-07-11,co-branding,0,900045,
+AL0483,900135,2012-07-26,international distribution,0,,11
+AL0089,900026,2012-08-17,technology licensing,1,,
+AL0182,900052,2012-08-17,international distribution,0,,2
+AL0496,900140,2012-08-17,retail partnership,0,,
+AL0562,900157,2012-08-17,co-marketing,1,900123,
+AL0038,900012,2012-08-21,co-branding,0,,
+AL0223,900066,2012-08-22,technology licensing,0,,
+AL0313,900089,2012-09-04,co-marketing,0,900083,
+AL0432,900120,2012-09-10,retail partnership,0,900055,
+AL0277,900079,2012-09-12,co-marketing,0,900047,
+AL0124,900037,2012-09-21,co-marketing,0,,
+AL0278,900080,2012-09-24,retail partnership,0,,
+AL0243,900073,2012-09-28,technology licensing,0,,
+AL0491,900137,2012-10-10,technology licensing,0,900030,
+AL0346,900098,2012-10-11,co-branding,0,900117,
+AL0071,900021,2012-10-19,co-branding,0,,
+AL0132,900039,2012-10-22,technology licensing,0,900053,
+AL0338,900096,2012-10-24,co-marketing,0,900112,
+AL0191,900056,2012-10-26,retail partnership,0,,
+AL0116,900035,2012-11-02,technology licensing,0,,
+AL0021,900006,2012-11-07,retail partnership,1,,
+AL0232,900069,2012-11-13,retail partnership,0,,
+AL0563,900157,2012-11-19,retail partnership,1,,
+AL0280,900080,2012-11-20,international distribution,0,,14
+AL0467,900131,2012-11-23,co-marketing,0,,
+AL0084,900024,2012-12-28,international distribution,0,,22
+AL0151,900044,2013-01-04,technology licensing,1,,
+AL0431,900120,2013-01-04,co-marketing,0,,
+AL0360,900102,2013-01-25,co-marketing,1,900127,
+AL0286,900082,2013-02-04,international distribution,0,,12
+AL0429,900119,2013-02-14,technology licensing,1,900061,
+AL0088,900026,2013-03-07,technology licensing,0,,
+AL0500,900141,2013-03-18,co-branding,0,,
+AL0527,900146,2013-03-25,international distribution,0,900020,14
+AL0412,900113,2013-04-05,co-marketing,0,,
+AL0215,900064,2013-04-08,co-branding,0,,
+AL0078,900022,2013-04-12,co-branding,1,900030,
+AL0268,900078,2013-04-26,international distribution,1,,12
+AL0390,900111,2013-05-28,international distribution,1,,17
+AL0238,900071,2013-06-06,technology licensing,0,,
+AL0118,900035,2013-06-11,co-branding,0,,
+AL0245,900074,2013-07-12,co-branding,0,,
+AL0121,900037,2013-07-16,retail partnership,0,,
+AL0380,900108,2013-07-23,co-marketing,1,,
+AL0163,900049,2013-08-12,co-branding,1,,
+AL0209,900060,2013-08-16,co-marketing,1,,
+AL0263,900077,2013-08-19,retail partnership,1,,
+AL0488,900137,2013-08-21,technology licensing,1,,
+AL0378,900107,2013-08-30,co-branding,0,900023,
+AL0528,900146,2013-08-30,co-marketing,1,,
+AL0484,900136,2013-09-04,co-marketing,1,900035,
+AL0543,900151,2013-09-13,international distribution,1,,24
+AL0453,900127,2013-09-20,co-marketing,0,,
+AL0577,900160,2013-09-27,international distribution,0,,19
+AL0519,900145,2013-10-18,co-marketing,1,900121,
+AL0037,900011,2013-10-25,international distribution,0,900076,21
+AL0570,900159,2013-11-12,co-marketing,0,,
+AL0503,900142,2013-11-22,co-marketing,0,,
+AL0428,900119,2013-11-28,co-marketing,0,,
+AL0043,900013,2013-12-05,co-marketing,0,900073,
+AL0144,900044,2013-12-12,retail partnership,0,,
+AL0301,900086,2013-12-19,co-marketing,0,,
+AL0014,900002,2013-12-20,retail partnership,0,,
+AL0529,900147,2013-12-20,retail partnership,1,,
+AL0353,900099,2013-12-27,co-branding,0,900117,
+AL0472,900132,2014-01-06,co-branding,1,,
+AL0169,900050,2014-01-07,co-branding,0,,
+AL0217,900066,2014-01-07,co-branding,0,,
+AL0471,900132,2014-01-08,co-marketing,0,900060,
+AL0261,900076,2014-01-10,co-marketing,0,,
+AL0540,900150,2014-01-21,technology licensing,0,,
+AL0447,900125,2014-01-24,retail partnership,1,900100,
+AL0458,900127,2014-02-06,co-branding,0,,
+AL0114,900034,2014-03-05,international distribution,0,,22
+AL0317,900090,2014-03-07,co-marketing,0,,
+AL0385,900110,2014-03-07,retail partnership,1,,
+AL0072,900021,2014-03-28,retail partnership,0,,
+AL0184,900054,2014-04-10,retail partnership,1,,
+AL0060,900019,2014-04-11,international distribution,1,900121,13
+AL0403,900112,2014-04-15,technology licensing,0,900020,
+AL0270,900079,2014-04-21,co-marketing,0,,
+AL0272,900079,2014-05-15,co-branding,0,,
+AL0185,900054,2014-05-21,retail partnership,1,,
+AL0023,900006,2014-05-27,technology licensing,0,,
+AL0073,900021,2014-06-04,retail partnership,1,,
+AL0091,900026,2014-06-06,international distribution,0,900015,7
+AL0186,900055,2014-06-06,co-marketing,0,,
+AL0056,900018,2014-06-13,retail partnership,1,900123,
+AL0343,900098,2014-06-18,co-branding,0,,
+AL0279,900080,2014-06-20,international distribution,0,,12
+AL0490,900137,2014-06-26,co-marketing,0,,
+AL0486,900137,2014-07-08,international distribution,0,,22
+AL0196,900056,2014-07-21,co-branding,0,,
+AL0199,900058,2014-07-23,retail partnership,0,900132,
+AL0149,900044,2014-07-25,co-marketing,0,,
+AL0106,900030,2014-07-28,co-branding,0,,
+AL0166,900049,2014-08-15,retail partnership,0,,
+AL0187,900055,2014-08-15,co-branding,0,,
+AL0295,900084,2014-08-15,co-marketing,0,,
+AL0499,900141,2014-08-29,technology licensing,1,,
+AL0008,900002,2014-09-05,co-branding,0,,
+AL0533,900147,2014-09-17,retail partnership,0,,
+AL0061,900019,2014-09-24,international distribution,1,,21
+AL0322,900091,2014-09-29,co-branding,1,900024,
+AL0180,900051,2014-10-03,retail partnership,0,900039,
+AL0421,900116,2014-10-06,technology licensing,1,,
+AL0575,900160,2014-10-08,co-branding,1,,
+AL0206,900060,2014-10-10,co-branding,0,,
+AL0002,900001,2014-11-07,international distribution,0,,13
+AL0197,900057,2014-11-07,retail partnership,0,,
+AL0314,900089,2014-11-07,co-branding,0,,
+AL0422,900116,2014-11-12,co-branding,1,900087,
+AL0285,900082,2014-11-25,retail partnership,0,,
+AL0281,900080,2014-11-26,co-branding,0,,
+AL0146,900044,2014-11-28,technology licensing,0,,
+AL0287,900082,2014-12-10,co-marketing,0,900091,
+AL0108,900031,2015-01-09,technology licensing,0,,
+AL0165,900049,2015-01-16,technology licensing,1,,
+AL0377,900107,2015-02-06,co-marketing,1,,
+AL0505,900142,2015-02-13,international distribution,0,,24
+AL0257,900075,2015-02-20,international distribution,0,,9
+AL0079,900022,2015-03-06,international distribution,0,900093,24
+AL0082,900023,2015-03-09,technology licensing,0,,
+AL0440,900123,2015-03-10,international distribution,0,,20
+AL0331,900093,2015-03-26,international distribution,0,,5
+AL0324,900091,2015-03-27,co-marketing,0,,
+AL0557,900155,2015-04-08,co-marketing,0,,
+AL0358,900101,2015-04-09,co-branding,1,900156,
+AL0231,900069,2015-04-24,co-marketing,0,,
+AL0113,900034,2015-05-19,co-marketing,0,,
+AL0573,900160,2015-05-21,co-marketing,0,,
+AL0119,900035,2015-06-08,international distribution,1,,2
+AL0459,900127,2015-06-09,international distribution,0,,15
+AL0168,900050,2015-06-12,retail partnership,0,,
+AL0293,900084,2015-06-16,co-marketing,0,,
+AL0134,900039,2015-06-19,co-branding,1,,
+AL0560,900157,2015-06-19,technology licensing,1,900096,
+AL0139,900042,2015-06-22,co-branding,0,,
+AL0392,900111,2015-06-29,co-branding,1,,
+AL0425,900117,2015-06-29,retail partnership,0,,
+AL0007,900002,2015-07-21,co-marketing,0,,
+AL0387,900110,2015-07-23,co-branding,1,900109,
+AL0348,900099,2015-08-21,international distribution,0,900147,25
+AL0093,900027,2015-08-25,co-branding,0,,
+AL0448,900125,2015-08-26,co-marketing,0,,
+AL0016,900003,2015-09-11,co-branding,0,,
+AL0036,900010,2015-09-14,co-branding,0,,
+AL0294,900084,2015-09-17,co-branding,0,900129,
+AL0136,900042,2015-09-18,co-branding,1,,
+AL0153,900045,2015-09-24,technology licensing,0,900143,
+AL0047,900014,2015-09-28,co-marketing,1,,
+AL0318,900090,2015-11-06,international distribution,0,,14
+AL0040,900012,2015-11-11,international distribution,0,,11
+AL0450,900125,2015-11-13,co-marketing,0,900078,
+AL0256,900075,2015-11-16,technology licensing,1,,
+AL0049,900015,2015-11-27,co-branding,1,900106,
+AL0081,900022,2015-11-27,co-branding,0,,
+AL0269,900078,2015-12-09,technology licensing,0,,
+AL0010,900002,2016-01-18,international distribution,0,900138,16
+AL0319,900090,2016-01-25,co-marketing,0,900157,
+AL0092,900026,2016-02-10,co-branding,1,,
+AL0274,900079,2016-02-19,co-marketing,0,900135,
+AL0468,900131,2016-02-23,technology licensing,1,,
+AL0068,900020,2016-03-04,co-marketing,0,900118,
+AL0489,900137,2016-03-11,technology licensing,0,900087,
+AL0110,900032,2016-05-16,co-branding,0,,
+AL0302,900086,2016-05-16,retail partnership,0,,
+AL0252,900075,2016-05-17,co-branding,0,,
+AL0052,900015,2016-05-20,co-branding,0,,
+AL0147,900044,2016-05-24,co-marketing,0,,
+AL0022,900006,2016-06-06,international distribution,0,,24
+AL0148,900044,2016-06-14,co-branding,0,,
+AL0397,900112,2016-06-22,international distribution,0,,17
+AL0545,900153,2016-06-29,retail partnership,1,,
+AL0090,900026,2016-07-08,international distribution,0,900143,20
+AL0477,900134,2016-07-18,co-branding,0,900131,
+AL0391,900111,2016-08-05,technology licensing,1,,
+AL0323,900091,2016-08-26,co-marketing,1,900028,
+AL0308,900088,2016-08-31,international distribution,0,,10
+AL0248,900074,2016-09-16,co-branding,1,900138,
+AL0430,900119,2016-09-21,technology licensing,1,,
+AL0019,900005,2016-09-23,co-branding,1,,
+AL0409,900113,2016-09-30,co-marketing,0,900090,
+AL0291,900083,2016-10-05,technology licensing,0,900046,
+AL0504,900142,2016-10-14,co-marketing,1,,
+AL0332,900094,2016-10-28,co-branding,0,,
+AL0174,900051,2016-11-11,technology licensing,0,900035,
+AL0083,900023,2016-11-17,co-branding,0,,
+AL0178,900051,2016-11-29,co-branding,0,900095,
+AL0384,900110,2016-12-19,co-marketing,1,900064,
+AL0539,900150,2016-12-22,international distribution,0,,7
+AL0388,900110,2016-12-23,co-marketing,0,,
+AL0537,900149,2016-12-23,international distribution,0,900128,2
+AL0237,900071,2016-12-28,co-marketing,0,,
+AL0344,900098,2017-01-09,retail partnership,0,,
+AL0538,900150,2017-01-11,co-marketing,0,900110,
+AL0235,900071,2017-01-18,retail partnership,0,,
+AL0359,900101,2017-01-20,co-branding,0,,
+AL0455,900127,2017-01-23,retail partnership,0,,
+AL0096,900027,2017-03-03,international distribution,0,,13
+AL0127,900038,2017-03-03,technology licensing,1,,
+AL0424,900117,2017-03-10,co-marketing,0,,
+AL0300,900086,2017-03-13,co-marketing,1,,
+AL0044,900013,2017-03-17,co-marketing,0,,
+AL0354,900099,2017-03-24,international distribution,0,,14
+AL0444,900124,2017-03-29,international distribution,0,,11
+AL0351,900099,2017-04-07,co-marketing,0,,
+AL0095,900027,2017-04-10,co-branding,0,900109,
+AL0054,900015,2017-05-26,co-branding,0,,
+AL0189,900055,2017-06-02,technology licensing,1,,
+AL0389,900110,2017-06-16,international distribution,0,,12
+AL0289,900083,2017-06-23,international distribution,0,,13
+AL0236,900071,2017-07-17,co-branding,1,,
+AL0176,900051,2017-07-20,co-marketing,0,900015,
+AL0214,900063,2017-07-21,technology licensing,1,,
+AL0559,900156,2017-07-28,retail partnership,0,,
+AL0423,900117,2017-08-11,retail partnership,1,,
+AL0426,900118,2017-08-11,retail partnership,1,,
+AL0550,900154,2017-09-05,co-marketing,0,,
+AL0075,900021,2017-09-12,co-branding,0,,
+AL0098,900028,2017-10-10,co-branding,0,900104,
+AL0485,900137,2017-10-11,co-marketing,0,,
+AL0546,900153,2017-10-11,co-branding,0,,
+AL0276,900079,2017-10-12,technology licensing,0,,
+AL0305,900087,2017-10-12,co-branding,0,,
+AL0031,900008,2017-10-17,co-branding,0,900144,
+AL0233,900070,2017-10-27,international distribution,0,,22
+AL0521,900145,2017-10-30,co-marketing,0,,
+AL0062,900019,2017-11-09,international distribution,0,,12
+AL0264,900077,2017-11-17,technology licensing,0,,
+AL0445,900125,2017-11-17,co-branding,1,900131,
+AL0544,900152,2017-11-17,international distribution,1,900038,12
+AL0228,900069,2017-12-06,co-branding,0,,
+AL0107,900031,2017-12-25,technology licensing,0,,
+AL0059,900018,2018-01-05,co-marketing,1,,
+AL0374,900106,2018-01-16,co-marketing,1,,
+AL0482,900135,2018-01-17,co-branding,0,900081,
+AL0405,900112,2018-01-18,co-marketing,0,,
+AL0443,900124,2018-01-29,international distribution,0,900034,8
+AL0260,900076,2018-02-16,co-branding,0,,
+AL0524,900146,2018-02-19,retail partnership,0,,
+AL0396,900112,2018-02-22,co-branding,0,900143,
+AL0055,900018,2018-03-13,retail partnership,1,,
+AL0033,900009,2018-04-10,co-marketing,1,,
+AL0376,900107,2018-04-17,co-branding,1,,
+AL0226,900068,2018-05-09,co-branding,1,,
+AL0352,900099,2018-05-11,international distribution,0,,13
+AL0446,900125,2018-05-18,international distribution,1,,25
+AL0463,900129,2018-06-22,co-marketing,0,,
+AL0419,900116,2018-06-29,co-marketing,0,,
+AL0208,900060,2018-07-09,co-marketing,1,,
+AL0303,900087,2018-07-11,international distribution,0,,17
+AL0415,900115,2018-08-17,technology licensing,0,,
+AL0251,900075,2018-08-23,technology licensing,0,,
+AL0126,900038,2018-08-27,co-marketing,1,,
+AL0177,900051,2018-09-21,co-branding,0,,
+AL0345,900098,2018-10-08,co-branding,0,,
+AL0492,900138,2018-10-09,co-branding,0,,
+AL0461,900128,2018-10-18,co-branding,0,,
+AL0408,900113,2018-10-24,international distribution,1,,8
+AL0099,900028,2018-10-30,international distribution,0,,24
+AL0171,900051,2018-11-07,co-marketing,0,900090,
+AL0452,900125,2018-11-07,co-branding,0,,
+AL0050,900015,2018-11-15,co-marketing,1,,
+AL0152,900045,2018-11-30,technology licensing,1,900097,
+AL0057,900018,2018-12-10,retail partnership,0,,
+AL0041,900012,2018-12-21,retail partnership,1,,
+AL0183,900053,2018-12-21,technology licensing,1,,
+AL0433,900121,2019-01-18,international distribution,1,,11
+AL0532,900147,2019-01-25,co-branding,0,,
+AL0011,900002,2019-02-20,co-marketing,0,900146,
+AL0495,900140,2019-02-27,co-branding,0,,
+AL0547,900153,2019-02-28,retail partnership,1,900075,
+AL0051,900015,2019-03-13,international distribution,0,900138,12
+AL0520,900145,2019-03-18,international distribution,0,,5
+AL0094,900027,2019-03-22,retail partnership,0,,
+AL0321,900091,2019-03-22,technology licensing,1,,
+AL0407,900113,2019-03-28,technology licensing,0,,

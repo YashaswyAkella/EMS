@@ -1,0 +1,1784 @@
+launch_id,gvkey,brand_id,launch_date,launch_type,category,alliance_id,discontinued_date
+L00001,900001,BR0001,2005-05-18,line extension,Food and beverages,,
+L00002,900001,,2005-09-24,new brand,Food and beverages,,2007-04-24
+L00003,900001,BR0001,2006-10-02,brand extension,Food and beverages,,
+L00004,900001,,2006-03-02,new brand,Food and beverages,,
+L00005,900001,BR0001,2007-04-01,brand extension,Food and beverages,AL0003,2009-07-01
+L00006,900001,BR0001,2007-12-11,line extension,Food and beverages,AL0001,2010-06-11
+L00007,900001,BR0001,2008-05-07,line extension,Food and beverages,AL0001,
+L00008,900001,BR0001,2008-12-27,brand extension,Food and beverages,,
+L00009,900001,BR0001,2008-02-27,brand extension,Food and beverages,AL0001,
+L00010,900001,BR0001,2008-06-16,line extension,Food and beverages,,
+L00011,900001,BR0001,2009-10-14,brand extension,Food and beverages,,
+L00012,900001,BR0001,2009-09-20,line extension,Food and beverages,,
+L00013,900001,BR0001,2010-06-16,line extension,Food and beverages,,
+L00014,900001,BR0001,2010-04-21,line extension,Food and beverages,,
+L00015,900001,,2011-05-12,new brand,Food and beverages,AL0005,
+L00016,900001,,2011-02-13,new brand,Food and beverages,,
+L00017,900001,,2011-07-23,new brand,Food and beverages,AL0005,
+L00018,900001,BR0001,2011-03-10,line extension,Food and beverages,,
+L00019,900001,BR0001,2011-08-11,line extension,Food and beverages,,
+L00020,900001,BR0001,2013-09-02,line extension,Food and beverages,,
+L00021,900001,BR0001,2013-03-07,brand extension,Food and beverages,,
+L00022,900001,BR0001,2014-07-20,line extension,Food and beverages,,
+L00023,900001,BR0001,2014-03-05,brand extension,Food and beverages,,
+L00024,900001,BR0001,2014-10-15,line extension,Food and beverages,,
+L00025,900001,BR0001,2014-10-22,brand extension,Food and beverages,,
+L00026,900001,BR0001,2015-09-14,line extension,Food and beverages,,
+L00027,900001,BR0001,2016-09-03,line extension,Food and beverages,,
+L00028,900001,BR0001,2016-10-25,brand extension,Food and beverages,,2019-04-25
+L00029,900001,BR0001,2016-07-22,brand extension,Food and beverages,,
+L00030,900001,BR0001,2017-04-10,line extension,Food and beverages,,
+L00031,900001,BR0001,2017-06-02,line extension,Food and beverages,,
+L00032,900001,BR0001,2018-12-18,line extension,Food and beverages,,
+L00033,900002,BR0004,2005-10-10,brand extension,Food and beverages,,2007-08-10
+L00034,900002,BR0004,2006-04-01,line extension,Food and beverages,,2008-04-01
+L00035,900002,BR0002,2006-10-08,brand extension,Food and beverages,,
+L00036,900002,BR0003,2006-12-18,brand extension,Food and beverages,,
+L00037,900002,BR0003,2007-07-09,line extension,Food and beverages,,
+L00038,900002,BR0002,2008-08-06,brand extension,Food and beverages,,
+L00039,900002,BR0004,2009-08-25,line extension,Food and beverages,AL0009,
+L00040,900002,,2010-12-27,new brand,Food and beverages,,
+L00041,900002,BR0003,2012-12-14,line extension,Food and beverages,,
+L00042,900002,BR0004,2012-05-11,line extension,Food and beverages,,2014-04-11
+L00043,900002,BR0002,2013-04-14,line extension,Food and beverages,,
+L00044,900002,BR0002,2013-04-12,line extension,Food and beverages,,
+L00045,900002,BR0002,2015-05-10,line extension,Food and beverages,AL0007,
+L00046,900002,BR0002,2015-02-11,line extension,Food and beverages,AL0007,
+L00047,900002,,2016-08-22,new brand,Food and beverages,,
+L00048,900002,,2016-09-04,new brand,Food and beverages,,
+L00049,900002,BR0003,2016-12-26,brand extension,Food and beverages,,
+L00050,900002,BR0004,2016-01-11,brand extension,Food and beverages,AL0007,
+L00051,900002,,2017-04-09,new brand,Food and beverages,,
+L00052,900002,,2017-02-19,new brand,Food and beverages,,
+L00053,900002,BR0002,2017-01-21,line extension,Food and beverages,,
+L00054,900002,BR0003,2018-03-22,line extension,Food and beverages,,
+L00055,900002,BR0003,2018-02-15,brand extension,Food and beverages,,
+L00056,900002,,2018-03-16,new brand,Food and beverages,,
+L00057,900003,BR0006,2005-01-01,line extension,Apparel and footwear,,2006-04-01
+L00058,900003,,2006-02-07,new brand,Apparel and footwear,,2007-07-07
+L00059,900003,,2006-09-18,new brand,Apparel and footwear,,
+L00060,900003,BR0005,2010-10-12,line extension,Apparel and footwear,AL0015,2011-09-12
+L00061,900003,,2013-09-19,new brand,Apparel and footwear,,2014-09-19
+L00062,900003,BR0005,2017-04-08,brand extension,Apparel and footwear,,
+L00063,900004,BR0007,2005-05-10,line extension,Household and personal care,,2006-02-10
+L00064,900004,BR0007,2005-05-13,brand extension,Household and personal care,,2007-06-13
+L00065,900004,,2005-02-08,new brand,Household and personal care,,
+L00066,900004,BR0008,2006-06-07,brand extension,Household and personal care,,
+L00067,900004,BR0008,2009-08-13,brand extension,Household and personal care,,2010-07-13
+L00068,900004,BR0008,2009-08-09,line extension,Household and personal care,,2011-06-09
+L00069,900004,BR0008,2013-09-04,line extension,Household and personal care,,2014-09-04
+L00070,900004,BR0008,2014-06-27,line extension,Household and personal care,,
+L00071,900004,,2015-12-17,new brand,Household and personal care,,
+L00072,900004,BR0008,2015-11-19,line extension,Household and personal care,,
+L00073,900004,BR0008,2016-05-08,line extension,Household and personal care,,
+L00074,900004,,2016-01-21,new brand,Household and personal care,,
+L00075,900005,,2008-03-22,new brand,Apparel and footwear,,2009-11-22
+L00076,900005,BR0012,2008-06-17,line extension,Apparel and footwear,,
+L00077,900005,,2011-05-02,new brand,Apparel and footwear,,2013-11-02
+L00078,900005,BR0009,2011-03-12,line extension,Apparel and footwear,,
+L00079,900005,BR0011,2011-09-02,brand extension,Apparel and footwear,,2013-03-02
+L00080,900005,BR0009,2013-12-18,brand extension,Apparel and footwear,,
+L00081,900005,,2014-02-08,new brand,Apparel and footwear,,2016-06-08
+L00082,900005,BR0009,2014-05-11,line extension,Apparel and footwear,,2016-09-11
+L00083,900005,BR0012,2016-11-24,line extension,Apparel and footwear,AL0019,2019-01-24
+L00084,900005,BR0011,2017-02-12,line extension,Apparel and footwear,AL0019,2019-08-12
+L00085,900005,BR0009,2017-03-07,line extension,Apparel and footwear,,2018-12-07
+L00086,900006,BR0015,2008-12-21,brand extension,Consumer electronics,,
+L00087,900006,BR0015,2008-01-26,line extension,Consumer electronics,,
+L00088,900006,BR0016,2009-11-27,line extension,Consumer electronics,,
+L00089,900006,BR0016,2009-07-24,line extension,Consumer electronics,,
+L00090,900006,BR0014,2011-01-24,line extension,Consumer electronics,,
+L00091,900006,BR0013,2013-06-25,line extension,Consumer electronics,,
+L00092,900006,,2014-05-24,new brand,Consumer electronics,,
+L00093,900006,BR0014,2016-03-20,line extension,Consumer electronics,,
+L00094,900006,BR0016,2016-09-20,line extension,Consumer electronics,,
+L00095,900006,BR0016,2017-01-16,line extension,Consumer electronics,,
+L00096,900006,BR0015,2017-05-20,brand extension,Consumer electronics,,
+L00097,900006,BR0015,2018-10-16,brand extension,Consumer electronics,,
+L00098,900007,,2006-01-11,new brand,Consumer electronics,,
+L00099,900007,BR0017,2008-06-26,line extension,Consumer electronics,,2010-04-26
+L00100,900007,,2010-07-11,new brand,Consumer electronics,,
+L00101,900007,BR0017,2011-03-03,line extension,Consumer electronics,,2012-05-03
+L00102,900007,,2012-05-10,new brand,Consumer electronics,,2013-12-10
+L00103,900007,BR0020,2012-08-27,line extension,Consumer electronics,,
+L00104,900007,BR0017,2012-12-16,line extension,Consumer electronics,,2014-09-16
+L00105,900007,BR0018,2014-09-23,line extension,Consumer electronics,,
+L00106,900007,BR0017,2014-04-09,line extension,Consumer electronics,,
+L00107,900007,BR0019,2015-11-05,brand extension,Consumer electronics,,
+L00108,900007,BR0019,2015-05-09,line extension,Consumer electronics,,
+L00109,900007,BR0018,2016-02-16,brand extension,Consumer electronics,,
+L00110,900007,BR0018,2016-11-05,line extension,Consumer electronics,,
+L00111,900007,BR0017,2017-02-06,line extension,Consumer electronics,,
+L00112,900008,BR0021,2005-03-21,brand extension,Software and online services,,2006-09-21
+L00113,900008,BR0021,2007-11-06,line extension,Software and online services,,2009-07-06
+L00114,900008,,2008-07-12,new brand,Software and online services,,2011-01-12
+L00115,900008,BR0021,2011-02-13,line extension,Software and online services,,2012-01-13
+L00116,900008,BR0021,2012-10-11,brand extension,Software and online services,,2014-12-11
+L00117,900008,BR0021,2014-01-18,line extension,Software and online services,,
+L00118,900008,BR0021,2016-04-20,line extension,Software and online services,,
+L00119,900008,BR0021,2016-02-13,line extension,Software and online services,,
+L00120,900008,,2017-11-18,new brand,Software and online services,AL0031,2019-05-18
+L00121,900010,BR0024,2006-11-17,line extension,Household and personal care,,2009-01-17
+L00122,900010,BR0024,2008-05-26,line extension,Household and personal care,,
+L00123,900010,BR0024,2008-10-21,brand extension,Household and personal care,AL0034,
+L00124,900010,BR0024,2008-05-02,brand extension,Household and personal care,,2009-04-02
+L00125,900010,BR0024,2008-05-24,line extension,Household and personal care,,
+L00126,900010,,2010-07-14,new brand,Household and personal care,,
+L00127,900010,BR0024,2010-09-16,line extension,Household and personal care,,
+L00128,900010,BR0024,2011-05-16,brand extension,Household and personal care,,
+L00129,900010,BR0024,2011-12-01,line extension,Household and personal care,,2013-06-01
+L00130,900010,BR0024,2011-06-06,line extension,Household and personal care,,
+L00131,900010,BR0024,2012-10-11,line extension,Household and personal care,,
+L00132,900010,BR0024,2013-10-26,brand extension,Household and personal care,,
+L00133,900011,BR0026,2007-03-14,line extension,Telecom services,,
+L00134,900011,BR0026,2008-06-11,line extension,Telecom services,,2010-04-11
+L00135,900011,BR0025,2009-12-18,line extension,Telecom services,,
+L00136,900011,,2009-01-26,new brand,Telecom services,,
+L00137,900011,BR0026,2015-06-05,line extension,Telecom services,,2017-11-05
+L00138,900012,BR0028,2008-06-19,line extension,Apparel and footwear,,2010-09-19
+L00139,900012,BR0029,2009-12-09,line extension,Apparel and footwear,,
+L00140,900012,BR0028,2010-02-09,line extension,Apparel and footwear,,
+L00141,900012,BR0028,2011-12-05,brand extension,Apparel and footwear,,2013-01-05
+L00142,900012,BR0029,2015-05-20,line extension,Apparel and footwear,,2017-02-20
+L00143,900012,,2017-03-17,new brand,Apparel and footwear,,
+L00144,900012,,2018-01-09,new brand,Apparel and footwear,,
+L00145,900013,BR0031,2005-09-06,brand extension,Restaurants,,
+L00146,900013,,2005-03-26,new brand,Restaurants,,2006-07-26
+L00147,900013,BR0031,2006-03-06,line extension,Restaurants,,
+L00148,900013,BR0031,2006-03-16,line extension,Restaurants,,
+L00149,900013,BR0031,2007-05-14,line extension,Restaurants,,2008-10-14
+L00150,900013,,2010-06-11,new brand,Restaurants,,
+L00151,900014,BR0032,2006-08-26,brand extension,Software and online services,,
+L00152,900014,,2006-06-03,new brand,Software and online services,,
+L00153,900014,BR0032,2008-08-13,line extension,Software and online services,,
+L00154,900014,BR0032,2009-01-01,line extension,Software and online services,,
+L00155,900014,BR0032,2009-06-16,line extension,Software and online services,,
+L00156,900014,BR0032,2015-10-24,brand extension,Software and online services,AL0047,
+L00157,900014,BR0032,2016-03-03,line extension,Software and online services,AL0047,2018-02-03
+L00158,900014,BR0032,2017-12-11,line extension,Software and online services,,
+L00159,900014,BR0032,2018-12-18,brand extension,Software and online services,,
+L00160,900015,BR0033,2012-07-13,brand extension,Telecom services,AL0053,
+L00161,900015,BR0033,2016-08-05,line extension,Telecom services,AL0052,2018-05-05
+L00162,900015,,2018-10-08,new brand,Telecom services,,
+L00163,900016,BR0035,2010-09-15,line extension,Telecom services,,2013-03-15
+L00164,900016,BR0035,2010-06-23,line extension,Telecom services,,2012-05-23
+L00165,900016,,2013-10-15,new brand,Telecom services,,
+L00166,900017,BR0037,2007-10-19,brand extension,Household and personal care,,
+L00167,900017,BR0039,2008-08-26,brand extension,Household and personal care,,
+L00168,900017,BR0038,2008-01-03,brand extension,Household and personal care,,
+L00169,900017,BR0037,2009-04-18,line extension,Household and personal care,,
+L00170,900017,,2009-05-23,new brand,Household and personal care,,
+L00171,900017,BR0036,2010-02-10,line extension,Household and personal care,,
+L00172,900017,,2011-12-16,new brand,Household and personal care,,
+L00173,900017,BR0039,2011-10-23,line extension,Household and personal care,,
+L00174,900017,BR0036,2012-09-17,brand extension,Household and personal care,,
+L00175,900017,BR0037,2013-06-04,brand extension,Household and personal care,,2015-04-04
+L00176,900017,BR0037,2013-06-15,line extension,Household and personal care,,
+L00177,900017,BR0039,2013-12-04,line extension,Household and personal care,,
+L00178,900017,BR0036,2016-03-15,line extension,Household and personal care,,
+L00179,900017,BR0038,2017-07-12,line extension,Household and personal care,,
+L00180,900017,BR0038,2018-09-07,line extension,Household and personal care,,
+L00181,900018,BR0040,2011-10-12,line extension,Household and personal care,,
+L00182,900018,BR0042,2011-07-23,brand extension,Household and personal care,,
+L00183,900018,BR0040,2012-08-25,line extension,Household and personal care,,
+L00184,900018,,2013-08-25,new brand,Household and personal care,,
+L00185,900018,BR0040,2014-09-08,line extension,Household and personal care,,
+L00186,900018,BR0040,2014-12-03,line extension,Household and personal care,,2016-02-03
+L00187,900018,,2015-12-15,new brand,Household and personal care,,2017-02-15
+L00188,900018,BR0042,2015-11-13,brand extension,Household and personal care,,
+L00189,900018,BR0042,2017-04-02,line extension,Household and personal care,,
+L00190,900018,BR0041,2018-01-08,line extension,Household and personal care,,
+L00191,900018,BR0041,2018-12-16,line extension,Household and personal care,,
+L00192,900019,,2005-11-21,new brand,Software and online services,,
+L00193,900019,BR0043,2007-03-05,brand extension,Software and online services,,
+L00194,900019,BR0044,2007-10-14,brand extension,Software and online services,,
+L00195,900019,,2008-12-13,new brand,Software and online services,,
+L00196,900019,BR0044,2008-08-20,brand extension,Software and online services,,
+L00197,900019,BR0043,2008-08-07,brand extension,Software and online services,,2009-07-07
+L00198,900019,BR0043,2009-01-22,line extension,Software and online services,,
+L00199,900019,BR0043,2010-05-17,brand extension,Software and online services,,
+L00200,900019,BR0044,2010-08-02,line extension,Software and online services,,
+L00201,900019,BR0043,2011-06-22,line extension,Software and online services,,
+L00202,900019,BR0043,2012-10-07,line extension,Software and online services,,
+L00203,900019,BR0043,2013-02-12,brand extension,Software and online services,,
+L00204,900019,BR0044,2015-11-07,brand extension,Software and online services,,
+L00205,900019,BR0043,2015-12-23,line extension,Software and online services,,2016-09-23
+L00206,900019,BR0043,2016-10-23,brand extension,Software and online services,,
+L00207,900019,BR0044,2017-12-04,brand extension,Software and online services,,2019-03-04
+L00208,900019,BR0044,2018-08-27,line extension,Software and online services,,
+L00209,900019,,2018-11-23,new brand,Software and online services,,
+L00210,900020,BR0045,2005-07-01,line extension,Food and beverages,,
+L00211,900020,BR0046,2006-09-08,line extension,Food and beverages,,
+L00212,900020,BR0047,2006-02-04,line extension,Food and beverages,,
+L00213,900020,BR0045,2006-11-14,line extension,Food and beverages,,
+L00214,900020,BR0045,2007-07-19,line extension,Food and beverages,,
+L00215,900020,BR0045,2008-04-05,brand extension,Food and beverages,,2010-10-05
+L00216,900020,,2008-09-08,new brand,Food and beverages,AL0067,
+L00217,900020,BR0045,2008-03-20,line extension,Food and beverages,AL0069,
+L00218,900020,BR0045,2009-07-25,line extension,Food and beverages,AL0065,2011-12-25
+L00219,900020,BR0046,2009-06-10,line extension,Food and beverages,,
+L00220,900020,BR0046,2009-06-05,line extension,Food and beverages,,
+L00221,900020,BR0047,2010-10-10,brand extension,Food and beverages,,
+L00222,900020,BR0047,2012-01-07,line extension,Food and beverages,,
+L00223,900020,BR0046,2014-03-24,brand extension,Food and beverages,,2016-08-24
+L00224,900020,BR0045,2015-09-16,line extension,Food and beverages,,2017-07-16
+L00225,900020,BR0047,2015-11-15,line extension,Food and beverages,AL0068,
+L00226,900020,,2015-02-08,new brand,Food and beverages,,
+L00227,900020,BR0047,2016-01-23,brand extension,Food and beverages,,
+L00228,900020,BR0045,2018-08-22,line extension,Food and beverages,,
+L00229,900020,BR0047,2018-08-24,brand extension,Food and beverages,,2019-06-24
+L00230,900021,BR0050,2008-06-20,line extension,Household and personal care,,2010-11-20
+L00231,900021,BR0049,2008-05-18,brand extension,Household and personal care,,
+L00232,900021,BR0048,2011-02-12,brand extension,Household and personal care,,2011-11-12
+L00233,900021,BR0049,2012-08-17,line extension,Household and personal care,,
+L00234,900021,BR0050,2014-01-09,line extension,Household and personal care,,
+L00235,900021,BR0048,2015-02-05,brand extension,Household and personal care,,2017-04-05
+L00236,900021,,2015-06-11,new brand,Household and personal care,,
+L00237,900021,BR0050,2017-07-27,brand extension,Household and personal care,,2018-08-27
+L00238,900021,BR0048,2017-08-21,line extension,Household and personal care,,
+L00239,900021,BR0048,2017-07-19,line extension,Household and personal care,,
+L00240,900022,,2009-12-22,new brand,Restaurants,,2012-06-22
+L00241,900022,BR0051,2010-09-19,line extension,Restaurants,,
+L00242,900022,,2016-05-21,new brand,Restaurants,AL0081,2018-10-21
+L00243,900022,BR0051,2016-06-10,line extension,Restaurants,AL0081,2018-02-10
+L00244,900023,BR0102,2011-10-26,brand extension,Cable and satellite TV,,2012-10-26
+L00245,900024,BR0056,2013-09-25,brand extension,Restaurants,,2015-11-25
+L00246,900024,BR0054,2015-04-26,line extension,Restaurants,,2017-04-26
+L00247,900024,BR0054,2017-01-12,brand extension,Restaurants,,2018-07-12
+L00248,900024,BR0055,2018-11-17,line extension,Restaurants,,
+L00249,900025,BR0059,2005-02-08,line extension,Food and beverages,,
+L00250,900025,BR0059,2006-07-01,line extension,Food and beverages,,2007-04-01
+L00251,900025,BR0059,2006-06-10,line extension,Food and beverages,,
+L00252,900025,BR0060,2007-12-05,line extension,Food and beverages,,
+L00253,900025,BR0059,2007-04-26,line extension,Food and beverages,,
+L00254,900025,BR0058,2008-01-11,line extension,Food and beverages,,
+L00255,900025,,2008-09-26,new brand,Food and beverages,,
+L00256,900025,BR0060,2009-01-08,brand extension,Food and beverages,,
+L00257,900025,BR0060,2010-05-15,brand extension,Food and beverages,,
+L00258,900025,,2010-01-20,new brand,Food and beverages,,
+L00259,900025,BR0060,2011-02-17,line extension,Food and beverages,,
+L00260,900025,BR0059,2011-06-12,line extension,Food and beverages,,
+L00261,900025,,2011-05-06,new brand,Food and beverages,,
+L00262,900025,BR0058,2013-12-23,brand extension,Food and beverages,,
+L00263,900025,BR0058,2014-07-11,line extension,Food and beverages,,2016-02-11
+L00264,900025,BR0059,2015-02-11,line extension,Food and beverages,,
+L00265,900025,,2015-10-14,new brand,Food and beverages,,
+L00266,900025,BR0059,2016-10-11,line extension,Food and beverages,,
+L00267,900025,BR0060,2016-04-04,brand extension,Food and beverages,,
+L00268,900025,BR0058,2016-07-09,brand extension,Food and beverages,,2017-05-09
+L00269,900025,BR0059,2017-05-26,line extension,Food and beverages,,
+L00270,900025,BR0058,2017-05-04,line extension,Food and beverages,,
+L00271,900025,BR0058,2017-07-06,line extension,Food and beverages,,
+L00272,900025,BR0059,2018-05-11,brand extension,Food and beverages,,
+L00273,900025,BR0058,2018-02-24,line extension,Food and beverages,,
+L00274,900026,BR0061,2016-05-05,brand extension,Restaurants,AL0092,
+L00275,900026,BR0062,2017-07-20,line extension,Restaurants,,
+L00276,900027,,2005-12-17,new brand,Household and personal care,,
+L00277,900027,BR0064,2007-10-09,line extension,Household and personal care,,2009-12-09
+L00278,900027,,2009-09-06,new brand,Household and personal care,,2011-10-06
+L00279,900027,BR0064,2010-06-18,brand extension,Household and personal care,,
+L00280,900027,,2011-11-22,new brand,Household and personal care,,2013-09-22
+L00281,900027,BR0064,2011-02-25,line extension,Household and personal care,,2013-05-25
+L00282,900027,,2011-12-06,new brand,Household and personal care,,
+L00283,900027,BR0274,2013-04-01,line extension,Household and personal care,,2015-04-01
+L00284,900027,,2013-06-01,new brand,Household and personal care,,
+L00285,900027,BR0063,2015-07-22,brand extension,Household and personal care,,
+L00286,900027,BR0063,2016-03-07,line extension,Household and personal care,,2017-10-07
+L00287,900027,BR0274,2016-11-22,line extension,Household and personal care,,
+L00288,900027,BR0063,2018-08-18,line extension,Household and personal care,,
+L00289,900028,BR0065,2007-02-15,brand extension,Telecom services,,
+L00290,900028,BR0065,2008-04-12,brand extension,Telecom services,,2010-04-12
+L00291,900028,BR0065,2011-11-15,brand extension,Telecom services,,2013-01-15
+L00292,900028,BR0065,2013-07-23,line extension,Telecom services,,
+L00293,900028,BR0065,2015-12-26,line extension,Telecom services,,
+L00294,900029,BR0067,2006-06-25,brand extension,Software and online services,,
+L00295,900029,BR0066,2006-11-05,line extension,Software and online services,,
+L00296,900029,BR0067,2007-08-24,line extension,Software and online services,,
+L00297,900029,BR0066,2007-08-19,line extension,Software and online services,,
+L00298,900029,BR0066,2008-03-08,brand extension,Software and online services,,2009-05-08
+L00299,900029,BR0066,2009-06-08,brand extension,Software and online services,,2011-12-08
+L00300,900029,BR0066,2011-08-21,line extension,Software and online services,,
+L00301,900029,BR0067,2011-06-25,line extension,Software and online services,,
+L00302,900029,BR0066,2011-07-05,line extension,Software and online services,,
+L00303,900029,BR0066,2012-08-25,line extension,Software and online services,,
+L00304,900030,BR0069,2005-05-22,brand extension,Food and beverages,,
+L00305,900030,BR0069,2006-04-08,line extension,Food and beverages,,2007-02-08
+L00306,900030,BR0069,2006-04-10,line extension,Food and beverages,,
+L00307,900030,BR0070,2006-02-09,line extension,Food and beverages,,
+L00308,900030,BR0070,2007-12-05,brand extension,Food and beverages,,2010-05-05
+L00309,900030,BR0070,2007-05-26,line extension,Food and beverages,,
+L00310,900030,BR0069,2008-06-18,line extension,Food and beverages,,
+L00311,900030,BR0070,2009-03-18,line extension,Food and beverages,,2010-10-18
+L00312,900030,BR0070,2009-03-20,line extension,Food and beverages,,
+L00313,900030,,2010-06-24,new brand,Food and beverages,,
+L00314,900030,,2010-02-14,new brand,Food and beverages,,
+L00315,900030,,2011-06-25,new brand,Food and beverages,,
+L00316,900030,BR0069,2011-03-03,line extension,Food and beverages,,2013-09-03
+L00317,900030,BR0069,2011-03-16,line extension,Food and beverages,,
+L00318,900030,BR0068,2011-10-10,line extension,Food and beverages,,
+L00319,900030,BR0068,2012-09-18,line extension,Food and beverages,,
+L00320,900030,BR0069,2013-07-01,line extension,Food and beverages,,
+L00321,900030,BR0070,2013-06-11,line extension,Food and beverages,,
+L00322,900030,,2014-06-12,new brand,Food and beverages,AL0106,
+L00323,900030,BR0068,2015-08-09,line extension,Food and beverages,,
+L00324,900030,BR0068,2015-06-13,line extension,Food and beverages,,
+L00325,900030,,2018-09-11,new brand,Food and beverages,,
+L00326,900031,,2005-01-25,new brand,Cable and satellite TV,,2006-01-25
+L00327,900031,BR0072,2006-06-15,line extension,Cable and satellite TV,,2008-01-15
+L00328,900031,BR0072,2013-11-06,line extension,Cable and satellite TV,,2016-03-06
+L00329,900031,BR0072,2015-10-20,brand extension,Cable and satellite TV,,
+L00330,900032,BR0073,2005-06-12,line extension,Cable and satellite TV,,
+L00331,900032,BR0073,2012-12-16,line extension,Cable and satellite TV,,
+L00332,900032,BR0073,2018-02-16,line extension,Cable and satellite TV,,
+L00333,900033,,2005-04-18,new brand,Food and beverages,,
+L00334,900033,,2005-11-27,new brand,Food and beverages,,
+L00335,900033,,2007-06-08,new brand,Food and beverages,,2008-06-08
+L00336,900033,BR0076,2007-03-13,line extension,Food and beverages,,
+L00337,900033,BR0075,2009-04-02,line extension,Food and beverages,,2010-03-02
+L00338,900033,,2009-11-06,new brand,Food and beverages,,2010-12-06
+L00339,900033,BR0076,2010-03-20,line extension,Food and beverages,,
+L00340,900033,,2010-04-11,new brand,Food and beverages,,
+L00341,900033,BR0075,2012-12-11,brand extension,Food and beverages,,
+L00342,900033,BR0075,2013-12-26,line extension,Food and beverages,,
+L00343,900033,BR0076,2013-11-26,line extension,Food and beverages,,2016-05-26
+L00344,900033,BR0074,2013-03-08,brand extension,Food and beverages,,
+L00345,900033,BR0074,2014-02-17,line extension,Food and beverages,,2015-02-17
+L00346,900033,BR0075,2014-11-14,line extension,Food and beverages,,
+L00347,900033,BR0075,2015-10-27,line extension,Food and beverages,,
+L00348,900033,BR0074,2015-02-26,line extension,Food and beverages,,
+L00349,900033,BR0074,2016-09-15,line extension,Food and beverages,,2017-11-15
+L00350,900033,BR0076,2017-12-23,brand extension,Food and beverages,,2020-01-23
+L00351,900033,BR0074,2017-04-01,line extension,Food and beverages,,2018-06-01
+L00352,900033,BR0075,2017-05-25,brand extension,Food and beverages,,
+L00353,900033,,2017-11-19,new brand,Food and beverages,,2018-11-19
+L00354,900033,BR0075,2017-11-26,line extension,Food and beverages,,
+L00355,900033,BR0076,2018-07-02,brand extension,Food and beverages,,
+L00356,900033,,2018-10-22,new brand,Food and beverages,,2019-12-22
+L00357,900034,BR0077,2006-03-09,line extension,Consumer electronics,AL0115,
+L00358,900034,BR0077,2006-06-12,brand extension,Consumer electronics,,
+L00359,900034,BR0077,2007-05-07,line extension,Consumer electronics,,
+L00360,900034,BR0077,2007-04-08,brand extension,Consumer electronics,,
+L00361,900034,BR0077,2007-05-07,line extension,Consumer electronics,,
+L00362,900034,,2007-09-05,new brand,Consumer electronics,,
+L00363,900034,,2007-11-24,new brand,Consumer electronics,,
+L00364,900034,BR0077,2008-05-20,line extension,Consumer electronics,,
+L00365,900034,BR0077,2008-04-21,line extension,Consumer electronics,,
+L00366,900034,BR0077,2008-05-19,line extension,Consumer electronics,,
+L00367,900034,BR0077,2010-01-05,brand extension,Consumer electronics,,
+L00368,900034,BR0077,2011-10-16,line extension,Consumer electronics,,
+L00369,900034,BR0077,2011-01-08,line extension,Consumer electronics,,
+L00370,900034,BR0077,2011-06-27,line extension,Consumer electronics,,
+L00371,900034,BR0077,2011-06-10,line extension,Consumer electronics,,
+L00372,900034,BR0077,2013-01-16,brand extension,Consumer electronics,,2014-04-16
+L00373,900034,BR0077,2013-12-07,brand extension,Consumer electronics,,
+L00374,900034,BR0077,2013-06-03,line extension,Consumer electronics,,
+L00375,900034,BR0077,2014-08-03,brand extension,Consumer electronics,,2016-11-03
+L00376,900034,BR0077,2015-11-25,brand extension,Consumer electronics,AL0113,2018-01-25
+L00377,900034,,2015-11-22,new brand,Consumer electronics,,
+L00378,900034,BR0077,2015-10-17,line extension,Consumer electronics,AL0113,
+L00379,900034,BR0077,2016-08-03,brand extension,Consumer electronics,,2018-10-03
+L00380,900034,BR0077,2018-12-10,line extension,Consumer electronics,,
+L00381,900035,BR0079,2006-04-18,line extension,Restaurants,,
+L00382,900035,BR0079,2010-03-18,brand extension,Restaurants,,2011-09-18
+L00383,900035,BR0078,2012-08-17,line extension,Restaurants,,
+L00384,900036,,2005-11-15,new brand,Household and personal care,,2006-09-15
+L00385,900036,BR0081,2005-07-04,line extension,Household and personal care,,
+L00386,900036,BR0081,2005-07-24,brand extension,Household and personal care,,
+L00387,900036,BR0081,2005-05-04,line extension,Household and personal care,,2007-01-04
+L00388,900036,BR0081,2006-02-07,brand extension,Household and personal care,,2007-11-07
+L00389,900036,BR0081,2006-09-14,brand extension,Household and personal care,,
+L00390,900036,BR0081,2006-04-27,line extension,Household and personal care,,
+L00391,900036,BR0081,2007-04-12,brand extension,Household and personal care,,
+L00392,900036,BR0081,2007-07-20,line extension,Household and personal care,,2008-05-20
+L00393,900036,,2008-05-26,new brand,Household and personal care,,
+L00394,900036,,2008-08-12,new brand,Household and personal care,,
+L00395,900036,BR0081,2009-09-23,line extension,Household and personal care,,
+L00396,900036,BR0081,2009-10-27,line extension,Household and personal care,,2011-09-27
+L00397,900036,,2010-04-23,new brand,Household and personal care,,2011-06-23
+L00398,900036,BR0081,2010-01-19,brand extension,Household and personal care,,
+L00399,900036,BR0081,2010-01-16,brand extension,Household and personal care,,2012-07-16
+L00400,900036,BR0081,2010-12-08,brand extension,Household and personal care,,2011-11-08
+L00401,900036,,2011-07-02,new brand,Household and personal care,AL0120,2013-01-02
+L00402,900036,,2012-04-21,new brand,Household and personal care,AL0120,2013-12-21
+L00403,900036,BR0081,2012-03-20,brand extension,Household and personal care,AL0120,
+L00404,900036,BR0081,2013-12-05,line extension,Household and personal care,,2016-06-05
+L00405,900036,BR0081,2014-03-17,line extension,Household and personal care,,
+L00406,900036,BR0081,2015-09-15,brand extension,Household and personal care,,
+L00407,900036,,2015-10-02,new brand,Household and personal care,,
+L00408,900036,,2015-04-02,new brand,Household and personal care,,
+L00409,900036,,2015-06-18,new brand,Household and personal care,,
+L00410,900036,BR0081,2016-01-01,line extension,Household and personal care,,
+L00411,900036,BR0081,2016-12-08,line extension,Household and personal care,,2019-06-08
+L00412,900036,BR0081,2017-04-15,line extension,Household and personal care,,
+L00413,900036,BR0081,2017-04-13,line extension,Household and personal care,,
+L00414,900036,BR0081,2018-10-04,line extension,Household and personal care,,2019-12-04
+L00415,900037,,2005-06-18,new brand,Apparel and footwear,,
+L00416,900037,BR0082,2005-10-24,line extension,Apparel and footwear,,2007-03-24
+L00417,900037,BR0082,2008-11-19,line extension,Apparel and footwear,,
+L00418,900037,BR0082,2008-07-26,line extension,Apparel and footwear,,
+L00419,900037,BR0082,2008-04-20,line extension,Apparel and footwear,,
+L00420,900037,BR0082,2008-06-12,brand extension,Apparel and footwear,,
+L00421,900037,,2009-05-15,new brand,Apparel and footwear,,
+L00422,900037,BR0082,2010-06-10,brand extension,Apparel and footwear,,
+L00423,900037,BR0082,2013-03-25,line extension,Apparel and footwear,,
+L00424,900037,BR0082,2014-03-08,line extension,Apparel and footwear,,
+L00425,900037,BR0082,2015-12-14,line extension,Apparel and footwear,,
+L00426,900037,BR0082,2016-09-18,brand extension,Apparel and footwear,,2018-07-18
+L00427,900037,BR0082,2017-08-18,line extension,Apparel and footwear,,2019-07-18
+L00428,900037,,2018-05-11,new brand,Apparel and footwear,,
+L00429,900037,BR0082,2018-01-21,line extension,Apparel and footwear,,
+L00430,900038,BR0084,2006-07-17,brand extension,Software and online services,,
+L00431,900038,BR0083,2006-06-20,line extension,Software and online services,,2007-05-20
+L00432,900038,BR0083,2007-11-20,brand extension,Software and online services,,2010-03-20
+L00433,900038,BR0083,2007-09-01,line extension,Software and online services,,
+L00434,900038,,2008-07-13,new brand,Software and online services,,2010-05-13
+L00435,900038,BR0083,2008-10-12,line extension,Software and online services,,2010-09-12
+L00436,900038,BR0084,2010-02-19,line extension,Software and online services,,2012-05-19
+L00437,900038,BR0084,2010-08-10,brand extension,Software and online services,,2011-05-10
+L00438,900038,BR0083,2010-07-15,line extension,Software and online services,,2013-01-15
+L00439,900038,BR0084,2011-03-11,line extension,Software and online services,,2012-12-11
+L00440,900038,BR0083,2015-08-15,line extension,Software and online services,,
+L00441,900038,,2016-11-24,new brand,Software and online services,,
+L00442,900038,BR0083,2016-07-18,line extension,Software and online services,,2017-09-18
+L00443,900038,BR0083,2017-03-08,line extension,Software and online services,,2018-05-08
+L00444,900038,BR0083,2018-03-25,line extension,Software and online services,AL0126,
+L00445,900038,BR0084,2018-02-01,line extension,Software and online services,,
+L00446,900039,BR0086,2009-03-04,brand extension,Cable and satellite TV,,
+L00447,900039,BR0085,2010-03-21,line extension,Cable and satellite TV,AL0129,
+L00448,900039,BR0086,2014-02-10,brand extension,Cable and satellite TV,,
+L00449,900040,BR0087,2006-09-25,brand extension,Food and beverages,,2008-06-25
+L00450,900040,BR0087,2006-11-03,brand extension,Food and beverages,,
+L00451,900040,BR0087,2006-02-01,line extension,Food and beverages,,
+L00452,900040,BR0087,2008-05-24,line extension,Food and beverages,,2010-07-24
+L00453,900040,,2010-10-27,new brand,Food and beverages,,2012-09-27
+L00454,900040,,2012-06-15,new brand,Food and beverages,,2014-03-15
+L00455,900040,,2012-06-09,new brand,Food and beverages,,2013-04-09
+L00456,900040,,2012-10-09,new brand,Food and beverages,,2014-09-09
+L00457,900040,BR0087,2012-05-11,line extension,Food and beverages,,2014-10-11
+L00458,900040,BR0087,2013-03-11,brand extension,Food and beverages,,
+L00459,900040,BR0087,2013-12-17,line extension,Food and beverages,,2015-07-17
+L00460,900040,BR0087,2013-04-05,line extension,Food and beverages,,2015-01-05
+L00461,900040,BR0087,2015-11-06,line extension,Food and beverages,,2016-12-06
+L00462,900040,BR0087,2015-11-27,line extension,Food and beverages,,2017-05-27
+L00463,900040,BR0087,2016-04-05,line extension,Food and beverages,,2018-04-05
+L00464,900040,,2018-01-04,new brand,Food and beverages,,2019-12-04
+L00465,900040,BR0087,2018-01-11,line extension,Food and beverages,,
+L00466,900040,BR0087,2018-10-10,line extension,Food and beverages,,2019-08-10
+L00467,900041,BR0088,2009-01-07,line extension,Food and beverages,,
+L00468,900041,BR0088,2009-12-20,line extension,Food and beverages,,
+L00469,900041,BR0088,2010-09-01,line extension,Food and beverages,,
+L00470,900041,BR0088,2010-03-16,brand extension,Food and beverages,,
+L00471,900041,BR0088,2010-04-02,line extension,Food and beverages,,
+L00472,900041,BR0088,2010-10-03,brand extension,Food and beverages,,
+L00473,900041,BR0088,2010-03-23,line extension,Food and beverages,,
+L00474,900041,BR0088,2010-01-05,brand extension,Food and beverages,,
+L00475,900041,,2015-12-19,new brand,Food and beverages,,
+L00476,900041,BR0088,2017-01-05,brand extension,Food and beverages,,
+L00477,900041,BR0088,2018-03-10,line extension,Food and beverages,,
+L00478,900042,BR0089,2005-10-07,line extension,Food and beverages,,
+L00479,900042,,2006-03-18,new brand,Food and beverages,,
+L00480,900042,BR0089,2006-03-27,brand extension,Food and beverages,,
+L00481,900042,BR0089,2006-11-13,line extension,Food and beverages,,
+L00482,900042,BR0089,2007-05-26,line extension,Food and beverages,AL0137,
+L00483,900042,BR0089,2007-02-27,line extension,Food and beverages,,
+L00484,900042,,2008-03-17,new brand,Food and beverages,,2010-01-17
+L00485,900042,BR0089,2010-10-25,brand extension,Food and beverages,,
+L00486,900042,BR0089,2010-12-04,line extension,Food and beverages,,2011-10-04
+L00487,900042,BR0089,2011-02-03,brand extension,Food and beverages,,
+L00488,900042,,2011-11-11,new brand,Food and beverages,,
+L00489,900042,BR0089,2012-12-07,line extension,Food and beverages,,2014-04-07
+L00490,900042,BR0089,2013-01-24,line extension,Food and beverages,,
+L00491,900042,,2014-08-19,new brand,Food and beverages,,
+L00492,900042,BR0089,2015-04-27,line extension,Food and beverages,AL0139,
+L00493,900042,BR0089,2015-06-13,line extension,Food and beverages,AL0136,
+L00494,900042,BR0089,2015-01-11,brand extension,Food and beverages,,2016-12-11
+L00495,900042,,2016-07-17,new brand,Food and beverages,,
+L00496,900042,BR0089,2017-03-24,line extension,Food and beverages,,
+L00497,900044,BR0091,2005-09-21,brand extension,Food and beverages,,2008-02-21
+L00498,900044,BR0092,2005-08-24,line extension,Food and beverages,,2008-01-24
+L00499,900044,,2006-02-22,new brand,Food and beverages,,2008-01-22
+L00500,900044,BR0091,2006-10-19,line extension,Food and beverages,,
+L00501,900044,,2008-05-11,new brand,Food and beverages,AL0150,2010-09-11
+L00502,900044,BR0091,2009-07-15,brand extension,Food and beverages,,
+L00503,900044,BR0091,2009-10-05,brand extension,Food and beverages,,
+L00504,900044,BR0091,2010-12-05,line extension,Food and beverages,,
+L00505,900044,,2013-08-07,new brand,Food and beverages,,
+L00506,900044,BR0092,2013-06-24,brand extension,Food and beverages,,
+L00507,900044,BR0091,2014-10-16,line extension,Food and beverages,,2016-11-16
+L00508,900044,,2014-04-13,new brand,Food and beverages,AL0149,2015-02-13
+L00509,900044,BR0092,2015-10-13,line extension,Food and beverages,,2016-08-13
+L00510,900044,BR0092,2015-12-09,line extension,Food and beverages,,2017-01-09
+L00511,900044,BR0092,2016-06-07,line extension,Food and beverages,,2018-03-07
+L00512,900044,BR0091,2016-03-07,line extension,Food and beverages,,2018-03-07
+L00513,900045,BR0093,2007-08-02,brand extension,Cable and satellite TV,,2008-06-02
+L00514,900045,BR0093,2013-12-26,brand extension,Cable and satellite TV,,2014-11-26
+L00515,900046,BR0096,2009-06-16,brand extension,Consumer electronics,AL0154,
+L00516,900047,BR0098,2007-11-12,line extension,Household and personal care,,
+L00517,900047,BR0099,2008-12-09,line extension,Household and personal care,,
+L00518,900047,BR0100,2009-11-06,line extension,Household and personal care,,
+L00519,900047,BR0099,2010-03-25,line extension,Household and personal care,,
+L00520,900047,BR0099,2011-03-12,line extension,Household and personal care,,
+L00521,900047,BR0098,2012-12-01,brand extension,Household and personal care,,
+L00522,900047,,2012-04-19,new brand,Household and personal care,,
+L00523,900047,BR0100,2012-08-14,line extension,Household and personal care,,
+L00524,900047,,2014-02-25,new brand,Household and personal care,,
+L00525,900047,BR0100,2014-07-14,brand extension,Household and personal care,,2015-06-14
+L00526,900047,,2017-06-18,new brand,Household and personal care,,
+L00527,900047,BR0099,2017-06-16,line extension,Household and personal care,,
+L00528,900047,,2017-08-03,new brand,Household and personal care,,2019-02-03
+L00529,900047,BR0277,2018-07-10,line extension,Household and personal care,,
+L00530,900047,BR0098,2018-02-17,brand extension,Household and personal care,,
+L00531,900049,BR0103,2006-01-15,line extension,Telecom services,,
+L00532,900049,BR0103,2007-06-25,line extension,Telecom services,,2009-03-25
+L00533,900049,BR0103,2008-05-23,line extension,Telecom services,,2010-02-23
+L00534,900049,BR0103,2010-12-20,brand extension,Telecom services,,2012-02-20
+L00535,900049,,2018-12-16,new brand,Telecom services,,
+L00536,900050,BR0105,2005-08-06,line extension,Food and beverages,,2006-08-06
+L00537,900050,,2006-02-19,new brand,Food and beverages,,
+L00538,900050,BR0105,2006-01-12,line extension,Food and beverages,,
+L00539,900050,,2007-03-25,new brand,Food and beverages,,2008-02-25
+L00540,900050,,2007-12-08,new brand,Food and beverages,,2008-09-08
+L00541,900050,BR0104,2007-02-16,brand extension,Food and beverages,,2009-08-16
+L00542,900050,BR0104,2007-10-14,line extension,Food and beverages,,
+L00543,900050,,2008-11-15,new brand,Food and beverages,,2010-01-15
+L00544,900050,,2008-08-05,new brand,Food and beverages,,2010-06-05
+L00545,900050,BR0105,2009-12-20,brand extension,Food and beverages,,2011-06-20
+L00546,900050,BR0105,2010-08-02,line extension,Food and beverages,,2012-04-02
+L00547,900050,BR0105,2011-04-02,line extension,Food and beverages,,2012-10-02
+L00548,900050,,2011-04-07,new brand,Food and beverages,,
+L00549,900050,,2012-09-15,new brand,Food and beverages,,
+L00550,900050,BR0104,2013-02-07,line extension,Food and beverages,,
+L00551,900050,,2014-02-24,new brand,Food and beverages,,2015-12-24
+L00552,900050,BR0104,2015-09-19,line extension,Food and beverages,,
+L00553,900050,BR0105,2015-01-06,line extension,Food and beverages,,
+L00554,900050,BR0105,2016-01-15,line extension,Food and beverages,,
+L00555,900050,,2017-01-10,new brand,Food and beverages,,2018-10-10
+L00556,900051,BR0109,2005-04-02,line extension,Household and personal care,,
+L00557,900051,BR0107,2007-10-03,line extension,Household and personal care,,
+L00558,900051,,2007-02-20,new brand,Household and personal care,,
+L00559,900051,,2007-09-02,new brand,Household and personal care,,
+L00560,900051,BR0106,2008-10-25,line extension,Household and personal care,,2010-12-25
+L00561,900051,BR0106,2008-09-26,line extension,Household and personal care,,
+L00562,900051,BR0108,2009-04-27,line extension,Household and personal care,,2010-07-27
+L00563,900051,,2009-08-18,new brand,Household and personal care,AL0179,2012-01-18
+L00564,900051,BR0107,2010-01-27,line extension,Household and personal care,AL0179,
+L00565,900051,BR0109,2012-04-25,line extension,Household and personal care,,
+L00566,900051,BR0108,2012-09-10,line extension,Household and personal care,,
+L00567,900051,BR0107,2013-10-19,brand extension,Household and personal care,,
+L00568,900051,,2014-12-16,new brand,Household and personal care,,
+L00569,900051,BR0109,2014-09-23,brand extension,Household and personal care,,
+L00570,900051,BR0107,2014-09-08,line extension,Household and personal care,,
+L00571,900051,BR0107,2014-02-23,brand extension,Household and personal care,,
+L00572,900051,BR0108,2015-02-21,brand extension,Household and personal care,,
+L00573,900051,BR0109,2015-07-27,brand extension,Household and personal care,,
+L00574,900051,,2015-03-24,new brand,Household and personal care,,
+L00575,900051,BR0106,2016-08-20,line extension,Household and personal care,,
+L00576,900051,BR0107,2017-03-12,line extension,Household and personal care,AL0178,
+L00577,900051,BR0107,2017-05-06,brand extension,Household and personal care,AL0178,
+L00578,900052,BR0110,2009-10-05,line extension,Telecom services,,2011-09-05
+L00579,900052,,2010-12-01,new brand,Telecom services,,2011-12-01
+L00580,900052,BR0110,2012-10-20,brand extension,Telecom services,,2014-06-20
+L00581,900053,,2005-10-09,new brand,Household and personal care,,2006-08-09
+L00582,900053,BR0111,2005-02-06,brand extension,Household and personal care,,2006-01-06
+L00583,900053,,2005-09-02,new brand,Household and personal care,,2007-03-02
+L00584,900053,BR0114,2006-04-19,line extension,Household and personal care,,
+L00585,900053,BR0113,2007-04-13,line extension,Household and personal care,,
+L00586,900053,BR0111,2007-09-26,brand extension,Household and personal care,,
+L00587,900053,BR0113,2007-02-12,line extension,Household and personal care,,
+L00588,900053,,2008-09-10,new brand,Household and personal care,,
+L00589,900053,BR0112,2008-08-18,brand extension,Household and personal care,,
+L00590,900053,BR0113,2009-07-21,brand extension,Household and personal care,,2010-06-21
+L00591,900053,BR0113,2010-04-24,brand extension,Household and personal care,,
+L00592,900053,BR0112,2011-12-20,line extension,Household and personal care,,2014-01-20
+L00593,900053,,2012-09-15,new brand,Household and personal care,,
+L00594,900053,BR0114,2013-07-27,brand extension,Household and personal care,,
+L00595,900053,BR0114,2014-11-22,brand extension,Household and personal care,,
+L00596,900053,BR0113,2015-03-24,line extension,Household and personal care,,2016-05-24
+L00597,900053,,2016-09-16,new brand,Household and personal care,,
+L00598,900053,BR0114,2016-05-10,line extension,Household and personal care,,
+L00599,900053,BR0113,2018-07-01,line extension,Household and personal care,,
+L00600,900053,BR0114,2018-01-20,line extension,Household and personal care,,
+L00601,900054,BR0116,2009-10-11,line extension,Household and personal care,,
+L00602,900054,BR0116,2010-09-22,line extension,Household and personal care,,
+L00603,900054,BR0117,2011-04-10,line extension,Household and personal care,,
+L00604,900054,BR0117,2012-03-26,brand extension,Household and personal care,,
+L00605,900054,BR0115,2012-02-17,line extension,Household and personal care,,
+L00606,900054,,2012-03-07,new brand,Household and personal care,,
+L00607,900054,,2012-10-25,new brand,Household and personal care,,
+L00608,900054,BR0116,2013-07-24,line extension,Household and personal care,,2014-04-24
+L00609,900054,,2013-06-18,new brand,Household and personal care,,
+L00610,900054,BR0117,2013-01-04,brand extension,Household and personal care,,
+L00611,900054,,2013-09-13,new brand,Household and personal care,,2015-01-13
+L00612,900054,BR0116,2015-09-22,brand extension,Household and personal care,,
+L00613,900054,BR0117,2016-04-19,line extension,Household and personal care,,2018-05-19
+L00614,900054,BR0116,2018-09-01,line extension,Household and personal care,,
+L00615,900054,BR0115,2018-09-18,line extension,Household and personal care,,
+L00616,900055,BR0121,2005-07-14,line extension,Restaurants,,
+L00617,900055,BR0120,2006-01-21,line extension,Restaurants,,
+L00618,900055,BR0122,2006-02-03,brand extension,Restaurants,,
+L00619,900055,,2006-12-15,new brand,Restaurants,,2008-10-15
+L00620,900055,BR0122,2007-12-13,line extension,Restaurants,,2010-05-13
+L00621,900055,,2008-08-21,new brand,Restaurants,,
+L00622,900055,BR0122,2009-03-20,line extension,Restaurants,,
+L00623,900055,BR0121,2016-09-08,line extension,Restaurants,,
+L00624,900055,,2017-12-21,new brand,Restaurants,,
+L00625,900055,,2018-04-11,new brand,Restaurants,,
+L00626,900056,,2005-12-24,new brand,Cable and satellite TV,AL0192,
+L00627,900056,BR0123,2005-08-21,line extension,Cable and satellite TV,,
+L00628,900056,,2007-09-11,new brand,Cable and satellite TV,,
+L00629,900056,BR0123,2008-12-26,line extension,Cable and satellite TV,,2011-03-26
+L00630,900056,BR0123,2013-06-17,brand extension,Cable and satellite TV,,
+L00631,900057,BR0127,2006-05-04,line extension,Household and personal care,,
+L00632,900057,BR0125,2007-06-10,line extension,Household and personal care,,
+L00633,900057,BR0127,2007-09-06,line extension,Household and personal care,,2008-06-06
+L00634,900057,,2008-11-22,new brand,Household and personal care,,
+L00635,900057,,2009-03-24,new brand,Household and personal care,,
+L00636,900057,BR0126,2011-01-02,line extension,Household and personal care,,2011-11-02
+L00637,900057,BR0127,2011-08-19,brand extension,Household and personal care,,
+L00638,900057,BR0125,2013-08-07,line extension,Household and personal care,,
+L00639,900057,BR0126,2013-05-09,line extension,Household and personal care,,
+L00640,900057,BR0126,2014-11-25,line extension,Household and personal care,,
+L00641,900057,,2015-05-14,new brand,Household and personal care,,
+L00642,900057,BR0127,2016-08-08,line extension,Household and personal care,,2018-02-08
+L00643,900057,BR0125,2016-11-07,line extension,Household and personal care,,
+L00644,900057,BR0126,2016-06-08,brand extension,Household and personal care,,
+L00645,900057,BR0126,2016-07-24,brand extension,Household and personal care,,
+L00646,900057,,2018-12-18,new brand,Household and personal care,,2019-09-18
+L00647,900058,BR0128,2006-08-25,line extension,Apparel and footwear,,
+L00648,900058,,2006-04-04,new brand,Apparel and footwear,,
+L00649,900058,BR0129,2007-01-08,line extension,Apparel and footwear,,2009-01-08
+L00650,900058,BR0128,2009-03-03,line extension,Apparel and footwear,,
+L00651,900058,BR0128,2011-12-17,line extension,Apparel and footwear,,2013-07-17
+L00652,900058,BR0129,2011-08-22,line extension,Apparel and footwear,,
+L00653,900058,BR0129,2013-08-05,line extension,Apparel and footwear,,
+L00654,900058,BR0128,2014-09-17,brand extension,Apparel and footwear,,
+L00655,900058,BR0129,2014-12-14,line extension,Apparel and footwear,,
+L00656,900058,BR0129,2017-01-26,line extension,Apparel and footwear,,2019-04-26
+L00657,900058,BR0128,2017-12-04,brand extension,Apparel and footwear,,
+L00658,900058,BR0129,2017-03-19,brand extension,Apparel and footwear,,
+L00659,900058,,2018-04-19,new brand,Apparel and footwear,,
+L00660,900058,BR0129,2018-11-13,line extension,Apparel and footwear,,
+L00661,900059,,2005-03-14,new brand,Food and beverages,,
+L00662,900059,BR0133,2005-10-06,line extension,Food and beverages,,2006-10-06
+L00663,900059,BR0132,2006-02-22,line extension,Food and beverages,,
+L00664,900059,BR0131,2007-11-11,line extension,Food and beverages,,
+L00665,900059,BR0131,2007-12-21,line extension,Food and beverages,,
+L00666,900059,BR0130,2007-03-10,line extension,Food and beverages,,2008-12-10
+L00667,900060,BR0135,2005-05-01,brand extension,Software and online services,,
+L00668,900060,BR0135,2005-02-18,brand extension,Software and online services,,
+L00669,900060,BR0135,2006-02-07,brand extension,Software and online services,,
+L00670,900060,BR0135,2006-02-26,line extension,Software and online services,,
+L00671,900060,BR0135,2008-02-20,brand extension,Software and online services,,
+L00672,900060,BR0134,2010-03-02,brand extension,Software and online services,,
+L00673,900060,BR0134,2010-05-14,line extension,Software and online services,,
+L00674,900060,BR0135,2010-04-25,line extension,Software and online services,,
+L00675,900060,BR0134,2011-02-09,line extension,Software and online services,,
+L00676,900060,,2011-09-16,new brand,Software and online services,,
+L00677,900060,BR0135,2012-06-17,line extension,Software and online services,,
+L00678,900060,BR0135,2013-06-16,line extension,Software and online services,,2014-06-16
+L00679,900060,BR0134,2013-01-08,brand extension,Software and online services,,2014-10-08
+L00680,900060,BR0134,2013-02-25,brand extension,Software and online services,,
+L00681,900060,,2014-01-15,new brand,Software and online services,,
+L00682,900060,,2015-06-19,new brand,Software and online services,,2017-09-19
+L00683,900060,BR0135,2015-05-21,brand extension,Software and online services,,2017-02-21
+L00684,900060,BR0134,2017-09-10,line extension,Software and online services,,
+L00685,900060,BR0134,2018-10-18,line extension,Software and online services,,
+L00686,900062,BR0139,2010-12-16,brand extension,Cable and satellite TV,,
+L00687,900062,BR0139,2010-11-21,line extension,Cable and satellite TV,,
+L00688,900062,BR0139,2014-09-10,line extension,Cable and satellite TV,,
+L00689,900062,BR0139,2015-07-05,line extension,Cable and satellite TV,,
+L00690,900062,BR0138,2015-02-24,brand extension,Cable and satellite TV,,
+L00691,900062,BR0138,2018-09-13,brand extension,Cable and satellite TV,,2019-06-13
+L00692,900063,,2018-02-26,new brand,Cable and satellite TV,,2019-08-26
+L00693,900063,BR0141,2018-12-25,line extension,Cable and satellite TV,,
+L00694,900064,BR0142,2006-03-11,line extension,Software and online services,,
+L00695,900064,BR0142,2006-12-15,line extension,Software and online services,,
+L00696,900064,BR0142,2007-11-05,brand extension,Software and online services,,
+L00697,900064,,2007-09-25,new brand,Software and online services,,
+L00698,900064,BR0142,2010-12-13,line extension,Software and online services,,
+L00699,900064,BR0142,2013-02-04,line extension,Software and online services,AL0215,2014-09-04
+L00700,900064,,2014-04-13,new brand,Software and online services,,
+L00701,900064,BR0142,2015-01-16,brand extension,Software and online services,,
+L00702,900064,BR0142,2015-02-21,line extension,Software and online services,,2017-08-21
+L00703,900064,BR0142,2016-03-23,line extension,Software and online services,,
+L00704,900064,,2018-07-22,new brand,Software and online services,,
+L00705,900064,BR0142,2018-12-08,line extension,Software and online services,,
+L00706,900065,BR0144,2005-03-25,brand extension,Software and online services,,
+L00707,900065,BR0143,2006-08-09,brand extension,Software and online services,,2009-01-09
+L00708,900065,,2009-12-01,new brand,Software and online services,,2012-03-01
+L00709,900065,BR0143,2013-02-25,brand extension,Software and online services,,
+L00710,900065,BR0143,2016-12-27,brand extension,Software and online services,,
+L00711,900066,BR0145,2008-03-07,line extension,Software and online services,,2009-11-07
+L00712,900066,BR0146,2008-04-24,brand extension,Software and online services,,
+L00713,900066,BR0145,2009-10-02,line extension,Software and online services,AL0219,
+L00714,900066,BR0146,2009-11-02,brand extension,Software and online services,,
+L00715,900066,BR0145,2018-09-21,line extension,Software and online services,,
+L00716,900067,BR0149,2006-08-16,brand extension,Food and beverages,,
+L00717,900067,BR0147,2008-06-22,brand extension,Food and beverages,,
+L00718,900067,BR0147,2008-06-16,brand extension,Food and beverages,,
+L00719,900067,,2010-05-26,new brand,Food and beverages,,
+L00720,900067,BR0147,2012-12-03,line extension,Food and beverages,,2014-12-03
+L00721,900067,BR0147,2014-08-24,brand extension,Food and beverages,,2016-03-24
+L00722,900067,BR0148,2015-07-15,line extension,Food and beverages,,
+L00723,900067,BR0147,2015-02-10,line extension,Food and beverages,,
+L00724,900067,BR0147,2015-06-26,line extension,Food and beverages,,
+L00725,900067,BR0147,2016-03-08,brand extension,Food and beverages,,2017-08-08
+L00726,900067,BR0147,2016-04-24,line extension,Food and beverages,,
+L00727,900067,BR0149,2016-02-07,line extension,Food and beverages,,
+L00728,900067,BR0149,2016-10-21,line extension,Food and beverages,,
+L00729,900067,BR0147,2017-02-20,line extension,Food and beverages,,
+L00730,900068,BR0150,2009-03-02,line extension,Restaurants,,2011-02-02
+L00731,900068,BR0151,2013-02-23,brand extension,Restaurants,,
+L00732,900068,BR0150,2015-08-21,line extension,Restaurants,,
+L00733,900069,BR0153,2005-07-07,line extension,Food and beverages,,2007-12-07
+L00734,900069,BR0152,2005-02-11,line extension,Food and beverages,,2005-11-11
+L00735,900069,BR0153,2006-10-21,line extension,Food and beverages,AL0229,
+L00736,900069,BR0153,2008-10-20,line extension,Food and beverages,,
+L00737,900069,,2009-01-10,new brand,Food and beverages,,
+L00738,900069,,2009-12-06,new brand,Food and beverages,,
+L00739,900069,BR0153,2010-04-24,brand extension,Food and beverages,,
+L00740,900069,BR0154,2010-08-16,line extension,Food and beverages,,2012-11-16
+L00741,900069,,2010-02-24,new brand,Food and beverages,,
+L00742,900069,BR0155,2011-12-20,brand extension,Food and beverages,,2014-06-20
+L00743,900069,BR0155,2011-02-07,brand extension,Food and beverages,,2013-04-07
+L00744,900069,BR0153,2013-09-19,line extension,Food and beverages,,
+L00745,900069,,2015-03-08,new brand,Food and beverages,AL0231,
+L00746,900069,,2016-05-05,new brand,Food and beverages,,
+L00747,900069,BR0152,2016-09-13,brand extension,Food and beverages,,
+L00748,900069,BR0155,2017-01-07,line extension,Food and beverages,,
+L00749,900069,,2017-11-09,new brand,Food and beverages,AL0228,
+L00750,900069,BR0155,2017-11-25,line extension,Food and beverages,AL0228,
+L00751,900069,,2017-09-05,new brand,Food and beverages,,
+L00752,900069,BR0155,2017-06-21,line extension,Food and beverages,,2019-05-21
+L00753,900069,BR0154,2017-08-09,line extension,Food and beverages,,2019-01-09
+L00754,900070,BR0156,2008-09-01,brand extension,Cable and satellite TV,,
+L00755,900070,BR0156,2014-02-23,brand extension,Cable and satellite TV,,2015-04-23
+L00756,900070,BR0156,2015-11-07,brand extension,Cable and satellite TV,,2017-02-07
+L00757,900070,BR0156,2018-05-15,brand extension,Cable and satellite TV,,
+L00758,900071,BR0158,2007-12-08,line extension,Telecom services,,
+L00759,900071,BR0158,2012-08-13,line extension,Telecom services,,
+L00760,900071,,2013-10-23,new brand,Telecom services,,
+L00761,900072,BR0160,2006-01-22,brand extension,Food and beverages,AL0240,2008-01-22
+L00762,900072,BR0161,2010-11-13,brand extension,Food and beverages,,2012-04-13
+L00763,900072,BR0162,2011-05-13,line extension,Food and beverages,,2012-08-13
+L00764,900072,BR0162,2012-12-20,brand extension,Food and beverages,,
+L00765,900072,,2012-12-09,new brand,Food and beverages,,
+L00766,900072,,2013-04-02,new brand,Food and beverages,,2014-04-02
+L00767,900072,BR0162,2013-09-14,brand extension,Food and beverages,,
+L00768,900072,BR0162,2013-02-13,brand extension,Food and beverages,,
+L00769,900072,BR0131,2015-04-01,line extension,Food and beverages,,2017-10-01
+L00770,900073,BR0165,2012-05-21,brand extension,Cable and satellite TV,,
+L00771,900073,BR0164,2013-08-24,line extension,Cable and satellite TV,,2015-10-24
+L00772,900073,BR0164,2015-10-17,brand extension,Cable and satellite TV,,
+L00773,900074,,2007-08-14,new brand,Software and online services,,2009-10-14
+L00774,900074,BR0166,2008-12-16,line extension,Software and online services,,
+L00775,900074,BR0166,2010-01-16,line extension,Software and online services,,
+L00776,900074,BR0166,2010-11-05,line extension,Software and online services,,2012-03-05
+L00777,900074,,2014-03-17,new brand,Software and online services,,
+L00778,900074,BR0166,2016-01-18,line extension,Software and online services,,2016-12-18
+L00779,900075,BR0168,2010-01-05,brand extension,Apparel and footwear,,
+L00780,900075,BR0168,2011-10-09,brand extension,Apparel and footwear,AL0255,
+L00781,900075,BR0168,2012-11-13,line extension,Apparel and footwear,,2014-03-13
+L00782,900075,BR0169,2013-04-26,line extension,Apparel and footwear,,2015-01-26
+L00783,900075,BR0170,2014-11-08,line extension,Apparel and footwear,,
+L00784,900075,BR0169,2014-04-23,line extension,Apparel and footwear,,2016-01-23
+L00785,900075,,2015-01-08,new brand,Apparel and footwear,,
+L00786,900075,BR0170,2017-11-01,line extension,Apparel and footwear,,
+L00787,900075,BR0168,2017-08-06,brand extension,Apparel and footwear,,
+L00788,900075,BR0167,2018-09-24,line extension,Apparel and footwear,,
+L00789,900075,BR0167,2018-12-01,brand extension,Apparel and footwear,,
+L00790,900076,BR0171,2006-10-02,brand extension,Software and online services,,2008-11-02
+L00791,900076,BR0171,2011-03-14,line extension,Software and online services,,
+L00792,900076,BR0171,2011-07-05,brand extension,Software and online services,,
+L00793,900076,BR0171,2015-09-18,line extension,Software and online services,,
+L00794,900076,BR0171,2016-01-11,line extension,Software and online services,,2018-06-11
+L00795,900076,BR0171,2017-11-19,line extension,Software and online services,,
+L00796,900077,,2007-06-14,new brand,Cable and satellite TV,,2008-12-14
+L00797,900077,,2009-10-25,new brand,Cable and satellite TV,,
+L00798,900077,BR0173,2010-08-18,line extension,Cable and satellite TV,,
+L00799,900077,BR0172,2014-05-14,brand extension,Cable and satellite TV,,
+L00800,900077,BR0173,2017-08-26,line extension,Cable and satellite TV,,
+L00801,900078,BR0175,2006-07-27,line extension,Cable and satellite TV,,2007-10-27
+L00802,900078,BR0174,2008-06-17,brand extension,Cable and satellite TV,,2009-07-17
+L00803,900078,BR0175,2018-10-03,line extension,Cable and satellite TV,,
+L00804,900079,BR0176,2005-02-27,brand extension,Cable and satellite TV,,
+L00805,900079,BR0176,2008-10-21,brand extension,Cable and satellite TV,AL0271,
+L00806,900079,,2017-02-19,new brand,Cable and satellite TV,,
+L00807,900080,,2007-08-01,new brand,Food and beverages,,
+L00808,900080,,2007-10-18,new brand,Food and beverages,,
+L00809,900080,,2008-03-11,new brand,Food and beverages,,
+L00810,900080,BR0178,2009-12-15,line extension,Food and beverages,,
+L00811,900080,,2010-06-22,new brand,Food and beverages,,
+L00812,900080,BR0178,2010-05-19,line extension,Food and beverages,,
+L00813,900080,BR0177,2010-04-01,line extension,Food and beverages,,
+L00814,900080,BR0178,2010-08-27,brand extension,Food and beverages,,
+L00815,900080,BR0178,2012-01-17,line extension,Food and beverages,,
+L00816,900080,BR0177,2012-12-07,line extension,Food and beverages,,
+L00817,900080,BR0178,2012-04-19,brand extension,Food and beverages,,
+L00818,900080,,2013-07-16,new brand,Food and beverages,,
+L00819,900080,BR0178,2013-06-02,line extension,Food and beverages,,
+L00820,900080,BR0177,2014-12-12,line extension,Food and beverages,,
+L00821,900080,BR0177,2015-11-13,line extension,Food and beverages,,
+L00822,900080,,2015-03-10,new brand,Food and beverages,AL0281,
+L00823,900080,BR0177,2015-07-16,line extension,Food and beverages,,
+L00824,900080,BR0178,2016-01-24,line extension,Food and beverages,,
+L00825,900080,BR0178,2016-11-24,brand extension,Food and beverages,,
+L00826,900080,BR0177,2016-11-07,brand extension,Food and beverages,,2017-10-07
+L00827,900080,BR0178,2016-01-15,line extension,Food and beverages,,2016-10-15
+L00828,900080,BR0178,2016-08-11,line extension,Food and beverages,,
+L00829,900080,,2018-10-21,new brand,Food and beverages,,
+L00830,900080,,2018-02-22,new brand,Food and beverages,,
+L00831,900080,BR0177,2018-05-24,brand extension,Food and beverages,,
+L00832,900080,BR0178,2018-03-19,brand extension,Food and beverages,,
+L00833,900081,,2006-04-20,new brand,Consumer electronics,,
+L00834,900081,BR0179,2007-09-05,line extension,Consumer electronics,,
+L00835,900081,BR0180,2007-07-16,brand extension,Consumer electronics,,
+L00836,900081,BR0180,2007-05-13,brand extension,Consumer electronics,,2009-02-13
+L00837,900081,,2008-10-17,new brand,Consumer electronics,,
+L00838,900081,,2009-04-15,new brand,Consumer electronics,,
+L00839,900081,BR0180,2009-03-18,line extension,Consumer electronics,,2011-09-18
+L00840,900081,,2009-04-07,new brand,Consumer electronics,,
+L00841,900081,BR0180,2010-02-27,brand extension,Consumer electronics,,2011-12-27
+L00842,900081,BR0179,2013-06-16,brand extension,Consumer electronics,,2015-01-16
+L00843,900081,,2014-10-21,new brand,Consumer electronics,,2016-01-21
+L00844,900081,BR0179,2016-07-01,line extension,Consumer electronics,,2017-11-01
+L00845,900081,,2017-11-26,new brand,Consumer electronics,,
+L00846,900082,BR0181,2006-05-22,brand extension,Consumer electronics,,
+L00847,900082,BR0181,2007-06-20,line extension,Consumer electronics,,2009-04-20
+L00848,900082,BR0181,2007-01-01,brand extension,Consumer electronics,,2009-02-01
+L00849,900082,,2008-03-20,new brand,Consumer electronics,,
+L00850,900082,BR0181,2008-09-22,line extension,Consumer electronics,,
+L00851,900082,BR0181,2008-07-25,line extension,Consumer electronics,,
+L00852,900082,BR0181,2010-08-04,line extension,Consumer electronics,,
+L00853,900082,BR0181,2011-11-23,line extension,Consumer electronics,,2013-04-23
+L00854,900082,BR0181,2012-08-20,brand extension,Consumer electronics,,
+L00855,900082,BR0181,2012-07-26,line extension,Consumer electronics,,2014-07-26
+L00856,900082,BR0181,2013-10-11,line extension,Consumer electronics,,2015-06-11
+L00857,900082,BR0181,2014-04-04,line extension,Consumer electronics,,2015-01-04
+L00858,900082,BR0181,2015-05-03,line extension,Consumer electronics,,2017-04-03
+L00859,900082,BR0181,2017-12-11,line extension,Consumer electronics,,
+L00860,900082,BR0181,2017-01-25,line extension,Consumer electronics,,2018-10-25
+L00861,900083,BR0182,2005-06-25,line extension,Software and online services,,
+L00862,900083,BR0183,2006-05-09,line extension,Software and online services,,
+L00863,900083,,2006-10-04,new brand,Software and online services,,2008-11-04
+L00864,900083,BR0183,2007-08-08,line extension,Software and online services,,
+L00865,900083,BR0183,2010-05-12,brand extension,Software and online services,,
+L00866,900083,BR0182,2011-11-16,line extension,Software and online services,,
+L00867,900083,BR0183,2014-02-12,brand extension,Software and online services,,2016-07-12
+L00868,900083,BR0183,2015-12-16,line extension,Software and online services,,
+L00869,900083,BR0183,2016-06-09,brand extension,Software and online services,,
+L00870,900083,BR0183,2017-12-19,brand extension,Software and online services,,2019-05-19
+L00871,900083,BR0183,2017-12-25,brand extension,Software and online services,,
+L00872,900083,BR0183,2017-07-06,line extension,Software and online services,,
+L00873,900083,BR0183,2018-05-26,line extension,Software and online services,,
+L00874,900084,BR0184,2006-10-15,line extension,Cable and satellite TV,,2008-04-15
+L00875,900084,BR0185,2007-02-02,line extension,Cable and satellite TV,,
+L00876,900084,BR0185,2009-01-18,line extension,Cable and satellite TV,,
+L00877,900084,BR0184,2009-01-09,brand extension,Cable and satellite TV,,
+L00878,900084,,2010-06-17,new brand,Cable and satellite TV,,
+L00879,900084,,2011-11-19,new brand,Cable and satellite TV,,
+L00880,900084,BR0185,2011-11-01,brand extension,Cable and satellite TV,,2013-04-01
+L00881,900084,BR0185,2012-09-10,brand extension,Cable and satellite TV,,
+L00882,900084,BR0185,2018-05-06,line extension,Cable and satellite TV,,2019-12-06
+L00883,900085,BR0186,2006-09-06,line extension,Software and online services,,
+L00884,900085,BR0186,2006-12-23,line extension,Software and online services,,
+L00885,900085,BR0186,2007-05-20,line extension,Software and online services,,
+L00886,900085,,2007-01-23,new brand,Software and online services,,
+L00887,900085,BR0186,2007-05-08,line extension,Software and online services,,
+L00888,900085,BR0186,2008-01-15,line extension,Software and online services,,
+L00889,900085,BR0186,2008-07-15,line extension,Software and online services,AL0298,
+L00890,900085,BR0186,2008-07-19,brand extension,Software and online services,,
+L00891,900085,BR0186,2009-08-08,brand extension,Software and online services,,2012-01-08
+L00892,900085,BR0186,2010-06-27,line extension,Software and online services,,
+L00893,900085,,2010-08-16,new brand,Software and online services,,
+L00894,900085,BR0186,2010-12-11,line extension,Software and online services,,
+L00895,900085,BR0186,2013-06-11,line extension,Software and online services,,2014-05-11
+L00896,900085,BR0186,2014-07-20,line extension,Software and online services,,
+L00897,900085,BR0186,2014-11-17,line extension,Software and online services,,
+L00898,900085,BR0186,2015-01-24,brand extension,Software and online services,,
+L00899,900085,,2017-12-10,new brand,Software and online services,,2019-03-10
+L00900,900085,BR0186,2017-12-01,line extension,Software and online services,,
+L00901,900086,BR0187,2005-11-19,line extension,Food and beverages,,
+L00902,900086,BR0187,2005-08-19,brand extension,Food and beverages,,
+L00903,900086,,2005-07-12,new brand,Food and beverages,,
+L00904,900086,BR0187,2006-02-15,brand extension,Food and beverages,,2007-12-15
+L00905,900086,BR0187,2006-09-11,line extension,Food and beverages,,
+L00906,900086,BR0187,2007-06-20,line extension,Food and beverages,,
+L00907,900086,BR0187,2007-04-16,line extension,Food and beverages,,
+L00908,900086,BR0187,2007-10-11,line extension,Food and beverages,,2009-02-11
+L00909,900086,BR0187,2007-03-23,brand extension,Food and beverages,,2009-09-23
+L00910,900086,BR0187,2008-02-02,line extension,Food and beverages,,
+L00911,900086,BR0187,2008-03-13,brand extension,Food and beverages,,
+L00912,900086,,2009-09-26,new brand,Food and beverages,,
+L00913,900086,BR0187,2009-03-02,line extension,Food and beverages,,
+L00914,900086,BR0187,2009-09-02,line extension,Food and beverages,,
+L00915,900086,BR0187,2010-10-23,line extension,Food and beverages,,
+L00916,900086,BR0187,2011-11-04,brand extension,Food and beverages,,
+L00917,900086,,2011-01-09,new brand,Food and beverages,,
+L00918,900086,,2012-11-26,new brand,Food and beverages,,
+L00919,900086,BR0187,2013-08-14,brand extension,Food and beverages,,
+L00920,900086,BR0187,2013-09-20,line extension,Food and beverages,AL0301,2014-10-20
+L00921,900086,BR0187,2014-11-24,line extension,Food and beverages,,
+L00922,900086,BR0187,2015-04-13,line extension,Food and beverages,,
+L00923,900086,BR0187,2015-03-01,line extension,Food and beverages,,
+L00924,900086,BR0187,2015-02-25,line extension,Food and beverages,,
+L00925,900086,BR0187,2016-09-08,brand extension,Food and beverages,AL0300,
+L00926,900086,BR0187,2017-04-13,line extension,Food and beverages,AL0300,
+L00927,900086,,2017-02-15,new brand,Food and beverages,AL0300,2018-08-15
+L00928,900086,BR0187,2017-06-01,line extension,Food and beverages,AL0300,2018-05-01
+L00929,900086,BR0187,2018-04-26,line extension,Food and beverages,,
+L00930,900087,BR0189,2005-11-10,line extension,Telecom services,,
+L00931,900087,,2007-11-12,new brand,Telecom services,,
+L00932,900087,BR0189,2012-10-07,line extension,Telecom services,,
+L00933,900087,BR0189,2013-07-13,line extension,Telecom services,,2015-11-13
+L00934,900087,BR0188,2017-11-12,line extension,Telecom services,AL0305,2019-09-12
+L00935,900087,BR0188,2018-05-09,brand extension,Telecom services,,
+L00936,900088,,2009-09-25,new brand,Household and personal care,,
+L00937,900088,BR0190,2009-10-25,line extension,Household and personal care,,
+L00938,900088,BR0190,2010-03-15,line extension,Household and personal care,,
+L00939,900088,BR0190,2010-12-20,line extension,Household and personal care,,
+L00940,900088,BR0190,2013-04-24,brand extension,Household and personal care,,
+L00941,900088,BR0190,2015-01-19,brand extension,Household and personal care,,
+L00942,900088,,2016-12-26,new brand,Household and personal care,,2018-05-26
+L00943,900088,BR0190,2016-09-02,line extension,Household and personal care,,2018-02-02
+L00944,900088,,2018-05-06,new brand,Household and personal care,,
+L00945,900088,BR0190,2018-07-23,brand extension,Household and personal care,,
+L00946,900089,BR0191,2005-11-12,line extension,Food and beverages,,
+L00947,900089,BR0191,2006-11-11,brand extension,Food and beverages,,2009-02-11
+L00948,900089,BR0191,2006-12-16,line extension,Food and beverages,,
+L00949,900089,BR0191,2006-08-09,line extension,Food and beverages,,
+L00950,900089,,2006-04-18,new brand,Food and beverages,,
+L00951,900089,BR0191,2006-06-04,brand extension,Food and beverages,,
+L00952,900089,BR0191,2007-04-20,line extension,Food and beverages,,
+L00953,900089,BR0191,2007-10-06,line extension,Food and beverages,,2009-08-06
+L00954,900089,,2009-12-17,new brand,Food and beverages,,
+L00955,900089,BR0191,2010-03-09,line extension,Food and beverages,,
+L00956,900089,BR0191,2010-06-13,brand extension,Food and beverages,,
+L00957,900089,BR0191,2011-06-22,line extension,Food and beverages,,
+L00958,900089,BR0191,2013-06-22,line extension,Food and beverages,,
+L00959,900089,BR0191,2014-07-25,line extension,Food and beverages,,
+L00960,900089,BR0191,2015-03-17,line extension,Food and beverages,,
+L00961,900089,BR0191,2015-06-10,brand extension,Food and beverages,,
+L00962,900089,BR0191,2015-09-09,line extension,Food and beverages,,
+L00963,900089,,2016-04-27,new brand,Food and beverages,,2017-03-27
+L00964,900089,BR0191,2017-06-13,brand extension,Food and beverages,,
+L00965,900089,BR0191,2018-04-06,line extension,Food and beverages,,
+L00966,900089,BR0191,2018-09-25,line extension,Food and beverages,,2019-10-25
+L00967,900090,BR0192,2005-11-12,line extension,Household and personal care,,2007-03-12
+L00968,900090,BR0192,2005-08-18,line extension,Household and personal care,,2007-02-18
+L00969,900090,BR0192,2007-04-07,line extension,Household and personal care,,2008-02-07
+L00970,900090,BR0192,2008-11-16,line extension,Household and personal care,,2011-03-16
+L00971,900090,BR0192,2008-07-15,brand extension,Household and personal care,,
+L00972,900090,,2009-02-11,new brand,Household and personal care,,2011-02-11
+L00973,900090,BR0192,2011-03-17,brand extension,Household and personal care,,
+L00974,900090,BR0192,2011-04-03,line extension,Household and personal care,,
+L00975,900090,BR0192,2013-04-12,line extension,Household and personal care,,2015-02-12
+L00976,900090,BR0192,2013-07-11,line extension,Household and personal care,,
+L00977,900090,,2014-04-24,new brand,Household and personal care,AL0317,
+L00978,900090,BR0192,2014-04-03,brand extension,Household and personal care,AL0317,
+L00979,900090,BR0192,2015-04-18,line extension,Household and personal care,,2017-10-18
+L00980,900090,,2015-12-03,new brand,Household and personal care,,2017-11-03
+L00981,900090,BR0192,2016-10-16,brand extension,Household and personal care,,2019-03-16
+L00982,900090,BR0192,2017-01-06,line extension,Household and personal care,,2019-05-06
+L00983,900090,BR0192,2018-08-15,brand extension,Household and personal care,,
+L00984,900090,BR0192,2018-05-04,brand extension,Household and personal care,,
+L00985,900090,,2018-07-04,new brand,Household and personal care,,
+L00986,900091,BR0194,2009-11-07,line extension,Food and beverages,,2010-12-07
+L00987,900091,BR0193,2010-02-17,line extension,Food and beverages,,
+L00988,900091,BR0195,2010-09-18,brand extension,Food and beverages,,
+L00989,900091,BR0194,2011-05-20,brand extension,Food and beverages,,2013-08-20
+L00990,900091,BR0193,2011-03-25,line extension,Food and beverages,,
+L00991,900091,BR0194,2011-05-18,line extension,Food and beverages,,
+L00992,900091,BR0193,2011-09-27,line extension,Food and beverages,,
+L00993,900091,BR0195,2012-04-27,line extension,Food and beverages,,
+L00994,900091,BR0193,2012-06-06,line extension,Food and beverages,,
+L00995,900091,BR0194,2012-10-17,brand extension,Food and beverages,,
+L00996,900091,BR0194,2012-11-23,line extension,Food and beverages,,
+L00997,900091,BR0194,2013-10-17,line extension,Food and beverages,,2014-12-17
+L00998,900091,BR0194,2014-01-16,brand extension,Food and beverages,,
+L00999,900091,BR0193,2014-07-01,line extension,Food and beverages,,2015-10-01
+L01000,900091,BR0194,2015-09-14,brand extension,Food and beverages,,
+L01001,900091,BR0193,2015-08-16,line extension,Food and beverages,AL0324,2016-08-16
+L01002,900091,BR0193,2016-03-13,line extension,Food and beverages,,
+L01003,900091,BR0194,2018-03-02,brand extension,Food and beverages,,2019-07-02
+L01004,900092,,2007-12-22,new brand,Restaurants,AL0329,2009-12-22
+L01005,900092,,2008-04-09,new brand,Restaurants,,
+L01006,900093,BR0198,2012-07-14,brand extension,Food and beverages,,2013-06-14
+L01007,900093,BR0198,2012-06-04,line extension,Food and beverages,,
+L01008,900093,BR0198,2013-06-03,line extension,Food and beverages,,2015-09-03
+L01009,900093,BR0198,2016-04-09,brand extension,Food and beverages,,2018-08-09
+L01010,900093,BR0198,2018-12-23,brand extension,Food and beverages,,
+L01011,900094,,2005-11-26,new brand,Software and online services,,
+L01012,900094,BR0199,2006-12-06,line extension,Software and online services,,
+L01013,900094,BR0199,2006-03-26,line extension,Software and online services,,
+L01014,900094,BR0199,2007-10-23,brand extension,Software and online services,,
+L01015,900094,,2007-08-15,new brand,Software and online services,AL0333,2008-07-15
+L01016,900094,BR0199,2007-01-17,line extension,Software and online services,,2007-11-17
+L01017,900094,BR0199,2008-06-15,line extension,Software and online services,AL0333,
+L01018,900094,,2008-09-26,new brand,Software and online services,,
+L01019,900094,BR0199,2010-07-11,line extension,Software and online services,,
+L01020,900094,BR0199,2010-03-25,brand extension,Software and online services,,
+L01021,900094,BR0199,2013-11-16,brand extension,Software and online services,,2015-07-16
+L01022,900094,,2014-09-15,new brand,Software and online services,,
+L01023,900094,BR0199,2018-12-08,line extension,Software and online services,,
+L01024,900095,BR0200,2005-12-04,line extension,Consumer electronics,,
+L01025,900095,,2006-12-02,new brand,Consumer electronics,,2008-01-02
+L01026,900095,BR0200,2007-05-20,line extension,Consumer electronics,AL0334,
+L01027,900095,BR0202,2007-06-26,line extension,Consumer electronics,AL0334,2009-12-26
+L01028,900095,,2008-05-13,new brand,Consumer electronics,,
+L01029,900095,BR0203,2011-06-01,line extension,Consumer electronics,,
+L01030,900095,BR0200,2011-10-17,line extension,Consumer electronics,,2013-04-17
+L01031,900095,BR0201,2012-02-19,brand extension,Consumer electronics,,2013-01-19
+L01032,900095,BR0201,2012-03-16,line extension,Consumer electronics,,2014-06-16
+L01033,900095,BR0200,2012-06-02,line extension,Consumer electronics,,
+L01034,900096,BR0204,2005-05-15,line extension,Restaurants,,
+L01035,900096,BR0204,2013-04-21,line extension,Restaurants,AL0338,
+L01036,900097,BR0205,2005-11-24,line extension,Restaurants,,
+L01037,900097,BR0205,2008-03-06,brand extension,Restaurants,,2010-08-06
+L01038,900097,BR0206,2009-06-08,brand extension,Restaurants,,2010-06-08
+L01039,900097,BR0206,2010-08-15,brand extension,Restaurants,,
+L01040,900097,,2011-02-18,new brand,Restaurants,,2012-07-18
+L01041,900097,BR0207,2015-02-18,brand extension,Restaurants,,
+L01042,900097,BR0206,2017-09-17,line extension,Restaurants,,
+L01043,900097,BR0206,2017-09-19,line extension,Restaurants,,
+L01044,900098,BR0210,2011-02-27,brand extension,Apparel and footwear,,
+L01045,900098,BR0210,2012-10-24,brand extension,Apparel and footwear,,
+L01046,900098,,2013-04-15,new brand,Apparel and footwear,AL0346,
+L01047,900098,,2013-07-10,new brand,Apparel and footwear,,
+L01048,900098,BR0208,2013-05-06,line extension,Apparel and footwear,,
+L01049,900098,,2015-06-07,new brand,Apparel and footwear,,
+L01050,900098,BR0208,2015-06-06,brand extension,Apparel and footwear,,2016-08-06
+L01051,900098,BR0210,2015-11-19,brand extension,Apparel and footwear,,2017-08-19
+L01052,900098,BR0208,2015-05-11,brand extension,Apparel and footwear,,
+L01053,900098,BR0208,2015-01-05,line extension,Apparel and footwear,,
+L01054,900098,BR0209,2015-12-26,brand extension,Apparel and footwear,,2017-07-26
+L01055,900098,BR0209,2015-01-09,line extension,Apparel and footwear,,2016-06-09
+L01056,900098,BR0210,2016-12-26,line extension,Apparel and footwear,,
+L01057,900098,BR0210,2016-06-19,line extension,Apparel and footwear,,
+L01058,900098,,2016-01-24,new brand,Apparel and footwear,,
+L01059,900098,BR0210,2017-07-01,line extension,Apparel and footwear,,
+L01060,900098,BR0209,2017-02-27,line extension,Apparel and footwear,,
+L01061,900098,,2017-11-26,new brand,Apparel and footwear,,
+L01062,900098,,2018-11-16,new brand,Apparel and footwear,AL0345,
+L01063,900098,BR0209,2018-01-14,line extension,Apparel and footwear,,
+L01064,900099,BR0212,2005-10-07,line extension,Software and online services,,
+L01065,900099,BR0212,2005-07-16,line extension,Software and online services,,
+L01066,900099,BR0211,2008-11-19,line extension,Software and online services,,
+L01067,900099,BR0211,2008-05-23,brand extension,Software and online services,,
+L01068,900099,BR0212,2011-09-22,line extension,Software and online services,,
+L01069,900099,BR0212,2013-01-08,line extension,Software and online services,,
+L01070,900099,BR0211,2015-07-01,brand extension,Software and online services,,
+L01071,900099,,2015-12-03,new brand,Software and online services,,2017-01-03
+L01072,900099,BR0212,2016-02-07,line extension,Software and online services,,
+L01073,900099,BR0212,2016-01-02,line extension,Software and online services,,
+L01074,900099,BR0212,2017-10-13,line extension,Software and online services,AL0351,
+L01075,900100,BR0216,2006-09-16,brand extension,Restaurants,,
+L01076,900100,BR0216,2007-11-04,line extension,Restaurants,,2009-09-04
+L01077,900100,BR0214,2007-05-20,brand extension,Restaurants,,2009-02-20
+L01078,900100,,2008-08-07,new brand,Restaurants,,2010-12-07
+L01079,900100,BR0215,2010-11-09,line extension,Restaurants,,
+L01080,900100,BR0213,2014-04-02,line extension,Restaurants,,
+L01081,900100,BR0215,2014-07-14,brand extension,Restaurants,,
+L01082,900100,BR0213,2018-05-22,line extension,Restaurants,,
+L01083,900101,BR0220,2005-05-22,brand extension,Consumer electronics,,
+L01084,900101,BR0218,2008-07-03,line extension,Consumer electronics,,
+L01085,900101,BR0220,2014-06-16,line extension,Consumer electronics,,2016-10-16
+L01086,900101,,2014-08-16,new brand,Consumer electronics,,2016-01-16
+L01087,900101,BR0218,2015-03-27,brand extension,Consumer electronics,,2016-05-27
+L01088,900101,,2018-02-01,new brand,Consumer electronics,,
+L01089,900101,BR0219,2018-10-06,line extension,Consumer electronics,,
+L01090,900101,,2018-09-11,new brand,Consumer electronics,,
+L01091,900102,BR0224,2005-01-08,line extension,Household and personal care,,
+L01092,900102,BR0223,2005-12-16,line extension,Household and personal care,,
+L01093,900102,BR0224,2006-08-03,line extension,Household and personal care,,2008-02-03
+L01094,900102,BR0224,2006-07-16,line extension,Household and personal care,,
+L01095,900102,BR0223,2006-02-02,line extension,Household and personal care,,
+L01096,900102,BR0223,2007-11-21,line extension,Household and personal care,,
+L01097,900102,BR0224,2008-10-15,brand extension,Household and personal care,,
+L01098,900102,,2009-03-26,new brand,Household and personal care,,
+L01099,900102,BR0224,2009-11-14,brand extension,Household and personal care,AL0362,
+L01100,900102,BR0222,2011-10-01,line extension,Household and personal care,,
+L01101,900102,BR0221,2012-01-26,line extension,Household and personal care,,
+L01102,900102,BR0224,2012-08-16,line extension,Household and personal care,AL0360,
+L01103,900102,BR0221,2012-10-07,line extension,Household and personal care,,
+L01104,900102,,2012-02-16,new brand,Household and personal care,,
+L01105,900102,,2013-07-03,new brand,Household and personal care,,
+L01106,900102,BR0222,2013-07-14,line extension,Household and personal care,,
+L01107,900102,BR0221,2014-05-04,brand extension,Household and personal care,,2016-07-04
+L01108,900102,BR0221,2014-11-21,line extension,Household and personal care,,2015-08-21
+L01109,900102,,2015-09-04,new brand,Household and personal care,,
+L01110,900102,BR0221,2017-07-25,line extension,Household and personal care,,2019-09-25
+L01111,900103,BR0226,2005-09-04,line extension,Software and online services,,2007-07-04
+L01112,900103,BR0226,2006-05-15,line extension,Software and online services,,2008-04-15
+L01113,900103,BR0225,2007-02-15,line extension,Software and online services,,
+L01114,900103,BR0226,2008-12-25,brand extension,Software and online services,,
+L01115,900103,BR0226,2010-09-06,line extension,Software and online services,,
+L01116,900103,BR0225,2010-08-22,line extension,Software and online services,,2012-11-22
+L01117,900103,BR0225,2011-06-24,line extension,Software and online services,,
+L01118,900103,BR0225,2012-11-17,brand extension,Software and online services,,
+L01119,900103,BR0225,2013-05-16,brand extension,Software and online services,,2014-02-16
+L01120,900103,BR0225,2015-05-02,line extension,Software and online services,,
+L01121,900103,,2017-11-17,new brand,Software and online services,,2019-06-17
+L01122,900103,BR0225,2018-05-09,brand extension,Software and online services,,
+L01123,900104,BR0227,2005-01-07,line extension,Restaurants,,
+L01124,900104,,2006-10-12,new brand,Restaurants,,
+L01125,900104,BR0227,2006-01-26,brand extension,Restaurants,,
+L01126,900104,,2006-06-25,new brand,Restaurants,,2008-10-25
+L01127,900104,BR0227,2008-11-05,line extension,Restaurants,,
+L01128,900104,BR0227,2009-11-26,brand extension,Restaurants,,
+L01129,900104,BR0227,2010-12-11,line extension,Restaurants,,2011-12-11
+L01130,900104,BR0227,2012-05-08,line extension,Restaurants,,
+L01131,900104,,2014-08-05,new brand,Restaurants,,
+L01132,900104,BR0227,2018-04-04,line extension,Restaurants,,
+L01133,900105,BR0228,2005-09-01,brand extension,Household and personal care,,
+L01134,900105,BR0230,2005-05-16,brand extension,Household and personal care,,2007-04-16
+L01135,900105,BR0231,2007-02-07,line extension,Household and personal care,,2009-08-07
+L01136,900105,BR0229,2008-11-22,line extension,Household and personal care,,2010-06-22
+L01137,900105,BR0229,2009-07-08,brand extension,Household and personal care,AL0370,
+L01138,900105,BR0229,2010-09-09,line extension,Household and personal care,AL0369,2012-09-09
+L01139,900105,,2010-02-13,new brand,Household and personal care,,2011-08-13
+L01140,900105,,2012-09-21,new brand,Household and personal care,,2014-01-21
+L01141,900105,BR0229,2014-10-21,line extension,Household and personal care,,2017-01-21
+L01142,900105,,2015-07-07,new brand,Household and personal care,,2018-01-07
+L01143,900105,BR0229,2016-03-05,line extension,Household and personal care,,
+L01144,900105,BR0228,2018-06-27,line extension,Household and personal care,,
+L01145,900106,BR0232,2010-03-06,brand extension,Telecom services,,2011-08-06
+L01146,900106,,2011-08-24,new brand,Telecom services,,
+L01147,900106,BR0232,2011-02-02,brand extension,Telecom services,,
+L01148,900106,BR0233,2011-11-27,line extension,Telecom services,,2012-12-27
+L01149,900106,BR0232,2012-04-19,line extension,Telecom services,,
+L01150,900106,,2014-07-23,new brand,Telecom services,,
+L01151,900106,BR0232,2015-01-02,line extension,Telecom services,,
+L01152,900106,BR0232,2016-01-26,line extension,Telecom services,,2017-06-26
+L01153,900107,BR0235,2005-04-22,line extension,Household and personal care,,
+L01154,900107,BR0235,2008-09-06,line extension,Household and personal care,,
+L01155,900107,,2009-05-03,new brand,Household and personal care,,
+L01156,900107,,2009-08-17,new brand,Household and personal care,,
+L01157,900107,BR0234,2010-11-05,line extension,Household and personal care,,
+L01158,900107,BR0235,2013-09-22,brand extension,Household and personal care,AL0378,2014-06-22
+L01159,900107,,2013-11-10,new brand,Household and personal care,AL0378,
+L01160,900107,BR0234,2014-08-25,line extension,Household and personal care,,2015-11-25
+L01161,900107,,2015-05-20,new brand,Household and personal care,AL0377,2016-10-20
+L01162,900107,BR0234,2016-03-22,brand extension,Household and personal care,,
+L01163,900107,,2017-02-22,new brand,Household and personal care,,2019-04-22
+L01164,900107,BR0235,2017-09-11,line extension,Household and personal care,,2019-02-11
+L01165,900108,BR0236,2018-09-01,line extension,Telecom services,,2019-07-01
+L01166,900109,BR0238,2005-12-01,line extension,Consumer electronics,,2007-01-01
+L01167,900109,BR0239,2008-07-18,brand extension,Consumer electronics,,
+L01168,900109,BR0238,2008-09-01,line extension,Consumer electronics,AL0382,
+L01169,900109,BR0237,2010-02-24,line extension,Consumer electronics,,
+L01170,900109,BR0239,2011-03-12,brand extension,Consumer electronics,,2012-03-12
+L01171,900109,BR0239,2012-07-10,brand extension,Consumer electronics,,2014-04-10
+L01172,900109,BR0237,2012-04-10,line extension,Consumer electronics,,2013-06-10
+L01173,900109,BR0237,2012-11-20,line extension,Consumer electronics,,2015-01-20
+L01174,900109,,2012-08-24,new brand,Consumer electronics,,
+L01175,900109,BR0237,2013-03-03,brand extension,Consumer electronics,,
+L01176,900109,BR0239,2013-03-05,line extension,Consumer electronics,,
+L01177,900109,BR0238,2014-05-11,brand extension,Consumer electronics,,
+L01178,900109,,2015-04-09,new brand,Consumer electronics,,
+L01179,900109,,2018-11-11,new brand,Consumer electronics,,
+L01180,900110,BR0240,2005-10-25,line extension,Consumer electronics,,
+L01181,900110,,2008-11-04,new brand,Consumer electronics,,
+L01182,900110,BR0240,2009-06-25,line extension,Consumer electronics,AL0383,
+L01183,900110,BR0240,2013-05-23,line extension,Consumer electronics,,
+L01184,900110,,2014-04-18,new brand,Consumer electronics,,2015-03-18
+L01185,900110,BR0240,2014-03-25,line extension,Consumer electronics,,
+L01186,900110,BR0020,2015-02-19,line extension,Consumer electronics,,2015-12-19
+L01187,900110,BR0020,2016-09-17,brand extension,Consumer electronics,,2018-02-17
+L01188,900110,BR0240,2017-06-21,line extension,Consumer electronics,AL0388,2019-04-21
+L01189,900111,BR0242,2006-08-24,line extension,Telecom services,AL0394,
+L01190,900111,BR0242,2014-05-04,brand extension,Telecom services,,
+L01191,900111,BR0241,2016-05-26,line extension,Telecom services,,
+L01192,900111,BR0241,2017-06-26,line extension,Telecom services,,
+L01193,900112,BR0243,2005-05-11,line extension,Telecom services,,
+L01194,900112,BR0243,2007-02-01,line extension,Telecom services,,
+L01195,900112,BR0243,2010-12-25,line extension,Telecom services,,
+L01196,900112,,2017-06-17,new brand,Telecom services,,
+L01197,900112,BR0243,2018-10-24,line extension,Telecom services,,
+L01198,900112,BR0243,2018-07-15,brand extension,Telecom services,AL0405,
+L01199,900113,BR0245,2007-03-14,line extension,Food and beverages,,2009-05-14
+L01200,900113,BR0247,2009-02-10,brand extension,Food and beverages,,2011-04-10
+L01201,900113,BR0244,2010-07-01,line extension,Food and beverages,,
+L01202,900113,BR0245,2010-01-23,line extension,Food and beverages,,
+L01203,900113,BR0244,2011-11-07,line extension,Food and beverages,,
+L01204,900113,BR0244,2011-08-24,line extension,Food and beverages,,
+L01205,900113,BR0244,2012-06-13,line extension,Food and beverages,,2014-02-13
+L01206,900113,BR0246,2012-05-10,line extension,Food and beverages,,
+L01207,900113,BR0245,2012-10-27,line extension,Food and beverages,,2014-06-27
+L01208,900113,,2015-08-02,new brand,Food and beverages,,
+L01209,900113,BR0246,2016-09-18,line extension,Food and beverages,,
+L01210,900113,,2017-05-10,new brand,Food and beverages,,
+L01211,900113,BR0246,2017-04-10,line extension,Food and beverages,AL0409,
+L01212,900113,,2018-08-19,new brand,Food and beverages,,
+L01213,900114,BR0248,2006-02-06,brand extension,Telecom services,,2008-06-06
+L01214,900114,BR0248,2011-02-11,line extension,Telecom services,,2012-01-11
+L01215,900114,BR0248,2011-08-01,line extension,Telecom services,,
+L01216,900114,,2013-04-12,new brand,Telecom services,,
+L01217,900114,BR0248,2017-05-07,line extension,Telecom services,,
+L01218,900115,,2005-04-17,new brand,Food and beverages,,
+L01219,900115,,2006-09-04,new brand,Food and beverages,,2008-07-04
+L01220,900115,BR0249,2007-06-25,line extension,Food and beverages,,2009-10-25
+L01221,900115,BR0249,2008-11-27,brand extension,Food and beverages,,2010-03-27
+L01222,900115,BR0250,2008-12-01,line extension,Food and beverages,,
+L01223,900115,BR0250,2009-04-06,brand extension,Food and beverages,,2011-03-06
+L01224,900115,BR0249,2010-05-12,line extension,Food and beverages,,2011-10-12
+L01225,900115,BR0250,2012-09-23,line extension,Food and beverages,,
+L01226,900115,BR0249,2012-04-08,line extension,Food and beverages,,
+L01227,900115,BR0249,2012-10-07,line extension,Food and beverages,,2014-02-07
+L01228,900115,BR0249,2013-07-01,line extension,Food and beverages,,2015-04-01
+L01229,900115,BR0250,2013-11-25,brand extension,Food and beverages,,2015-07-25
+L01230,900115,,2014-02-08,new brand,Food and beverages,,
+L01231,900115,BR0250,2014-04-14,line extension,Food and beverages,,2016-04-14
+L01232,900115,,2014-09-22,new brand,Food and beverages,,
+L01233,900115,BR0249,2015-10-18,line extension,Food and beverages,,2017-06-18
+L01234,900116,BR0251,2007-09-23,brand extension,Apparel and footwear,,
+L01235,900116,BR0252,2008-01-14,brand extension,Apparel and footwear,,
+L01236,900116,,2011-11-02,new brand,Apparel and footwear,,2013-02-02
+L01237,900116,BR0252,2013-05-15,line extension,Apparel and footwear,,
+L01238,900116,,2013-01-08,new brand,Apparel and footwear,,
+L01239,900116,BR0252,2014-02-22,line extension,Apparel and footwear,,2016-01-22
+L01240,900116,,2015-04-24,new brand,Apparel and footwear,,
+L01241,900116,BR0251,2018-08-03,line extension,Apparel and footwear,AL0419,
+L01242,900116,BR0253,2018-05-13,line extension,Apparel and footwear,,2019-02-13
+L01243,900117,,2014-11-01,new brand,Apparel and footwear,,
+L01244,900117,BR0254,2014-10-18,brand extension,Apparel and footwear,,
+L01245,900117,BR0256,2014-04-14,line extension,Apparel and footwear,,
+L01246,900117,BR0255,2015-01-27,line extension,Apparel and footwear,,2016-08-27
+L01247,900117,BR0254,2015-06-05,line extension,Apparel and footwear,,
+L01248,900117,BR0255,2015-06-10,line extension,Apparel and footwear,,
+L01249,900117,BR0255,2016-07-11,line extension,Apparel and footwear,,
+L01250,900117,,2016-07-23,new brand,Apparel and footwear,,
+L01251,900117,,2016-06-22,new brand,Apparel and footwear,,
+L01252,900117,BR0256,2018-04-27,line extension,Apparel and footwear,,
+L01253,900117,BR0254,2018-08-18,line extension,Apparel and footwear,,
+L01254,900118,BR0257,2007-05-06,line extension,Consumer electronics,,
+L01255,900118,BR0257,2010-04-07,line extension,Consumer electronics,,
+L01256,900118,BR0257,2010-12-04,line extension,Consumer electronics,,
+L01257,900118,BR0257,2012-03-18,brand extension,Consumer electronics,,
+L01258,900118,BR0257,2013-04-22,line extension,Consumer electronics,,
+L01259,900118,BR0257,2014-09-16,brand extension,Consumer electronics,,2016-11-16
+L01260,900119,BR0258,2015-05-18,line extension,Telecom services,,
+L01261,900120,BR0260,2008-04-22,line extension,Restaurants,,
+L01262,900120,,2010-10-03,new brand,Restaurants,,
+L01263,900120,BR0259,2011-12-24,line extension,Restaurants,,
+L01264,900120,BR0260,2013-01-04,line extension,Restaurants,AL0431,2015-04-04
+L01265,900120,BR0260,2015-01-02,line extension,Restaurants,,
+L01266,900120,BR0260,2017-09-04,line extension,Restaurants,,2018-06-04
+L01267,900121,BR0262,2006-09-18,line extension,Software and online services,,2007-08-18
+L01268,900121,BR0261,2006-02-03,line extension,Software and online services,,
+L01269,900121,BR0262,2008-01-17,brand extension,Software and online services,,
+L01270,900121,BR0261,2008-12-15,line extension,Software and online services,,
+L01271,900121,BR0261,2009-03-13,line extension,Software and online services,,
+L01272,900121,BR0262,2010-09-15,line extension,Software and online services,,2012-03-15
+L01273,900121,BR0261,2010-10-26,line extension,Software and online services,,
+L01274,900121,BR0262,2012-08-23,line extension,Software and online services,,
+L01275,900121,,2013-03-23,new brand,Software and online services,,
+L01276,900121,BR0262,2013-05-08,line extension,Software and online services,,
+L01277,900121,,2013-11-04,new brand,Software and online services,,
+L01278,900121,BR0261,2015-12-05,brand extension,Software and online services,,
+L01279,900121,,2015-05-02,new brand,Software and online services,,
+L01280,900121,BR0261,2015-01-23,line extension,Software and online services,,
+L01281,900121,BR0261,2015-09-01,line extension,Software and online services,,
+L01282,900121,BR0261,2015-02-26,brand extension,Software and online services,,
+L01283,900121,,2016-04-24,new brand,Software and online services,,
+L01284,900121,,2016-10-23,new brand,Software and online services,,
+L01285,900121,BR0261,2016-05-07,line extension,Software and online services,,
+L01286,900122,BR0263,2006-02-10,line extension,Apparel and footwear,,
+L01287,900122,BR0263,2006-01-04,line extension,Apparel and footwear,,
+L01288,900122,BR0263,2006-08-06,line extension,Apparel and footwear,,
+L01289,900122,BR0263,2006-09-07,line extension,Apparel and footwear,,2008-04-07
+L01290,900122,BR0263,2006-01-03,line extension,Apparel and footwear,,
+L01291,900122,BR0263,2008-03-16,brand extension,Apparel and footwear,,2010-04-16
+L01292,900122,BR0263,2008-11-27,line extension,Apparel and footwear,,2010-04-27
+L01293,900122,BR0263,2009-02-02,line extension,Apparel and footwear,,
+L01294,900122,BR0263,2009-06-03,line extension,Apparel and footwear,,
+L01295,900122,BR0263,2010-12-12,line extension,Apparel and footwear,,2012-11-12
+L01296,900122,BR0263,2010-06-04,line extension,Apparel and footwear,,
+L01297,900122,BR0263,2011-08-19,line extension,Apparel and footwear,AL0434,
+L01298,900122,BR0263,2012-09-03,brand extension,Apparel and footwear,,
+L01299,900123,BR0264,2006-08-01,line extension,Household and personal care,,2008-05-01
+L01300,900123,BR0265,2006-02-16,brand extension,Household and personal care,,
+L01301,900123,BR0266,2007-02-21,line extension,Household and personal care,,
+L01302,900123,BR0265,2008-06-16,line extension,Household and personal care,,
+L01303,900123,BR0265,2010-12-07,line extension,Household and personal care,,2012-05-07
+L01304,900123,BR0266,2011-05-12,brand extension,Household and personal care,,
+L01305,900123,BR0265,2011-05-08,brand extension,Household and personal care,,
+L01306,900123,BR0265,2012-07-16,line extension,Household and personal care,,
+L01307,900123,BR0264,2012-04-15,brand extension,Household and personal care,,
+L01308,900123,,2012-04-20,new brand,Household and personal care,,
+L01309,900123,,2013-11-04,new brand,Household and personal care,,2014-08-04
+L01310,900123,,2014-12-06,new brand,Household and personal care,,
+L01311,900123,BR0266,2018-08-12,line extension,Household and personal care,,
+L01312,900124,BR0267,2005-02-09,line extension,Food and beverages,,
+L01313,900124,BR0267,2006-02-19,line extension,Food and beverages,,2007-04-19
+L01314,900124,BR0268,2007-06-12,brand extension,Food and beverages,,2008-11-12
+L01315,900124,BR0267,2011-03-18,line extension,Food and beverages,,
+L01316,900124,BR0268,2011-11-26,line extension,Food and beverages,,2012-11-26
+L01317,900124,BR0267,2012-09-16,line extension,Food and beverages,,
+L01318,900124,,2013-01-04,new brand,Food and beverages,,
+L01319,900124,BR0267,2014-02-21,line extension,Food and beverages,,2015-07-21
+L01320,900124,BR0268,2015-12-11,line extension,Food and beverages,,
+L01321,900124,,2017-11-06,new brand,Food and beverages,,2018-09-06
+L01322,900124,,2017-07-22,new brand,Food and beverages,,
+L01323,900124,BR0267,2017-05-20,brand extension,Food and beverages,,
+L01324,900124,BR0268,2018-08-04,brand extension,Food and beverages,,
+L01325,900124,,2018-11-05,new brand,Food and beverages,,
+L01326,900125,BR0270,2005-08-16,line extension,Consumer electronics,,2006-12-16
+L01327,900125,BR0269,2005-01-17,line extension,Consumer electronics,,
+L01328,900125,BR0270,2005-04-23,line extension,Consumer electronics,,
+L01329,900125,BR0270,2005-11-27,line extension,Consumer electronics,,
+L01330,900125,BR0270,2006-06-08,line extension,Consumer electronics,,
+L01331,900125,BR0272,2008-01-22,brand extension,Consumer electronics,,
+L01332,900125,BR0269,2008-05-27,line extension,Consumer electronics,,
+L01333,900125,,2009-12-06,new brand,Consumer electronics,,
+L01334,900125,BR0272,2011-12-22,brand extension,Consumer electronics,,2013-03-22
+L01335,900125,BR0271,2013-10-25,brand extension,Consumer electronics,,
+L01336,900125,,2013-08-15,new brand,Consumer electronics,,
+L01337,900125,,2015-11-04,new brand,Consumer electronics,AL0450,
+L01338,900125,,2015-04-11,new brand,Consumer electronics,,
+L01339,900125,BR0269,2015-07-05,brand extension,Consumer electronics,AL0450,
+L01340,900125,,2015-02-01,new brand,Consumer electronics,,
+L01341,900125,,2016-10-05,new brand,Consumer electronics,,
+L01342,900125,BR0269,2017-10-27,line extension,Consumer electronics,,
+L01343,900125,BR0271,2017-03-21,brand extension,Consumer electronics,,
+L01344,900125,BR0271,2017-09-24,line extension,Consumer electronics,AL0445,
+L01345,900125,BR0271,2018-12-04,brand extension,Consumer electronics,AL0452,
+L01346,900125,BR0270,2018-02-08,brand extension,Consumer electronics,,
+L01347,900126,BR0273,2005-05-10,line extension,Household and personal care,,
+L01348,900126,BR0273,2006-01-27,brand extension,Household and personal care,,
+L01349,900126,BR0273,2006-02-07,line extension,Household and personal care,,
+L01350,900126,BR0273,2007-02-18,brand extension,Household and personal care,,
+L01351,900126,,2007-11-03,new brand,Household and personal care,,2010-04-03
+L01352,900126,BR0273,2007-10-15,brand extension,Household and personal care,,
+L01353,900126,BR0273,2007-07-18,line extension,Household and personal care,,
+L01354,900126,BR0273,2008-07-14,line extension,Household and personal care,,
+L01355,900126,BR0273,2008-04-02,line extension,Household and personal care,,
+L01356,900126,,2008-12-22,new brand,Household and personal care,,
+L01357,900126,BR0273,2009-11-27,line extension,Household and personal care,,
+L01358,900126,BR0273,2009-11-27,line extension,Household and personal care,,2010-08-27
+L01359,900126,BR0273,2009-04-09,line extension,Household and personal care,,
+L01360,900126,,2010-02-22,new brand,Household and personal care,,2012-05-22
+L01361,900126,,2010-09-23,new brand,Household and personal care,,
+L01362,900126,,2011-07-09,new brand,Household and personal care,,
+L01363,900126,BR0273,2011-06-25,brand extension,Household and personal care,,2012-05-25
+L01364,900126,BR0273,2014-01-21,line extension,Household and personal care,,2015-07-21
+L01365,900126,BR0273,2014-01-11,brand extension,Household and personal care,,
+L01366,900126,BR0273,2015-07-17,line extension,Household and personal care,,
+L01367,900126,,2015-08-11,new brand,Household and personal care,,2017-09-11
+L01368,900126,,2015-01-19,new brand,Household and personal care,,
+L01369,900126,BR0273,2017-09-27,brand extension,Household and personal care,,2019-12-27
+L01370,900126,BR0273,2017-07-06,brand extension,Household and personal care,,
+L01371,900126,BR0273,2018-03-25,line extension,Household and personal care,,
+L01372,900126,,2018-01-23,new brand,Household and personal care,,
+L01373,900127,,2005-08-24,new brand,Household and personal care,,
+L01374,900127,BR0277,2007-07-04,brand extension,Household and personal care,,
+L01375,900127,BR0276,2007-07-16,line extension,Household and personal care,,2008-07-16
+L01376,900127,,2007-05-07,new brand,Household and personal care,AL0460,
+L01377,900127,,2008-12-21,new brand,Household and personal care,,
+L01378,900127,,2009-10-02,new brand,Household and personal care,,2010-11-02
+L01379,900127,BR0276,2009-09-01,brand extension,Household and personal care,,
+L01380,900127,BR0274,2009-12-27,line extension,Household and personal care,,
+L01381,900127,BR0275,2010-02-25,line extension,Household and personal care,AL0456,
+L01382,900127,BR0277,2011-05-04,line extension,Household and personal care,AL0457,
+L01383,900127,BR0277,2013-09-25,brand extension,Household and personal care,AL0458,2014-06-25
+L01384,900127,BR0275,2013-01-19,brand extension,Household and personal care,,2015-07-19
+L01385,900127,BR0275,2013-12-22,line extension,Household and personal care,AL0458,2016-01-22
+L01386,900127,,2014-06-20,new brand,Household and personal care,AL0458,
+L01387,900127,BR0276,2014-03-03,line extension,Household and personal care,AL0458,
+L01388,900127,BR0276,2015-07-20,line extension,Household and personal care,,
+L01389,900127,BR0275,2016-02-08,line extension,Household and personal care,,
+L01390,900127,BR0275,2016-10-25,brand extension,Household and personal care,,
+L01391,900127,BR0276,2016-11-08,line extension,Household and personal care,,2018-02-08
+L01392,900127,,2016-04-24,new brand,Household and personal care,,
+L01393,900128,BR0279,2007-11-08,line extension,Restaurants,,
+L01394,900128,,2007-01-17,new brand,Restaurants,,
+L01395,900128,,2008-09-07,new brand,Restaurants,,
+L01396,900128,BR0278,2009-01-20,brand extension,Restaurants,,2009-12-20
+L01397,900128,BR0279,2011-03-21,line extension,Restaurants,,2013-03-21
+L01398,900128,BR0279,2013-02-09,brand extension,Restaurants,,2014-09-09
+L01399,900128,,2013-08-05,new brand,Restaurants,,
+L01400,900128,,2016-10-13,new brand,Restaurants,,
+L01401,900128,BR0278,2016-05-03,line extension,Restaurants,,2017-08-03
+L01402,900128,,2018-03-08,new brand,Restaurants,,
+L01403,900129,BR0280,2008-04-26,brand extension,Telecom services,,
+L01404,900129,BR0280,2011-03-20,line extension,Telecom services,,
+L01405,900129,BR0280,2013-03-12,brand extension,Telecom services,,2015-05-12
+L01406,900129,,2013-08-02,new brand,Telecom services,,
+L01407,900129,BR0280,2017-06-15,line extension,Telecom services,,2018-03-15
+L01408,900129,BR0280,2018-05-10,brand extension,Telecom services,AL0463,
+L01409,900130,BR0283,2009-04-27,line extension,Household and personal care,AL0464,2010-08-27
+L01410,900130,BR0281,2009-04-16,brand extension,Household and personal care,AL0464,2011-02-16
+L01411,900130,,2010-04-03,new brand,Household and personal care,,
+L01412,900131,BR0284,2006-09-04,line extension,Software and online services,,
+L01413,900131,BR0284,2006-06-27,brand extension,Software and online services,,2007-12-27
+L01414,900131,BR0284,2006-05-16,line extension,Software and online services,,
+L01415,900131,BR0284,2008-11-16,brand extension,Software and online services,AL0469,2010-09-16
+L01416,900131,BR0284,2009-06-19,line extension,Software and online services,,
+L01417,900131,BR0284,2009-11-19,brand extension,Software and online services,,2010-08-19
+L01418,900131,BR0284,2012-03-03,line extension,Software and online services,,2014-04-03
+L01419,900131,BR0284,2012-01-16,line extension,Software and online services,,
+L01420,900131,,2013-01-05,new brand,Software and online services,,2015-07-05
+L01421,900131,BR0284,2013-10-07,line extension,Software and online services,,2015-09-07
+L01422,900131,BR0284,2013-04-08,line extension,Software and online services,,
+L01423,900131,BR0284,2013-09-01,line extension,Software and online services,,
+L01424,900131,BR0284,2014-07-16,line extension,Software and online services,,
+L01425,900131,BR0284,2015-10-27,brand extension,Software and online services,,
+L01426,900131,BR0284,2018-07-15,line extension,Software and online services,,
+L01427,900132,BR0287,2006-10-20,line extension,Apparel and footwear,,2008-11-20
+L01428,900132,BR0287,2006-11-19,line extension,Apparel and footwear,,
+L01429,900132,,2006-02-20,new brand,Apparel and footwear,,
+L01430,900132,BR0285,2007-02-22,brand extension,Apparel and footwear,,
+L01431,900132,BR0288,2008-05-14,line extension,Apparel and footwear,,
+L01432,900132,BR0286,2010-07-26,line extension,Apparel and footwear,,2011-11-26
+L01433,900132,BR0288,2012-02-23,line extension,Apparel and footwear,,
+L01434,900132,BR0285,2014-04-01,line extension,Apparel and footwear,AL0472,2016-03-01
+L01435,900132,BR0286,2014-03-23,line extension,Apparel and footwear,AL0472,
+L01436,900132,BR0288,2014-12-23,brand extension,Apparel and footwear,,
+L01437,900132,BR0288,2015-09-16,line extension,Apparel and footwear,,
+L01438,900132,,2016-08-15,new brand,Apparel and footwear,,
+L01439,900132,BR0287,2017-06-24,brand extension,Apparel and footwear,,
+L01440,900132,BR0286,2017-06-11,line extension,Apparel and footwear,,
+L01441,900132,,2017-02-11,new brand,Apparel and footwear,,2018-06-11
+L01442,900132,BR0285,2017-06-27,line extension,Apparel and footwear,,2018-06-27
+L01443,900132,BR0286,2018-11-04,brand extension,Apparel and footwear,,2019-08-04
+L01444,900133,BR0289,2005-02-27,line extension,Telecom services,,2006-04-27
+L01445,900133,BR0289,2009-10-03,brand extension,Telecom services,AL0474,
+L01446,900133,BR0290,2014-07-21,line extension,Telecom services,,2016-05-21
+L01447,900134,,2007-02-23,new brand,Telecom services,,2008-03-23
+L01448,900134,,2009-08-07,new brand,Telecom services,,2010-05-07
+L01449,900134,BR0292,2011-04-19,line extension,Telecom services,,
+L01450,900134,BR0291,2012-07-14,brand extension,Telecom services,,
+L01451,900134,BR0291,2013-03-17,line extension,Telecom services,,
+L01452,900134,,2014-01-20,new brand,Telecom services,,2016-05-20
+L01453,900134,BR0291,2017-01-25,line extension,Telecom services,AL0477,2019-06-25
+L01454,900134,BR0291,2018-03-21,line extension,Telecom services,,
+L01455,900134,BR0291,2018-10-16,line extension,Telecom services,,
+L01456,900135,BR0293,2006-01-05,line extension,Telecom services,,
+L01457,900135,BR0293,2009-03-13,brand extension,Telecom services,,2011-02-13
+L01458,900135,BR0293,2013-05-08,line extension,Telecom services,,2015-09-08
+L01459,900135,,2018-10-04,new brand,Telecom services,,
+L01460,900136,BR0297,2006-03-11,line extension,Household and personal care,,2008-03-11
+L01461,900136,BR0296,2006-11-19,brand extension,Household and personal care,,2009-05-19
+L01462,900136,,2011-05-02,new brand,Household and personal care,,
+L01463,900136,BR0296,2013-01-05,line extension,Household and personal care,,
+L01464,900136,BR0297,2014-04-25,line extension,Household and personal care,,2016-08-25
+L01465,900136,BR0295,2017-06-06,brand extension,Household and personal care,,
+L01466,900136,,2018-04-19,new brand,Household and personal care,,2019-11-19
+L01467,900137,BR0300,2006-05-22,line extension,Food and beverages,,
+L01468,900137,BR0300,2007-12-08,brand extension,Food and beverages,,
+L01469,900137,,2008-11-14,new brand,Food and beverages,,
+L01470,900137,BR0300,2010-04-20,brand extension,Food and beverages,,
+L01471,900137,BR0299,2010-06-04,line extension,Food and beverages,,2012-06-04
+L01472,900137,BR0301,2011-09-05,line extension,Food and beverages,,2013-11-05
+L01473,900137,BR0300,2011-05-13,line extension,Food and beverages,,
+L01474,900137,BR0300,2012-12-05,line extension,Food and beverages,,
+L01475,900137,,2013-01-18,new brand,Food and beverages,,2014-10-18
+L01476,900137,BR0300,2013-02-01,brand extension,Food and beverages,,2014-07-01
+L01477,900137,BR0299,2015-05-21,line extension,Food and beverages,,2017-08-21
+L01478,900137,BR0301,2016-10-07,line extension,Food and beverages,,
+L01479,900137,BR0301,2017-04-18,line extension,Food and beverages,AL0485,
+L01480,900137,,2017-11-21,new brand,Food and beverages,AL0485,
+L01481,900137,,2017-10-12,new brand,Food and beverages,,
+L01482,900138,BR0302,2011-09-20,brand extension,Software and online services,,
+L01483,900138,BR0302,2014-04-22,line extension,Software and online services,,
+L01484,900138,BR0303,2014-12-07,line extension,Software and online services,,2017-06-07
+L01485,900138,BR0303,2015-05-01,brand extension,Software and online services,,2017-09-01
+L01486,900138,BR0303,2015-05-15,line extension,Software and online services,,
+L01487,900138,BR0303,2018-09-01,brand extension,Software and online services,,
+L01488,900139,,2006-01-14,new brand,Food and beverages,,
+L01489,900139,BR0306,2008-01-23,line extension,Food and beverages,,2009-09-23
+L01490,900139,BR0304,2009-01-08,line extension,Food and beverages,AL0493,2010-03-08
+L01491,900139,BR0306,2009-05-22,line extension,Food and beverages,,2010-05-22
+L01492,900139,BR0306,2010-07-26,line extension,Food and beverages,,2012-04-26
+L01493,900139,BR0305,2011-01-22,brand extension,Food and beverages,,
+L01494,900139,BR0304,2011-05-02,line extension,Food and beverages,,2012-12-02
+L01495,900139,BR0306,2011-05-23,line extension,Food and beverages,,2012-05-23
+L01496,900139,BR0304,2011-11-08,line extension,Food and beverages,,2012-12-08
+L01497,900139,,2011-01-13,new brand,Food and beverages,,2013-06-13
+L01498,900139,BR0304,2012-10-16,line extension,Food and beverages,,2014-02-16
+L01499,900139,BR0306,2013-02-21,line extension,Food and beverages,,
+L01500,900139,BR0307,2016-01-15,line extension,Food and beverages,,2018-02-15
+L01501,900139,,2017-01-24,new brand,Food and beverages,,
+L01502,900139,BR0304,2017-04-24,line extension,Food and beverages,,
+L01503,900140,BR0310,2005-12-07,line extension,Food and beverages,,
+L01504,900140,BR0310,2008-03-05,line extension,Food and beverages,,
+L01505,900140,,2011-10-27,new brand,Food and beverages,,2013-05-27
+L01506,900140,BR0309,2011-02-18,brand extension,Food and beverages,,
+L01507,900140,,2012-05-26,new brand,Food and beverages,,
+L01508,900140,BR0309,2014-05-22,line extension,Food and beverages,,
+L01509,900140,BR0309,2015-05-17,brand extension,Food and beverages,,
+L01510,900140,BR0308,2015-06-17,line extension,Food and beverages,,
+L01511,900141,BR0311,2007-01-02,line extension,Telecom services,,
+L01512,900141,,2008-10-20,new brand,Telecom services,,
+L01513,900141,BR0311,2008-10-13,line extension,Telecom services,,2010-11-13
+L01514,900141,BR0311,2010-11-08,line extension,Telecom services,,2013-01-08
+L01515,900141,,2018-09-12,new brand,Telecom services,,
+L01516,900142,BR0313,2005-12-04,line extension,Restaurants,,
+L01517,900142,,2011-11-11,new brand,Restaurants,,
+L01518,900142,BR0312,2012-10-20,line extension,Restaurants,,
+L01519,900142,,2014-01-15,new brand,Restaurants,AL0503,
+L01520,900142,BR0312,2015-09-15,line extension,Restaurants,,
+L01521,900142,BR0312,2016-10-17,line extension,Restaurants,,
+L01522,900143,BR0315,2009-05-09,brand extension,Cable and satellite TV,,2010-10-09
+L01523,900143,BR0314,2011-08-17,line extension,Cable and satellite TV,,2012-12-17
+L01524,900143,BR0315,2012-07-26,line extension,Cable and satellite TV,,2015-01-26
+L01525,900143,BR0315,2014-07-22,line extension,Cable and satellite TV,,2016-03-22
+L01526,900144,BR0316,2005-05-10,line extension,Restaurants,,
+L01527,900144,BR0316,2005-06-07,brand extension,Restaurants,,
+L01528,900144,,2007-03-18,new brand,Restaurants,AL0513,
+L01529,900144,BR0316,2008-01-03,brand extension,Restaurants,AL0513,2010-01-03
+L01530,900144,BR0316,2009-07-21,line extension,Restaurants,AL0512,2010-11-21
+L01531,900144,BR0316,2010-01-05,line extension,Restaurants,,
+L01532,900144,BR0316,2011-03-05,line extension,Restaurants,,
+L01533,900144,,2016-07-27,new brand,Restaurants,,
+L01534,900144,,2017-07-22,new brand,Restaurants,,
+L01535,900144,,2017-11-01,new brand,Restaurants,,
+L01536,900144,BR0316,2018-01-21,brand extension,Restaurants,,
+L01537,900144,BR0316,2018-11-27,line extension,Restaurants,,2020-01-27
+L01538,900145,BR0317,2005-04-05,brand extension,Consumer electronics,,
+L01539,900145,BR0317,2006-07-02,line extension,Consumer electronics,,2007-12-02
+L01540,900145,BR0317,2007-06-19,brand extension,Consumer electronics,,
+L01541,900145,BR0317,2008-02-12,line extension,Consumer electronics,,
+L01542,900145,,2010-06-23,new brand,Consumer electronics,AL0514,2011-08-23
+L01543,900145,BR0317,2010-06-02,brand extension,Consumer electronics,AL0514,
+L01544,900145,BR0330,2014-06-21,line extension,Consumer electronics,,2015-08-21
+L01545,900145,,2014-06-27,new brand,Consumer electronics,,
+L01546,900145,BR0330,2015-01-13,brand extension,Consumer electronics,,
+L01547,900145,,2017-09-26,new brand,Consumer electronics,,
+L01548,900145,BR0317,2018-06-14,brand extension,Consumer electronics,,2019-11-14
+L01549,900145,BR0330,2018-11-06,line extension,Consumer electronics,,
+L01550,900146,,2006-02-23,new brand,Telecom services,,
+L01551,900146,BR0319,2008-12-08,brand extension,Telecom services,,
+L01552,900146,,2010-07-10,new brand,Telecom services,,
+L01553,900146,,2016-06-01,new brand,Telecom services,,
+L01554,900146,BR0319,2017-12-24,line extension,Telecom services,,
+L01555,900146,,2018-03-26,new brand,Telecom services,,
+L01556,900146,BR0318,2018-06-26,brand extension,Telecom services,,
+L01557,900147,BR0321,2005-09-06,brand extension,Apparel and footwear,,2007-08-06
+L01558,900147,BR0320,2008-07-12,line extension,Apparel and footwear,,
+L01559,900147,,2010-05-12,new brand,Apparel and footwear,,
+L01560,900147,BR0320,2010-04-22,line extension,Apparel and footwear,,
+L01561,900147,BR0321,2010-12-24,line extension,Apparel and footwear,,2011-12-24
+L01562,900147,BR0321,2014-12-08,line extension,Apparel and footwear,,
+L01563,900147,BR0320,2014-02-11,line extension,Apparel and footwear,,2015-08-11
+L01564,900147,BR0322,2015-04-22,line extension,Apparel and footwear,,
+L01565,900147,,2015-02-11,new brand,Apparel and footwear,,
+L01566,900147,BR0320,2016-09-15,line extension,Apparel and footwear,,
+L01567,900147,BR0321,2016-02-07,line extension,Apparel and footwear,,
+L01568,900147,BR0320,2017-01-17,line extension,Apparel and footwear,,2019-05-17
+L01569,900147,BR0321,2018-09-11,line extension,Apparel and footwear,AL0532,
+L01570,900147,BR0320,2018-08-11,brand extension,Apparel and footwear,,
+L01571,900147,BR0320,2018-03-06,brand extension,Apparel and footwear,,
+L01572,900148,BR0323,2006-09-20,line extension,Food and beverages,,2007-12-20
+L01573,900148,BR0323,2006-01-24,line extension,Food and beverages,,
+L01574,900148,BR0323,2006-05-19,line extension,Food and beverages,,
+L01575,900148,BR0323,2006-08-18,line extension,Food and beverages,,
+L01576,900148,BR0324,2009-10-11,line extension,Food and beverages,,2011-05-11
+L01577,900148,BR0323,2009-04-10,line extension,Food and beverages,,
+L01578,900148,BR0323,2009-12-14,line extension,Food and beverages,,
+L01579,900148,BR0323,2009-01-02,line extension,Food and beverages,,2009-12-02
+L01580,900148,BR0324,2010-11-08,line extension,Food and beverages,,
+L01581,900148,,2010-01-26,new brand,Food and beverages,,
+L01582,900148,,2010-11-02,new brand,Food and beverages,,
+L01583,900149,BR0325,2005-01-11,line extension,Apparel and footwear,,
+L01584,900149,,2007-06-03,new brand,Apparel and footwear,,
+L01585,900149,BR0326,2007-01-09,brand extension,Apparel and footwear,,2008-04-09
+L01586,900149,BR0325,2007-02-25,brand extension,Apparel and footwear,,
+L01587,900149,,2007-11-07,new brand,Apparel and footwear,,2008-10-07
+L01588,900149,BR0325,2009-04-24,brand extension,Apparel and footwear,,2011-08-24
+L01589,900149,,2009-03-11,new brand,Apparel and footwear,,
+L01590,900149,BR0326,2009-11-06,line extension,Apparel and footwear,,2010-09-06
+L01591,900149,,2010-10-22,new brand,Apparel and footwear,,
+L01592,900149,,2013-08-06,new brand,Apparel and footwear,,
+L01593,900149,BR0326,2015-09-09,line extension,Apparel and footwear,,2017-03-09
+L01594,900150,,2005-09-23,new brand,Software and online services,,2006-08-23
+L01595,900150,BR0327,2007-01-09,brand extension,Software and online services,,
+L01596,900150,BR0327,2009-02-09,line extension,Software and online services,,
+L01597,900150,BR0327,2009-10-03,line extension,Software and online services,,
+L01598,900150,BR0327,2010-02-11,brand extension,Software and online services,,
+L01599,900150,,2013-08-24,new brand,Software and online services,,
+L01600,900150,BR0327,2015-10-21,brand extension,Software and online services,,
+L01601,900150,BR0327,2015-05-08,line extension,Software and online services,,
+L01602,900150,BR0327,2015-10-03,brand extension,Software and online services,,
+L01603,900150,,2015-01-26,new brand,Software and online services,,2016-06-26
+L01604,900150,,2016-03-20,new brand,Software and online services,,2017-02-20
+L01605,900150,BR0327,2016-06-12,line extension,Software and online services,,
+L01606,900150,BR0327,2018-11-04,brand extension,Software and online services,,
+L01607,900150,BR0327,2018-07-08,line extension,Software and online services,,
+L01608,900151,BR0330,2005-10-14,line extension,Consumer electronics,,2007-07-14
+L01609,900151,BR0330,2005-10-19,line extension,Consumer electronics,,2006-11-19
+L01610,900151,,2005-03-19,new brand,Consumer electronics,,
+L01611,900151,,2009-11-22,new brand,Consumer electronics,,
+L01612,900151,BR0330,2011-04-04,brand extension,Consumer electronics,,
+L01613,900151,,2011-09-07,new brand,Consumer electronics,,
+L01614,900151,BR0328,2013-01-16,line extension,Consumer electronics,,
+L01615,900151,,2013-01-03,new brand,Consumer electronics,,
+L01616,900151,BR0328,2014-12-27,line extension,Consumer electronics,,
+L01617,900151,,2014-05-03,new brand,Consumer electronics,,
+L01618,900151,BR0328,2015-11-08,brand extension,Consumer electronics,,2016-11-08
+L01619,900151,BR0328,2015-10-19,line extension,Consumer electronics,,
+L01620,900151,BR0328,2017-06-22,line extension,Consumer electronics,,
+L01621,900152,BR0331,2005-03-25,brand extension,Food and beverages,,
+L01622,900152,BR0332,2006-09-24,line extension,Food and beverages,,
+L01623,900152,BR0332,2006-12-20,line extension,Food and beverages,,
+L01624,900152,BR0332,2007-12-27,line extension,Food and beverages,,2009-03-27
+L01625,900152,BR0332,2007-07-25,brand extension,Food and beverages,,
+L01626,900152,BR0332,2007-10-21,brand extension,Food and beverages,,
+L01627,900152,BR0331,2007-09-03,line extension,Food and beverages,,2009-10-03
+L01628,900152,BR0332,2008-06-03,line extension,Food and beverages,,
+L01629,900152,BR0331,2010-08-17,line extension,Food and beverages,,2012-12-17
+L01630,900152,BR0331,2010-04-11,brand extension,Food and beverages,,2012-06-11
+L01631,900152,BR0331,2010-01-07,brand extension,Food and beverages,,
+L01632,900152,BR0332,2010-12-23,brand extension,Food and beverages,,
+L01633,900152,BR0332,2010-03-23,line extension,Food and beverages,,
+L01634,900152,BR0332,2011-03-14,line extension,Food and beverages,,
+L01635,900152,BR0331,2011-01-01,line extension,Food and beverages,,
+L01636,900152,,2012-04-06,new brand,Food and beverages,,2014-08-06
+L01637,900152,,2012-12-22,new brand,Food and beverages,,
+L01638,900152,BR0331,2012-07-16,line extension,Food and beverages,,
+L01639,900152,,2012-06-15,new brand,Food and beverages,,
+L01640,900152,BR0331,2013-05-25,line extension,Food and beverages,,
+L01641,900152,BR0332,2013-06-08,line extension,Food and beverages,,
+L01642,900152,,2013-08-06,new brand,Food and beverages,,
+L01643,900152,BR0331,2014-09-17,line extension,Food and beverages,,
+L01644,900152,BR0332,2015-04-19,line extension,Food and beverages,,2016-06-19
+L01645,900152,BR0331,2016-08-01,line extension,Food and beverages,,
+L01646,900152,BR0332,2016-10-08,line extension,Food and beverages,,2018-02-08
+L01647,900152,,2017-10-18,new brand,Food and beverages,,
+L01648,900152,BR0332,2017-04-20,line extension,Food and beverages,,
+L01649,900152,BR0331,2018-04-21,line extension,Food and beverages,,
+L01650,900152,BR0331,2018-01-01,line extension,Food and beverages,,
+L01651,900153,,2006-07-06,new brand,Apparel and footwear,AL0548,
+L01652,900153,,2007-02-10,new brand,Apparel and footwear,AL0548,
+L01653,900153,,2007-09-04,new brand,Apparel and footwear,,
+L01654,900153,BR0334,2007-12-27,line extension,Apparel and footwear,,2010-04-27
+L01655,900153,BR0333,2009-04-11,line extension,Apparel and footwear,,
+L01656,900153,,2010-04-10,new brand,Apparel and footwear,,
+L01657,900153,BR0335,2010-11-06,line extension,Apparel and footwear,,
+L01658,900153,BR0334,2010-07-21,line extension,Apparel and footwear,,
+L01659,900153,BR0333,2010-10-23,brand extension,Apparel and footwear,,
+L01660,900153,BR0335,2013-11-14,line extension,Apparel and footwear,,
+L01661,900153,BR0335,2013-11-05,brand extension,Apparel and footwear,,
+L01662,900153,BR0334,2016-05-22,line extension,Apparel and footwear,,
+L01663,900153,BR0335,2016-10-17,line extension,Apparel and footwear,,
+L01664,900153,BR0334,2018-08-08,brand extension,Apparel and footwear,,
+L01665,900153,,2018-12-26,new brand,Apparel and footwear,,
+L01666,900154,BR0336,2005-08-09,line extension,Apparel and footwear,,2008-02-09
+L01667,900154,BR0337,2006-08-03,line extension,Apparel and footwear,,
+L01668,900154,,2007-12-26,new brand,Apparel and footwear,,
+L01669,900154,BR0338,2009-01-21,line extension,Apparel and footwear,,
+L01670,900154,BR0338,2010-12-23,line extension,Apparel and footwear,,2012-11-23
+L01671,900154,,2010-11-02,new brand,Apparel and footwear,,
+L01672,900154,BR0337,2012-09-14,line extension,Apparel and footwear,,2014-02-14
+L01673,900154,BR0337,2013-06-27,line extension,Apparel and footwear,,
+L01674,900154,,2014-11-12,new brand,Apparel and footwear,,
+L01675,900154,BR0336,2014-08-10,line extension,Apparel and footwear,,
+L01676,900154,BR0336,2014-06-20,line extension,Apparel and footwear,,2015-12-20
+L01677,900154,BR0337,2016-06-18,line extension,Apparel and footwear,,
+L01678,900154,BR0338,2016-04-27,line extension,Apparel and footwear,,2018-10-27
+L01679,900154,BR0338,2016-04-07,line extension,Apparel and footwear,,2018-07-07
+L01680,900154,BR0336,2017-05-23,line extension,Apparel and footwear,AL0550,2018-05-23
+L01681,900154,BR0336,2017-11-04,line extension,Apparel and footwear,AL0550,2019-08-04
+L01682,900154,BR0337,2017-03-24,line extension,Apparel and footwear,,
+L01683,900154,BR0337,2018-04-05,brand extension,Apparel and footwear,,
+L01684,900155,BR0340,2005-12-01,brand extension,Apparel and footwear,,2008-03-01
+L01685,900155,,2006-09-21,new brand,Apparel and footwear,,2007-11-21
+L01686,900155,BR0341,2006-10-12,line extension,Apparel and footwear,,
+L01687,900155,BR0339,2006-10-25,brand extension,Apparel and footwear,,
+L01688,900155,BR0339,2007-06-20,brand extension,Apparel and footwear,,
+L01689,900155,BR0339,2008-03-13,line extension,Apparel and footwear,,
+L01690,900155,BR0339,2008-08-07,line extension,Apparel and footwear,,
+L01691,900155,BR0339,2008-01-22,brand extension,Apparel and footwear,,
+L01692,900155,BR0339,2008-12-24,brand extension,Apparel and footwear,,
+L01693,900155,BR0341,2009-04-12,line extension,Apparel and footwear,,
+L01694,900155,BR0341,2010-05-05,line extension,Apparel and footwear,,
+L01695,900155,,2010-07-04,new brand,Apparel and footwear,AL0555,
+L01696,900155,BR0341,2011-01-13,brand extension,Apparel and footwear,,
+L01697,900155,BR0339,2011-12-08,line extension,Apparel and footwear,,
+L01698,900155,BR0339,2014-09-01,line extension,Apparel and footwear,,
+L01699,900155,BR0339,2014-10-23,line extension,Apparel and footwear,AL0557,2016-10-23
+L01700,900155,BR0341,2015-08-04,line extension,Apparel and footwear,AL0557,
+L01701,900155,BR0339,2016-05-06,line extension,Apparel and footwear,,
+L01702,900155,,2016-09-05,new brand,Apparel and footwear,,
+L01703,900155,,2016-11-20,new brand,Apparel and footwear,,
+L01704,900155,BR0340,2016-02-04,brand extension,Apparel and footwear,,2018-05-04
+L01705,900155,BR0339,2017-02-25,line extension,Apparel and footwear,,
+L01706,900155,BR0339,2017-07-06,brand extension,Apparel and footwear,,
+L01707,900155,,2018-03-02,new brand,Apparel and footwear,,
+L01708,900155,,2018-04-19,new brand,Apparel and footwear,,
+L01709,900156,,2005-02-03,new brand,Food and beverages,,2006-11-03
+L01710,900156,,2006-04-09,new brand,Food and beverages,,2007-03-09
+L01711,900156,BR0342,2007-04-21,brand extension,Food and beverages,,
+L01712,900156,BR0342,2008-02-06,line extension,Food and beverages,,
+L01713,900156,BR0342,2008-01-02,brand extension,Food and beverages,,
+L01714,900156,BR0344,2010-04-19,line extension,Food and beverages,,
+L01715,900156,BR0344,2010-08-23,line extension,Food and beverages,,2012-10-23
+L01716,900156,BR0343,2010-08-27,line extension,Food and beverages,,
+L01717,900156,,2010-10-18,new brand,Food and beverages,,
+L01718,900156,,2011-07-22,new brand,Food and beverages,,2012-07-22
+L01719,900156,BR0343,2011-01-17,brand extension,Food and beverages,,
+L01720,900156,BR0344,2011-04-21,line extension,Food and beverages,,2012-07-21
+L01721,900156,BR0342,2011-11-03,line extension,Food and beverages,,2014-04-03
+L01722,900156,BR0344,2013-02-06,brand extension,Food and beverages,,
+L01723,900156,BR0342,2013-09-13,line extension,Food and beverages,,
+L01724,900156,BR0344,2015-12-04,line extension,Food and beverages,,2018-05-04
+L01725,900156,,2016-11-20,new brand,Food and beverages,,
+L01726,900156,BR0344,2017-01-02,line extension,Food and beverages,,
+L01727,900157,BR0345,2005-08-09,line extension,Household and personal care,,2007-06-09
+L01728,900157,BR0345,2006-10-22,brand extension,Household and personal care,,
+L01729,900157,BR0348,2006-02-24,line extension,Household and personal care,,
+L01730,900157,BR0347,2006-08-25,line extension,Household and personal care,,2008-07-25
+L01731,900157,BR0346,2006-10-20,line extension,Household and personal care,,
+L01732,900157,,2007-11-08,new brand,Household and personal care,,
+L01733,900157,BR0345,2007-04-21,brand extension,Household and personal care,,
+L01734,900157,BR0346,2008-08-07,line extension,Household and personal care,,
+L01735,900157,BR0346,2009-07-11,line extension,Household and personal care,,2010-11-11
+L01736,900157,BR0347,2010-05-26,brand extension,Household and personal care,,2011-06-26
+L01737,900157,BR0345,2011-07-16,line extension,Household and personal care,,
+L01738,900157,BR0346,2012-02-08,line extension,Household and personal care,AL0562,2013-11-08
+L01739,900157,BR0348,2013-01-02,brand extension,Household and personal care,,
+L01740,900157,BR0348,2014-02-14,line extension,Household and personal care,,2016-04-14
+L01741,900157,BR0346,2014-03-25,brand extension,Household and personal care,,
+L01742,900157,BR0346,2016-03-21,line extension,Household and personal care,,2017-05-21
+L01743,900157,,2017-09-03,new brand,Household and personal care,,
+L01744,900157,,2018-06-12,new brand,Household and personal care,,
+L01745,900157,BR0348,2018-10-14,brand extension,Household and personal care,,
+L01746,900158,BR0349,2006-09-23,line extension,Cable and satellite TV,,
+L01747,900158,BR0349,2010-02-02,line extension,Cable and satellite TV,AL0566,
+L01748,900158,BR0349,2010-01-26,line extension,Cable and satellite TV,,
+L01749,900159,BR0350,2008-01-24,line extension,Software and online services,,2009-09-24
+L01750,900159,BR0350,2009-04-03,brand extension,Software and online services,,
+L01751,900159,,2009-12-10,new brand,Software and online services,,
+L01752,900159,,2010-05-22,new brand,Software and online services,,2011-07-22
+L01753,900159,BR0351,2010-05-13,line extension,Software and online services,,2011-12-13
+L01754,900159,BR0351,2010-06-18,line extension,Software and online services,,2012-07-18
+L01755,900159,BR0350,2013-07-05,brand extension,Software and online services,AL0570,
+L01756,900159,BR0350,2013-02-11,line extension,Software and online services,,
+L01757,900159,,2015-01-21,new brand,Software and online services,,2015-12-21
+L01758,900159,BR0351,2016-04-25,brand extension,Software and online services,,2017-01-25
+L01759,900159,BR0350,2016-06-26,line extension,Software and online services,,2018-05-26
+L01760,900159,BR0351,2016-03-23,line extension,Software and online services,,
+L01761,900160,BR0353,2005-03-24,line extension,Food and beverages,,
+L01762,900160,BR0352,2005-05-24,line extension,Food and beverages,,
+L01763,900160,BR0353,2005-11-26,brand extension,Food and beverages,,
+L01764,900160,BR0352,2006-01-11,line extension,Food and beverages,,
+L01765,900160,BR0352,2007-03-13,line extension,Food and beverages,,
+L01766,900160,BR0352,2007-08-01,line extension,Food and beverages,AL0572,
+L01767,900160,,2008-06-24,new brand,Food and beverages,,
+L01768,900160,BR0352,2009-08-10,line extension,Food and beverages,,
+L01769,900160,BR0353,2009-08-21,brand extension,Food and beverages,,
+L01770,900160,BR0352,2009-06-05,line extension,Food and beverages,,
+L01771,900160,BR0352,2010-10-07,brand extension,Food and beverages,,
+L01772,900160,BR0352,2011-09-04,brand extension,Food and beverages,,2013-08-04
+L01773,900160,BR0353,2013-08-04,brand extension,Food and beverages,,
+L01774,900160,BR0352,2013-06-03,line extension,Food and beverages,,
+L01775,900160,BR0353,2013-10-10,brand extension,Food and beverages,,2015-04-10
+L01776,900160,BR0353,2013-08-09,line extension,Food and beverages,,
+L01777,900160,BR0353,2013-10-07,brand extension,Food and beverages,,
+L01778,900160,BR0352,2013-07-06,brand extension,Food and beverages,,2014-07-06
+L01779,900160,BR0353,2015-05-11,brand extension,Food and beverages,AL0573,
+L01780,900160,BR0352,2015-12-19,brand extension,Food and beverages,,
+L01781,900160,BR0352,2016-09-27,line extension,Food and beverages,,
+L01782,900160,BR0352,2017-09-07,line extension,Food and beverages,,
+L01783,900160,BR0353,2018-05-16,line extension,Food and beverages,,

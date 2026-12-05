@@ -1,0 +1,69 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+acsi_scores_wide.csv,sector,ACSI-style economic sector (determines the release quarter),,identifier/code,223,0,,,,,"6 distinct (Finance & Insurance … Transportation, Communications & Utilities)"
+acsi_scores_wide.csv,industry,ACSI-style industry (not the same as the SIC code),,identifier/code,223,0,,,,,28 distinct (Airlines … Wireless Telephone Service)
+acsi_scores_wide.csv,company,"Name as published; differs from Compustat/CRSP spelling (legal suffixes, 'The', renames)",,identifier/code,223,0,,,,,196 distinct (All Others … The Firm 0134 Inc.)
+acsi_scores_wide.csv,parent_company,For brand-level rows only: the parent firm's published name (blank otherwise),,text,223,216,,,,,"3 distinct; most common: Firm 0135 (3), Firm 0117 (2), Firm 0067 (2)"
+acsi_scores_wide.csv,y1994,"Published score for 1994 (baseline, released Q4 1994); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,98,,,,,"29 distinct; most common: 74 (12), 73 (12), 81 (11)"
+acsi_scores_wide.csv,y1995,"Published score for 1995 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,75,,,,,"30 distinct; most common: 79 (11), 74 (11), 70 (10)"
+acsi_scores_wide.csv,y1996,"Published score for 1996 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,63,,,,,"31 distinct; most common: 73 (14), 75 (13), 77 (11)"
+acsi_scores_wide.csv,y1997,"Published score for 1997 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,49,,,,,"31 distinct; most common: 71 (11), 72 (11), 78 (11)"
+acsi_scores_wide.csv,y1998,"Published score for 1998 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,42,,,,,"31 distinct; most common: 73 (14), 67 (12), 76 (12)"
+acsi_scores_wide.csv,y1999,"Published score for 1999 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,49,,,,,"29 distinct; most common: 75 (15), 77 (13), 80 (13)"
+acsi_scores_wide.csv,y2000,"Published score for 2000 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,52,,,,,"30 distinct; most common: 76 (20), 81 (11), 73 (10)"
+acsi_scores_wide.csv,y2001,"Published score for 2001 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,56,,,,,"32 distinct; most common: 76 (14), 73 (13), 80 (9)"
+acsi_scores_wide.csv,y2002,"Published score for 2002 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,67,,,,,"32 distinct; most common: 73 (12), 70 (12), 79 (10)"
+acsi_scores_wide.csv,y2003,"Published score for 2003 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,83,,,,,"32 distinct; most common: 74 (11), 77 (10), 76 (9)"
+acsi_scores_wide.csv,y2004,"Published score for 2004 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,101,,,,,"33 distinct; most common: 74 (9), 81 (8), 73 (8)"
+acsi_scores_wide.csv,y2005,"Published score for 2005 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,117,,,,,"30 distinct; most common: 77 (9), 73 (8), 78 (7)"
+acsi_scores_wide.csv,y2006,"Published score for 2006 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,143,,,,,"28 distinct; most common: 77 (8), 75 (8), 83 (6)"
+acsi_scores_wide.csv,prev_year_pct_change,Published % change 2005 to 2006 (derived column on the web table),percent,float,223,150,-0.09589041095890416,3.048516868730523,-6.2,8.4,"mean -0.096, sd 3.049, range [-6.2, 8.4]"
+acsi_release_schedule.csv,sector,ACSI-style economic sector,,identifier/code,78,0,,,,,"6 distinct (Finance & Insurance … Transportation, Communications & Utilities)"
+acsi_release_schedule.csv,acsi_year,Year label of the scores (column yYYYY in acsi_scores_wide.csv),,integer,78,0,2000.0,3.765875486765087,1994.0,2006.0,"mean 2,000, sd 3.766, range [1,994, 2,006]"
+acsi_release_schedule.csv,release_date,Date the sector's scores were published,,date,78,0,,,,,1994-11-18 to 2006-11-19
+crsp_daily.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,358232,0,,,,,"173 distinct (90,001 … 90,180)"
+crsp_daily.csv,date,Trading date (weekdays; holidays are not removed),,date,358232,0,,,,,1993-10-01 to 2006-12-29
+crsp_daily.csv,ret,Holding-period return including dividends; missing on a few days,decimal (0.01 = 1%),float,358232,131,0.0006392387343235568,0.02353157321469567,-0.56085,0.61155,"mean 0.000639, sd 0.024, range [-0.561, 0.612]"
+crsp_stocknames.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,185,0,,,,,"173 distinct (90,001 … 90,180)"
+crsp_stocknames.csv,namedt,First date the row is valid,,identifier/code,185,0,,,,,27 distinct (1993-01-04 … 2002-09-26)
+crsp_stocknames.csv,nameenddt,Last date the row is valid,,date,185,0,,,,,1995-04-20 to 2007-06-29
+crsp_stocknames.csv,comnam,Company name on CRSP,,text,185,0,,,,,"170 distinct; most common: FIRM 0105 INDUSTRIES INC (2), FIRM 0132 CORP (2), FIRM 0151 INDUSTRIES INC (2)"
+crsp_stocknames.csv,shrcls,Share class (A/B) for firms with two listed classes; blank otherwise,,text,185,179,,,,,"2 distinct; most common: A (3), B (3)"
+crsp_stocknames.csv,exchcd,Exchange code,"1 = NYSE, 2 = AMEX, 3 = NASDAQ",integer,185,0,1.654054054054054,0.8529343833377044,1.0,3.0,"mean 1.654, sd 0.853, range [1, 3]"
+crsp_stocknames.csv,shrcd,Share code,"10/11 = ordinary common shares, 31 = ADR",integer,185,0,11.0,2.1366369348357592,10.0,31.0,"mean 11, sd 2.137, range [10, 31]"
+crsp_stocknames.csv,siccd,SIC code according to CRSP (can differ from Compustat's),,integer,185,0,4413.3297297297295,1585.874109001238,100.0,9997.0,"mean 4,413.3, sd 1,585.9, range [100, 9,997]"
+ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,187,0,,,,,"170 distinct (900,001 … 900,170)"
+ccm_link.csv,lpermno,Linked CRSP permno (blank for 'NR' rows),,integer,187,14,90090.92485549134,52.055986359130856,90001.0,90180.0,"mean 90,090.9, sd 52.056, range [90,001, 90,180]"
+ccm_link.csv,linktype,Link type,"LC/LU = usable links, NR = no CRSP security in that period",text,187,0,,,,,"3 distinct; most common: LC (106), LU (67), NR (14)"
+ccm_link.csv,linkprim,Primary-link flag,"P = primary, C = primary (Compustat), J = secondary class",identifier/code,187,0,,,,,3 distinct (C … P)
+ccm_link.csv,linkdt,First date of the link,,identifier/code,187,0,,,,,16 distinct (1990-01-01 … 2002-09-26)
+ccm_link.csv,linkenddt,Last date of the link (blank = still active at the end of the data),,date,187,73,,,,,1995-04-20 to 2006-06-30
+compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1076,0,,,,,"1,076 distinct (900,001 … 901,126)"
+compustat_company.csv,conm,"Company name (Compustat spelling, upper case)",,text,1076,0,,,,,"1076 distinct; most common: FIRM 0059 GROUP INC (1), FIRM 2554 CORP (1), FIRM 2540 INDUSTRIES INC (1)"
+compustat_company.csv,sic,"Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100)",,identifier/code,1076,0,,,,,"55 distinct (100 … 9,997)"
+compustat_company.csv,fic,Country of incorporation (ISO-3),,text,1076,0,,,,,"3 distinct; most common: USA (1074), DEU (1), JPN (1)"
+compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,43242,0,,,,,"1,076 distinct (900,001 … 901,126)"
+compustat_quarterly.csv,datadate,Fiscal quarter-end date,,date,43242,0,,,,,1993-01-31 to 2006-12-31
+compustat_quarterly.csv,fyearq,Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year),,integer,43242,0,1999.5688913556264,3.956977277121652,1992.0,2007.0,"mean 1,999.6, sd 3.957, range [1,992, 2,007]"
+compustat_quarterly.csv,fqtr,Fiscal quarter,1-4,integer,43242,0,2.5000925026594514,1.11835713668876,1.0,4.0,"mean 2.5, sd 1.118, range [1, 4]"
+compustat_quarterly.csv,fyr,Fiscal year-end month,1-12,integer,43242,0,9.49701678923269,3.9704107695667754,1.0,12.0,"mean 9.497, sd 3.97, range [1, 12]"
+compustat_quarterly.csv,datacqtr,Calendar quarter the fiscal quarter is assigned to (synthetic rule: the quarter holding most of its months),,text,43242,0,,,,,"57 distinct; most common: 2003Q2 (824), 2003Q4 (823), 2003Q3 (823)"
+compustat_quarterly.csv,datafqtr,Fiscal year and quarter label,,text,43242,0,,,,,"59 distinct; most common: 2003Q3 (821), 2003Q2 (821), 2003Q1 (820)"
+compustat_quarterly.csv,indfmt,Industry format of the record,"INDL = industrial, FS = financial services duplicate",identifier/code,43242,0,,,,,2 distinct (FS … INDL)
+compustat_quarterly.csv,saleq,"Sales/turnover, quarterly [DATA2]",USD millions,float,43242,0,3542.784956593127,7895.8286455019215,10.43,135116.381,"mean 3,542.8, sd 7,895.8, range [10.43, 135,116.4]"
+compustat_quarterly.csv,xrdq,"R&D expense, quarterly [DATA4]; missing when not reported",USD millions,float,43242,10306,71.54041820500363,266.6404039006357,0.0,4560.53,"mean 71.54, sd 266.6, range [0, 4,560.5]"
+compustat_quarterly.csv,oibdpq,"Operating income before depreciation, quarterly [DATA21]",USD millions,float,43242,540,272.83848569153673,1880.9152670056797,-44701.691,30250.742,"mean 272.8, sd 1,880.9, range [-44,701.7, 30,250.7]"
+compustat_quarterly.csv,atq,Total assets [DATA44],USD millions,float,43242,238,34965.25241221747,159370.63839230477,57.991,3351590.639,"mean 34,965.3, sd 159,370.6, range [57.991, 3.35e+06]"
+compustat_quarterly.csv,actq,Current assets [DATA40]; missing for banks and insurers,USD millions,float,43242,6740,3389.876554873705,6427.562457991665,8.119,76514.213,"mean 3,389.9, sd 6,427.6, range [8.119, 76,514.2]"
+compustat_quarterly.csv,lctq,Current liabilities [DATA49]; missing for banks and insurers,USD millions,float,43242,6621,2879.65804167008,5351.491100134494,8.238,82293.482,"mean 2,879.7, sd 5,351.5, range [8.238, 82,293.5]"
+compustat_quarterly.csv,dlttq,Long-term debt [DATA51],USD millions,float,43242,206,6426.183557788828,26314.7281303262,0.0,539090.44,"mean 6,426.2, sd 26,314.7, range [0, 539,090.4]"
+compustat_quarterly.csv,cshoq,Common shares outstanding [DATA61],millions of shares,float,43242,0,770.3888106933074,2021.699969313099,0.61,64938.207,"mean 770.4, sd 2,021.7, range [0.61, 64,938.2]"
+compustat_quarterly.csv,prccq,Closing share price at quarter end [DATA14],USD,float,43242,127,88.4007183578801,1040.526633060149,0.011,64596.767,"mean 88.401, sd 1,040.5, range [0.011, 64,596.8]"
+compustat_quarterly.csv,dvy,"Cash dividends, YEAR-TO-DATE within the fiscal year [DATA89]",USD millions,float,43242,360,448.221905951215,3122.1525397321625,0.0,169069.96,"mean 448.2, sd 3,122.2, range [0, 169,070.0]"
+ff_factors_daily.csv,date,Trading date,,date,3781,0,,,,,1993-01-01 to 2007-06-29
+ff_factors_daily.csv,mkt_rf,Value-weighted market return minus the risk-free rate,percent,float,3781,0,0.03502925152076171,1.0239907332021148,-11.023,7.0401,"mean 0.035, sd 1.024, range [-11.023, 7.04]"
+ff_factors_daily.csv,smb,Small-minus-big size factor,percent,float,3781,0,-0.0021754562285109754,0.5457172760713503,-2.6807,4.8645,"mean -0.002, sd 0.546, range [-2.681, 4.864]"
+ff_factors_daily.csv,hml,High-minus-low book-to-market factor,percent,float,3781,0,0.021141840782861673,0.5277504174029539,-2.779,2.8166,"mean 0.021, sd 0.528, range [-2.779, 2.817]"
+ff_factors_daily.csv,rf,Daily risk-free rate (one-month T-bill),percent,float,3781,0,0.015161491668870668,0.006004666906052536,0.0035,0.024,"mean 0.015, sd 0.006, range [0.004, 0.024]"
+ff_factors_daily.csv,umd,Momentum factor (up minus down),percent,float,3781,0,0.02589843956625231,0.7707416895708553,-5.469,9.798,"mean 0.026, sd 0.771, range [-5.469, 9.798]"
+vol_index_daily.csv,date,Trading date,,date,3781,0,,,,,1993-01-01 to 2007-06-29
+vol_index_daily.csv,vol_index,Index level (annualised implied volatility),percentage points,float,3781,0,19.22851097593229,8.825174376873289,6.01,63.97,"mean 19.229, sd 8.825, range [6.01, 63.97]"

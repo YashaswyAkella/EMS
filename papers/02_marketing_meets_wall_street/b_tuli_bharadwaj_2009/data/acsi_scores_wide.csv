@@ -1,0 +1,224 @@
+sector,industry,company,parent_company,y1994,y1995,y1996,y1997,y1998,y1999,y2000,y2001,y2002,y2003,y2004,y2005,y2006,prev_year_pct_change
+Finance & Insurance,Banks,Firm 0038 Corporation,,,,,,NM,79,76,79,,,,,,
+Finance & Insurance,Banks,Firm 0047 Inc.,,NM,75,73,73,70,68,71,68,73,73,74,,,
+Finance & Insurance,Banks,Firm 0083 Company,,75,75,76,78,76,75,72,,,,,,,
+Finance & Insurance,Banks,Firm 0085 Inc.,,73,72,70,67,69,75,74,71,69,68,71,72,69,-4.2
+Finance & Insurance,Banks,Firm 0118 Company,,80,78,77,78,76,82,76,78,75,75,73,74,77,4.1
+Finance & Insurance,Banks,All Others,,73,73,72,71,71,71,72,72,71,71,71,71,71,0.0
+Finance & Insurance,Life Insurance,Firm 0002 Corp.,,81,82,85,86,84,82,85,83,77,76,,,,
+Finance & Insurance,Life Insurance,Firm 0021 Corp.,,78,78,74,,,,,,,,,,,
+Finance & Insurance,Life Insurance,Firm 0036,,,,,,,,,67,,,,,,
+Finance & Insurance,Life Insurance,Firm 0082,,66,66,68,73,73,64,60,61,63,69,74,73,73,0.0
+Finance & Insurance,Life Insurance,All Others,,74,74,73,72,72,73,73,72,73,74,75,74,75,1.4
+Finance & Insurance,Property & Casualty Insurance,Firm 0041,,73,77,77,71,74,77,78,80,80,81,,,,
+Finance & Insurance,Property & Casualty Insurance,Firm 0096 Inc.,,,,,,,,,,,,,75,76,1.3
+Finance & Insurance,Property & Casualty Insurance,Firm 0704 Mutual,,,,,71,70,70,71,68,69,,,,,
+Finance & Insurance,Property & Casualty Insurance,Firm 0705 Mutual,,,,,,,80,79,77,77,77,78,,,
+Finance & Insurance,Property & Casualty Insurance,Firm 0706 Mutual,,71,72,64,66,67,66,68,73,71,71,73,73,72,-1.4
+Finance & Insurance,Property & Casualty Insurance,All Others,,74,73,73,73,72,71,71,71,73,73,74,73,74,1.4
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 100,Firm 0117,75,75,80,79,74,,,,,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 101,Firm 0117,82,84,86,85,81,,,,,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 110,Firm 0135,77,79,80,80,82,86,87,86,86,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 111,Firm 0135,81,84,84,87,90,90,92,90,90,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 112,Firm 0135,74,77,77,78,79,82,83,82,82,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 120,Firm 0067,,,70,70,72,74,76,76,74,73,74,70,69,-1.4
+Manufacturing/Durables,Automobiles & Light Vehicles,Brand 121,Firm 0067,,,75,73,77,78,81,80,76,76,79,73,75,2.7
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0016 Corp.,,88,84,85,80,88,85,81,86,86,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0019,,92,91,92,90,88,92,90,90,NM,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0070,,75,77,73,,,,,,,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0127 Corp.,,,,,,,,,,,,,,83,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0133 Corp.,,65,65,63,60,63,65,69,69,70,75,71,73,69,-5.5
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0154,,,79,74,70,70,70,70,69,69,73,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0164 Inc.,,81,85,85,85,85,,,,,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0710 AG,,,,76,78,78,76,73,76,76,81,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0711 SA,,71,73,73,74,77,78,76,72,73,67,71,67,65,-3.0
+Manufacturing/Durables,Automobiles & Light Vehicles,Firm 0712 KK,,,,,76,72,75,,,,,,,,
+Manufacturing/Durables,Automobiles & Light Vehicles,All Others,,79,78,78,76,78,79,79,77,78,77,77,77,77,0.0
+Manufacturing/Durables,Consumer Electronics,Firm 0034 Corporation,,72,71,70,70,67,71,NM,,,,,,,
+Manufacturing/Durables,Consumer Electronics,Firm 0074 Company,,79,77,78,83,85,82,80,77,82,84,85,80,,
+Manufacturing/Durables,Consumer Electronics,Firm 0076,,79,83,NM,,,,,,,,,,,
+Manufacturing/Durables,Consumer Electronics,Firm 0170,,,,,,,,72,77,74,74,,,,
+Manufacturing/Durables,Consumer Electronics,The Firm 0060,,80,85,85,83,82,,,,,,,,,
+Manufacturing/Durables,Consumer Electronics,All Others,,81,81,79,78,76,77,77,78,79,79,81,83,,
+Manufacturing/Durables,Household Appliances,Firm 0024 Inc.,,85,81,82,81,76,82,,,,,,,,
+Manufacturing/Durables,Household Appliances,Firm 0079,,,,,75,79,83,83,84,86,92,91,90,87,-3.3
+Manufacturing/Durables,Household Appliances,Firm 0141 Inc.,,86,84,85,85,81,80,82,76,79,74,73,72,73,1.4
+Manufacturing/Durables,Household Appliances,All Others,,81,80,80,79,77,77,78,79,79,80,81,83,83,0.0
+Manufacturing/Durables,Personal Computers,Firm 0007 Corporation,,,79,80,78,76,78,78,74,74,76,,,,
+Manufacturing/Durables,Personal Computers,Firm 0106 Inc.,,,,,,,,76,,,,,,,
+Manufacturing/Durables,Personal Computers,Firm 0122 Company,,,,,,,,,,68,72,74,76,NM,
+Manufacturing/Durables,Personal Computers,Firm 0136 Corporation,,66,68,68,67,66,70,69,67,63,67,69,NM,,
+Manufacturing/Durables,Personal Computers,Firm 0142 Company,,,,NM,72,76,76,81,83,79,79,77,82,,
+Manufacturing/Durables,Personal Computers,Firm 0148,,,,,,,,,NM,68,,,,,
+Manufacturing/Durables,Personal Computers,Firm 0152 Corp.,,,NM,79,79,83,82,82,86,,,,,,
+Manufacturing/Durables,Personal Computers,Firm 0165 Company,,72,70,71,72,68,68,74,70,,,,,,
+Manufacturing/Durables,Personal Computers,All Others,,73,71,72,70,70,71,71,70,70,71,72,72,,
+Manufacturing/Nondurables,Apparel,Firm 0098 Company,,90,90,NM,,,,,,,,,,,
+Manufacturing/Nondurables,Apparel,Firm 0121,,83,79,79,79,84,,,,,,,,,
+Manufacturing/Nondurables,Apparel,Firm 0128 Corp.,,,,,NM,86,80,83,84,85,79,77,75,,
+Manufacturing/Nondurables,Apparel,Firm 0138 Corp.,,,,,,,,,73,73,73,72,72,69,-4.2
+Manufacturing/Nondurables,Apparel,Firm 0162 Inc.,,81,84,82,83,80,75,76,76,84,89,81,83,83,0.0
+Manufacturing/Nondurables,Apparel,Firm 0163,,,75,76,72,76,80,76,,,,,,,
+Manufacturing/Nondurables,Apparel,All Others,,79,79,78,77,76,77,76,76,76,76,77,78,77,-1.3
+Manufacturing/Nondurables,Athletic Shoes,Firm 0027 Corporation,,81,78,81,77,77,80,85,,,,,,,
+Manufacturing/Nondurables,Athletic Shoes,Firm 0065,,,,NM,81,79,84,83,88,92,88,87,83,90,8.4
+Manufacturing/Nondurables,Athletic Shoes,Firm 0069,,,,,,88,80,78,80,82,80,84,,,
+Manufacturing/Nondurables,Athletic Shoes,Firm 0072 Inc.,,79,78,,,,,,,,,,,,
+Manufacturing/Nondurables,Athletic Shoes,All Others,,77,76,77,76,75,76,76,76,77,78,79,78,77,-1.3
+Manufacturing/Nondurables,Beverages,Firm 0037 Company,,,72,72,75,75,78,77,75,76,77,75,,,
+Manufacturing/Nondurables,Beverages,Firm 0037 Holdings,,,,,,,,,,,,,73,76,4.1
+Manufacturing/Nondurables,Beverages,Firm 0057 Corp.,,,87,89,87,84,86,87,88,92,88,90,NM,,
+Manufacturing/Nondurables,Beverages,Firm 0058 Inc.,,,,,,,80,83,83,78,78,75,77,77,0.0
+Manufacturing/Nondurables,Beverages,Firm 0077 Inc.,,NM,76,79,81,77,77,78,82,85,84,83,82,80,-2.4
+Manufacturing/Nondurables,Beverages,Firm 0099,,,,,,71,77,76,80,78,82,82,84,85,1.2
+Manufacturing/Nondurables,Beverages,Firm 0103 Inc.,,82,84,85,85,86,84,84,79,81,79,80,80,75,-6.2
+Manufacturing/Nondurables,Beverages,Firm 0109,,,,,,NM,79,83,88,86,90,84,83,,
+Manufacturing/Nondurables,Beverages,All Others,,79,78,77,77,76,77,77,79,80,80,79,79,79,0.0
+Manufacturing/Nondurables,Food Processing,Firm 0003 Company,,80,79,79,78,80,77,75,76,76,80,85,81,NM,
+Manufacturing/Nondurables,Food Processing,Firm 0008,,78,79,82,85,80,82,81,82,81,78,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0013 Corp.,,,,,72,73,78,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0020,,,,,,,,,89,88,89,86,,,
+Manufacturing/Nondurables,Food Processing,Firm 0035 Company,,88,92,89,89,88,92,88,89,91,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0035 Holdings,,,,,,,,,,,92,90,,,
+Manufacturing/Nondurables,Food Processing,Firm 0039,,81,83,83,84,84,85,90,88,88,88,88,NM,,
+Manufacturing/Nondurables,Food Processing,Firm 0044 Company,,87,92,87,86,87,88,88,87,88,91,92,92,92,0.0
+Manufacturing/Nondurables,Food Processing,Firm 0050 Company,,78,74,75,74,73,75,75,77,77,75,76,72,75,4.2
+Manufacturing/Nondurables,Food Processing,Firm 0051 Company,,,,,,,,,,NM,91,86,84,83,-1.2
+Manufacturing/Nondurables,Food Processing,Firm 0101 Company,,,,86,86,82,77,76,80,78,76,80,82,86,4.9
+Manufacturing/Nondurables,Food Processing,Firm 0114 Company,,71,73,,,,,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0114 Holdings,,,,75,70,70,72,71,73,77,79,81,77,79,2.6
+Manufacturing/Nondurables,Food Processing,Firm 0116 Company,,92,,,,,,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0126 Inc.,,,85,83,NM,,,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0129 Corporation,,NM,84,77,78,72,NM,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0156 Corp.,,73,76,75,71,75,73,79,78,84,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0168 Corporation,,,,,,92,92,90,87,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0169,,NM,82,76,72,73,,,,,,,,,
+Manufacturing/Nondurables,Food Processing,Firm 0709 Cooperative,,,,,,,,,83,79,85,83,87,83,-4.6
+Manufacturing/Nondurables,Food Processing,All Others,,77,76,76,75,75,75,75,76,77,77,76,77,77,0.0
+Manufacturing/Nondurables,Gasoline Stations,Firm 0089,,73,71,68,65,67,,,,,,,,,
+Manufacturing/Nondurables,Gasoline Stations,Firm 0115,,,,,,75,74,70,76,78,NM,,,,
+Manufacturing/Nondurables,Gasoline Stations,Firm 0137 Inc.,,75,73,71,77,74,76,80,76,71,69,72,74,76,2.7
+Manufacturing/Nondurables,Gasoline Stations,Firm 0149,,91,88,86,87,84,84,81,,,,,,,
+Manufacturing/Nondurables,Gasoline Stations,All Others,,74,74,75,74,73,73,74,74,75,76,76,76,76,0.0
+Manufacturing/Nondurables,Newspapers,Firm 0005 Inc.,,81,83,79,75,75,80,75,76,78,74,,,,
+Manufacturing/Nondurables,Newspapers,All Others,,68,68,67,67,68,69,70,70,70,70,,,,
+Manufacturing/Nondurables,Personal Care & Cleaning Products,Firm 0014 Corporation,,,,,84,86,83,84,80,77,82,83,80,82,2.5
+Manufacturing/Nondurables,Personal Care & Cleaning Products,Firm 0059 Company,,,NM,78,77,78,73,,,,,,,,
+Manufacturing/Nondurables,Personal Care & Cleaning Products,Firm 0064 Inc.,,,,,72,77,78,81,82,79,79,81,,,
+Manufacturing/Nondurables,Personal Care & Cleaning Products,Firm 0104 Company,,,85,82,81,79,80,83,85,85,84,83,78,,
+Manufacturing/Nondurables,Personal Care & Cleaning Products,Firm 0130,,,NM,84,85,87,83,81,91,86,81,80,79,NM,
+Manufacturing/Nondurables,Personal Care & Cleaning Products,All Others,,,78,79,78,78,78,79,79,79,79,79,79,80,1.3
+Manufacturing/Nondurables,Tobacco Products,Firm 0166 Corp.,,71,70,72,71,74,75,80,,,,,,,
+Manufacturing/Nondurables,Tobacco Products,All Others,,75,74,75,75,75,75,75,,,,,,,
+Retail Trade,Department & Discount Stores,Firm 0018 Inc.,,76,72,72,72,74,74,73,73,74,74,,,,
+Retail Trade,Department & Discount Stores,Firm 0023 Corp.,,75,76,72,67,73,67,69,73,69,69,73,77,76,-1.3
+Retail Trade,Department & Discount Stores,Firm 0031,,,,,,,NM,77,78,78,78,83,82,,
+Retail Trade,Department & Discount Stores,Firm 0045 Corporation,,82,76,77,76,72,70,74,76,73,76,74,77,,
+Retail Trade,Department & Discount Stores,Firm 0049 Corp.,,,,,NM,84,83,80,82,79,80,81,80,78,-2.5
+Retail Trade,Department & Discount Stores,Firm 0054 Inc.,,61,64,64,,,,,,,,,,,
+Retail Trade,Department & Discount Stores,Firm 0055 Corporation,,73,74,80,82,73,76,76,75,80,83,84,83,,
+Retail Trade,Department & Discount Stores,Firm 0062 Corp.,,67,70,68,67,67,,,,,,,,,
+Retail Trade,Department & Discount Stores,Firm 0087 Company,,,64,64,62,63,66,63,64,70,68,,,,
+Retail Trade,Department & Discount Stores,Firm 0092 Corp.,,,,80,75,74,78,82,91,81,82,,,,
+Retail Trade,Department & Discount Stores,Firm 0139 Inc.,,75,70,73,NM,,,,,,,,,,
+Retail Trade,Department & Discount Stores,Firm 0155 Corp.,,NM,73,72,76,78,79,76,77,80,81,82,84,,
+Retail Trade,Department & Discount Stores,Firm 0703,,,,,,,68,68,69,,,,,,
+Retail Trade,Department & Discount Stores,All Others,,73,74,73,73,71,71,71,72,73,75,76,75,74,-1.3
+Retail Trade,Health & Personal Care Stores,Firm 0030 Corp.,,,,,77,74,73,68,70,70,74,67,69,65,-5.8
+Retail Trade,Health & Personal Care Stores,Firm 0160 Corporation,,81,78,80,80,79,79,77,80,80,,,,,
+Retail Trade,Health & Personal Care Stores,All Others,,73,73,72,71,73,72,73,75,74,74,72,71,71,0.0
+Retail Trade,Specialty Retail Stores,Firm 0001 Corporation,,80,80,82,79,76,80,73,81,,,,,,
+Retail Trade,Specialty Retail Stores,Firm 0017,,68,71,70,68,69,72,70,70,70,70,68,70,NM,
+Retail Trade,Specialty Retail Stores,Firm 0146 Corp.,,86,84,87,80,79,76,76,73,,,,,,
+Retail Trade,Specialty Retail Stores,All Others,,73,73,74,73,72,72,73,74,73,75,76,76,,
+Retail Trade,Supermarkets,Firm 0009 Company,,,74,77,75,77,77,79,79,85,84,87,,,
+Retail Trade,Supermarkets,Firm 0012,,,,,,68,65,66,67,71,69,64,66,68,3.0
+Retail Trade,Supermarkets,Firm 0025 Inc.,,,,,,,,66,68,70,77,80,,,
+Retail Trade,Supermarkets,Firm 0032,,,,,71,70,69,72,77,,,,,,
+Retail Trade,Supermarkets,Firm 0042 Corporation,,,,,,72,73,78,78,83,83,81,77,77,0.0
+Retail Trade,Supermarkets,Firm 0056 Corporation,,,79,75,70,71,73,72,72,69,71,73,73,71,-2.7
+Retail Trade,Supermarkets,Firm 0075 Company,,,,,,,79,74,74,,,,,,
+Retail Trade,Supermarkets,Firm 0159,,74,79,79,80,77,81,82,79,79,77,74,78,79,1.3
+Retail Trade,Supermarkets,Firm 0701,,,,,74,78,77,76,82,78,81,80,81,77,-4.9
+Retail Trade,Supermarkets,Firm 0702,,87,83,82,82,81,82,,,,,,,,
+Retail Trade,Supermarkets,All Others,,76,75,75,74,73,72,73,72,73,73,73,74,73,-1.4
+Services,Hotels,Firm 0026 Corp.,,,69,69,69,65,69,70,71,67,77,NM,,,
+Services,Hotels,Firm 0046 Corp.,,74,72,71,72,,,,,,,,,,
+Services,Hotels,Firm 0052 Inc.,,80,80,81,86,83,82,81,89,88,90,86,89,,
+Services,Hotels,Firm 0157 Inc.,,72,73,75,74,76,74,76,78,83,83,NM,,,
+Services,Hotels,Firm 0716,,,,,,77,76,80,78,73,74,71,76,74,-2.6
+Services,Hotels,All Others,,71,72,71,71,70,70,70,71,70,70,71,70,71,1.4
+Services,Internet Portals & Software,Firm 0029 Corp.,,,,74,74,76,75,70,73,,,,,,
+Services,Internet Portals & Software,Firm 0061 Company,,72,74,71,72,,,,,,,,,,
+Services,Internet Portals & Software,Firm 0061 Holdings,,,,,,72,73,75,,,,,,,
+Services,Internet Portals & Software,Firm 0068 Corp.,,69,73,73,70,74,71,72,71,72,69,70,67,,
+Services,Internet Portals & Software,Firm 0167,,,,,68,66,70,67,74,76,75,76,,,
+Services,Internet Portals & Software,All Others,,74,74,73,73,72,71,73,73,74,74,75,75,,
+Services,Limited-Service Restaurants,Firm 0043 Corp.,,,,64,64,63,64,67,65,NM,,,,,
+Services,Limited-Service Restaurants,Firm 0071,,74,72,69,68,70,72,69,70,76,,,,,
+Services,Limited-Service Restaurants,Firm 0084 Corp.,,68,70,73,80,75,72,77,76,73,,,,,
+Services,Limited-Service Restaurants,Firm 0132,,NM,65,67,66,70,68,62,65,64,64,61,64,62,-3.1
+Services,Limited-Service Restaurants,Firm 0715,,,,,66,67,64,63,61,,,,,,
+Services,Limited-Service Restaurants,All Others,,71,70,70,68,68,68,68,70,71,72,71,71,72,1.4
+"Transportation, Communications & Utilities",Airlines,Firm 0004,,,,56,58,57,52,55,55,56,56,59,63,NM,
+"Transportation, Communications & Utilities",Airlines,Firm 0015 Company,,,,,,67,71,70,68,70,70,72,71,70,-1.4
+"Transportation, Communications & Utilities",Airlines,Firm 0022,,,,,,,,,NM,74,77,79,,,
+"Transportation, Communications & Utilities",Airlines,Firm 0147,,66,62,64,64,67,,,,,,,,,
+"Transportation, Communications & Utilities",Airlines,Firm 0713,,63,65,62,64,63,64,63,64,65,68,65,64,63,-1.6
+"Transportation, Communications & Utilities",Airlines,The Firm 0125 Corp.,,70,70,69,68,69,66,66,67,70,70,68,65,63,-3.1
+"Transportation, Communications & Utilities",Airlines,All Others,,65,64,64,64,64,64,64,64,64,64,65,64,64,0.0
+"Transportation, Communications & Utilities",Cable & Satellite TV,Firm 0088 Inc.,,65,64,60,60,61,63,63,65,63,68,,,,
+"Transportation, Communications & Utilities",Cable & Satellite TV,Firm 0108 Inc.,,,,,76,78,80,84,85,84,80,,,,
+"Transportation, Communications & Utilities",Cable & Satellite TV,All Others,,68,66,65,66,66,66,67,67,67,67,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0010 Inc.,,,,,,75,75,76,71,71,79,82,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0033,,,,,NM,77,75,72,73,75,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0040,,66,69,68,65,67,67,66,65,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0053 Inc.,,,,,,,,,,,,,78,81,3.8
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0073,,79,80,74,76,73,75,78,NM,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0078,,,71,72,,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0086 Inc.,,80,77,73,,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0091 Corp.,,NM,82,80,78,80,81,82,84,87,87,79,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0093 Corp.,,85,88,84,85,80,82,76,79,83,78,82,81,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0094 Corp.,,,,,84,82,76,81,81,81,81,86,85,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0095,,67,70,73,66,72,73,74,72,74,73,77,76,75,-1.3
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0097,,,,,NM,73,74,72,71,NM,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0102 Corp.,,,,73,71,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0105 Corp.,,80,79,84,83,82,84,87,85,81,83,83,79,75,-5.1
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0107 Company,,74,79,73,74,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0107 Holdings,,,,,,71,72,75,80,76,82,82,81,85,4.9
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0110,,74,75,77,77,78,79,77,81,81,75,NM,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0111 Corporation,,78,77,77,77,75,75,73,70,69,NM,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0113 Company,,74,72,74,71,70,74,76,74,73,74,73,76,79,3.9
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0119 Corporation,,77,76,78,74,73,70,66,64,63,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0120 Inc.,,74,74,74,72,71,70,69,72,70,76,73,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0123 Inc.,,NM,77,75,79,81,80,79,73,77,78,82,84,89,6.0
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0124 Corp.,,,,,66,68,66,67,69,70,69,68,71,75,5.6
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0131 Corp.,,,,79,77,79,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0140 Corporation,,69,68,66,,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0143,,73,69,71,75,74,76,75,75,79,77,76,78,74,-5.1
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0144 Corp.,,,NM,82,79,79,77,73,73,72,73,77,NM,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0145 Inc.,,73,70,69,71,69,77,80,78,77,77,77,77,79,2.6
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0150 Company,,,77,,,,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0151 Corporation,,82,84,84,80,81,78,81,83,81,78,74,76,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0153 Inc.,,,,,,,,,,71,71,70,NM,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0158 Inc.,,81,81,77,78,75,75,78,73,NM,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0161,,,,75,73,72,,,,,,,,,
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0707 Cooperative,,70,70,68,66,70,74,72,74,77,75,77,78,79,1.3
+"Transportation, Communications & Utilities",Energy Utilities,Firm 0708 Cooperative,,,,,,,,78,77,76,78,79,77,75,-2.6
+"Transportation, Communications & Utilities",Energy Utilities,The Firm 0134 Inc.,,,,,84,86,85,87,87,89,83,84,82,83,1.2
+"Transportation, Communications & Utilities",Energy Utilities,All Others,,76,76,75,74,73,74,75,74,74,74,75,74,74,0.0
+"Transportation, Communications & Utilities",Express Delivery,Firm 0006,,,,68,69,67,65,70,67,68,65,62,62,,
+"Transportation, Communications & Utilities",Express Delivery,Firm 0011,,,,,70,73,75,80,85,82,84,,,,
+"Transportation, Communications & Utilities",Express Delivery,Firm 0063 Company,,78,78,78,79,80,82,,,,,,,,
+"Transportation, Communications & Utilities",Express Delivery,Firm 0066,,,,,NM,67,68,71,73,71,66,69,,,
+"Transportation, Communications & Utilities",Express Delivery,Firm 0090 Corp.,,,62,63,61,65,66,64,62,67,61,60,61,59,-3.3
+"Transportation, Communications & Utilities",Express Delivery,The Firm 0081,,,,,,,64,64,64,62,64,66,67,68,1.5
+"Transportation, Communications & Utilities",Express Delivery,All Others,,80,80,80,79,79,80,81,80,80,81,81,82,82,0.0
+"Transportation, Communications & Utilities",Fixed-Line Telephone Service,Firm 0080,,,82,82,82,78,81,76,76,74,76,74,73,,
+"Transportation, Communications & Utilities",Fixed-Line Telephone Service,Firm 0100 Company,,,74,75,76,77,,,,,,,,,
+"Transportation, Communications & Utilities",Fixed-Line Telephone Service,Firm 0714,,,63,67,67,67,,,,,,,,,
+"Transportation, Communications & Utilities",Fixed-Line Telephone Service,All Others,,,67,67,67,66,67,68,68,68,68,69,68,,
+"Transportation, Communications & Utilities",Wireless Telephone Service,Firm 0028,,,64,62,64,64,64,62,62,62,62,64,,,
+"Transportation, Communications & Utilities",Wireless Telephone Service,Firm 0048 Corporation,,80,77,81,83,79,78,NM,,,,,,,
+"Transportation, Communications & Utilities",Wireless Telephone Service,Firm 0112 Inc.,,,,,66,65,63,64,66,65,71,69,74,NM,
+"Transportation, Communications & Utilities",Wireless Telephone Service,All Others,,68,68,68,68,67,68,68,70,69,69,69,68,,
