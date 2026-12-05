@@ -1,0 +1,6 @@
+industry,market_scope,population_base_label,population_base,user_share,customers_pop,source_note
+airlines,national,US adults,187747000,0.233,43745051,Stated in the paper (p. 120): adults x share who are active airline users
+facial_tissues,national,US adults,187747000,0.55,103260850,ASSUMED
+rental_cars,national,US adults,187747000,0.17,31916990,ASSUMED
+electronics_stores,local,Adults in the city sampled,205000,0.78,159900,ASSUMED
+grocery,local,Households in the local trade area,15000,1.0,15000,ASSUMED

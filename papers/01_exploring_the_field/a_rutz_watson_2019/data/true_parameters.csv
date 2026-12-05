@@ -1,0 +1,60 @@
+parameter,value,block,description,paper_anchor
+beta_ad,0.1,sales,Elasticity of sales with respect to online ad spend: the target of every estimator,"running example p. 482; Eqs. 1.1, 4.1, 5.1, 7.1"
+gamma_cp,0.4,sales,Elasticity of sales with respect to the competitor price index (the omitted z),"Eq. 1.1 (z = competitor pricing), p. 483"
+delta_lp,0.05,sales,Direct effect of an active loyalty programme on log sales,p. 487; fn. 13
+lp_att_total,0.0543,sales,Average effect on log sales of adopters in 2015-2019 including the ad-budget response (from the counterfactual run),p. 487; fn. 13
+lambda_q,0.35,sales,Effect of unobserved firm quality q (sd 1) on the log sales level,"omitted variable, p. 483"
+size_mean,5.0,sales,Mean of the log sales scale of firms (USD millions),assumed
+size_sd,1.2,sales,SD of the log sales scale across firms,assumed
+corr_size_q,0.3,sales,Correlation of firm scale with quality,assumed
+rho_d,0.3,error,AR(1) coefficient of the market x vertical demand shock d,assumed
+sd_d,0.04,error,Innovation SD of d,assumed
+rho_e,0.5,error,AR(1) coefficient of the firm demand shock e (why lagged spend is not a valid instrument),p. 487 (lagged values)
+sd_e,0.07,error,Innovation SD of e,assumed
+sd_g,0.06,error,SD of the firm-specific sales shift g that starts in 2015 (drives self-selection),"self-selection, p. 487"
+w_cost,-0.55,ad budget,Loading of the budget index on own-market ad costs (standardised log CPC),pp. 487-488 (ad-cost instruments)
+w_cp,0.25,ad budget,Loading on the standardised competitor price index,"Eq. 1.1, p. 483"
+w_news,0.25,ad budget,Loading on same-year non-advertising sales news (gamma*cp + delta*LP + eps),"simultaneity, Eq. 2.1, p. 483"
+w_news_lag,0.15,ad budget,Loading on last year's sales news (budget feedback),"simultaneity, p. 483"
+w_other,0.74,ad budget,"Loading on an exogenous N(0,1) budget shock",assumed
+rho_other,0.5,ad budget,AR(1) coefficient of that exogenous budget shock,assumed
+h_slope_low,0.06,ad budget,Slope of log ad spend in the index below zero (convex response),"copula/LIV need non-normal x, pp. 489-490"
+h_slope_high,0.42,ad budget,Slope of log ad spend in the index above zero,pp. 489-490
+h_kink_sharpness,3.0,ad budget,"Smoothness of the kink: h(xi) = a*xi + (b-a)*log(1+exp(k*xi))/k, centred",assumed
+sd_cost_std,0.142,ad budget,Constant used to standardise the cost index in xi,assumed
+sd_cp_std,0.0875,ad budget,Constant used to standardise the competitor price in xi,assumed
+sd_news_std,0.1,ad budget,Constant used to standardise sales news in xi,assumed
+optimism,1.3,ad budget,Managers set ad/sales = optimism x beta x gross margin (Dorfman-Steiner with an inflated elasticity),"structural models, pp. 492-493"
+sd_logk,0.25,ad budget,SD of firm deviations from that ad/sales rule (log),assumed
+theta_q,0.15,ad budget,Effect of quality q on the log ad/sales target,"omitted variable, p. 483"
+digital_shift,0.025,ad budget,Yearly growth of log ad spend over and above sales (common to all firms),assumed
+sd_cpc_region,0.035,ad costs,Innovation SD of the census-region CPC component (shared with the distant market),weak instrument
+rho_cpc_region,0.3,ad costs,AR(1) of the region component,assumed
+sd_cpc_pair,0.1,ad costs,Innovation SD of the CPC component shared by adjacent markets,p. 487 (Seattle/Portland logic)
+rho_cpc_pair,0.5,ad costs,AR(1) of the adjacent-pair component,assumed
+sd_cpc_market,0.05,ad costs,SD of the market-specific CPC noise,assumed
+omega_cpc_demand,1.0,ad costs,Loading of own-market CPC on the local demand shock d (makes own-market CPC an invalid instrument),"exclusion restriction, p. 487"
+policy_effect,0.07,ad costs,Jump in log CPC after the platform's bid-floor change (weak but valid instrument),assumed
+rho_cp,0.6,competitor prices,AR(1) of the log competitor price index,assumed
+sd_cp,0.07,competitor prices,Innovation SD of the log competitor price index,assumed
+cov_search,0.85,tracker,Share of true search spend the tracker captures,"measurement error, p. 484"
+cov_display,0.65,tracker,Share of true display spend captured,p. 484
+cov_social,0.45,tracker,Share of true social spend captured (not tracked before 2010),p. 484
+me_firm_year,0.3,tracker,SD of the log error common to a firm-year,Eq. 3.2
+me_channel_year,0.2,tracker,SD of the log error by firm-year-channel,Eq. 3.2
+me_quarter,0.2,tracker,SD of the log error by advertiser-quarter-channel,Eq. 3.2
+pi_const,-0.95,selection,Probit constant of the 2014 launch decision,fn. 13
+pi_module,1.1,selection,Effect of the vendor's loyalty module being available by mid-2014 (excluded from sales),exclusion restriction
+pi_size,0.3,selection,Effect of standardised firm scale,fn. 13 (firm size)
+pi_pregrowth,0.25,selection,Effect of standardised 2011-2013 sales growth,assumed
+pi_quality,0.3,selection,Effect of unobserved quality q,assumed
+rho_v_g,0.6,selection,Correlation between the selection error and the post-2015 sales shift g,"self-selection, p. 487"
+share_launched,0.3681,selection,Share of firms alive in 2014 that launched a programme,realised
+exp_tau_50,0.0405,experiment,True effect of +50% spend on log weekly sales (no competitor response),Eq. 8.1
+exp_tau_100,0.0693,experiment,True effect of +100% spend on log weekly sales (no competitor response),Eq. 8.1
+exp_comp_effect,-0.08,experiment,Elasticity of partner sales with respect to the competitor's ad index,p. 491-492 (competitor response)
+exp_comp_lift,0.8,experiment,Proportional rise in competitor ads in responding geos from test week 3,p. 491-492
+exp_resp_control,0.05,experiment,Probability a control geo sees a competitor response,assumed
+exp_resp_50,0.3,experiment,Probability for a +50% geo,assumed
+exp_resp_100,0.5,experiment,Probability for a +100% geo,assumed
+wos_growth_factor,5.0,Fig. 1,Expected ratio of the 2015-17 to the 1997-99 average of Fig. 1 counts (the paper's 5x),abstract; p. 479

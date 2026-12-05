@@ -1,0 +1,57 @@
+industry,column,code,label
+airlines,spend_code,1,under $300
+airlines,spend_code,2,$300-599
+airlines,spend_code,3,$600-899
+airlines,spend_code,4,"$900-1,199"
+airlines,spend_code,5,"$1,200-1,499"
+airlines,spend_code,6,"$1,500-1,799"
+airlines,spend_code,7,"$1,800-2,099"
+airlines,spend_code,8,"$2,100 or more"
+airlines,freq_code,1,once a week or more
+airlines,freq_code,2,about every two weeks
+airlines,freq_code,3,about once a month
+airlines,freq_code,4,3-4 times a year
+airlines,freq_code,5,about once a year
+airlines,freq_code,6,every two years or less often
+electronics_stores,spend_code,1,under $50
+electronics_stores,spend_code,2,$50-99
+electronics_stores,spend_code,3,$100-249
+electronics_stores,spend_code,4,$250-499
+electronics_stores,spend_code,5,$500-999
+electronics_stores,spend_code,6,"$1,000 or more"
+electronics_stores,freq_code,1,once a week or more
+electronics_stores,freq_code,2,about every two weeks
+electronics_stores,freq_code,3,about once a month
+electronics_stores,freq_code,4,every 2-3 months
+electronics_stores,freq_code,5,2-3 times a year
+electronics_stores,freq_code,6,once a year or less often
+rental_cars,spend_code,1,under $100
+rental_cars,spend_code,2,$100-199
+rental_cars,spend_code,3,$200-299
+rental_cars,spend_code,4,$300-499
+rental_cars,spend_code,5,$500 or more
+rental_cars,freq_code,1,once a month or more
+rental_cars,freq_code,2,every 2-3 months
+rental_cars,freq_code,3,3-4 times a year
+rental_cars,freq_code,4,1-2 times a year
+rental_cars,freq_code,5,less than once a year
+grocery,spend_code,1,under $25
+grocery,spend_code,2,$25-49
+grocery,spend_code,3,$50-99
+grocery,spend_code,4,$100-149
+grocery,spend_code,5,$150 or more
+grocery,freq_code,1,3 or more times a week
+grocery,freq_code,2,twice a week
+grocery,freq_code,3,once a week
+grocery,freq_code,4,every two weeks
+grocery,freq_code,5,once a month or less often
+facial_tissues,spend_code,1,under $2
+facial_tissues,spend_code,2,$2.00-3.99
+facial_tissues,spend_code,3,$4.00-5.99
+facial_tissues,spend_code,4,$6.00-9.99
+facial_tissues,spend_code,5,$10 or more
+facial_tissues,freq_code,1,once a week or more
+facial_tissues,freq_code,2,about every two weeks
+facial_tissues,freq_code,3,about once a month
+facial_tissues,freq_code,4,every 2-3 months
+facial_tissues,freq_code,5,less often

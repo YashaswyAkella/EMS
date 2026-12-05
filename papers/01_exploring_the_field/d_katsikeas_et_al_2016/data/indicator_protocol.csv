@@ -1,0 +1,61 @@
+indicator_code,indicator_label,protocol_group,protocol_group_label,aspect,table3_subheading,is_other_slot,example_wording
+CM_SAT,Satisfaction,CM,customer mindset,Customer mindset,Customer mindset,0,customer satisfaction index (third-party survey)
+CM_PQ,Perceived quality,CM,customer mindset,Customer mindset,Customer mindset,0,product quality rating (independent tests)
+CM_PV,Perceived value,CM,customer mindset,Customer mindset,Customer mindset,0,perceived value
+CM_AL,Attitudinal loyalty,CM,customer mindset,Customer mindset,Customer mindset,0,attitudinal loyalty
+CM_BE,Brand equity,CM,customer mindset,Customer mindset,Customer mindset,0,brand value estimate (third-party valuation)
+CM_OTH,Other customer mindset,CM,customer mindset,Customer mindset,Customer mindset,1,brand awareness
+CB_ACQ,Acquisition,CB,customer behavior,Customer behavior,Customer behavior,0,new customers acquired (company records)
+CB_RET,Retention,CB,customer behavior,Customer behavior,Customer behavior,0,customer retention rate (company records)
+CB_WOM,Word of mouth,CB,customer behavior,Customer behavior,Customer behavior,0,referrals recorded
+CB_OTH,Other customer behavior,CB,customer behavior,Customer behavior,Customer behavior,1,purchase frequency (panel data)
+CL_SOW,Share of wallet,CL,customer-level outcomes,Customer-level performance,Customer-level performance,0,share of wallet (transaction data)
+CL_PRF,Customer profitability,CL,customer-level outcomes,Customer-level performance,Customer-level performance,0,customer profitability (CRM data)
+CL_CLV,Customer lifetime value,CL,customer-level outcomes,Customer-level performance,Customer-level performance,0,customer lifetime value (model-based)
+CL_OTH,Other customer-level,CL,customer-level outcomes,Customer-level performance,Customer-level performance,1,customer equity
+SAL_US,Unit sales,SAL,sales,Product-market performance,Sales related,0,unit sales
+SAL_USG,Unit sales growth,SAL,sales,Product-market performance,Sales related,0,unit sales growth
+SAL_OTH,Other sales related,SAL,sales,Product-market performance,Sales related,1,sales penetration
+SHR_MS,Market share,SHR,share,Product-market performance,Share related,0,market share (value)
+SHR_MSG,Market share growth,SHR,share,Product-market performance,Share related,0,change in market share
+SHR_OTH,Other share related,SHR,share,Product-market performance,Share related,1,relative market share
+PRD_PP,Product performance,PRD,product,Product-market performance,Product related,0,product performance index
+PRD_NPS,New product success,PRD,product,Product-market performance,Product related,0,new product sales share
+PRD_NPI,New product introduction/development,PRD,product,Product-market performance,Product related,0,number of new product introductions
+PRD_TTM,New product time to market,PRD,product,Product-market performance,Product related,0,months from concept to launch
+PRD_OTH,Other product related,PRD,product,Product-market performance,Product related,1,patents granted
+BRD_RP,Revenue premium,BRD,brand,Product-market performance,Brand related,0,revenue premium versus private label
+BRD_OTH,Other brand related,BRD,brand,Product-market performance,Brand related,1,price premium
+REV_SR,Sales revenue,REV,revenue,Accounting performance,Revenue related,0,sales revenue (annual report)
+REV_SRG,Sales revenue growth,REV,revenue,Accounting performance,Revenue related,0,sales growth (annual % change)
+REV_OTH,Other revenue related,REV,revenue,Accounting performance,Revenue related,1,revenue per employee
+PRF_PROF,Profit/profitability,PRF,profit,Accounting performance,Profit related,0,net income
+PRF_PG,Profit/profitability growth,PRF,profit,Accounting performance,Profit related,0,profit growth
+PRF_PM,Profit margin,PRF,profit,Accounting performance,Profit related,0,gross margin
+PRF_ROI,Return on investment,PRF,profit,Accounting performance,Profit related,0,return on investment (accounting)
+PRF_ROA,Return on assets,PRF,profit,Accounting performance,Profit related,0,return on assets
+PRF_ROE,Return on equity,PRF,profit,Accounting performance,Profit related,0,return on equity
+PRF_ROS,Return on sales,PRF,profit,Accounting performance,Profit related,0,return on sales
+PRF_ROC,Return on capital,PRF,profit,Accounting performance,Profit related,0,return on capital employed
+PRF_OTH,Other profit related,PRF,profit,Accounting performance,Profit related,1,economic value added
+CST_CC,Cost control,CST,cost,Accounting performance,Cost related,0,SG&A to sales
+CST_CR,Cost reduction,CST,cost,Accounting performance,Cost related,0,unit cost reduction
+CST_OTH,Other cost related,CST,cost,Accounting performance,Cost related,1,cost of goods sold ratio
+CFL_CF,Cash flow,CFL,cash flow,Accounting performance,Cash flow related,0,operating cash flow
+CFL_CFG,Cash flow growth,CFL,cash flow,Accounting performance,Cash flow related,0,cash flow growth
+CFL_CFV,Cash flow volatility,CFL,cash flow,Accounting performance,Cash flow related,0,cash flow volatility
+CFL_OTH,Other cash flow,CFL,cash flow,Accounting performance,Cash flow related,1,free cash flow yield
+RET_TQ,Tobin's q,RET,return,Financial-market performance,Returns based,0,Tobin's q
+RET_STAR,Short-term abnormal stock returns,RET,return,Financial-market performance,Returns based,0,cumulative abnormal return (event window)
+RET_LTAR,Long-term abnormal stock returns,RET,return,Financial-market performance,Returns based,0,long-run abnormal stock return
+RET_TSR,Total shareholder returns,RET,return,Financial-market performance,Returns based,0,total shareholder return
+RET_MTB,Market-to-book ratio,RET,return,Financial-market performance,Returns based,0,market-to-book ratio
+RET_OTH,Other returns based,RET,return,Financial-market performance,Returns based,1,market value of equity
+RSK_SYS,Systematic equity risk,RSK,risk,Financial-market performance,Risk based,0,systematic risk (beta)
+RSK_UNS,Unsystematic equity risk,RSK,risk,Financial-market performance,Risk based,0,idiosyncratic risk
+RSK_OTH,Other risk based,RSK,risk,Financial-market performance,Risk based,1,credit rating
+CO_GRO,Company growth,CO,company,Company (not one of the six aspects),Company,0,firm growth (employees)
+CO_IMG,Company image/reputation,CO,company,Company (not one of the six aspects),Company,0,reputation ranking score
+CO_OVR,Overall performance,CO,company,Company (not one of the six aspects),Company,0,overall performance (rating)
+CO_OTH,Other company,CO,company,Company (not one of the six aspects),Company,1,firm survival
+MISC,Miscellaneous (outside the 14 groups),MISC,miscellaneous,Miscellaneous (not one of the six aspects),Miscellaneous,0,export intensity

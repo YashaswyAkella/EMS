@@ -1,0 +1,122 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+countries.csv,country,Country code (ISO 3166 alpha-2; CAM = the Central American regional panel),,identifier/code,34,0,,,,,34 distinct (AR … VN)
+countries.csv,country_name,Country name,,text,34,0,,,,,"34 distinct; most common: China (1), Germany (1), Poland (1)"
+countries.csv,region,Region as grouped in the paper's sample description,South/East Asia / Middle East / South America / North America / Eastern Europe / Western Europe,text,34,0,,,,,"6 distinct; most common: Western Europe (11), South America (7), South/East Asia (6)"
+countries.csv,region_table7,"Table 7 region row the country falls under (our reading; empty for Turkey, which has no Table 7 row)",Asia / Eastern Europe / Latin America / North America / Western Europe,text,34,1,,,,,"5 distinct; most common: Western Europe (11), Latin America (7), Asia (6)"
+countries.csv,in_extract,1 if this extract contains panel data for the country,0 / 1,binary 0/1,34,0,,,,,share = 1: 0.353
+countries.csv,panel_provider,Household-panel provider (empty outside the extract),GfK / Kantar / IRI,text,34,22,,,,,"3 distinct; most common: Kantar (7), GfK (4), IRI (1)"
+countries.csv,panel_first_week,Week-ending date of the first delivered week (empty outside the extract),YYYY-MM-DD,date,34,22,,,,,2005-01-02 to 2016-01-03
+countries.csv,panel_last_week,Week-ending date of the last delivered week (empty outside the extract),YYYY-MM-DD,date,34,22,,,,,2020-12-27 to 2020-12-27
+countries.csv,currency,ISO 4217 code of the currency in which spend is reported (empty outside the extract),,text,34,22,,,,,"10 distinct; most common: EUR (3), THB (1), VND (1)"
+categories.csv,category_code,Category code (our own codes; the paper's list is in a web appendix we did not consult),,identifier/code,85,0,,,,,85 distinct (ADW … YOG)
+categories.csv,category_name,Category name,,text,85,0,,,,,"85 distinct; most common: Coffee (1), Coffee creamers (1), Insecticides (1)"
+categories.csv,product_type,"Product type, as in the Table 7 panels",Food and beverages / Household care / Personal care,text,85,0,,,,,"3 distinct; most common: Food and beverages (53), Personal care (19), Household care (13)"
+categories.csv,in_extract,1 if the extract contains panel data for the category,0 / 1,binary 0/1,85,0,,,,,share = 1: 0.047
+categories.csv,volume_unit,Base unit in which pack contents add up to volume (empty outside the extract); laundry and toothpaste mix g and ml packs,kg / l / kg or l / l or kg,text,85,81,,,,,"4 distinct; most common: kg (1), l (1), kg or l (1)"
+categories.csv,n_countries_tracked,Number of the 34 country panels that track the category,count,integer,85,0,23.270588235294117,6.43167058816151,14.0,34.0,"mean 23.271, sd 6.432, range [14, 34]"
+periods.csv,period_id,Provider's running week number,,identifier/code,835,0,,,,,"835 distinct (783 … 1,617)"
+periods.csv,week_start,First day of the week (Monday),YYYY-MM-DD,date,835,0,,,,,2004-12-27 to 2020-12-21
+periods.csv,week_end,Last day of the week (Sunday),YYYY-MM-DD,date,835,0,,,,,2005-01-02 to 2020-12-27
+retailers.csv,country,Country code (links countries.csv),,identifier/code,84,0,,,,,12 distinct (AT … VN)
+retailers.csv,retailer_no,Retailer number within the country (links the other retailer files),,identifier/code,84,0,,,,,7 distinct (1 … 7)
+retailers.csv,retailer_name,Synthetic banner name; 'All other outlets' for the residual bucket,,text,84,0,,,,,"73 distinct; most common: All other outlets (12), DE banner 1 (1), TH banner 4 (1)"
+retailers.csv,format,Store format,hypermarket / supermarket / discounter / convenience / online / other outlets,text,84,0,,,,,"6 distinct; most common: supermarket (24), discounter (16), hypermarket (16)"
+retailers.csv,sells_private_label,1 if the banner sells its own private label,0 / 1,binary 0/1,84,0,,,,,share = 1: 0.738
+brands.csv,brand_id,Brand-line identifier (one brand in one category and country),,identifier/code,302,0,,,,,"302 distinct (1,001 … 1,302)"
+brands.csv,country,Country code (links countries.csv),,text,302,0,,,,,"12 distinct; most common: DE (35), GB (33), AT (29)"
+brands.csv,category_code,Category code (links categories.csv),,identifier/code,302,0,,,,,4 distinct (COF … TPA)
+brands.csv,brand_code,Synthetic brand-name code; the same code in another country or category is the same brand name (links brand_footprint.csv). PRIVATE LABEL and ALL OTHER BRANDS are the provider's aggregate lines,,identifier/code,302,0,,,,,136 distinct (ALL OTHER BRANDS … PRIVATE LABEL)
+brands.csv,brand_type,Line type,national brand / private label / all other brands,text,302,0,,,,,"3 distinct; most common: national brand (214), private label (44), all other brands (44)"
+products.csv,sku_id,SKU identifier,,identifier/code,2454,0,,,,,"2,454 distinct (10,001 … 12,454)"
+products.csv,brand_id,Brand line of the SKU (links brands.csv),,identifier/code,2454,0,,,,,"302 distinct (1,001 … 1,302)"
+products.csv,pack_size,Content of one item,g or ml (see pack_unit),integer,2454,0,911.6483292583537,1020.6288093788594,75.0,5000.0,"mean 911.6, sd 1,020.6, range [75, 5,000]"
+products.csv,pack_unit,Unit of pack_size,g / ml,text,2454,0,,,,,"2 distinct; most common: ml (1371), g (1083)"
+products.csv,multipack,Number of items bundled in one purchased unit,count,integer,2454,0,1.3993480032599837,1.2751567942414495,1.0,6.0,"mean 1.399, sd 1.275, range [1, 6]"
+sku_week_purchases.csv,sku_id,SKU (links products.csv),,identifier/code,582165,0,,,,,"2,454 distinct (10,001 … 12,454)"
+sku_week_purchases.csv,period_id,Week (links periods.csv),,identifier/code,582165,0,,,,,"835 distinct (783 … 1,617)"
+sku_week_purchases.csv,units,Purchased units (one unit = one multipack where multipack > 1),units,integer,582165,0,231.52964709317806,488.32626462561836,1.0,15984.0,"mean 231.5, sd 488.3, range [1, 15,984]"
+sku_week_purchases.csv,spend,"Amount paid for those units, after any discount, nominal",local currency (see countries.currency),float,582165,0,61511.46053926292,657739.341457527,0.36,36025764.07,"mean 61,511.5, sd 657,739.3, range [0.36, 3.6e+07]"
+brand_retailer_month.csv,brand_id,Brand line (links brands.csv),,identifier/code,143578,0,,,,,"214 distinct (1,001 … 1,300)"
+brand_retailer_month.csv,month,Calendar month,YYYY-MM,text,143578,0,,,,,"192 distinct; most common: 2018-12 (1149), 2018-07 (1144), 2018-06 (1144)"
+brand_retailer_month.csv,retailer_no,Retailer (links retailers.csv); 0 = all outlets together,,identifier/code,143578,0,,,,,8 distinct (0 … 7)
+brand_retailer_month.csv,n_items,Number of the brand's SKUs on sale in the month at that retailer (retailer_no 0: anywhere),count,integer,143578,0,2.184944768697154,1.96648789651632,1.0,20.0,"mean 2.185, sd 1.966, range [1, 20]"
+category_retailer_month.csv,country,Country code,,identifier/code,39312,0,,,,,12 distinct (AT … VN)
+category_retailer_month.csv,category_code,Category code,,identifier/code,39312,0,,,,,4 distinct (COF … TPA)
+category_retailer_month.csv,month,Calendar month,YYYY-MM,text,39312,0,,,,,"192 distinct; most common: 2020-12 (308), 2018-06 (308), 2018-04 (308)"
+category_retailer_month.csv,retailer_no,Retailer (links retailers.csv),,identifier/code,39312,0,,,,,7 distinct (1 … 7)
+category_retailer_month.csv,volume,"Category volume bought at the retailer, panel sample","category base unit: kg for g packs, litres for ml packs (see categories.volume_unit)",float,39312,0,3316.247438644689,6684.139432223184,1.046,76148.007,"mean 3,316.2, sd 6,684.1, range [1.046, 76,148.0]"
+category_retailer_month.csv,spend,"Category spend at the retailer, panel sample, nominal",local currency (see countries.currency),float,39312,0,910929.8925396824,8816435.269318122,22.34,257145772.83,"mean 910,929.9, sd 8.82e+06, range [22.34, 2.57e+08]"
+retailer_grocery_share.csv,country,Country code,,identifier/code,10584,0,,,,,12 distinct (AT … VN)
+retailer_grocery_share.csv,retailer_no,Retailer (links retailers.csv),,identifier/code,10584,0,,,,,7 distinct (1 … 7)
+retailer_grocery_share.csv,month,Calendar month,YYYY-MM,text,10584,0,,,,,"193 distinct; most common: 2020-12 (84), 2017-03 (84), 2018-04 (84)"
+retailer_grocery_share.csv,grocery_share_pct,Retailer's share of grocery spending in the month,percent,float,10584,0,14.285716458805743,11.023930263122852,0.321,62.451,"mean 14.286, sd 11.024, range [0.321, 62.451]"
+category_month_kpis.csv,country,Country code,,identifier/code,5616,0,,,,,12 distinct (AT … VN)
+category_month_kpis.csv,category_code,Category code,,identifier/code,5616,0,,,,,4 distinct (COF … TPA)
+category_month_kpis.csv,month,Calendar month,YYYY-MM,text,5616,0,,,,,"192 distinct; most common: 2020-12 (44), 2018-06 (44), 2018-04 (44)"
+category_month_kpis.csv,panel_households,Households reporting in the panel (average over the month's weeks),households,integer,5616,0,18769.291132478633,16638.04504553676,4652.0,61195.0,"mean 18,769.3, sd 16,638.0, range [4,652, 61,195]"
+category_month_kpis.csv,category_buyers,Panel households that bought the category at least once in the month,households,integer,5616,0,8759.004985754986,8605.193158064349,798.0,51396.0,"mean 8,759.0, sd 8,605.2, range [798, 51,396]"
+category_month_kpis.csv,purchase_occasions,"Category shopping trips in the month, panel sample",trips,integer,5616,0,16777.14779202279,20106.476029151225,908.0,136213.0,"mean 16,777.1, sd 20,106.5, range [908, 136,213]"
+category_month_kpis.csv,category_spend,"Category spend in the month, panel sample, nominal",local currency (see countries.currency),float,5616,0,6376392.3475035615,36381515.15130213,4951.64,398866525.04,"mean 6.38e+06, sd 3.64e+07, range [4,951.6, 3.99e+08]"
+category_month_kpis.csv,grocery_spend_all_households,"Total grocery spend of the panel households in the month, all categories, nominal",local currency (see countries.currency),integer,5616,0,553833174.616631,2830404144.615664,1346488.0,21179563341.0,"mean 5.54e+08, sd 2.83e+09, range [1,346,488, 2.12e+10]"
+category_month_kpis.csv,promo_volume,"Category volume bought on promotion in the month, panel sample","category base unit: kg for g packs, litres for ml packs (see categories.volume_unit)",float,5616,0,5744.570464565528,12471.637310796701,13.066,144095.588,"mean 5,744.6, sd 12,471.6, range [13.066, 144,095.6]"
+category_month_kpis.csv,new_items_top10_brands,SKUs first sold in the month by the category's ten largest brands,count,integer,5616,0,0.271011396011396,0.5754738889319659,0.0,8.0,"mean 0.271, sd 0.575, range [0, 8]"
+brand_footprint.csv,brand_code,Brand-name code (links brands.csv),,identifier/code,1011,0,,,,,134 distinct (BR10257 … BR99394)
+brand_footprint.csv,country,Country code (links countries.csv; includes countries outside the extract),,identifier/code,1011,0,,,,,34 distinct (AR … VN)
+brand_footprint.csv,category_code,Category code (links categories.csv; includes categories outside the extract),,identifier/code,1011,0,,,,,58 distinct (ADW … WIP)
+euromonitor_channels.csv,country,Country code,,identifier/code,308,0,,,,,12 distinct (AT … VN)
+euromonitor_channels.csv,category_code,Category code,,identifier/code,308,0,,,,,4 distinct (COF … TPA)
+euromonitor_channels.csv,channel,Retail channel,Hypermarkets / Supermarkets / Discounters / Convenience stores / Traditional grocery retailers / E-commerce / Other channels,identifier/code,308,0,,,,,7 distinct (Convenience stores … Traditional grocery retailers)
+euromonitor_channels.csv,2005,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,84,14.285535714285714,10.717206846080673,0.04,42.83,"mean 14.286, sd 10.717, range [0.04, 42.83]"
+euromonitor_channels.csv,2006,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,84,14.285624999999998,10.68599844826504,0.04,43.03,"mean 14.286, sd 10.686, range [0.04, 43.03]"
+euromonitor_channels.csv,2007,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,84,14.285223214285713,10.630659861830496,0.04,43.9,"mean 14.285, sd 10.631, range [0.04, 43.9]"
+euromonitor_channels.csv,2008,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.28555194805195,12.943910117913175,0.0,73.54,"mean 14.286, sd 12.944, range [0, 73.54]"
+euromonitor_channels.csv,2009,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.286071428571427,12.793186035777849,0.0,72.89,"mean 14.286, sd 12.793, range [0, 72.89]"
+euromonitor_channels.csv,2010,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285714285714286,12.62696176171379,0.0,72.18,"mean 14.286, sd 12.627, range [0, 72.18]"
+euromonitor_channels.csv,2011,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.28538961038961,12.448724389898638,0.0,71.51,"mean 14.285, sd 12.449, range [0, 71.51]"
+euromonitor_channels.csv,2012,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285487012987014,12.276804434526486,0.0,70.7,"mean 14.285, sd 12.277, range [0, 70.7]"
+euromonitor_channels.csv,2013,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.28555194805195,12.111981604652037,0.0,69.85,"mean 14.286, sd 12.112, range [0, 69.85]"
+euromonitor_channels.csv,2014,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285844155844153,11.962452288615093,0.0,68.94,"mean 14.286, sd 11.962, range [0, 68.94]"
+euromonitor_channels.csv,2015,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285876623376623,11.808249016328977,0.0,67.96,"mean 14.286, sd 11.808, range [0, 67.96]"
+euromonitor_channels.csv,2016,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285746753246753,11.67956138575718,0.0,67.42,"mean 14.286, sd 11.68, range [0, 67.42]"
+euromonitor_channels.csv,2017,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285811688311687,11.571633081501169,0.0,66.51,"mean 14.286, sd 11.572, range [0, 66.51]"
+euromonitor_channels.csv,2018,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285454545454545,11.491943337920105,0.0,65.51,"mean 14.285, sd 11.492, range [0, 65.51]"
+euromonitor_channels.csv,2019,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.285974025974026,11.355580614847499,0.0,64.6,"mean 14.286, sd 11.356, range [0, 64.6]"
+euromonitor_channels.csv,2020,Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets,percent,float,308,0,14.28555194805195,10.81387331376471,0.0,62.83,"mean 14.286, sd 10.814, range [0, 62.83]"
+country_indicators.csv,country,Country code,,identifier/code,732,0,,,,,12 distinct (AT … VN)
+country_indicators.csv,indicator,Indicator,population / gdp_per_capita / real_gdp_growth / gini_index / power_distance / individualism / masculinity / uncertainty_avoidance / long_term_orientation / indulgence,identifier/code,732,0,,,,,10 distinct (gdp_per_capita … uncertainty_avoidance)
+country_indicators.csv,year,Year (empty for the cultural scores); the Gini index exists for some years only,year,integer,732,72,2012.601515151515,4.606553108342787,2005.0,2020.0,"mean 2,012.6, sd 4.607, range [2,005, 2,020]"
+country_indicators.csv,value,"Indicator value, in the unit given in the next column",,float,732,0,6831.703281420765,15191.153196015508,-7.452,82112.178,"mean 6,831.7, sd 15,191.2, range [-7.452, 82,112.2]"
+country_indicators.csv,unit,Unit of value,,text,732,0,,,,,"5 distinct; most common: million persons (192), USD, current prices (192), % per year (192)"
+country_indicators.csv,source,Source the row imitates,,text,732,0,,,,,"3 distinct; most common: Euromonitor (576), World Bank (84), Hofstede, Hofstede and Minkov (2010) (72)"
+cpi_monthly.csv,country,Country code,,identifier/code,2316,0,,,,,12 distinct (AT … VN)
+cpi_monthly.csv,month,Calendar month,YYYY-MM,text,2316,0,,,,,"193 distinct; most common: 2004-12 (12), 2013-01 (12), 2015-03 (12)"
+cpi_monthly.csv,cpi_2015_100,Consumer price index,2015 average = 100,float,2316,0,95.92650561312607,9.78025418311618,67.145,123.906,"mean 95.927, sd 9.78, range [67.145, 123.9]"
+answer_key_brands.csv,brand_id,Brand line (links brands.csv),,identifier/code,214,0,,,,,"214 distinct (1,001 … 1,300)"
+answer_key_brands.csv,passes_selection,"1 if the line meets the share, interruption and length rules",0 / 1,binary 0/1,214,0,,,,,share = 1: 0.883
+answer_key_brands.csv,selection_note,Rule the line fails (empty if it passes),,text,214,189,,,,,"3 distinct; most common: average share below 1% (15), fewer than three years of data (8), interruption longer than six months (2)"
+answer_key_brands.csv,true_base_share,Base volume share used by the simulator,share (0-1),float,214,0,0.13676495327102803,0.11148122996498042,0.001,0.6023,"mean 0.137, sd 0.111, range [0.001, 0.602]"
+answer_key_brands.csv,midpoint_period,"Centre week of the brand's span, where the linear path equals the true mean",period_id,integer,214,0,1344.8971962616822,102.93773445729573,1200.0,1597.0,"mean 1,344.9, sd 102.9, range [1,200, 1,597]"
+answer_key_brands.csv,true_mean_price,True price elasticity at the centre of the brand's span,elasticity,float,214,0,-0.6707144859813083,0.6653141184238823,-4.5,-0.0456,"mean -0.671, sd 0.665, range [-4.5, -0.046]"
+answer_key_brands.csv,true_annual_change_price,True linear change of the price elasticity per year (target of alpha1 x 52 in Eq. 2),elasticity per year,float,214,0,0.004892990654205605,0.3691490931254381,-0.9914,1.3346,"mean 0.005, sd 0.369, range [-0.991, 1.335]"
+answer_key_brands.csv,true_change_moderators_price,"Part of true_annual_change_price built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)",elasticity per year,float,214,0,-2.803738317756571e-06,0.2591867148170253,-0.6624,0.7445,"mean -2.8e-06, sd 0.259, range [-0.662, 0.745]"
+answer_key_brands.csv,true_change_region_price,Region shift in true_annual_change_price that sets region means to the Table 7 region means,elasticity per year,float,214,0,-0.01645794392523365,0.07921870367353383,-0.17,0.1264,"mean -0.016, sd 0.079, range [-0.17, 0.126]"
+answer_key_brands.csv,true_mean_assort,True assortment elasticity at the centre of the brand's span,elasticity,float,214,0,0.2412915887850467,0.14238419864161905,0.0534,0.9781,"mean 0.241, sd 0.142, range [0.053, 0.978]"
+answer_key_brands.csv,true_annual_change_assort,True linear change of the assortment elasticity per year (target of alpha1 x 52 in Eq. 2),elasticity per year,float,214,0,-0.007015887850467291,0.16549307697222213,-0.5119,0.4973,"mean -0.007, sd 0.165, range [-0.512, 0.497]"
+answer_key_brands.csv,true_change_moderators_assort,"Part of true_annual_change_assort built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)",elasticity per year,float,214,0,-1.8691588785060234e-06,0.09135323125286596,-0.2378,0.1881,"mean -1.87e-06, sd 0.091, range [-0.238, 0.188]"
+answer_key_brands.csv,true_change_region_assort,Region shift in true_annual_change_assort that sets region means to the Table 7 region means,elasticity per year,float,214,0,-0.007920560747663551,0.04472278145313343,-0.047,0.0966,"mean -0.008, sd 0.045, range [-0.047, 0.097]"
+answer_key_brands.csv,true_mean_dist,True distribution elasticity at the centre of the brand's span,elasticity,float,214,0,0.18694205607476636,0.17475876413165414,0.016,1.1835,"mean 0.187, sd 0.175, range [0.016, 1.183]"
+answer_key_brands.csv,true_annual_change_dist,True linear change of the distribution elasticity per year (target of alpha1 x 52 in Eq. 2),elasticity per year,float,214,0,-0.0020032710280373806,0.13222606029869444,-0.4028,0.375,"mean -0.002, sd 0.132, range [-0.403, 0.375]"
+answer_key_brands.csv,true_change_moderators_dist,"Part of true_annual_change_dist built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)",elasticity per year,float,214,0,-9.345794392522336e-07,0.08716448591459866,-0.2157,0.2594,"mean -9.35e-07, sd 0.087, range [-0.216, 0.259]"
+answer_key_brands.csv,true_change_region_dist,Region shift in true_annual_change_dist that sets region means to the Table 7 region means,elasticity per year,float,214,0,0.008242056074766354,0.04206758487435612,-0.0399,0.0783,"mean 0.008, sd 0.042, range [-0.04, 0.078]"
+answer_key_brands.csv,true_comp_price,True competitive price elasticity (constant over time),elasticity,float,214,0,0.2559677570093458,0.15058367984698717,-0.1759,0.6346,"mean 0.256, sd 0.151, range [-0.176, 0.635]"
+answer_key_brands.csv,true_comp_assort,True competitive assortment elasticity (constant over time),elasticity,float,214,0,-0.23075046728971962,0.13467850564366132,-0.9094,-0.0343,"mean -0.231, sd 0.135, range [-0.909, -0.034]"
+answer_key_brands.csv,true_comp_dist,True competitive distribution elasticity (constant over time),elasticity,float,214,0,-0.11231869158878505,0.06775116114708053,-0.5859,-0.0355,"mean -0.112, sd 0.068, range [-0.586, -0.035]"
+answer_key_elasticity_paths.csv,brand_id,Brand line (links brands.csv),,identifier/code,26508,0,,,,,"189 distinct (1,001 … 1,298)"
+answer_key_elasticity_paths.csv,period_id,Week (links periods.csv),,identifier/code,26508,0,,,,,"608 distinct (783 … 1,617)"
+answer_key_elasticity_paths.csv,true_price,True own price elasticity in the week,elasticity,float,26508,0,-0.6387831409385846,1.313677456144692,-8.0,2.0,"mean -0.639, sd 1.314, range [-8, 2]"
+answer_key_elasticity_paths.csv,true_assort,True own assortment elasticity in the week,elasticity,float,26508,0,0.25027511694582766,0.5434739913990745,-1.0,2.6414,"mean 0.25, sd 0.543, range [-1, 2.641]"
+answer_key_elasticity_paths.csv,true_dist,True own distribution elasticity in the week,elasticity,float,26508,0,0.19399247397012223,0.5089261041867611,-1.0,3.0,"mean 0.194, sd 0.509, range [-1, 3]"
+answer_key_moderator_effects.csv,instrument,Marketing-mix instrument,price / assort / dist,identifier/code,84,0,,,,,3 distinct (assort … price)
+answer_key_moderator_effects.csv,moderator,Moderator name (README Section 3 lists how each one is built from the raw files),,identifier/code,84,0,,,,,28 distinct (assort_pos … ua)
+answer_key_moderator_effects.csv,true_effect,True effect on the annual change of the elasticity,see scale,float,84,0,-0.015452380952380955,0.0442425964841617,-0.15,0.061,"mean -0.015, sd 0.044, range [-0.15, 0.061]"
+answer_key_moderator_effects.csv,scale,What one unit of the moderator means for true_effect,,text,84,0,,,,,"3 distinct; most common: per SD of the latent moderator across focal brands (78), shift for local brands (0/1) (3), per unit of the brand's true mean elasticity (3)"

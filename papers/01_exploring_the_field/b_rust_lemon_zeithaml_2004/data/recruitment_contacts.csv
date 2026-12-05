@@ -1,0 +1,653 @@
+contact_id,sample_id,community,recruit_mode,contact_date,scr_purchase_1,scr_purchase_2,scr_income_20k_plus,agreed_to_attend,disposition,dq_reason,respondent_id
+C0001,S1,city,telephone,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1001
+C0002,S1,city,telephone,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1002
+C0003,S1,city,building intercept,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1003
+C0004,S1,city,telephone,1998-11-21,N,,,,NQ_PURCHASE,,
+C0005,S1,city,telephone,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1004
+C0006,S1,city,building intercept,1998-11-21,Y,Y,Y,Y,DISQUALIFIED,works in marketing research or advertising,
+C0007,S1,city,building intercept,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1005
+C0008,S1,city,telephone,1998-11-21,Y,Y,Y,Y,COMPLETE,,R1006
+C0009,S3,small town,building intercept,1998-11-21,Y,,Y,Y,COMPLETE,,R3001
+C0010,S3,small town,telephone,1998-11-21,Y,,Y,Y,COMPLETE,,R3002
+C0011,S3,small town,telephone,1998-11-21,Y,,Y,Y,COMPLETE,,R3003
+C0012,S3,small town,telephone,1998-11-21,Y,,N,,NQ_INCOME,,
+C0013,S1,city,telephone,1998-11-22,Y,Y,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0014,S1,city,telephone,1998-11-22,Y,N,,,NQ_PURCHASE,,
+C0015,S2,city,building intercept,1998-11-22,Y,Y,N,,NQ_INCOME,,
+C0016,S2,city,telephone,1998-11-22,Y,Y,Y,Y,COMPLETE,,R2001
+C0017,S2,city,telephone,1998-11-22,Y,Y,N,,NQ_INCOME,,
+C0018,S2,city,telephone,1998-11-22,Y,Y,Y,Y,COMPLETE,,R2002
+C0019,S2,city,telephone,1998-11-22,Y,N,,,NQ_PURCHASE,,
+C0020,S3,small town,telephone,1998-11-22,N,,,,NQ_PURCHASE,,
+C0021,S3,small town,telephone,1998-11-22,N,,,,NQ_PURCHASE,,
+C0022,S3,small town,telephone,1998-11-22,N,,,,NQ_PURCHASE,,
+C0023,S3,small town,telephone,1998-11-22,N,,,,NQ_PURCHASE,,
+C0024,S3,small town,telephone,1998-11-22,N,,,,NQ_PURCHASE,,
+C0025,S1,city,telephone,1998-11-23,Y,Y,N,,NQ_INCOME,,
+C0026,S1,city,building intercept,1998-11-23,Y,N,,,NQ_PURCHASE,,
+C0027,S1,city,telephone,1998-11-23,Y,Y,Y,Y,COMPLETE,,R1007
+C0028,S1,city,telephone,1998-11-23,Y,N,,,NQ_PURCHASE,,
+C0029,S1,city,telephone,1998-11-23,Y,Y,Y,Y,COMPLETE,,R1008
+C0030,S2,city,building intercept,1998-11-23,Y,Y,Y,Y,COMPLETE,,R2003
+C0031,S2,city,building intercept,1998-11-23,Y,Y,Y,Y,COMPLETE,,R2004
+C0032,S2,city,telephone,1998-11-23,N,,,,NQ_PURCHASE,,
+C0033,S3,small town,telephone,1998-11-23,N,,,,NQ_PURCHASE,,
+C0034,S3,small town,telephone,1998-11-23,N,,,,NQ_PURCHASE,,
+C0035,S1,city,telephone,1998-11-24,Y,Y,Y,Y,COMPLETE,,R1009
+C0036,S1,city,telephone,1998-11-24,Y,Y,Y,N,REFUSED,,
+C0037,S1,city,telephone,1998-11-24,N,,,,NQ_PURCHASE,,
+C0038,S2,city,building intercept,1998-11-24,Y,Y,Y,Y,COMPLETE,,R2005
+C0039,S2,city,telephone,1998-11-24,Y,Y,Y,Y,COMPLETE,,R2006
+C0040,S2,city,telephone,1998-11-24,Y,N,,,NQ_PURCHASE,,
+C0041,S2,city,telephone,1998-11-24,Y,Y,Y,Y,COMPLETE,,R2007
+C0042,S2,city,telephone,1998-11-24,Y,Y,Y,Y,COMPLETE,,R2008
+C0043,S2,city,telephone,1998-11-24,N,,,,NQ_PURCHASE,,
+C0044,S2,city,building intercept,1998-11-24,Y,Y,Y,Y,COMPLETE,,R2009
+C0045,S3,small town,telephone,1998-11-24,N,,,,NQ_PURCHASE,,
+C0046,S1,city,telephone,1998-11-25,Y,Y,Y,Y,COMPLETE,,R1010
+C0047,S1,city,telephone,1998-11-25,Y,N,,,NQ_PURCHASE,,
+C0048,S1,city,building intercept,1998-11-25,Y,N,,,NQ_PURCHASE,,
+C0049,S1,city,telephone,1998-11-25,Y,N,,,NQ_PURCHASE,,
+C0050,S1,city,telephone,1998-11-25,Y,Y,Y,Y,COMPLETE,,R1011
+C0051,S2,city,building intercept,1998-11-25,Y,Y,N,,NQ_INCOME,,
+C0052,S2,city,telephone,1998-11-25,Y,Y,Y,Y,COMPLETE,,R2010
+C0053,S2,city,building intercept,1998-11-25,Y,Y,Y,Y,COMPLETE,,R2011
+C0054,S2,city,telephone,1998-11-25,Y,Y,N,,NQ_INCOME,,
+C0055,S2,city,telephone,1998-11-25,Y,N,,,NQ_PURCHASE,,
+C0056,S3,small town,telephone,1998-11-25,N,,,,NQ_PURCHASE,,
+C0057,S3,small town,building intercept,1998-11-25,Y,,Y,Y,COMPLETE,,R3004
+C0058,S1,city,telephone,1998-11-26,Y,N,,,NQ_PURCHASE,,
+C0059,S1,city,telephone,1998-11-26,Y,Y,N,,NQ_INCOME,,
+C0060,S1,city,telephone,1998-11-26,Y,N,,,NQ_PURCHASE,,
+C0061,S2,city,building intercept,1998-11-26,Y,Y,Y,Y,COMPLETE,,R2012
+C0062,S2,city,telephone,1998-11-26,Y,Y,Y,Y,COMPLETE,,R2013
+C0063,S2,city,building intercept,1998-11-26,Y,Y,Y,Y,COMPLETE,,R2014
+C0064,S2,city,building intercept,1998-11-26,Y,Y,Y,Y,COMPLETE,,R2015
+C0065,S3,small town,telephone,1998-11-26,Y,,Y,Y,COMPLETE,,R3005
+C0066,S3,small town,telephone,1998-11-26,N,,,,NQ_PURCHASE,,
+C0067,S1,city,telephone,1998-11-27,Y,N,,,NQ_PURCHASE,,
+C0068,S2,city,telephone,1998-11-27,Y,Y,Y,N,REFUSED,,
+C0069,S2,city,building intercept,1998-11-27,N,,,,NQ_PURCHASE,,
+C0070,S2,city,telephone,1998-11-27,Y,Y,Y,Y,COMPLETE,,R2016
+C0071,S2,city,telephone,1998-11-27,Y,Y,N,,NQ_INCOME,,
+C0072,S3,small town,building intercept,1998-11-27,Y,,Y,Y,COMPLETE,,R3006
+C0073,S3,small town,telephone,1998-11-27,Y,,Y,Y,COMPLETE,,R3007
+C0074,S3,small town,building intercept,1998-11-27,Y,,Y,Y,COMPLETE,,R3008
+C0075,S1,city,building intercept,1998-11-28,Y,N,,,NQ_PURCHASE,,
+C0076,S1,city,telephone,1998-11-28,N,,,,NQ_PURCHASE,,
+C0077,S1,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1012
+C0078,S1,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1013
+C0079,S1,city,telephone,1998-11-28,Y,Y,Y,N,REFUSED,,
+C0080,S1,city,building intercept,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1014
+C0081,S1,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1015
+C0082,S1,city,building intercept,1998-11-28,Y,Y,N,,NQ_INCOME,,
+C0083,S1,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1016
+C0084,S1,city,building intercept,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1017
+C0085,S1,city,building intercept,1998-11-28,Y,Y,Y,Y,COMPLETE,,R1018
+C0086,S1,city,telephone,1998-11-28,N,,,,NQ_PURCHASE,,
+C0087,S2,city,building intercept,1998-11-28,Y,Y,Y,Y,COMPLETE,,R2017
+C0088,S2,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R2018
+C0089,S2,city,telephone,1998-11-28,Y,Y,Y,Y,COMPLETE,,R2019
+C0090,S3,small town,telephone,1998-11-28,Y,,Y,Y,COMPLETE,,R3009
+C0091,S3,small town,telephone,1998-11-28,N,,,,NQ_PURCHASE,,
+C0092,S3,small town,building intercept,1998-11-28,Y,,Y,Y,COMPLETE,,R3010
+C0093,S3,small town,telephone,1998-11-28,Y,,Y,Y,COMPLETE,,R3011
+C0094,S3,small town,building intercept,1998-11-28,N,,,,NQ_PURCHASE,,
+C0095,S3,small town,building intercept,1998-11-28,N,,,,NQ_PURCHASE,,
+C0096,S3,small town,building intercept,1998-11-28,N,,,,NQ_PURCHASE,,
+C0097,S3,small town,building intercept,1998-11-28,N,,,,NQ_PURCHASE,,
+C0098,S3,small town,building intercept,1998-11-28,Y,,Y,Y,COMPLETE,,R3012
+C0099,S3,small town,telephone,1998-11-28,Y,,Y,Y,COMPLETE,,R3013
+C0100,S3,small town,building intercept,1998-11-28,Y,,Y,Y,COMPLETE,,R3014
+C0101,S1,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1019
+C0102,S1,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1020
+C0103,S1,city,telephone,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1021
+C0104,S1,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1022
+C0105,S1,city,telephone,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1023
+C0106,S1,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1024
+C0107,S1,city,telephone,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1025
+C0108,S1,city,telephone,1998-11-29,Y,N,,,NQ_PURCHASE,,
+C0109,S1,city,building intercept,1998-11-29,N,,,,NQ_PURCHASE,,
+C0110,S1,city,telephone,1998-11-29,Y,Y,Y,Y,DISQUALIFIED,works in marketing research or advertising,
+C0111,S1,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R1026
+C0112,S2,city,building intercept,1998-11-29,Y,Y,Y,Y,COMPLETE,,R2020
+C0113,S2,city,telephone,1998-11-29,Y,Y,Y,Y,COMPLETE,,R2021
+C0114,S2,city,telephone,1998-11-29,Y,Y,Y,Y,COMPLETE,,R2022
+C0115,S3,small town,telephone,1998-11-29,Y,,Y,Y,COMPLETE,,R3015
+C0116,S3,small town,building intercept,1998-11-29,Y,,Y,Y,COMPLETE,,R3016
+C0117,S3,small town,building intercept,1998-11-29,N,,,,NQ_PURCHASE,,
+C0118,S3,small town,building intercept,1998-11-29,N,,,,NQ_PURCHASE,,
+C0119,S1,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1027
+C0120,S1,city,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0121,S1,city,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0122,S1,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1028
+C0123,S1,city,telephone,1998-11-30,Y,Y,Y,N,REFUSED,,
+C0124,S1,city,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0125,S1,city,building intercept,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1029
+C0126,S1,city,building intercept,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1030
+C0127,S1,city,building intercept,1998-11-30,Y,N,,,NQ_PURCHASE,,
+C0128,S1,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1031
+C0129,S1,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1032
+C0130,S1,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1033
+C0131,S1,city,building intercept,1998-11-30,Y,Y,Y,Y,COMPLETE,,R1034
+C0132,S2,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R2023
+C0133,S2,city,building intercept,1998-11-30,Y,Y,Y,Y,COMPLETE,,R2024
+C0134,S2,city,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0135,S2,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R2025
+C0136,S2,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R2026
+C0137,S2,city,telephone,1998-11-30,Y,Y,Y,Y,COMPLETE,,R2027
+C0138,S2,city,building intercept,1998-11-30,N,,,,NQ_PURCHASE,,
+C0139,S3,small town,telephone,1998-11-30,Y,,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0140,S3,small town,building intercept,1998-11-30,Y,,Y,Y,COMPLETE,,R3017
+C0141,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3018
+C0142,S3,small town,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0143,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3019
+C0144,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3020
+C0145,S3,small town,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0146,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3021
+C0147,S3,small town,telephone,1998-11-30,N,,,,NQ_PURCHASE,,
+C0148,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3022
+C0149,S3,small town,telephone,1998-11-30,Y,,Y,Y,COMPLETE,,R3023
+C0150,S1,city,telephone,1998-12-01,Y,N,,,NQ_PURCHASE,,
+C0151,S1,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R1035
+C0152,S1,city,telephone,1998-12-01,N,,,,NQ_PURCHASE,,
+C0153,S1,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R1036
+C0154,S1,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R1037
+C0155,S1,city,telephone,1998-12-01,Y,Y,Y,N,REFUSED,,
+C0156,S1,city,telephone,1998-12-01,N,,,,NQ_PURCHASE,,
+C0157,S1,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R1038
+C0158,S1,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R1039
+C0159,S2,city,telephone,1998-12-01,Y,Y,N,,NQ_INCOME,,
+C0160,S2,city,building intercept,1998-12-01,Y,Y,Y,Y,COMPLETE,,R2028
+C0161,S2,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R2029
+C0162,S2,city,building intercept,1998-12-01,Y,Y,Y,Y,DISQUALIFIED,questionnaire largely incomplete,
+C0163,S2,city,building intercept,1998-12-01,Y,Y,Y,Y,COMPLETE,,R2030
+C0164,S2,city,telephone,1998-12-01,Y,Y,Y,Y,DISQUALIFIED,questionnaire largely incomplete,
+C0165,S2,city,building intercept,1998-12-01,Y,N,,,NQ_PURCHASE,,
+C0166,S2,city,telephone,1998-12-01,Y,Y,Y,Y,COMPLETE,,R2031
+C0167,S3,small town,telephone,1998-12-01,N,,,,NQ_PURCHASE,,
+C0168,S3,small town,telephone,1998-12-01,Y,,Y,Y,COMPLETE,,R3024
+C0169,S3,small town,building intercept,1998-12-01,N,,,,NQ_PURCHASE,,
+C0170,S1,city,building intercept,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1040
+C0171,S1,city,building intercept,1998-12-02,Y,N,,,NQ_PURCHASE,,
+C0172,S1,city,building intercept,1998-12-02,N,,,,NQ_PURCHASE,,
+C0173,S1,city,telephone,1998-12-02,Y,Y,Y,N,REFUSED,,
+C0174,S1,city,telephone,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1041
+C0175,S1,city,building intercept,1998-12-02,Y,Y,Y,Y,DISQUALIFIED,works in marketing research or advertising,
+C0176,S1,city,building intercept,1998-12-02,Y,N,,,NQ_PURCHASE,,
+C0177,S1,city,telephone,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1042
+C0178,S1,city,telephone,1998-12-02,Y,N,,,NQ_PURCHASE,,
+C0179,S1,city,building intercept,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1043
+C0180,S1,city,telephone,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1044
+C0181,S1,city,telephone,1998-12-02,Y,N,,,NQ_PURCHASE,,
+C0182,S1,city,building intercept,1998-12-02,Y,Y,Y,Y,COMPLETE,,R1045
+C0183,S2,city,telephone,1998-12-02,Y,Y,N,,NQ_INCOME,,
+C0184,S2,city,building intercept,1998-12-02,N,,,,NQ_PURCHASE,,
+C0185,S2,city,building intercept,1998-12-02,Y,Y,Y,Y,COMPLETE,,R2032
+C0186,S3,small town,telephone,1998-12-02,Y,,Y,Y,COMPLETE,,R3025
+C0187,S3,small town,building intercept,1998-12-02,N,,,,NQ_PURCHASE,,
+C0188,S3,small town,building intercept,1998-12-02,N,,,,NQ_PURCHASE,,
+C0189,S3,small town,telephone,1998-12-02,Y,,Y,Y,COMPLETE,,R3026
+C0190,S3,small town,telephone,1998-12-02,N,,,,NQ_PURCHASE,,
+C0191,S3,small town,telephone,1998-12-02,Y,,N,,NQ_INCOME,,
+C0192,S3,small town,building intercept,1998-12-02,Y,,Y,Y,COMPLETE,,R3027
+C0193,S3,small town,telephone,1998-12-02,Y,,Y,N,REFUSED,,
+C0194,S3,small town,telephone,1998-12-02,N,,,,NQ_PURCHASE,,
+C0195,S3,small town,building intercept,1998-12-02,Y,,Y,N,REFUSED,,
+C0196,S1,city,building intercept,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0197,S1,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R1046
+C0198,S1,city,telephone,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0199,S1,city,building intercept,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0200,S1,city,telephone,1998-12-03,Y,Y,Y,Y,COMPLETE,,R1047
+C0201,S1,city,telephone,1998-12-03,N,,,,NQ_PURCHASE,,
+C0202,S1,city,telephone,1998-12-03,Y,Y,Y,Y,COMPLETE,,R1048
+C0203,S1,city,building intercept,1998-12-03,Y,N,,,NQ_PURCHASE,,
+C0204,S1,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R1049
+C0205,S1,city,telephone,1998-12-03,N,,,,NQ_PURCHASE,,
+C0206,S1,city,telephone,1998-12-03,N,,,,NQ_PURCHASE,,
+C0207,S2,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R2033
+C0208,S2,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R2034
+C0209,S2,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R2035
+C0210,S2,city,telephone,1998-12-03,N,,,,NQ_PURCHASE,,
+C0211,S2,city,telephone,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0212,S2,city,building intercept,1998-12-03,Y,Y,Y,Y,COMPLETE,,R2036
+C0213,S2,city,telephone,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0214,S2,city,building intercept,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0215,S2,city,telephone,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0216,S2,city,building intercept,1998-12-03,Y,Y,N,,NQ_INCOME,,
+C0217,S3,small town,telephone,1998-12-03,Y,,Y,Y,COMPLETE,,R3028
+C0218,S3,small town,telephone,1998-12-03,Y,,Y,Y,COMPLETE,,R3029
+C0219,S3,small town,telephone,1998-12-03,Y,,Y,Y,COMPLETE,,R3030
+C0220,S3,small town,building intercept,1998-12-03,N,,,,NQ_PURCHASE,,
+C0221,S3,small town,telephone,1998-12-03,N,,,,NQ_PURCHASE,,
+C0222,S1,city,building intercept,1998-12-04,Y,Y,N,,NQ_INCOME,,
+C0223,S1,city,telephone,1998-12-04,N,,,,NQ_PURCHASE,,
+C0224,S1,city,building intercept,1998-12-04,Y,Y,Y,Y,COMPLETE,,R1050
+C0225,S2,city,telephone,1998-12-04,Y,Y,N,,NQ_INCOME,,
+C0226,S2,city,building intercept,1998-12-04,Y,Y,Y,Y,COMPLETE,,R2037
+C0227,S2,city,telephone,1998-12-04,N,,,,NQ_PURCHASE,,
+C0228,S2,city,telephone,1998-12-04,Y,Y,Y,Y,COMPLETE,,R2038
+C0229,S2,city,telephone,1998-12-04,Y,Y,Y,Y,COMPLETE,,R2039
+C0230,S2,city,telephone,1998-12-04,Y,Y,Y,Y,COMPLETE,,R2040
+C0231,S2,city,telephone,1998-12-04,Y,Y,Y,Y,COMPLETE,,R2041
+C0232,S3,small town,telephone,1998-12-04,Y,,Y,Y,COMPLETE,,R3031
+C0233,S3,small town,building intercept,1998-12-04,Y,,Y,Y,COMPLETE,,R3032
+C0234,S3,small town,telephone,1998-12-04,Y,,Y,N,REFUSED,,
+C0235,S3,small town,telephone,1998-12-04,Y,,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0236,S1,city,telephone,1998-12-05,Y,N,,,NQ_PURCHASE,,
+C0237,S1,city,building intercept,1998-12-05,Y,Y,Y,N,REFUSED,,
+C0238,S2,city,telephone,1998-12-05,Y,Y,Y,Y,COMPLETE,,R2042
+C0239,S2,city,building intercept,1998-12-05,Y,Y,Y,Y,COMPLETE,,R2043
+C0240,S2,city,telephone,1998-12-05,Y,Y,Y,Y,COMPLETE,,R2044
+C0241,S2,city,telephone,1998-12-05,Y,Y,Y,Y,COMPLETE,,R2045
+C0242,S3,small town,telephone,1998-12-05,N,,,,NQ_PURCHASE,,
+C0243,S3,small town,building intercept,1998-12-05,Y,,N,,NQ_INCOME,,
+C0244,S3,small town,telephone,1998-12-05,Y,,Y,Y,COMPLETE,,R3033
+C0245,S1,city,building intercept,1998-12-06,Y,Y,Y,Y,COMPLETE,,R1051
+C0246,S1,city,telephone,1998-12-06,Y,N,,,NQ_PURCHASE,,
+C0247,S1,city,building intercept,1998-12-06,Y,Y,Y,Y,COMPLETE,,R1052
+C0248,S1,city,telephone,1998-12-06,Y,N,,,NQ_PURCHASE,,
+C0249,S1,city,telephone,1998-12-06,Y,Y,Y,Y,COMPLETE,,R1053
+C0250,S2,city,telephone,1998-12-06,Y,Y,Y,Y,COMPLETE,,R2046
+C0251,S3,small town,telephone,1998-12-06,Y,,N,,NQ_INCOME,,
+C0252,S3,small town,telephone,1998-12-06,Y,,Y,N,REFUSED,,
+C0253,S3,small town,telephone,1998-12-06,Y,,Y,Y,COMPLETE,,R3034
+C0254,S3,small town,telephone,1998-12-06,N,,,,NQ_PURCHASE,,
+C0255,S1,city,telephone,1998-12-07,Y,Y,Y,Y,COMPLETE,,R1054
+C0256,S1,city,telephone,1998-12-07,Y,Y,Y,Y,DISQUALIFIED,works in marketing research or advertising,
+C0257,S1,city,building intercept,1998-12-07,Y,Y,N,,NQ_INCOME,,
+C0258,S1,city,building intercept,1998-12-07,Y,Y,Y,Y,COMPLETE,,R1055
+C0259,S1,city,telephone,1998-12-07,Y,Y,Y,Y,COMPLETE,,R1056
+C0260,S2,city,building intercept,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2047
+C0261,S2,city,building intercept,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2048
+C0262,S2,city,telephone,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2049
+C0263,S2,city,telephone,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2050
+C0264,S2,city,building intercept,1998-12-07,Y,N,,,NQ_PURCHASE,,
+C0265,S2,city,telephone,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2051
+C0266,S2,city,building intercept,1998-12-07,Y,Y,Y,Y,COMPLETE,,R2052
+C0267,S3,small town,telephone,1998-12-07,Y,,Y,Y,COMPLETE,,R3035
+C0268,S3,small town,building intercept,1998-12-07,Y,,Y,Y,COMPLETE,,R3036
+C0269,S3,small town,telephone,1998-12-07,Y,,Y,N,REFUSED,,
+C0270,S3,small town,building intercept,1998-12-07,Y,,Y,Y,COMPLETE,,R3037
+C0271,S3,small town,telephone,1998-12-07,N,,,,NQ_PURCHASE,,
+C0272,S3,small town,telephone,1998-12-07,Y,,Y,Y,COMPLETE,,R3038
+C0273,S1,city,building intercept,1998-12-08,Y,N,,,NQ_PURCHASE,,
+C0274,S1,city,telephone,1998-12-08,Y,Y,Y,Y,COMPLETE,,R1057
+C0275,S1,city,telephone,1998-12-08,Y,N,,,NQ_PURCHASE,,
+C0276,S1,city,telephone,1998-12-08,N,,,,NQ_PURCHASE,,
+C0277,S2,city,telephone,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2053
+C0278,S2,city,building intercept,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2054
+C0279,S2,city,building intercept,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2055
+C0280,S2,city,telephone,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2056
+C0281,S2,city,building intercept,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2057
+C0282,S2,city,building intercept,1998-12-08,N,,,,NQ_PURCHASE,,
+C0283,S2,city,telephone,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2058
+C0284,S2,city,telephone,1998-12-08,Y,Y,N,,NQ_INCOME,,
+C0285,S2,city,building intercept,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2059
+C0286,S2,city,telephone,1998-12-08,Y,Y,Y,Y,COMPLETE,,R2060
+C0287,S3,small town,telephone,1998-12-08,N,,,,NQ_PURCHASE,,
+C0288,S3,small town,telephone,1998-12-08,N,,,,NQ_PURCHASE,,
+C0289,S3,small town,telephone,1998-12-08,Y,,Y,Y,COMPLETE,,R3039
+C0290,S3,small town,telephone,1998-12-08,N,,,,NQ_PURCHASE,,
+C0291,S3,small town,telephone,1998-12-08,Y,,Y,Y,COMPLETE,,R3040
+C0292,S3,small town,building intercept,1998-12-08,Y,,Y,Y,COMPLETE,,R3041
+C0293,S3,small town,telephone,1998-12-08,Y,,Y,Y,COMPLETE,,R3042
+C0294,S3,small town,building intercept,1998-12-08,N,,,,NQ_PURCHASE,,
+C0295,S3,small town,building intercept,1998-12-08,Y,,Y,Y,COMPLETE,,R3043
+C0296,S3,small town,telephone,1998-12-08,Y,,N,,NQ_INCOME,,
+C0297,S3,small town,telephone,1998-12-08,Y,,Y,N,REFUSED,,
+C0298,S1,city,building intercept,1998-12-09,Y,Y,N,,NQ_INCOME,,
+C0299,S1,city,telephone,1998-12-09,Y,Y,Y,Y,COMPLETE,,R1058
+C0300,S1,city,telephone,1998-12-09,Y,Y,Y,Y,COMPLETE,,R1059
+C0301,S1,city,telephone,1998-12-09,N,,,,NQ_PURCHASE,,
+C0302,S1,city,telephone,1998-12-09,Y,N,,,NQ_PURCHASE,,
+C0303,S1,city,building intercept,1998-12-09,Y,Y,Y,Y,COMPLETE,,R1060
+C0304,S1,city,building intercept,1998-12-09,Y,Y,Y,Y,COMPLETE,,R1061
+C0305,S2,city,telephone,1998-12-09,Y,Y,Y,Y,COMPLETE,,R2061
+C0306,S2,city,telephone,1998-12-09,Y,Y,Y,Y,COMPLETE,,R2062
+C0307,S2,city,telephone,1998-12-09,Y,Y,Y,Y,COMPLETE,,R2063
+C0308,S3,small town,building intercept,1998-12-09,N,,,,NQ_PURCHASE,,
+C0309,S3,small town,telephone,1998-12-09,Y,,Y,Y,COMPLETE,,R3044
+C0310,S3,small town,telephone,1998-12-09,Y,,Y,Y,COMPLETE,,R3045
+C0311,S3,small town,telephone,1998-12-09,Y,,Y,Y,COMPLETE,,R3046
+C0312,S3,small town,telephone,1998-12-09,N,,,,NQ_PURCHASE,,
+C0313,S3,small town,telephone,1998-12-09,Y,,Y,Y,COMPLETE,,R3047
+C0314,S3,small town,telephone,1998-12-09,N,,,,NQ_PURCHASE,,
+C0315,S3,small town,telephone,1998-12-09,N,,,,NQ_PURCHASE,,
+C0316,S3,small town,building intercept,1998-12-09,N,,,,NQ_PURCHASE,,
+C0317,S3,small town,building intercept,1998-12-09,N,,,,NQ_PURCHASE,,
+C0318,S3,small town,building intercept,1998-12-09,Y,,Y,N,REFUSED,,
+C0319,S1,city,telephone,1998-12-10,Y,Y,Y,Y,COMPLETE,,R1062
+C0320,S1,city,telephone,1998-12-10,Y,Y,Y,Y,COMPLETE,,R1063
+C0321,S2,city,telephone,1998-12-10,Y,Y,Y,Y,COMPLETE,,R2064
+C0322,S2,city,telephone,1998-12-10,Y,Y,N,,NQ_INCOME,,
+C0323,S3,small town,building intercept,1998-12-10,Y,,Y,Y,COMPLETE,,R3048
+C0324,S3,small town,telephone,1998-12-10,Y,,Y,Y,COMPLETE,,R3049
+C0325,S3,small town,telephone,1998-12-10,N,,,,NQ_PURCHASE,,
+C0326,S3,small town,building intercept,1998-12-10,Y,,Y,Y,COMPLETE,,R3050
+C0327,S3,small town,telephone,1998-12-10,Y,,Y,Y,DISQUALIFIED,works in marketing research or advertising,
+C0328,S3,small town,building intercept,1998-12-10,Y,,Y,Y,COMPLETE,,R3051
+C0329,S2,city,telephone,1998-12-11,Y,Y,Y,Y,COMPLETE,,R2065
+C0330,S2,city,telephone,1998-12-11,Y,Y,Y,Y,COMPLETE,,R2066
+C0331,S2,city,building intercept,1998-12-11,N,,,,NQ_PURCHASE,,
+C0332,S3,small town,telephone,1998-12-11,Y,,Y,Y,COMPLETE,,R3052
+C0333,S3,small town,telephone,1998-12-11,Y,,Y,Y,COMPLETE,,R3053
+C0334,S3,small town,building intercept,1998-12-11,N,,,,NQ_PURCHASE,,
+C0335,S3,small town,building intercept,1998-12-11,N,,,,NQ_PURCHASE,,
+C0336,S3,small town,telephone,1998-12-11,Y,,Y,N,REFUSED,,
+C0337,S3,small town,telephone,1998-12-11,Y,,Y,Y,COMPLETE,,R3054
+C0338,S3,small town,building intercept,1998-12-12,N,,,,NQ_PURCHASE,,
+C0339,S3,small town,telephone,1998-12-12,Y,,Y,Y,COMPLETE,,R3055
+C0340,S3,small town,telephone,1998-12-13,Y,,Y,N,REFUSED,,
+C0341,S3,small town,telephone,1998-12-13,Y,,N,,NQ_INCOME,,
+C0342,S3,small town,telephone,1998-12-13,Y,,Y,Y,COMPLETE,,R3056
+C0343,S3,small town,building intercept,1998-12-13,N,,,,NQ_PURCHASE,,
+C0344,S3,small town,telephone,1998-12-13,N,,,,NQ_PURCHASE,,
+C0345,S3,small town,building intercept,1998-12-14,N,,,,NQ_PURCHASE,,
+C0346,S3,small town,telephone,1998-12-14,N,,,,NQ_PURCHASE,,
+C0347,S3,small town,telephone,1998-12-14,Y,,Y,Y,COMPLETE,,R3057
+C0348,S3,small town,building intercept,1998-12-14,Y,,Y,N,REFUSED,,
+C0349,S3,small town,building intercept,1998-12-14,Y,,Y,Y,COMPLETE,,R3058
+C0350,S3,small town,telephone,1998-12-15,Y,,Y,Y,COMPLETE,,R3059
+C0351,S3,small town,telephone,1998-12-15,N,,,,NQ_PURCHASE,,
+C0352,S3,small town,building intercept,1998-12-15,N,,,,NQ_PURCHASE,,
+C0353,S3,small town,telephone,1998-12-16,Y,,Y,N,REFUSED,,
+C0354,S3,small town,building intercept,1998-12-16,N,,,,NQ_PURCHASE,,
+C0355,S3,small town,telephone,1998-12-16,Y,,Y,Y,COMPLETE,,R3060
+C0356,S3,small town,telephone,1998-12-16,Y,,Y,Y,COMPLETE,,R3061
+C0357,S3,small town,telephone,1998-12-17,Y,,Y,Y,COMPLETE,,R3062
+C0358,S1,city,building intercept,1998-12-26,Y,N,,,NQ_PURCHASE,,
+C0359,S1,city,telephone,1998-12-26,Y,N,,,NQ_PURCHASE,,
+C0360,S1,city,building intercept,1998-12-26,Y,Y,Y,Y,COMPLETE,,R1064
+C0361,S1,city,telephone,1998-12-27,Y,N,,,NQ_PURCHASE,,
+C0362,S1,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R1065
+C0363,S1,city,telephone,1998-12-27,Y,Y,Y,N,REFUSED,,
+C0364,S1,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R1066
+C0365,S1,city,building intercept,1998-12-27,Y,Y,Y,Y,COMPLETE,,R1067
+C0366,S1,city,telephone,1998-12-27,N,,,,NQ_PURCHASE,,
+C0367,S1,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R1068
+C0368,S1,city,building intercept,1998-12-27,Y,Y,Y,Y,COMPLETE,,R1069
+C0369,S2,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2067
+C0370,S2,city,building intercept,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2068
+C0371,S2,city,building intercept,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2069
+C0372,S2,city,telephone,1998-12-27,Y,Y,N,,NQ_INCOME,,
+C0373,S2,city,building intercept,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2070
+C0374,S2,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2071
+C0375,S2,city,telephone,1998-12-27,Y,Y,Y,Y,COMPLETE,,R2072
+C0376,S3,small town,building intercept,1998-12-27,Y,,Y,Y,COMPLETE,,R3063
+C0377,S3,small town,building intercept,1998-12-27,Y,,N,,NQ_INCOME,,
+C0378,S3,small town,building intercept,1998-12-27,Y,,Y,Y,COMPLETE,,R3064
+C0379,S1,city,telephone,1998-12-28,Y,Y,Y,Y,DISQUALIFIED,questionnaire largely incomplete,
+C0380,S1,city,building intercept,1998-12-28,Y,Y,Y,Y,COMPLETE,,R1070
+C0381,S2,city,building intercept,1998-12-28,Y,Y,Y,Y,COMPLETE,,R2073
+C0382,S2,city,telephone,1998-12-28,Y,Y,Y,Y,COMPLETE,,R2074
+C0383,S2,city,telephone,1998-12-28,N,,,,NQ_PURCHASE,,
+C0384,S3,small town,building intercept,1998-12-28,N,,,,NQ_PURCHASE,,
+C0385,S3,small town,telephone,1998-12-28,N,,,,NQ_PURCHASE,,
+C0386,S3,small town,telephone,1998-12-28,N,,,,NQ_PURCHASE,,
+C0387,S3,small town,telephone,1998-12-28,N,,,,NQ_PURCHASE,,
+C0388,S1,city,telephone,1998-12-29,Y,N,,,NQ_PURCHASE,,
+C0389,S1,city,telephone,1998-12-29,N,,,,NQ_PURCHASE,,
+C0390,S1,city,building intercept,1998-12-29,Y,Y,Y,Y,DISQUALIFIED,questionnaire largely incomplete,
+C0391,S1,city,telephone,1998-12-29,Y,Y,Y,Y,COMPLETE,,R1071
+C0392,S2,city,telephone,1998-12-29,Y,Y,Y,Y,COMPLETE,,R2075
+C0393,S2,city,building intercept,1998-12-29,Y,Y,Y,Y,COMPLETE,,R2076
+C0394,S2,city,telephone,1998-12-29,N,,,,NQ_PURCHASE,,
+C0395,S2,city,telephone,1998-12-29,Y,Y,Y,Y,COMPLETE,,R2077
+C0396,S3,small town,building intercept,1998-12-29,N,,,,NQ_PURCHASE,,
+C0397,S3,small town,building intercept,1998-12-29,N,,,,NQ_PURCHASE,,
+C0398,S3,small town,building intercept,1998-12-29,N,,,,NQ_PURCHASE,,
+C0399,S1,city,telephone,1998-12-30,Y,Y,Y,Y,COMPLETE,,R1072
+C0400,S1,city,telephone,1998-12-30,Y,Y,N,,NQ_INCOME,,
+C0401,S1,city,telephone,1998-12-30,Y,N,,,NQ_PURCHASE,,
+C0402,S1,city,building intercept,1998-12-30,Y,Y,Y,Y,COMPLETE,,R1073
+C0403,S1,city,telephone,1998-12-30,Y,Y,Y,Y,COMPLETE,,R1074
+C0404,S1,city,building intercept,1998-12-30,Y,Y,Y,Y,COMPLETE,,R1075
+C0405,S1,city,telephone,1998-12-30,Y,Y,Y,Y,COMPLETE,,R1076
+C0406,S1,city,building intercept,1998-12-30,Y,N,,,NQ_PURCHASE,,
+C0407,S2,city,telephone,1998-12-30,Y,N,,,NQ_PURCHASE,,
+C0408,S2,city,telephone,1998-12-30,Y,Y,Y,Y,COMPLETE,,R2078
+C0409,S2,city,telephone,1998-12-30,Y,Y,Y,Y,COMPLETE,,R2079
+C0410,S3,small town,telephone,1998-12-30,Y,,Y,Y,COMPLETE,,R3065
+C0411,S1,city,building intercept,1998-12-31,Y,Y,Y,Y,COMPLETE,,R1077
+C0412,S1,city,building intercept,1998-12-31,Y,Y,Y,Y,COMPLETE,,R1078
+C0413,S1,city,telephone,1998-12-31,Y,Y,Y,Y,COMPLETE,,R1079
+C0414,S1,city,building intercept,1998-12-31,N,,,,NQ_PURCHASE,,
+C0415,S1,city,building intercept,1998-12-31,Y,Y,N,,NQ_INCOME,,
+C0416,S1,city,building intercept,1998-12-31,Y,Y,Y,Y,COMPLETE,,R1080
+C0417,S2,city,telephone,1998-12-31,Y,Y,N,,NQ_INCOME,,
+C0418,S3,small town,telephone,1998-12-31,Y,,Y,Y,COMPLETE,,R3066
+C0419,S3,small town,telephone,1998-12-31,N,,,,NQ_PURCHASE,,
+C0420,S3,small town,building intercept,1998-12-31,Y,,Y,Y,COMPLETE,,R3067
+C0421,S3,small town,telephone,1998-12-31,N,,,,NQ_PURCHASE,,
+C0422,S1,city,building intercept,1999-01-01,Y,Y,Y,Y,COMPLETE,,R1081
+C0423,S1,city,telephone,1999-01-01,Y,Y,Y,Y,COMPLETE,,R1082
+C0424,S1,city,telephone,1999-01-01,Y,Y,Y,Y,COMPLETE,,R1083
+C0425,S2,city,telephone,1999-01-01,Y,Y,N,,NQ_INCOME,,
+C0426,S3,small town,telephone,1999-01-01,Y,,Y,Y,COMPLETE,,R3068
+C0427,S3,small town,building intercept,1999-01-01,Y,,N,,NQ_INCOME,,
+C0428,S3,small town,building intercept,1999-01-01,Y,,Y,Y,COMPLETE,,R3069
+C0429,S3,small town,building intercept,1999-01-01,Y,,Y,Y,COMPLETE,,R3070
+C0430,S1,city,telephone,1999-01-02,N,,,,NQ_PURCHASE,,
+C0431,S1,city,telephone,1999-01-02,Y,Y,Y,Y,COMPLETE,,R1084
+C0432,S1,city,building intercept,1999-01-02,Y,Y,Y,Y,COMPLETE,,R1085
+C0433,S3,small town,telephone,1999-01-02,N,,,,NQ_PURCHASE,,
+C0434,S3,small town,telephone,1999-01-02,Y,,Y,Y,COMPLETE,,R3071
+C0435,S3,small town,telephone,1999-01-02,N,,,,NQ_PURCHASE,,
+C0436,S3,small town,building intercept,1999-01-02,Y,,Y,Y,COMPLETE,,R3072
+C0437,S3,small town,telephone,1999-01-02,Y,,Y,Y,COMPLETE,,R3073
+C0438,S3,small town,telephone,1999-01-02,N,,,,NQ_PURCHASE,,
+C0439,S1,city,building intercept,1999-01-03,Y,Y,Y,Y,COMPLETE,,R1086
+C0440,S1,city,telephone,1999-01-03,Y,N,,,NQ_PURCHASE,,
+C0441,S1,city,telephone,1999-01-03,Y,N,,,NQ_PURCHASE,,
+C0442,S1,city,building intercept,1999-01-03,Y,N,,,NQ_PURCHASE,,
+C0443,S1,city,building intercept,1999-01-03,Y,N,,,NQ_PURCHASE,,
+C0444,S1,city,building intercept,1999-01-03,Y,Y,Y,Y,COMPLETE,,R1087
+C0445,S2,city,building intercept,1999-01-03,Y,Y,Y,Y,COMPLETE,,R2080
+C0446,S2,city,building intercept,1999-01-03,Y,Y,N,,NQ_INCOME,,
+C0447,S2,city,building intercept,1999-01-03,Y,Y,Y,Y,COMPLETE,,R2081
+C0448,S2,city,telephone,1999-01-03,Y,Y,Y,Y,COMPLETE,,R2082
+C0449,S2,city,telephone,1999-01-03,Y,Y,Y,Y,COMPLETE,,R2083
+C0450,S3,small town,building intercept,1999-01-03,Y,,Y,Y,COMPLETE,,R3074
+C0451,S3,small town,telephone,1999-01-03,Y,,Y,Y,COMPLETE,,R3075
+C0452,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0453,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0454,S3,small town,telephone,1999-01-03,Y,,Y,N,REFUSED,,
+C0455,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0456,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0457,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0458,S3,small town,building intercept,1999-01-03,Y,,N,,NQ_INCOME,,
+C0459,S3,small town,telephone,1999-01-03,Y,,Y,Y,COMPLETE,,R3076
+C0460,S3,small town,telephone,1999-01-03,N,,,,NQ_PURCHASE,,
+C0461,S3,small town,telephone,1999-01-03,Y,,Y,Y,COMPLETE,,R3077
+C0462,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1088
+C0463,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1089
+C0464,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1090
+C0465,S1,city,telephone,1999-01-04,Y,N,,,NQ_PURCHASE,,
+C0466,S1,city,telephone,1999-01-04,Y,Y,N,,NQ_INCOME,,
+C0467,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1091
+C0468,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1092
+C0469,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1093
+C0470,S1,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R1094
+C0471,S1,city,telephone,1999-01-04,N,,,,NQ_PURCHASE,,
+C0472,S1,city,building intercept,1999-01-04,Y,Y,Y,N,REFUSED,,
+C0473,S2,city,building intercept,1999-01-04,Y,Y,Y,Y,COMPLETE,,R2084
+C0474,S2,city,building intercept,1999-01-04,Y,Y,Y,Y,COMPLETE,,R2085
+C0475,S2,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R2086
+C0476,S2,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R2087
+C0477,S2,city,telephone,1999-01-04,Y,Y,Y,Y,COMPLETE,,R2088
+C0478,S2,city,telephone,1999-01-04,Y,Y,Y,N,REFUSED,,
+C0479,S3,small town,telephone,1999-01-04,Y,,Y,Y,COMPLETE,,R3078
+C0480,S3,small town,building intercept,1999-01-04,Y,,Y,Y,COMPLETE,,R3079
+C0481,S3,small town,telephone,1999-01-04,Y,,N,,NQ_INCOME,,
+C0482,S1,city,building intercept,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1095
+C0483,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1096
+C0484,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1097
+C0485,S1,city,telephone,1999-01-05,N,,,,NQ_PURCHASE,,
+C0486,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1098
+C0487,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1099
+C0488,S1,city,telephone,1999-01-05,Y,N,,,NQ_PURCHASE,,
+C0489,S1,city,building intercept,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1100
+C0490,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1101
+C0491,S1,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R1102
+C0492,S2,city,telephone,1999-01-05,Y,Y,Y,Y,COMPLETE,,R2089
+C0493,S2,city,building intercept,1999-01-05,Y,Y,Y,Y,COMPLETE,,R2090
+C0494,S2,city,building intercept,1999-01-05,Y,Y,N,,NQ_INCOME,,
+C0495,S2,city,building intercept,1999-01-05,Y,Y,Y,Y,COMPLETE,,R2091
+C0496,S2,city,telephone,1999-01-05,Y,Y,N,,NQ_INCOME,,
+C0497,S2,city,building intercept,1999-01-05,Y,N,,,NQ_PURCHASE,,
+C0498,S3,small town,telephone,1999-01-05,N,,,,NQ_PURCHASE,,
+C0499,S3,small town,building intercept,1999-01-05,N,,,,NQ_PURCHASE,,
+C0500,S3,small town,building intercept,1999-01-05,N,,,,NQ_PURCHASE,,
+C0501,S3,small town,telephone,1999-01-05,Y,,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0502,S3,small town,telephone,1999-01-05,Y,,Y,Y,COMPLETE,,R3080
+C0503,S3,small town,telephone,1999-01-05,Y,,Y,Y,COMPLETE,,R3081
+C0504,S3,small town,building intercept,1999-01-05,Y,,Y,Y,COMPLETE,,R3082
+C0505,S3,small town,telephone,1999-01-05,Y,,Y,Y,COMPLETE,,R3083
+C0506,S3,small town,telephone,1999-01-05,N,,,,NQ_PURCHASE,,
+C0507,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1103
+C0508,S1,city,building intercept,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1104
+C0509,S1,city,building intercept,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1105
+C0510,S1,city,telephone,1999-01-06,Y,Y,Y,N,REFUSED,,
+C0511,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1106
+C0512,S1,city,building intercept,1999-01-06,N,,,,NQ_PURCHASE,,
+C0513,S1,city,telephone,1999-01-06,Y,N,,,NQ_PURCHASE,,
+C0514,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1107
+C0515,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1108
+C0516,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1109
+C0517,S1,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R1110
+C0518,S1,city,telephone,1999-01-06,Y,N,,,NQ_PURCHASE,,
+C0519,S2,city,telephone,1999-01-06,Y,Y,Y,Y,COMPLETE,,R2092
+C0520,S2,city,telephone,1999-01-06,Y,Y,N,,NQ_INCOME,,
+C0521,S2,city,building intercept,1999-01-06,Y,Y,Y,Y,COMPLETE,,R2093
+C0522,S2,city,telephone,1999-01-06,Y,Y,N,,NQ_INCOME,,
+C0523,S2,city,telephone,1999-01-06,Y,Y,N,,NQ_INCOME,,
+C0524,S3,small town,building intercept,1999-01-06,N,,,,NQ_PURCHASE,,
+C0525,S3,small town,telephone,1999-01-06,Y,,Y,Y,COMPLETE,,R3084
+C0526,S3,small town,building intercept,1999-01-06,N,,,,NQ_PURCHASE,,
+C0527,S3,small town,telephone,1999-01-06,Y,,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0528,S3,small town,telephone,1999-01-06,Y,,Y,Y,COMPLETE,,R3085
+C0529,S3,small town,telephone,1999-01-06,Y,,Y,Y,COMPLETE,,R3086
+C0530,S3,small town,telephone,1999-01-06,N,,,,NQ_PURCHASE,,
+C0531,S3,small town,building intercept,1999-01-06,Y,,Y,Y,COMPLETE,,R3087
+C0532,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1111
+C0533,S1,city,telephone,1999-01-07,Y,N,,,NQ_PURCHASE,,
+C0534,S1,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1112
+C0535,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1113
+C0536,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1114
+C0537,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1115
+C0538,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1116
+C0539,S1,city,telephone,1999-01-07,Y,N,,,NQ_PURCHASE,,
+C0540,S1,city,building intercept,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1117
+C0541,S1,city,building intercept,1999-01-07,N,,,,NQ_PURCHASE,,
+C0542,S1,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R1118
+C0543,S1,city,building intercept,1999-01-07,Y,Y,N,,NQ_INCOME,,
+C0544,S2,city,telephone,1999-01-07,Y,N,,,NQ_PURCHASE,,
+C0545,S2,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R2094
+C0546,S2,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R2095
+C0547,S2,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R2096
+C0548,S2,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R2097
+C0549,S2,city,telephone,1999-01-07,Y,Y,Y,Y,COMPLETE,,R2098
+C0550,S2,city,building intercept,1999-01-07,Y,Y,N,,NQ_INCOME,,
+C0551,S2,city,telephone,1999-01-07,N,,,,NQ_PURCHASE,,
+C0552,S3,small town,telephone,1999-01-07,Y,,Y,Y,COMPLETE,,R3088
+C0553,S3,small town,telephone,1999-01-07,N,,,,NQ_PURCHASE,,
+C0554,S3,small town,building intercept,1999-01-07,N,,,,NQ_PURCHASE,,
+C0555,S3,small town,telephone,1999-01-07,Y,,Y,Y,COMPLETE,,R3089
+C0556,S3,small town,building intercept,1999-01-07,Y,,Y,Y,COMPLETE,,R3090
+C0557,S3,small town,telephone,1999-01-07,N,,,,NQ_PURCHASE,,
+C0558,S1,city,telephone,1999-01-08,Y,Y,Y,Y,COMPLETE,,R1119
+C0559,S1,city,building intercept,1999-01-08,Y,N,,,NQ_PURCHASE,,
+C0560,S1,city,telephone,1999-01-08,Y,N,,,NQ_PURCHASE,,
+C0561,S2,city,building intercept,1999-01-08,Y,Y,Y,Y,COMPLETE,,R2099
+C0562,S2,city,telephone,1999-01-08,Y,N,,,NQ_PURCHASE,,
+C0563,S2,city,telephone,1999-01-08,Y,Y,Y,Y,COMPLETE,,R2100
+C0564,S2,city,building intercept,1999-01-08,Y,Y,Y,Y,DISQUALIFIED,questionnaire largely incomplete,
+C0565,S2,city,telephone,1999-01-08,Y,Y,Y,Y,COMPLETE,,R2101
+C0566,S2,city,building intercept,1999-01-08,Y,Y,Y,Y,COMPLETE,,R2102
+C0567,S3,small town,telephone,1999-01-08,N,,,,NQ_PURCHASE,,
+C0568,S3,small town,building intercept,1999-01-08,Y,,Y,Y,COMPLETE,,R3091
+C0569,S3,small town,telephone,1999-01-08,N,,,,NQ_PURCHASE,,
+C0570,S3,small town,telephone,1999-01-08,N,,,,NQ_PURCHASE,,
+C0571,S3,small town,telephone,1999-01-08,Y,,Y,Y,COMPLETE,,R3092
+C0572,S3,small town,telephone,1999-01-08,N,,,,NQ_PURCHASE,,
+C0573,S3,small town,telephone,1999-01-08,N,,,,NQ_PURCHASE,,
+C0574,S3,small town,building intercept,1999-01-08,N,,,,NQ_PURCHASE,,
+C0575,S1,city,building intercept,1999-01-09,Y,Y,Y,Y,COMPLETE,,R1120
+C0576,S1,city,building intercept,1999-01-09,Y,N,,,NQ_PURCHASE,,
+C0577,S1,city,telephone,1999-01-09,Y,Y,Y,Y,COMPLETE,,R1121
+C0578,S1,city,telephone,1999-01-09,Y,Y,Y,Y,COMPLETE,,R1122
+C0579,S2,city,building intercept,1999-01-09,Y,Y,Y,Y,COMPLETE,,R2103
+C0580,S2,city,telephone,1999-01-09,Y,Y,Y,Y,COMPLETE,,R2104
+C0581,S2,city,building intercept,1999-01-09,Y,Y,Y,Y,COMPLETE,,R2105
+C0582,S2,city,building intercept,1999-01-09,Y,N,,,NQ_PURCHASE,,
+C0583,S2,city,building intercept,1999-01-09,Y,Y,Y,Y,COMPLETE,,R2106
+C0584,S2,city,telephone,1999-01-09,Y,Y,Y,Y,COMPLETE,,R2107
+C0585,S3,small town,telephone,1999-01-09,N,,,,NQ_PURCHASE,,
+C0586,S3,small town,telephone,1999-01-09,Y,,Y,N,REFUSED,,
+C0587,S3,small town,building intercept,1999-01-09,Y,,N,,NQ_INCOME,,
+C0588,S1,city,building intercept,1999-01-10,Y,Y,Y,Y,COMPLETE,,R1123
+C0589,S1,city,telephone,1999-01-10,N,,,,NQ_PURCHASE,,
+C0590,S1,city,telephone,1999-01-10,Y,Y,Y,Y,COMPLETE,,R1124
+C0591,S1,city,telephone,1999-01-10,Y,Y,Y,Y,COMPLETE,,R1125
+C0592,S1,city,telephone,1999-01-10,N,,,,NQ_PURCHASE,,
+C0593,S1,city,building intercept,1999-01-10,Y,Y,N,,NQ_INCOME,,
+C0594,S1,city,telephone,1999-01-10,Y,Y,Y,Y,COMPLETE,,R1126
+C0595,S3,small town,building intercept,1999-01-10,N,,,,NQ_PURCHASE,,
+C0596,S1,city,building intercept,1999-01-11,N,,,,NQ_PURCHASE,,
+C0597,S1,city,telephone,1999-01-11,Y,Y,Y,Y,COMPLETE,,R1127
+C0598,S1,city,telephone,1999-01-11,Y,Y,Y,Y,COMPLETE,,R1128
+C0599,S2,city,building intercept,1999-01-11,Y,Y,Y,Y,COMPLETE,,R2108
+C0600,S2,city,telephone,1999-01-11,Y,Y,Y,Y,COMPLETE,,R2109
+C0601,S2,city,telephone,1999-01-11,Y,Y,Y,Y,COMPLETE,,R2110
+C0602,S3,small town,building intercept,1999-01-11,Y,,Y,Y,COMPLETE,,R3093
+C0603,S3,small town,telephone,1999-01-11,Y,,Y,Y,COMPLETE,,R3094
+C0604,S3,small town,telephone,1999-01-11,N,,,,NQ_PURCHASE,,
+C0605,S3,small town,building intercept,1999-01-11,N,,,,NQ_PURCHASE,,
+C0606,S3,small town,telephone,1999-01-11,N,,,,NQ_PURCHASE,,
+C0607,S1,city,building intercept,1999-01-12,Y,Y,Y,Y,COMPLETE,,R1129
+C0608,S1,city,building intercept,1999-01-12,Y,Y,Y,Y,COMPLETE,,R1130
+C0609,S1,city,telephone,1999-01-12,Y,N,,,NQ_PURCHASE,,
+C0610,S1,city,telephone,1999-01-12,Y,Y,Y,Y,COMPLETE,,R1131
+C0611,S1,city,building intercept,1999-01-12,Y,Y,Y,Y,COMPLETE,,R1132
+C0612,S1,city,telephone,1999-01-12,Y,N,,,NQ_PURCHASE,,
+C0613,S1,city,telephone,1999-01-12,Y,N,,,NQ_PURCHASE,,
+C0614,S2,city,telephone,1999-01-12,Y,Y,N,,NQ_INCOME,,
+C0615,S2,city,telephone,1999-01-12,Y,Y,Y,Y,COMPLETE,,R2111
+C0616,S3,small town,telephone,1999-01-12,Y,,Y,Y,COMPLETE,,R3095
+C0617,S3,small town,telephone,1999-01-12,N,,,,NQ_PURCHASE,,
+C0618,S3,small town,telephone,1999-01-12,N,,,,NQ_PURCHASE,,
+C0619,S3,small town,telephone,1999-01-12,N,,,,NQ_PURCHASE,,
+C0620,S3,small town,building intercept,1999-01-12,Y,,N,,NQ_INCOME,,
+C0621,S3,small town,building intercept,1999-01-12,N,,,,NQ_PURCHASE,,
+C0622,S3,small town,building intercept,1999-01-12,Y,,Y,Y,COMPLETE,,R3096
+C0623,S1,city,building intercept,1999-01-13,Y,Y,N,,NQ_INCOME,,
+C0624,S1,city,building intercept,1999-01-13,N,,,,NQ_PURCHASE,,
+C0625,S1,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R1133
+C0626,S1,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R1134
+C0627,S1,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R1135
+C0628,S1,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R1136
+C0629,S2,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R2112
+C0630,S2,city,building intercept,1999-01-13,Y,Y,N,,NQ_INCOME,,
+C0631,S2,city,telephone,1999-01-13,Y,Y,Y,Y,DISQUALIFIED,failed re-screen at the facility,
+C0632,S2,city,building intercept,1999-01-13,N,,,,NQ_PURCHASE,,
+C0633,S2,city,telephone,1999-01-13,Y,Y,Y,Y,COMPLETE,,R2113
+C0634,S3,small town,telephone,1999-01-13,Y,,Y,Y,COMPLETE,,R3097
+C0635,S3,small town,building intercept,1999-01-13,N,,,,NQ_PURCHASE,,
+C0636,S3,small town,telephone,1999-01-13,N,,,,NQ_PURCHASE,,
+C0637,S3,small town,telephone,1999-01-13,Y,,Y,Y,COMPLETE,,R3098
+C0638,S1,city,telephone,1999-01-14,Y,N,,,NQ_PURCHASE,,
+C0639,S1,city,telephone,1999-01-14,N,,,,NQ_PURCHASE,,
+C0640,S1,city,telephone,1999-01-14,N,,,,NQ_PURCHASE,,
+C0641,S1,city,building intercept,1999-01-14,Y,Y,Y,Y,COMPLETE,,R1137
+C0642,S2,city,building intercept,1999-01-14,Y,Y,Y,Y,COMPLETE,,R2114
+C0643,S2,city,telephone,1999-01-14,Y,Y,Y,Y,COMPLETE,,R2115
+C0644,S2,city,telephone,1999-01-14,Y,Y,Y,Y,COMPLETE,,R2116
+C0645,S3,small town,building intercept,1999-01-14,Y,,Y,Y,COMPLETE,,R3099
+C0646,S3,small town,building intercept,1999-01-14,Y,,Y,Y,COMPLETE,,R3100
+C0647,S3,small town,building intercept,1999-01-14,N,,,,NQ_PURCHASE,,
+C0648,S3,small town,building intercept,1999-01-14,Y,,Y,N,REFUSED,,
+C0649,S2,city,telephone,1999-01-15,Y,Y,N,,NQ_INCOME,,
+C0650,S2,city,telephone,1999-01-15,Y,Y,Y,Y,COMPLETE,,R2117
+C0651,S2,city,telephone,1999-01-15,Y,N,,,NQ_PURCHASE,,
+C0652,S2,city,building intercept,1999-01-15,Y,Y,Y,Y,COMPLETE,,R2118

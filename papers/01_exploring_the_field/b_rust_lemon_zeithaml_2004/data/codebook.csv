@@ -1,0 +1,89 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+recruitment_contacts.csv,contact_id,Synthetic contact number (in order of contact date),,identifier/code,652,0,,,,,652 distinct (C0001 … C0652)
+recruitment_contacts.csv,sample_id,Which of the three random samples,S1 = electronics stores + rental cars; S2 = grocery + facial tissues; S3 = airlines,identifier/code,652,0,,,,,3 distinct (S1 … S3)
+recruitment_contacts.csv,community,Community where the sample was drawn,city / small town,text,652,0,,,,,"2 distinct; most common: city (423), small town (229)"
+recruitment_contacts.csv,recruit_mode,How the person was approached,telephone / building intercept,text,652,0,,,,,"2 distinct; most common: telephone (415), building intercept (237)"
+recruitment_contacts.csv,contact_date,Date of the screening contact,YYYY-MM-DD,date,652,0,,,,,1998-11-21 to 1999-01-15
+recruitment_contacts.csv,scr_purchase_1,Screener: bought from the (first) industry in the past 12 months,"Y / N; S1 = electronics stores, S2 = grocery, S3 = airlines",text,652,0,,,,,"2 distinct; most common: Y (509), N (143)"
+recruitment_contacts.csv,scr_purchase_2,Screener: bought from the second industry in the past 12 months (two-industry samples only),"Y / N; S1 = rental cars, S2 = facial tissues; blank if not asked (screener stops at the first 'N')",text,652,274,,,,,"2 distinct; most common: Y (320), N (58)"
+recruitment_contacts.csv,scr_income_20k_plus,"Screener: household income of at least $20,000 a year",Y / N; blank if the screener stopped earlier,text,652,201,,,,,"2 distinct; most common: Y (396), N (55)"
+recruitment_contacts.csv,agreed_to_attend,Eligible person agreed to come to the facility,Y / N; blank if not eligible,text,652,256,,,,,"2 distinct; most common: Y (371), N (25)"
+recruitment_contacts.csv,disposition,Final outcome of the contact,NQ_PURCHASE / NQ_INCOME (not eligible) / REFUSED / DISQUALIFIED / COMPLETE,text,652,0,,,,,"5 distinct; most common: COMPLETE (355), NQ_PURCHASE (201), NQ_INCOME (55)"
+recruitment_contacts.csv,dq_reason,Reason recorded for disqualified participants (blank otherwise),,text,652,636,,,,,"3 distinct; most common: failed re-screen at the facility (6), works in marketing research or advertising (5), questionnaire largely incomplete (5)"
+recruitment_contacts.csv,respondent_id,Respondent number of completed questionnaires (blank otherwise),,identifier/code,652,297,,,,,355 distinct (R1001 … R3100)
+respondents.csv,respondent_id,"Synthetic respondent number (R1xxx = S1, R2xxx = S2, R3xxx = S3)",,identifier/code,355,0,,,,,355 distinct (R1001 … R3100)
+respondents.csv,contact_id,Link to recruitment_contacts,,identifier/code,355,0,,,,,355 distinct (C0001 … C0652)
+respondents.csv,sample_id,Sample,S1 / S2 / S3,identifier/code,355,0,,,,,3 distinct (S1 … S3)
+respondents.csv,community,Community,city / small town,text,355,0,,,,,"2 distinct; most common: city (255), small town (100)"
+respondents.csv,questionnaire_version,Questionnaire version,A = electronics stores + rental cars; B = grocery + facial tissues; C = airlines,text,355,0,,,,,"3 distinct; most common: A (137), B (118), C (100)"
+respondents.csv,session_date,Date the questionnaire was filled in at the facility,YYYY-MM-DD,date,355,0,,,,,1998-12-05 to 1999-01-17
+respondents.csv,minutes_to_complete,"Time taken, recorded by the facility",minutes,integer,355,0,30.019718309859154,6.091315938607137,14.0,47.0,"mean 30.02, sd 6.091, range [14, 47]"
+respondents.csv,incentive_usd,Payment for taking part,USD,constant,355,0,,,,,always 20
+respondents.csv,age,Respondent age (blank = no answer),years,integer,355,1,41.516949152542374,11.567072332156934,19.0,78.0,"mean 41.517, sd 11.567, range [19, 78]"
+respondents.csv,n_adults,Adults in the household,count,integer,355,0,2.073239436619718,0.732798549189744,1.0,4.0,"mean 2.073, sd 0.733, range [1, 4]"
+respondents.csv,n_children,Children in the household,count,integer,355,0,0.9859154929577465,1.0562292721394648,0.0,4.0,"mean 0.986, sd 1.056, range [0, 4]"
+respondents.csv,hh_income_k,"Approximate annual household income, as written in (blank = no answer)",USD thousands,integer,355,15,75.97058823529412,34.13186756000592,15.0,235.0,"mean 75.971, sd 34.132, range [15, 235]"
+respondents.csv,education_years,Years of formal education,years,integer,355,0,16.859154929577464,2.01894819800101,11.0,22.0,"mean 16.859, sd 2.019, range [11, 22]"
+purchase_behaviour.csv,respondent_id,Respondent number,,identifier/code,610,0,,,,,355 distinct (R1001 … R3100)
+purchase_behaviour.csv,industry,Industry module,airlines / electronics_stores / rental_cars / grocery / facial_tissues,identifier/code,610,0,,,,,5 distinct (airlines … rental_cars)
+purchase_behaviour.csv,last_brand,Brand bought most recently (Q1),,text,610,0,,,,,"22 distinct; most common: RentalCar_A (47), ElecStore_A (44), Tissue_B (41)"
+purchase_behaviour.csv,spend_code,"Typical spend per purchase (Q3), category code",see response_options.csv,identifier/code,610,0,,,,,8 distinct (1 … 8)
+purchase_behaviour.csv,freq_code,"Purchase frequency (Q4), category code; 1 = most frequent",see response_options.csv,identifier/code,610,0,,,,,6 distinct (1 … 6)
+purchase_behaviour.csv,r_loyalty_invest,"Relationship item, about the most recent brand: i have built up a lot in this brand's loyalty programme","1-5; blank = not asked in this industry, or no answer",integer,610,126,2.8078512396694215,1.064318875777336,1.0,5.0,"mean 2.808, sd 1.064, range [1, 5]"
+purchase_behaviour.csv,r_preferential,"Relationship item, about the most recent brand: special treatment from the loyalty programme matters to me","1-5; blank = not asked in this industry, or no answer",integer,610,124,2.8683127572016462,1.0625509243936018,1.0,5.0,"mean 2.868, sd 1.063, range [1, 5]"
+purchase_behaviour.csv,r_know_procedures,"Relationship item, about the most recent brand: i am familiar with how this brand does things","1-5; blank = not asked in this industry, or no answer",integer,610,16,3.287878787878788,1.0909506098696302,1.0,5.0,"mean 3.288, sd 1.091, range [1, 5]"
+purchase_behaviour.csv,r_knows_me,"Relationship item, about the most recent brand: this brand holds a lot of information about me","1-5; blank = not asked in this industry, or no answer",integer,610,131,2.914405010438413,1.0991539209317,1.0,5.0,"mean 2.914, sd 1.099, range [1, 5]"
+purchase_behaviour.csv,r_recognised_special,"Relationship item, about the most recent brand: this brand treats me as a valued, special customer","1-5; blank = not asked in this industry, or no answer",integer,610,130,2.870833333333333,1.1630997267009884,1.0,5.0,"mean 2.871, sd 1.163, range [1, 5]"
+purchase_behaviour.csv,r_community,"Relationship item, about the most recent brand: i feel part of a community of this brand's customers","1-5; blank = not asked in this industry, or no answer",integer,610,398,2.740566037735849,1.145216989467201,1.0,5.0,"mean 2.741, sd 1.145, range [1, 5]"
+purchase_behaviour.csv,r_trust,"Relationship item, about the most recent brand: i trust this brand a great deal","1-5; blank = not asked in this industry, or no answer",integer,610,4,3.437293729372937,1.0294162364955286,1.0,5.0,"mean 3.437, sd 1.029, range [1, 5]"
+brand_ratings.csv,respondent_id,Respondent number,,identifier/code,2695,0,,,,,355 distinct (R1001 … R3100)
+brand_ratings.csv,industry,Industry module,,identifier/code,2695,0,,,,,5 distinct (airlines … rental_cars)
+brand_ratings.csv,brand,Brand being rated (pseudonym),,identifier/code,2695,0,,,,,22 distinct (Airline_A … Tissue_D)
+brand_ratings.csv,next_purchase_pct,"Stated probability of buying this brand next time, as written (blank = box left empty)",percent,integer,2695,159,24.05717665615142,22.593332257089333,0.0,100.0,"mean 24.057, sd 22.593, range [0, 100]"
+brand_ratings.csv,v_quality,"Value item, rated for each brand: overall quality of the brand",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,39,3.4740210843373496,1.2463441763647343,1.0,9.0,"mean 3.474, sd 1.246, range [1, 9]"
+brand_ratings.csv,v_price,"Value item, rated for each brand: how competitive the brand's prices are",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,49,3.3922902494331066,1.3503206538027763,1.0,9.0,"mean 3.392, sd 1.35, range [1, 9]"
+brand_ratings.csv,v_convenience,"Value item, rated for each brand: the brand is there when and where i need it",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,39,3.4604668674698793,1.321109078822984,1.0,9.0,"mean 3.46, sd 1.321, range [1, 9]"
+brand_ratings.csv,b_ad_attention,"Brand item, rated for each brand: i tend to notice the brand's advertising in the media",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,57,3.278241091736164,1.3074523186975824,1.0,9.0,"mean 3.278, sd 1.307, range [1, 9]"
+brand_ratings.csv,b_info_attention,"Brand item, rated for each brand: i read the information the brand sends me",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,66,3.1091669836439713,1.3148937655947546,1.0,9.0,"mean 3.109, sd 1.315, range [1, 9]"
+brand_ratings.csv,b_citizenship,"Brand item, rated for each brand: the brand has a reputation as a good corporate citizen",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,48,3.1862485833018512,1.267236333356012,1.0,9.0,"mean 3.186, sd 1.267, range [1, 9]"
+brand_ratings.csv,b_events,"Brand item, rated for each brand: the brand sponsors events in the community",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,516,2.968793024323084,1.3124882133633324,1.0,9.0,"mean 2.969, sd 1.312, range [1, 9]"
+brand_ratings.csv,b_ethics,"Brand item, rated for each brand: the brand treats its customers and staff ethically",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,46,3.2619856549641373,1.3053720568262517,1.0,9.0,"mean 3.262, sd 1.305, range [1, 9]"
+brand_ratings.csv,b_image_fit,"Brand item, rated for each brand: the brand's image suits my personality",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,48,3.1662259161314696,1.2952119215524907,1.0,9.0,"mean 3.166, sd 1.295, range [1, 9]"
+brand_ratings.csv,s_cabin,"Quality sub-driver (airlines only), rated for each brand: comfort of the passenger cabin (seat space, legroom)",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,2303,3.173469387755102,1.3665758744189331,1.0,9.0,"mean 3.173, sd 1.367, range [1, 9]"
+brand_ratings.csv,s_ontime,"Quality sub-driver (airlines only), rated for each brand: flights leave and arrive on time",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,2302,3.2391857506361323,1.2179739569450738,1.0,9.0,"mean 3.239, sd 1.218, range [1, 9]"
+brand_ratings.csv,s_staff,"Quality sub-driver (airlines only), rated for each brand: courtesy and helpfulness of the airline's staff",1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer,integer,2695,2304,3.214833759590793,1.2968936893685743,1.0,9.0,"mean 3.215, sd 1.297, range [1, 9]"
+questionnaire_items.csv,industry,Industry module,,identifier/code,95,0,,,,,5 distinct (airlines … rental_cars)
+questionnaire_items.csv,question_no,Question number within the module,,identifier/code,95,0,,,,,23 distinct (1 … 23)
+questionnaire_items.csv,column,Column that holds the answers (purchase_behaviour or brand_ratings),,text,95,0,,,,,"23 distinct; most common: last_brand (5), b_info_attention (5), r_trust (5)"
+questionnaire_items.csv,block,Questionnaire block,behaviour / value / brand / relationship / subdriver,text,95,0,,,,,"5 distinct; most common: brand (29), relationship (28), behaviour (20)"
+questionnaire_items.csv,asked_about,Which brand(s) the question refers to,one answer / each brand / most recent brand only,text,95,0,,,,,"3 distinct; most common: each brand (52), most recent brand only (28), one answer (15)"
+questionnaire_items.csv,wording_paraphrased,"Question wording (paraphrased, not the original item)",,text,95,0,,,,,"29 distinct; most common: The brand treats its customers and staff ethically (5), Chance (in %) that your next purchase will be from each brand; the answers should total 100 (5), Typical amount spent per purchase (5)"
+questionnaire_items.csv,response_scale,Answer scale and special codes,,text,95,0,,,,,"8 distinct; most common: 1 = strongly disagree, 5 = strongly agree; 9 = don't know (34), 1 = strongly disagree, 5 = strongly agree (28), code, see response_options (10)"
+response_options.csv,industry,Industry module,,identifier/code,56,0,,,,,5 distinct (airlines … rental_cars)
+response_options.csv,column,Question,spend_code / freq_code,identifier/code,56,0,,,,,2 distinct (freq_code … spend_code)
+response_options.csv,code,Answer code as stored in purchase_behaviour,,identifier/code,56,0,,,,,8 distinct (1 … 8)
+response_options.csv,label,Answer category printed on the questionnaire,,text,56,0,,,,,"46 distinct; most common: every 2-3 months (3), once a week or more (3), about every two weeks (3)"
+market_inputs.csv,industry,Industry,,identifier/code,5,0,,,,,5 distinct (airlines … rental_cars)
+market_inputs.csv,market_scope,National industries are projected to the US; local ones to the local market,national / local,text,5,0,,,,,"2 distinct; most common: national (3), local (2)"
+market_inputs.csv,population_base_label,What the population base counts,,text,5,0,,,,,"3 distinct; most common: US adults (3), Adults in the city sampled (1), Households in the local trade area (1)"
+market_inputs.csv,population_base,Size of the population base,persons or households,integer,5,0,112692200.0,102773039.47631402,15000.0,187747000.0,"mean 112,692,200, sd 1.03e+08, range [15,000, 187,747,000]"
+market_inputs.csv,user_share,Share of the base that are customers of the industry,proportion,float,5,0,0.5466,0.3536351226900405,0.17,1.0,"mean 0.547, sd 0.354, range [0.17, 1]"
+market_inputs.csv,customers_pop,Total customers across all brands (POP in Eq. 6),persons or households,integer,5,0,35819558.2,42367289.638261214,15000.0,103260850.0,"mean 3.58e+07, sd 4.24e+07, range [15,000, 103,260,850]"
+market_inputs.csv,source_note,Whether the figure is stated in the paper or assumed for this data set,,text,5,0,,,,,"2 distinct; most common: ASSUMED (4), Stated in the paper (p. 120): adults x share who are active airline users (1)"
+brand_inputs.csv,industry,Industry,,text,22,0,,,,,"5 distinct; most common: rental_cars (5), grocery (5), airlines (4)"
+brand_inputs.csv,brand,Brand (pseudonym),,identifier/code,22,0,,,,,22 distinct (Airline_A … Tissue_D)
+brand_inputs.csv,contribution_margin,Contribution margin per purchase,proportion of spend,float,22,0,0.12931818181818186,0.06662431013750687,0.025,0.22,"mean 0.129, sd 0.067, range [0.025, 0.22]"
+brand_inputs.csv,discount_rate,Firm's annual discount rate,proportion,constant,22,0,,,,,always 0.1
+brand_inputs.csv,horizon_years,Time horizon for CLV,years,constant,22,0,,,,,always 3
+brand_inputs.csv,actual_market_share,Actual market share used to calibrate the sample (share of customers preferring the brand),proportion,float,22,0,0.22727272727272727,0.08171855406162101,0.11,0.36,"mean 0.227, sd 0.082, range [0.11, 0.36]"
+brand_inputs.csv,share_price_jan1999_usd,Opening share price in 1999 (focal airline only),USD,constant,22,21,,,,,always 60
+brand_inputs.csv,shares_outstanding_m,Shares outstanding at that time (focal airline only),millions,constant,22,21,,,,,always 161.3
+investment_scenarios.csv,scenario_id,Scenario number (row of Table 5),,identifier/code,4,0,,,,,4 distinct (T5_1 … T5_4)
+investment_scenarios.csv,industry,Industry,,text,4,0,,,,,"3 distinct; most common: airlines (2), facial_tissues (1), grocery (1)"
+investment_scenarios.csv,brand,Brand making the expenditure (pseudonym),,text,4,0,,,,,"4 distinct; most common: Airline_A (1), Tissue_A (1), Airline_B (1)"
+investment_scenarios.csv,expenditure,What the money is spent on,,text,4,0,,,,,"4 distinct; most common: Upgrade of the coach passenger cabin (more legroom) (1), Advertising campaign (1), Corporate ethics programme (1)"
+investment_scenarios.csv,items_shifted,Questionnaire column(s) whose mean rating the expenditure is expected to raise,,text,4,0,,,,,"4 distinct; most common: s_cabin (1), b_ad_attention (1), b_ethics (1)"
+investment_scenarios.csv,rating_shift,"Expected shift in the rating, applied to every customer",rating points (1-5 scale),float,4,0,0.275,0.1707825127659933,0.1,0.5,"mean 0.275, sd 0.171, range [0.1, 0.5]"
+investment_scenarios.csv,region,Population the customer equity refers to,national / local,text,4,0,,,,,"2 distinct; most common: national (3), local (1)"
+investment_scenarios.csv,investment_usd,Discounted expenditure E in Eq. 8,USD,integer,4,0,41275000.0,29498629.91168686,100000.0,70000000.0,"mean 41,275,000, sd 2.95e+07, range [100,000, 70,000,000]"
+investment_scenarios.csv,note,Remarks on how to apply the shift,,text,4,2,,,,,"2 distinct; most common: Shift is in a quality sub-driver; translate it into the quality driver before using the model (1), Both loyalty-programme items shift by the stated amount (1)"

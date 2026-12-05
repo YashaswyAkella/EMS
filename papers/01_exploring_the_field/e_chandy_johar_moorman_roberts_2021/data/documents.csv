@@ -1,0 +1,447 @@
+doc_id,corpus,submission_status,primary_topic,primary_method,context_region,sdg_goal,publication_year,chapter_number,pages,n_tokens_clean,sdg_scope
+S001,BMBW submission,withdrawn,Prosocial behavior and giving,Qualitative or mixed,United States or Canada,,,,,13621,
+S002,BMBW submission,submitted,Health and well-being,Archival or secondary data,United States or Canada,,,,,5225,
+S003,BMBW submission,submitted,Health and well-being,Field experiment,United States or Canada,,,,,7625,
+S004,BMBW submission,submitted,Consumer protection and privacy,Qualitative or mixed,Emerging markets,,,,,9069,
+S005,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Europe,,,,,2942,
+S006,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,United States or Canada,,,,,3685,
+S007,BMBW submission,submitted,Prosocial behavior and giving,Qualitative or mixed,United States or Canada,,,,,12172,
+S008,BMBW submission,submitted,Prosocial behavior and giving,Analytical model,Not specified,,,,,9257,
+S009,BMBW submission,submitted,Health and well-being,Archival or secondary data,Multi-country,,,,,6113,
+S010,BMBW submission,submitted,Poverty and development,Field experiment,United States or Canada,,,,,14178,
+S011,BMBW submission,submitted,Health and well-being,Field experiment,United States or Canada,,,,,9273,
+S012,BMBW submission,submitted,Other,Survey,Europe,,,,,7608,
+S013,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,8285,
+S014,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,Multi-country,,,,,7166,
+S015,BMBW submission,submitted,Discrimination and inclusion,Archival or secondary data,Not specified,,,,,7855,
+S016,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Not specified,,,,,6508,
+S017,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,United States or Canada,,,,,6038,
+S018,BMBW submission,submitted,Health and well-being,Survey,Not specified,,,,,7339,
+S019,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,11257,
+S020,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,Not specified,,,,,8320,
+S021,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,6728,
+S022,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,6669,
+S023,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,4004,
+S024,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,4701,
+S025,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,11611,
+S026,BMBW submission,submitted,Poverty and development,Lab or online experiments,Not specified,,,,,10990,
+S027,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Emerging markets,,,,,8203,
+S028,BMBW submission,submitted,Other,Survey,Europe,,,,,12579,
+S029,BMBW submission,submitted,Poverty and development,Archival or secondary data,Emerging markets,,,,,7961,
+S030,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Europe,,,,,7113,
+S031,BMBW submission,submitted,Education and financial literacy,Field experiment,United States or Canada,,,,,10416,
+S032,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,Multi-country,,,,,6610,
+S033,BMBW submission,submitted,Discrimination and inclusion,Field experiment,Europe,,,,,8276,
+S034,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Emerging markets,,,,,4347,
+S035,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,Emerging markets,,,,,8458,
+S036,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Emerging markets,,,,,12209,
+S037,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Europe,,,,,9583,
+S038,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,United States or Canada,,,,,6238,
+S039,BMBW submission,submitted,Sustainability and climate,Field experiment,United States or Canada,,,,,9311,
+S040,BMBW submission,submitted,Poverty and development,Lab or online experiments,Emerging markets,,,,,4657,
+S041,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,Emerging markets,,,,,7720,
+S042,BMBW submission,submitted,Sustainability and climate,Analytical model,Not specified,,,,,7810,
+S043,BMBW submission,submitted,Health and well-being,Lab or online experiments,Europe,,,,,10428,
+S044,BMBW submission,submitted,Poverty and development,Field experiment,United States or Canada,,,,,8024,
+S045,BMBW submission,submitted,Discrimination and inclusion,Survey,United States or Canada,,,,,8745,
+S046,BMBW submission,submitted,Sustainability and climate,Analytical model,United States or Canada,,,,,8562,
+S047,BMBW submission,submitted,Other,Survey,United States or Canada,,,,,7070,
+S048,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,7772,
+S049,BMBW submission,submitted,Prosocial behavior and giving,Survey,Europe,,,,,6816,
+S050,BMBW submission,submitted,Poverty and development,Archival or secondary data,Not specified,,,,,7896,
+S051,BMBW submission,submitted,Prosocial behavior and giving,Survey,Multi-country,,,,,10344,
+S052,BMBW submission,submitted,Consumer protection and privacy,Survey,Europe,,,,,8595,
+S053,BMBW submission,submitted,Health and well-being,Analytical model,United States or Canada,,,,,6376,
+S054,BMBW submission,submitted,Consumer protection and privacy,Analytical model,United States or Canada,,,,,8656,
+S055,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Not specified,,,,,10011,
+S056,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,8358,
+S057,BMBW submission,submitted,Health and well-being,Archival or secondary data,United States or Canada,,,,,9628,
+S058,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,United States or Canada,,,,,10832,
+S059,BMBW submission,submitted,Consumer protection and privacy,Field experiment,Not specified,,,,,6071,
+S060,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,6106,
+S061,BMBW submission,submitted,Sustainability and climate,Qualitative or mixed,United States or Canada,,,,,6123,
+S062,BMBW submission,submitted,Poverty and development,Field experiment,Not specified,,,,,13978,
+S063,BMBW submission,submitted,Poverty and development,Qualitative or mixed,United States or Canada,,,,,7433,
+S064,BMBW submission,submitted,Sustainability and climate,Field experiment,Not specified,,,,,12109,
+S065,BMBW submission,submitted,Health and well-being,Archival or secondary data,United States or Canada,,,,,8216,
+S066,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,Not specified,,,,,10565,
+S067,BMBW submission,submitted,Education and financial literacy,Archival or secondary data,United States or Canada,,,,,6460,
+S068,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,United States or Canada,,,,,4167,
+S069,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Europe,,,,,5186,
+S070,BMBW submission,submitted,Health and well-being,Archival or secondary data,Emerging markets,,,,,9365,
+S071,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,Not specified,,,,,7058,
+S072,BMBW submission,submitted,Discrimination and inclusion,Qualitative or mixed,United States or Canada,,,,,5273,
+S073,BMBW submission,submitted,Health and well-being,Archival or secondary data,Emerging markets,,,,,8270,
+S074,BMBW submission,submitted,Sustainability and climate,Field experiment,United States or Canada,,,,,8368,
+S075,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,Emerging markets,,,,,14990,
+S076,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,United States or Canada,,,,,6766,
+S077,BMBW submission,submitted,Poverty and development,Archival or secondary data,Not specified,,,,,9589,
+S078,BMBW submission,submitted,Discrimination and inclusion,Survey,Emerging markets,,,,,9303,
+S079,BMBW submission,submitted,Sustainability and climate,Field experiment,Europe,,,,,6174,
+S080,BMBW submission,submitted,Other,Lab or online experiments,United States or Canada,,,,,8718,
+S081,BMBW submission,submitted,Education and financial literacy,Survey,United States or Canada,,,,,6577,
+S082,BMBW submission,submitted,Poverty and development,Qualitative or mixed,Europe,,,,,7278,
+S083,BMBW submission,submitted,Health and well-being,Analytical model,Emerging markets,,,,,6137,
+S084,BMBW submission,submitted,Health and well-being,Survey,United States or Canada,,,,,19842,
+S085,BMBW submission,submitted,Sustainability and climate,Field experiment,United States or Canada,,,,,7197,
+S086,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Multi-country,,,,,9008,
+S087,BMBW submission,submitted,Health and well-being,Field experiment,Emerging markets,,,,,9966,
+S088,BMBW submission,submitted,Discrimination and inclusion,Field experiment,United States or Canada,,,,,5027,
+S089,BMBW submission,submitted,Sustainability and climate,Survey,United States or Canada,,,,,7546,
+S090,BMBW submission,submitted,Poverty and development,Survey,United States or Canada,,,,,7859,
+S091,BMBW submission,submitted,Consumer protection and privacy,Survey,Not specified,,,,,7014,
+S092,BMBW submission,submitted,Sustainability and climate,Field experiment,Emerging markets,,,,,6583,
+S093,BMBW submission,submitted,Poverty and development,Field experiment,Emerging markets,,,,,11360,
+S094,BMBW submission,submitted,Education and financial literacy,Survey,Europe,,,,,7331,
+S095,BMBW submission,submitted,Poverty and development,Survey,Emerging markets,,,,,6867,
+S096,BMBW submission,submitted,Health and well-being,Analytical model,United States or Canada,,,,,10425,
+S097,BMBW submission,submitted,Poverty and development,Field experiment,Europe,,,,,7071,
+S098,BMBW submission,submitted,Other,Qualitative or mixed,United States or Canada,,,,,7102,
+S099,BMBW submission,submitted,Health and well-being,Archival or secondary data,United States or Canada,,,,,5883,
+S100,BMBW submission,submitted,Discrimination and inclusion,Field experiment,United States or Canada,,,,,11471,
+S101,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,United States or Canada,,,,,6585,
+S102,BMBW submission,submitted,Discrimination and inclusion,Survey,United States or Canada,,,,,7060,
+S103,BMBW submission,submitted,Poverty and development,Lab or online experiments,Not specified,,,,,6423,
+S104,BMBW submission,submitted,Consumer protection and privacy,Field experiment,Emerging markets,,,,,8435,
+S105,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,4498,
+S106,BMBW submission,submitted,Prosocial behavior and giving,Survey,United States or Canada,,,,,5851,
+S107,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,8302,
+S108,BMBW submission,submitted,Health and well-being,Lab or online experiments,Not specified,,,,,10341,
+S109,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,9108,
+S110,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,United States or Canada,,,,,8692,
+S111,BMBW submission,submitted,Education and financial literacy,Field experiment,United States or Canada,,,,,6393,
+S112,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Emerging markets,,,,,9050,
+S113,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,United States or Canada,,,,,9544,
+S114,BMBW submission,submitted,Other,Analytical model,United States or Canada,,,,,7590,
+S115,BMBW submission,submitted,Consumer protection and privacy,Field experiment,United States or Canada,,,,,5676,
+S116,BMBW submission,submitted,Poverty and development,Archival or secondary data,United States or Canada,,,,,5861,
+S117,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,Multi-country,,,,,5713,
+S118,BMBW submission,submitted,Poverty and development,Qualitative or mixed,Emerging markets,,,,,7749,
+S119,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Emerging markets,,,,,7973,
+S120,BMBW submission,submitted,Other,Analytical model,United States or Canada,,,,,7093,
+S121,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,10419,
+S122,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,United States or Canada,,,,,3545,
+S123,BMBW submission,submitted,Other,Archival or secondary data,Emerging markets,,,,,8649,
+S124,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,7671,
+S125,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,Europe,,,,,7036,
+S126,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Europe,,,,,8087,
+S127,BMBW submission,submitted,Sustainability and climate,Field experiment,Multi-country,,,,,10745,
+S128,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,8776,
+S129,BMBW submission,submitted,Prosocial behavior and giving,Qualitative or mixed,United States or Canada,,,,,8510,
+S130,BMBW submission,submitted,Education and financial literacy,Analytical model,Emerging markets,,,,,6277,
+S131,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,7274,
+S132,BMBW submission,submitted,Consumer protection and privacy,Qualitative or mixed,United States or Canada,,,,,6903,
+S133,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Multi-country,,,,,6414,
+S134,BMBW submission,submitted,Other,Survey,Emerging markets,,,,,9972,
+S135,BMBW submission,submitted,Poverty and development,Lab or online experiments,Europe,,,,,8292,
+S136,BMBW submission,submitted,Other,Analytical model,United States or Canada,,,,,6799,
+S137,BMBW submission,submitted,Prosocial behavior and giving,Analytical model,United States or Canada,,,,,10598,
+S138,BMBW submission,submitted,Poverty and development,Survey,United States or Canada,,,,,9188,
+S139,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,Europe,,,,,9849,
+S140,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,7963,
+S141,BMBW submission,submitted,Consumer protection and privacy,Qualitative or mixed,Not specified,,,,,7231,
+S142,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,6963,
+S143,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Emerging markets,,,,,4401,
+S144,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,13423,
+S145,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,Emerging markets,,,,,16104,
+S146,BMBW submission,submitted,Prosocial behavior and giving,Analytical model,United States or Canada,,,,,11248,
+S147,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Europe,,,,,7131,
+S148,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Emerging markets,,,,,11750,
+S149,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,United States or Canada,,,,,6657,
+S150,BMBW submission,submitted,Consumer protection and privacy,Survey,Europe,,,,,9985,
+S151,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,3841,
+S152,BMBW submission,submitted,Poverty and development,Field experiment,Multi-country,,,,,11172,
+S153,BMBW submission,submitted,Poverty and development,Lab or online experiments,Emerging markets,,,,,5850,
+S154,BMBW submission,submitted,Other,Lab or online experiments,United States or Canada,,,,,5499,
+S155,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,5800,
+S156,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,United States or Canada,,,,,10017,
+S157,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,United States or Canada,,,,,5526,
+S158,BMBW submission,submitted,Education and financial literacy,Lab or online experiments,United States or Canada,,,,,8435,
+S159,BMBW submission,submitted,Consumer protection and privacy,Qualitative or mixed,Multi-country,,,,,5070,
+S160,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,Not specified,,,,,7874,
+S161,BMBW submission,submitted,Health and well-being,Lab or online experiments,Europe,,,,,10735,
+S162,BMBW submission,submitted,Poverty and development,Survey,United States or Canada,,,,,3269,
+S163,BMBW submission,submitted,Other,Archival or secondary data,United States or Canada,,,,,6696,
+S164,BMBW submission,submitted,Discrimination and inclusion,Analytical model,United States or Canada,,,,,4281,
+S165,BMBW submission,submitted,Prosocial behavior and giving,Survey,United States or Canada,,,,,9432,
+S166,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,4391,
+S167,BMBW submission,submitted,Health and well-being,Lab or online experiments,Europe,,,,,12977,
+S168,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,Not specified,,,,,11642,
+S169,BMBW submission,submitted,Education and financial literacy,Archival or secondary data,United States or Canada,,,,,11111,
+S170,BMBW submission,submitted,Other,Lab or online experiments,Emerging markets,,,,,5656,
+S171,BMBW submission,submitted,Poverty and development,Field experiment,Multi-country,,,,,4561,
+S172,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,12423,
+S173,BMBW submission,submitted,Poverty and development,Lab or online experiments,Not specified,,,,,6613,
+S174,BMBW submission,submitted,Poverty and development,Field experiment,United States or Canada,,,,,9807,
+S175,BMBW submission,submitted,Sustainability and climate,Field experiment,Multi-country,,,,,8830,
+S176,BMBW submission,submitted,Discrimination and inclusion,Analytical model,Europe,,,,,4737,
+S177,BMBW submission,submitted,Prosocial behavior and giving,Survey,Not specified,,,,,4296,
+S178,BMBW submission,submitted,Poverty and development,Lab or online experiments,Emerging markets,,,,,4680,
+S179,BMBW submission,submitted,Prosocial behavior and giving,Analytical model,United States or Canada,,,,,7120,
+S180,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Emerging markets,,,,,3880,
+S181,BMBW submission,submitted,Other,Field experiment,Multi-country,,,,,4949,
+S182,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,12750,
+S183,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,3156,
+S184,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,United States or Canada,,,,,8654,
+S185,BMBW submission,submitted,Sustainability and climate,Field experiment,Emerging markets,,,,,7798,
+S186,BMBW submission,submitted,Discrimination and inclusion,Lab or online experiments,Europe,,,,,9536,
+S187,BMBW submission,submitted,Prosocial behavior and giving,Qualitative or mixed,Multi-country,,,,,14676,
+S188,BMBW submission,submitted,Discrimination and inclusion,Qualitative or mixed,Emerging markets,,,,,6836,
+S189,BMBW submission,submitted,Poverty and development,Archival or secondary data,United States or Canada,,,,,13277,
+S190,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,Emerging markets,,,,,12430,
+S191,BMBW submission,submitted,Prosocial behavior and giving,Analytical model,Europe,,,,,8126,
+S192,BMBW submission,submitted,Health and well-being,Qualitative or mixed,Europe,,,,,9527,
+S193,BMBW submission,submitted,Consumer protection and privacy,Survey,Emerging markets,,,,,10056,
+S194,BMBW submission,submitted,Poverty and development,Lab or online experiments,Multi-country,,,,,5846,
+S195,BMBW submission,submitted,Health and well-being,Survey,United States or Canada,,,,,16022,
+S196,BMBW submission,submitted,Consumer protection and privacy,Qualitative or mixed,United States or Canada,,,,,12025,
+S197,BMBW submission,submitted,Consumer protection and privacy,Lab or online experiments,Europe,,,,,12243,
+S198,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Europe,,,,,5879,
+S199,BMBW submission,submitted,Poverty and development,Archival or secondary data,United States or Canada,,,,,9846,
+S200,BMBW submission,submitted,Other,Field experiment,United States or Canada,,,,,7661,
+S201,BMBW submission,submitted,Other,Archival or secondary data,Not specified,,,,,6426,
+S202,BMBW submission,submitted,Poverty and development,Archival or secondary data,Emerging markets,,,,,9522,
+S203,BMBW submission,submitted,Sustainability and climate,Analytical model,Not specified,,,,,4545,
+S204,BMBW submission,submitted,Consumer protection and privacy,Field experiment,United States or Canada,,,,,7559,
+S205,BMBW submission,submitted,Health and well-being,Lab or online experiments,Emerging markets,,,,,9244,
+S206,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,Multi-country,,,,,4344,
+S207,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,United States or Canada,,,,,7417,
+S208,BMBW submission,submitted,Other,Field experiment,Emerging markets,,,,,8888,
+S209,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,12295,
+S210,BMBW submission,submitted,Other,Lab or online experiments,Europe,,,,,14982,
+S211,BMBW submission,submitted,Prosocial behavior and giving,Field experiment,United States or Canada,,,,,6082,
+S212,BMBW submission,submitted,Sustainability and climate,Lab or online experiments,United States or Canada,,,,,7778,
+S213,BMBW submission,submitted,Prosocial behavior and giving,Archival or secondary data,United States or Canada,,,,,12121,
+S214,BMBW submission,submitted,Other,Lab or online experiments,Europe,,,,,7677,
+S215,BMBW submission,submitted,Health and well-being,Lab or online experiments,United States or Canada,,,,,9686,
+S216,BMBW submission,submitted,Health and well-being,Field experiment,Europe,,,,,6461,
+S217,BMBW submission,submitted,Health and well-being,Qualitative or mixed,United States or Canada,,,,,14241,
+S218,BMBW submission,submitted,Sustainability and climate,Qualitative or mixed,United States or Canada,,,,,8536,
+S219,BMBW submission,submitted,Education and financial literacy,Lab or online experiments,United States or Canada,,,,,7169,
+S220,BMBW submission,submitted,Sustainability and climate,Qualitative or mixed,United States or Canada,,,,,9888,
+S221,BMBW submission,submitted,Discrimination and inclusion,Archival or secondary data,United States or Canada,,,,,7115,
+S222,BMBW submission,submitted,Other,Survey,Emerging markets,,,,,10487,
+S223,BMBW submission,submitted,Prosocial behavior and giving,Field experiment,United States or Canada,,,,,9588,
+S224,BMBW submission,submitted,Other,Archival or secondary data,United States or Canada,,,,,4641,
+S225,BMBW submission,submitted,Poverty and development,Analytical model,Multi-country,,,,,7630,
+S226,BMBW submission,submitted,Sustainability and climate,Qualitative or mixed,United States or Canada,,,,,6268,
+S227,BMBW submission,submitted,Sustainability and climate,Survey,Multi-country,,,,,7413,
+S228,BMBW submission,submitted,Sustainability and climate,Survey,Europe,,,,,7293,
+S229,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,Europe,,,,,8096,
+S230,BMBW submission,submitted,Sustainability and climate,Field experiment,United States or Canada,,,,,9434,
+S231,BMBW submission,submitted,Discrimination and inclusion,Qualitative or mixed,Not specified,,,,,7747,
+S232,BMBW submission,submitted,Consumer protection and privacy,Survey,United States or Canada,,,,,4857,
+S233,BMBW submission,submitted,Sustainability and climate,Archival or secondary data,United States or Canada,,,,,11016,
+S234,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,Europe,,,,,8004,
+S235,BMBW submission,submitted,Sustainability and climate,Analytical model,United States or Canada,,,,,9623,
+S236,BMBW submission,submitted,Prosocial behavior and giving,Field experiment,United States or Canada,,,,,7072,
+S237,BMBW submission,submitted,Consumer protection and privacy,Archival or secondary data,United States or Canada,,,,,6406,
+S238,BMBW submission,submitted,Poverty and development,Lab or online experiments,United States or Canada,,,,,5856,
+S239,BMBW submission,submitted,Prosocial behavior and giving,Lab or online experiments,United States or Canada,,,,,8600,
+S240,BMBW submission,submitted,Poverty and development,Analytical model,Emerging markets,,,,,7959,
+U001,UN SDG report,,,,,9,2020,,12,2168,single goal
+U002,UN SDG report,,,,,14,2018,,26,5161,single goal
+U003,UN SDG report,,,,,10,2019,,11,1882,single goal
+U004,UN SDG report,,,,,,2019,,9,1962,several goals
+U005,UN SDG report,,,,,5,2017,,37,6818,single goal
+U006,UN SDG report,,,,,7,2019,,36,7388,single goal
+U007,UN SDG report,,,,,8,2017,,42,7420,single goal
+U008,UN SDG report,,,,,9,2020,,24,4644,single goal
+U009,UN SDG report,,,,,4,2017,,15,2961,single goal
+U010,UN SDG report,,,,,6,2020,,23,4539,single goal
+U011,UN SDG report,,,,,8,2019,,14,2637,single goal
+U012,UN SDG report,,,,,11,2016,,86,13037,single goal
+U013,UN SDG report,,,,,,2018,,71,12397,several goals
+U014,UN SDG report,,,,,14,2019,,36,6703,single goal
+U015,UN SDG report,,,,,8,2017,,19,3814,single goal
+U016,UN SDG report,,,,,12,2019,,42,7330,single goal
+U017,UN SDG report,,,,,5,2019,,203,43222,single goal
+U018,UN SDG report,,,,,,2019,,4,568,several goals
+U019,UN SDG report,,,,,,2018,,15,2408,several goals
+U020,UN SDG report,,,,,1,2016,,34,6903,single goal
+U021,UN SDG report,,,,,7,2020,,5,788,single goal
+U022,UN SDG report,,,,,17,2018,,47,7658,single goal
+U023,UN SDG report,,,,,2,2016,,13,2395,single goal
+U024,UN SDG report,,,,,6,2020,,17,3310,single goal
+U025,UN SDG report,,,,,12,2018,,43,6989,single goal
+U026,UN SDG report,,,,,15,2016,,26,4254,single goal
+U027,UN SDG report,,,,,16,2016,,68,11120,single goal
+U028,UN SDG report,,,,,14,2019,,45,7762,single goal
+U029,UN SDG report,,,,,16,2017,,40,7220,single goal
+U030,UN SDG report,,,,,13,2019,,54,9824,single goal
+U031,UN SDG report,,,,,2,2020,,36,6132,single goal
+U032,UN SDG report,,,,,,2020,,16,3538,several goals
+U033,UN SDG report,,,,,,2020,,25,4457,several goals
+U034,UN SDG report,,,,,16,2017,,37,7388,single goal
+U035,UN SDG report,,,,,4,2019,,12,2241,single goal
+U036,UN SDG report,,,,,7,2019,,36,7448,single goal
+U037,UN SDG report,,,,,17,2020,,20,3618,single goal
+U038,UN SDG report,,,,,3,2016,,47,10020,single goal
+U039,UN SDG report,,,,,4,2019,,190,37795,single goal
+U040,UN SDG report,,,,,,2017,,12,2694,several goals
+U041,UN SDG report,,,,,9,2017,,29,4936,single goal
+U042,UN SDG report,,,,,4,2017,,8,1585,single goal
+U043,UN SDG report,,,,,4,2020,,17,3484,single goal
+U044,UN SDG report,,,,,6,2019,,76,11418,single goal
+U045,UN SDG report,,,,,6,2018,,66,12254,single goal
+U046,UN SDG report,,,,,12,2018,,49,9246,single goal
+U047,UN SDG report,,,,,,2018,,9,1900,several goals
+U048,UN SDG report,,,,,9,2017,,59,11373,single goal
+U049,UN SDG report,,,,,4,2020,,27,5805,single goal
+U050,UN SDG report,,,,,14,2019,,20,4345,single goal
+U051,UN SDG report,,,,,12,2019,,21,4086,single goal
+U052,UN SDG report,,,,,,2017,,25,5177,several goals
+U053,UN SDG report,,,,,9,2019,,9,1663,single goal
+U054,UN SDG report,,,,,9,2018,,15,2713,single goal
+U055,UN SDG report,,,,,6,2017,,81,16619,single goal
+U056,UN SDG report,,,,,,2020,,23,4902,several goals
+U057,UN SDG report,,,,,11,2019,,31,5986,single goal
+U058,UN SDG report,,,,,15,2020,,17,3809,single goal
+U059,UN SDG report,,,,,7,2017,,18,3766,single goal
+U060,UN SDG report,,,,,5,2017,,48,8787,single goal
+U061,UN SDG report,,,,,1,2017,,103,16988,single goal
+U062,UN SDG report,,,,,15,2017,,7,1388,single goal
+U063,UN SDG report,,,,,2,2020,,19,3504,single goal
+U064,UN SDG report,,,,,17,2017,,141,22023,single goal
+U065,UN SDG report,,,,,,2016,,39,6991,several goals
+U066,UN SDG report,,,,,,2019,,39,6216,several goals
+U067,UN SDG report,,,,,5,2017,,11,2200,single goal
+U068,UN SDG report,,,,,5,2020,,9,1538,single goal
+U069,UN SDG report,,,,,4,2016,,90,14419,single goal
+U070,UN SDG report,,,,,4,2016,,98,14941,single goal
+U071,UN SDG report,,,,,2,2018,,11,2292,single goal
+U072,UN SDG report,,,,,12,2019,,35,6074,single goal
+U073,UN SDG report,,,,,15,2016,,18,2952,single goal
+U074,UN SDG report,,,,,17,2017,,42,7773,single goal
+U075,UN SDG report,,,,,11,2017,,17,2962,single goal
+U076,UN SDG report,,,,,12,2016,,10,2066,single goal
+U077,UN SDG report,,,,,4,2018,,45,9121,single goal
+U078,UN SDG report,,,,,1,2018,,50,10610,single goal
+U079,UN SDG report,,,,,9,2019,,39,6575,single goal
+U080,UN SDG report,,,,,,2017,,8,1502,several goals
+U081,UN SDG report,,,,,12,2019,,48,10475,single goal
+U082,UN SDG report,,,,,3,2018,,12,2335,single goal
+U083,UN SDG report,,,,,12,2020,,10,1717,single goal
+U084,UN SDG report,,,,,,2017,,5,1085,several goals
+U085,UN SDG report,,,,,,2018,,52,9579,several goals
+U086,UN SDG report,,,,,,2017,,110,16705,several goals
+U087,UN SDG report,,,,,6,2020,,56,12037,single goal
+U088,UN SDG report,,,,,8,2020,,14,2229,single goal
+U089,UN SDG report,,,,,5,2019,,80,14164,single goal
+U090,UN SDG report,,,,,,2020,,12,2505,several goals
+U091,UN SDG report,,,,,,2019,,97,16320,several goals
+U092,UN SDG report,,,,,,2016,,17,3412,several goals
+U093,UN SDG report,,,,,13,2019,,10,2050,single goal
+U094,UN SDG report,,,,,11,2019,,44,7605,single goal
+U095,UN SDG report,,,,,15,2020,,16,3152,single goal
+U096,UN SDG report,,,,,3,2016,,38,7701,single goal
+U097,UN SDG report,,,,,8,2020,,43,8045,single goal
+U098,UN SDG report,,,,,1,2017,,30,6319,single goal
+U099,UN SDG report,,,,,,2020,,15,2709,several goals
+U100,UN SDG report,,,,,6,2016,,26,4011,single goal
+U101,UN SDG report,,,,,13,2017,,14,2450,single goal
+U102,UN SDG report,,,,,11,2020,,11,2397,single goal
+U103,UN SDG report,,,,,8,2020,,18,2761,single goal
+U104,UN SDG report,,,,,4,2020,,23,4246,single goal
+U105,UN SDG report,,,,,17,2019,,55,9922,single goal
+U106,UN SDG report,,,,,3,2016,,4,720,single goal
+U107,UN SDG report,,,,,17,2019,,5,836,single goal
+U108,UN SDG report,,,,,2,2016,,43,8925,single goal
+U109,UN SDG report,,,,,16,2017,,16,2985,single goal
+U110,UN SDG report,,,,,10,2019,,14,2503,single goal
+U111,UN SDG report,,,,,16,2020,,24,3680,single goal
+U112,UN SDG report,,,,,17,2020,,11,2108,single goal
+U113,UN SDG report,,,,,11,2018,,13,2445,single goal
+U114,UN SDG report,,,,,7,2016,,47,7526,single goal
+U115,UN SDG report,,,,,,2016,,14,2984,several goals
+U116,UN SDG report,,,,,9,2018,,97,18118,single goal
+U117,UN SDG report,,,,,,2017,,12,2443,several goals
+U118,UN SDG report,,,,,,2017,,68,12735,several goals
+U119,UN SDG report,,,,,,2019,,41,6888,several goals
+U120,UN SDG report,,,,,,2018,,70,12919,several goals
+U121,UN SDG report,,,,,13,2020,,40,6692,single goal
+U122,UN SDG report,,,,,1,2019,,132,23533,single goal
+U123,UN SDG report,,,,,4,2018,,10,2243,single goal
+U124,UN SDG report,,,,,,2016,,48,8753,several goals
+U125,UN SDG report,,,,,9,2018,,45,6864,single goal
+U126,UN SDG report,,,,,3,2020,,24,4473,single goal
+U127,UN SDG report,,,,,2,2019,,97,18853,single goal
+U128,UN SDG report,,,,,,2017,,14,2573,several goals
+U129,UN SDG report,,,,,2,2018,,6,1015,single goal
+U130,UN SDG report,,,,,8,2016,,95,16302,single goal
+U131,UN SDG report,,,,,,2018,,65,10118,several goals
+U132,UN SDG report,,,,,15,2016,,153,31075,single goal
+U133,UN SDG report,,,,,,2017,,97,17183,several goals
+U134,UN SDG report,,,,,2,2020,,36,7303,single goal
+U135,UN SDG report,,,,,17,2019,,11,2311,single goal
+U136,UN SDG report,,,,,,2018,,57,8997,several goals
+U137,UN SDG report,,,,,10,2016,,23,3892,single goal
+U138,UN SDG report,,,,,,2020,,160,29215,several goals
+U139,UN SDG report,,,,,2,2017,,36,5445,single goal
+U140,UN SDG report,,,,,7,2019,,27,5630,single goal
+U141,UN SDG report,,,,,5,2016,,20,3835,single goal
+U142,UN SDG report,,,,,6,2016,,18,3752,single goal
+U143,UN SDG report,,,,,1,2020,,46,7985,single goal
+U144,UN SDG report,,,,,2,2017,,99,20831,single goal
+U145,UN SDG report,,,,,10,2018,,6,1212,single goal
+U146,UN SDG report,,,,,6,2020,,22,3900,single goal
+U147,UN SDG report,,,,,14,2019,,111,20103,single goal
+U148,UN SDG report,,,,,3,2019,,18,3559,single goal
+U149,UN SDG report,,,,,8,2018,,29,4695,single goal
+U150,UN SDG report,,,,,17,2020,,18,3193,single goal
+U151,UN SDG report,,,,,1,2017,,89,16755,single goal
+U152,UN SDG report,,,,,4,2019,,40,8011,single goal
+U153,UN SDG report,,,,,16,2017,,85,15877,single goal
+U154,UN SDG report,,,,,7,2020,,58,11889,single goal
+U155,UN SDG report,,,,,,2018,,12,2302,several goals
+U156,UN SDG report,,,,,,2018,,18,3933,several goals
+U157,UN SDG report,,,,,,2020,,21,4025,several goals
+U158,UN SDG report,,,,,16,2018,,32,5605,single goal
+U159,UN SDG report,,,,,13,2019,,16,2561,single goal
+U160,UN SDG report,,,,,,2019,,16,3165,several goals
+U161,UN SDG report,,,,,6,2016,,37,6669,single goal
+U162,UN SDG report,,,,,,2020,,77,14281,several goals
+U163,UN SDG report,,,,,11,2019,,94,15041,single goal
+U164,UN SDG report,,,,,16,2018,,11,2287,single goal
+U165,UN SDG report,,,,,6,2016,,34,6701,single goal
+U166,UN SDG report,,,,,14,2020,,17,2716,single goal
+U167,UN SDG report,,,,,14,2016,,8,1556,single goal
+U168,UN SDG report,,,,,,2020,,82,12867,several goals
+U169,UN SDG report,,,,,,2018,,50,7823,several goals
+U170,UN SDG report,,,,,8,2019,,54,9694,single goal
+U171,UN SDG report,,,,,14,2020,,35,5459,single goal
+U172,UN SDG report,,,,,1,2018,,19,3965,single goal
+U173,UN SDG report,,,,,,2017,,65,13824,several goals
+U174,UN SDG report,,,,,3,2017,,21,3883,single goal
+U175,UN SDG report,,,,,,2017,,69,11579,several goals
+U176,UN SDG report,,,,,17,2016,,23,4832,single goal
+U177,UN SDG report,,,,,14,2019,,29,5371,single goal
+U178,UN SDG report,,,,,,2020,,146,25320,several goals
+U179,UN SDG report,,,,,4,2019,,28,4356,single goal
+U180,UN SDG report,,,,,,2017,,99,15236,several goals
+U181,UN SDG report,,,,,8,2016,,10,1795,single goal
+U182,UN SDG report,,,,,15,2017,,15,2709,single goal
+U183,UN SDG report,,,,,11,2019,,25,5291,single goal
+U184,UN SDG report,,,,,14,2017,,30,6229,single goal
+T01,Textbook chapter,,,,,,2012,1,,6831,
+T02,Textbook chapter,,,,,,2012,2,,5675,
+T03,Textbook chapter,,,,,,2012,3,,6550,
+T04,Textbook chapter,,,,,,2012,4,,6889,
+T05,Textbook chapter,,,,,,2012,5,,5686,
+T06,Textbook chapter,,,,,,2012,6,,5804,
+T07,Textbook chapter,,,,,,2012,7,,7438,
+T08,Textbook chapter,,,,,,2012,8,,6988,
+T09,Textbook chapter,,,,,,2012,9,,6760,
+T10,Textbook chapter,,,,,,2012,10,,6565,
+T11,Textbook chapter,,,,,,2012,11,,5909,
+T12,Textbook chapter,,,,,,2012,12,,6760,
+T13,Textbook chapter,,,,,,2012,13,,7478,
+T14,Textbook chapter,,,,,,2012,14,,6584,
+T15,Textbook chapter,,,,,,2012,15,,5505,
+T16,Textbook chapter,,,,,,2012,16,,5191,
+T17,Textbook chapter,,,,,,2012,17,,12493,
+T18,Textbook chapter,,,,,,2012,18,,5390,
+T19,Textbook chapter,,,,,,2012,19,,10080,
+T20,Textbook chapter,,,,,,2012,20,,6533,
+T21,Textbook chapter,,,,,,2012,21,,5387,
+T22,Textbook chapter,,,,,,2012,22,,5705,

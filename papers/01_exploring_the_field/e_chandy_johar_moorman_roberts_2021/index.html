@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandy, Johar, Moorman &amp; Roberts (2021): Better Marketing for a Better World · EMS</title>
+<meta name="description" content="Chandy, Johar, Moorman &amp; Roberts (2021): Better Marketing for a Better World. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Chandy, Johar, Moorman &amp; Roberts (2021)</nav>
+<article class="content">
+<h1>Chandy, Johar, Moorman &amp; Roberts (2021): Better Marketing for a Better World</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/01_exploring_the_field/e_chandy_johar_moorman_roberts_2021/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/01_exploring_the_field/e_chandy_johar_moorman_roberts_2021" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Chandy, R. K., Johar, G. V., Moorman, C., &amp; Roberts, J. H. (2021). Better marketing for a better world. <em>Journal of Marketing, 85</em>(3), 1–9. <a href="https://doi.org/10.1177/00222429211003690" target="_blank" rel="noopener">https://doi.org/10.1177/00222429211003690</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Exploring the Field of Marketing Strategy (Sessions 1–2)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Conceptual (operationalisation dataset): an editorial for a special issue. Its only data are a 44-person survey of the journal's editorial board and a text analysis. Both are reported as a handful of summary numbers.</td>
+</tr>
+<tr>
+<td><strong>Source status</strong></td>
+<td>Built from the authors' accepted manuscript (full text, open repository copy). We could not open the published version, so page numbers here (&quot;AM p. X&quot;) are the manuscript's own and <strong>do not match</strong> the journal's pp. 1–9. We could not open Web Appendices 1 and 2.</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>None formally. The survey is analysed per respondent; the text analysis per document (submission, UN report, textbook) and per word.</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>7 CSV files, 199,175 rows in total: 5 files that mimic the editorial's own inputs (198,251 rows), 1 extension file (478 rows) and 1 answer key (446 rows). See <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this folder is.</strong> The editorial analyses no dataset you could download or reuse. It reports:</p>
+<ul>
+<li>four statistics from a small board survey;</li>
+<li>a count of submissions;</li>
+<li>one footnote of results from a text analysis.</li>
+</ul>
+<p>The texts behind that analysis cannot be shared: the manuscripts are confidential, and the reports and the textbook are under copyright. This folder is therefore an <strong>operationalisation dataset</strong>. It gives you synthetic raw inputs from which you can rebuild both analyses step by step:</p>
+<ul>
+<li>a survey export;</li>
+<li>a document register;</li>
+<li>document-term counts;</li>
+<li>word vectors standing in for the trained word2vec model;</li>
+<li>a word-class coding sheet.</li>
+</ul>
+<p>It also adds one extension the editorial does not carry out: coding the submissions into the editorial's Table 1 framework. The data are built from a <strong>known</strong> data-generating process. One reasonable reading of the footnote's pipeline (Section 3) reproduces the editorial's reported numbers. Every step the editorial leaves open is listed as an assumption in Section 5.</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>The editorial has no methodology section. Its data descriptions are scattered across the text and footnotes. Paraphrased, with accepted-manuscript pages:</p>
+<ul>
+<li><strong>Board survey (AM p. 2):</strong>
+<ul>
+<li><em>Who and when.</em> The survey was run in February 2021 among the journal's Associate Editors and Advisory Board members. 44 scholars answered.</li>
+<li><em>Questions.</em> Three questions on a 7-point scale:
+<ol>
+<li>the importance of better-world research for the discipline;</li>
+<li>how far the discipline has gone in studying such topics;</li>
+<li>how well it has studied them.</li>
+</ol>
+</li>
+<li><em>Results.</em>
+<ul>
+<li>Mean importance is 6.34, and more than 60% chose the top score.</li>
+<li>On the two status questions, more than 80% gave the field 4 or less. The text does not say whether this holds for each question separately or for the two combined.</li>
+</ul>
+</li>
+<li><em>Caveats.</em> The authors call the sample select (AM p. 2).</li>
+<li><em>Open answers.</em> Open-ended answers are quoted to illustrate two of the editorial's &quot;assumptions&quot;: rigor (AM p. 13) and mainstream journals (AM p. 15).</li>
+</ul>
+</li>
+<li><strong>Submissions (AM p. 3):</strong> the special issue received a record 239 submissions.</li>
+<li><strong>Text analysis (AM pp. 11–12, fns. 3–5):</strong>
+<ul>
+<li><em>Who ran it.</em> A research assistant ran the analysis for the editors (fn. 3).</li>
+<li><em>Three corpora:</em>
+<ol>
+<li>the manuscripts submitted to the special issue;</li>
+<li>a random sample of 184 reports on the UN Sustainable Development Goals, drawn from the SDG division of the UN Department of Economic and Social Affairs (fn. 4);</li>
+<li>a leading marketing-management textbook, which the editorial abbreviates &quot;K&amp;K&quot;. The text dates it 2012; the reference list gives 2011, 14th edition.</li>
+</ol>
+</li>
+<li><em>Method (fn. 5).</em>
+<ul>
+<li>The text was cleaned and pre-processed.</li>
+<li>A word2vec model represents the 250 most frequent words as 100-dimensional vectors.</li>
+<li>A principal-components factor analysis of these vectors follows, keeping two factors.</li>
+<li>k-means clustering is run on the two-factor solution.</li>
+</ul>
+</li>
+<li><em>Results (fn. 5).</em>
+<ul>
+<li>Two clear, non-overlapping clusters. Only four submissions or UN documents fall outside their own cluster.</li>
+<li>Average intra-cluster distance: .203 for the submissions and .396 for the UN reports.</li>
+<li>Average inter-cluster distance: .869.</li>
+<li>Average distance to K&amp;K: .213 from the submissions and .690 from the UN reports.</li>
+</ul>
+</li>
+<li><em>Qualitative comparison (AM pp. 11–12; Web Appendix 2).</em> The three corpora are compared on stakeholders, activities and outcomes:
+<ul>
+<li><em>Stakeholders.</em> The submissions and K&amp;K centre on consumers, customers and businesses. The UN reports address a wider set, such as governments, women and the environment.</li>
+<li><em>Activities.</em> The submissions and K&amp;K describe &quot;doing&quot; activities such as decisions, control and price. The UN reports favour advocacy and evaluative words such as enabling, encouraging and guidance.</li>
+<li><em>Outcomes.</em> The submissions and K&amp;K talk of final outcomes such as effects, value and results. The UN reports talk of intermediate, enabling ones such as engagement, education and growth.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Table 1 (AM pp. 9–10):</strong>
+<ul>
+<li><em>The framework.</em> A 2×2 that crosses whether marketing is good for the marketer with whether it is good for society, both in the long run. Its cells are Win-Win, Win-Lose, Lose-Win and Lose-Lose.</li>
+<li><em>The recommendation.</em> Research should study all four cells (AM p. 10).</li>
+<li><em>Not an analysis.</em> The editorial codes no documents into Table 1.</li>
+</ul>
+</li>
+<li><strong>Web Appendix 1</strong> lists the special-issue papers by topic, geography and method (AM pp. 7, 14, 16). We could not open it. The text names the main topics: sustainability and climate, poverty and development, health, and prosocial giving (AM p. 16).</li>
+<li><strong>What the editorial does not say</strong> (all decided by us; see Section 5):
+<ul>
+<li><em>Vocabulary.</em> Which corpus defines the 250 most frequent words, and whether word forms were merged.</li>
+<li><em>Embedding.</em> How the word2vec model was trained.</li>
+<li><em>Factors.</em> Whether factor scores were standardised.</li>
+<li><em>Document positions.</em> How documents are placed in the two-factor space.</li>
+<li><em>Distances.</em> Which distance is used, and whether an average distance is taken over pairs of documents or to a centroid.</li>
+<li><em>Textbook.</em> Whether K&amp;K is one document.</li>
+<li><em>Misfits.</em> How the four misfits split between corpora.</li>
+<li><em>Status questions.</em> How the 80% figure combines the two status questions.</li>
+</ul>
+</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/jm_board_survey.csv</code></td>
+<td>Survey platform export (wording paraphrased; open answers coded, text not shipped)</td>
+<td>response record</td>
+<td>47</td>
+</tr>
+<tr>
+<td><code>data/documents.csv</code></td>
+<td>Document register: submission-system export, UN publication list, textbook chapters</td>
+<td>document</td>
+<td>446</td>
+</tr>
+<tr>
+<td><code>data/document_term_counts.csv</code></td>
+<td>Document-term matrix after cleaning (long format, 390 retained word forms)</td>
+<td>document × term</td>
+<td>158,368</td>
+</tr>
+<tr>
+<td><code>data/term_vectors.csv</code></td>
+<td>word2vec output, 100 dimensions (long format; a stand-in, see Section 5)</td>
+<td>term × dimension</td>
+<td>39,000</td>
+</tr>
+<tr>
+<td><code>data/term_coding.csv</code></td>
+<td>Research assistant's coding of words into classes (stakeholder, activity, outcome, …)</td>
+<td>term</td>
+<td>390</td>
+</tr>
+<tr>
+<td><code>data/submission_coding.csv</code></td>
+<td><strong>Extension, not in the editorial:</strong> two coders place each submission in Table 1</td>
+<td>submission × coder</td>
+<td>478</td>
+</tr>
+<tr>
+<td><code>data/answer_key_documents.csv</code></td>
+<td><strong>Answer key, not raw data:</strong> each document's latent position, planted misfits, the resubmission link, true Table 1 cell</td>
+<td>document</td>
+<td>446</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  S[jm_board_survey.csv] --&gt;|keep complete records| SV[(&quot;survey figures, AM p. 2&quot;)]
+  D[documents.csv] --&gt;|drop withdrawn version, pool textbook chapters| L[document list]
+  C[document_term_counts.csv] --&gt;|pool counts, rank| TOP[250 most frequent terms]
+  V[term_vectors.csv] --&gt; PCA[&quot;PCA of 250 x 100 word vectors: 2 factors&quot;]
+  TOP --&gt; PCA
+  PCA --&gt; POS[&quot;document position = count-weighted mean of word factor scores&quot;]
+  C --&gt; POS
+  L --&gt; POS
+  POS --&gt; KM[(&quot;k-means k = 2, misfits and distances, fn. 5&quot;)]
+  T[term_coding.csv] --&gt; WA[(&quot;stakeholder, activity, outcome words by corpus, AM pp. 11-12&quot;)]
+  C --&gt; WA
+  SC[submission_coding.csv] --&gt;|agreement, reconcile| T1[(&quot;Table 1 cell shares, extension&quot;)]
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>jm_board_survey.csv</code></h4><p class="desc">One row per response record in the export of the February 2021 survey of the journal's Associate Editors and Advisory Board members (complete, partial and preview records).</p><p class="facts">Mimics: Online survey platform export (question wording paraphrased; open-ended answers coded by a research assistant, text not shipped) · One row = response record · 47 rows × 13 columns · 3 KB · <a href="data/jm_board_survey.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>response_id</th><th>submitted_at</th><th>status</th><th>role</th><th>q1_importance</th><th>q2_degree_addressed</th><th>q3_effectiveness</th><th>left_comment</th><th>comment_mapping</th><th>comment_value_laden</th><th>comment_rigor</th><th>comment_difficult_junior</th><th>comment_niche_journals</th></tr></thead><tbody><tr><td>R01</td><td>2021-02-05 09:00</td><td>preview</td><td class="na"></td><td>4</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>R02</td><td>2021-02-08 16:09</td><td>complete</td><td>Associate Editor</td><td>6</td><td>4</td><td>4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td>R03</td><td>2021-02-08 18:33</td><td>complete</td><td>Associate Editor</td><td>6</td><td>3</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>R04</td><td>2021-02-08 19:27</td><td>complete</td><td>Advisory Board</td><td>6</td><td>4</td><td>3</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>R05</td><td>2021-02-08 21:56</td><td>complete</td><td>Associate Editor</td><td>7</td><td>1</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>R06</td><td>2021-02-08 23:05</td><td>complete</td><td>Associate Editor</td><td>5</td><td>3</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>R07</td><td>2021-02-08 23:21</td><td>complete</td><td>Associate Editor</td><td>6</td><td>3</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>R08</td><td>2021-02-08 23:33</td><td>complete</td><td>Associate Editor</td><td>6</td><td>4</td><td>5</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>documents.csv</code></h4><p class="desc">One row per document in the text analysis: special-issue submissions, sampled UN reports on the Sustainable Development Goals, and textbook chapters.</p><p class="facts">Mimics: Document register kept by the analyst (submission system export, UN publication list, textbook) · One row = document · 446 rows × 12 columns · 36 KB · <a href="data/documents.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>doc_id</th><th>corpus</th><th>submission_status</th><th>primary_topic</th><th>primary_method</th><th>context_region</th><th>sdg_goal</th><th>publication_year</th><th>chapter_number</th><th>pages</th><th>n_tokens_clean</th><th>sdg_scope</th></tr></thead><tbody><tr><td>S001</td><td>BMBW submission</td><td>withdrawn</td><td>Prosocial behavior and giving</td><td>Qualitative or mixed</td><td>United States or Canada</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>13621</td><td class="na"></td></tr><tr><td>S002</td><td>BMBW submission</td><td>submitted</td><td>Health and well-being</td><td>Archival or secondary data</td><td>United States or Canada</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>5225</td><td class="na"></td></tr><tr><td>S003</td><td>BMBW submission</td><td>submitted</td><td>Health and well-being</td><td>Field experiment</td><td>United States or Canada</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>7625</td><td class="na"></td></tr><tr><td>S004</td><td>BMBW submission</td><td>submitted</td><td>Consumer protection and privacy</td><td>Qualitative or mixed</td><td>Emerging markets</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>9069</td><td class="na"></td></tr><tr><td>S005</td><td>BMBW submission</td><td>submitted</td><td>Sustainability and climate</td><td>Lab or online experiments</td><td>Europe</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>2942</td><td class="na"></td></tr><tr><td>S006</td><td>BMBW submission</td><td>submitted</td><td>Discrimination and inclusion</td><td>Lab or online experiments</td><td>United States or Canada</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>3685</td><td class="na"></td></tr><tr><td>S007</td><td>BMBW submission</td><td>submitted</td><td>Prosocial behavior and giving</td><td>Qualitative or mixed</td><td>United States or Canada</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>12172</td><td class="na"></td></tr><tr><td>S008</td><td>BMBW submission</td><td>submitted</td><td>Prosocial behavior and giving</td><td>Analytical model</td><td>Not specified</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td>9257</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>document_term_counts.csv</code></h4><p class="desc">One row per document and term with a non-zero count, after cleaning. Terms are surface forms: singular/plural and British/American spellings are not merged.</p><p class="facts">Mimics: Document-term matrix exported from the text-cleaning step (long format) · One row = document-term · 158,368 rows × 3 columns · 2.56 MB · <a href="data/document_term_counts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>doc_id</th><th>term</th><th>count</th></tr></thead><tbody><tr><td>S001</td><td>access</td><td>28</td></tr><tr><td>S001</td><td>action</td><td>23</td></tr><tr><td>S001</td><td>actions</td><td>4</td></tr><tr><td>S001</td><td>adopt</td><td>4</td></tr><tr><td>S001</td><td>adoption</td><td>9</td></tr><tr><td>S001</td><td>advertising</td><td>28</td></tr><tr><td>S001</td><td>advocacy</td><td>9</td></tr><tr><td>S001</td><td>agenda</td><td>16</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>term_vectors.csv</code></h4><p class="desc">One row per term and embedding dimension: the 100-dimensional word vectors of the trained word2vec model (long format; pivot to a terms x 100 matrix).</p><p class="facts">Mimics: Word-embedding model output (word2vec, 100 dimensions), stand-in for the unshareable text · One row = term-dimension · 39,000 rows × 3 columns · 0.75 MB · <a href="data/term_vectors.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>term</th><th>dim</th><th>value</th></tr></thead><tbody><tr><td>access</td><td>1</td><td>-0.118</td></tr><tr><td>access</td><td>2</td><td>-0.2711</td></tr><tr><td>access</td><td>3</td><td>-0.1373</td></tr><tr><td>access</td><td>4</td><td>-0.0848</td></tr><tr><td>access</td><td>5</td><td>-0.6051</td></tr><tr><td>access</td><td>6</td><td>0.0781</td></tr><tr><td>access</td><td>7</td><td>0.1972</td></tr><tr><td>access</td><td>8</td><td>0.2206</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>term_coding.csv</code></h4><p class="desc">One row per term: the analyst's coding of words into the classes used to compare corpora.</p><p class="facts">Mimics: Research assistant's coding sheet (Web Appendix 2 style comparison of stakeholders, activities, outcomes) · One row = term · 390 rows × 2 columns · 7 KB · <a href="data/term_coding.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>term</th><th>word_class</th></tr></thead><tbody><tr><td>access</td><td>outcome</td></tr><tr><td>action</td><td>activity</td></tr><tr><td>actions</td><td>activity</td></tr><tr><td>adopt</td><td>activity</td></tr><tr><td>adoption</td><td>activity</td></tr><tr><td>advertising</td><td>activity</td></tr><tr><td>advocacy</td><td>activity</td></tr><tr><td>agenda</td><td>activity</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>submission_coding.csv</code></h4><p class="desc">OPERATIONALISATION EXTENSION (not in the editorial): two coders place each submission in the editorial's Table 1 (good for the marketer x good for society).</p><p class="facts">Mimics: Double-coded content-analysis sheet · One row = submission-coder · 478 rows × 4 columns · 8 KB · <a href="data/submission_coding.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>doc_id</th><th>coder</th><th>marketer_outcome</th><th>society_outcome</th></tr></thead><tbody><tr><td>S002</td><td>A</td><td>good</td><td>unclear</td></tr><tr><td>S002</td><td>B</td><td>good</td><td>bad</td></tr><tr><td>S003</td><td>A</td><td>good</td><td>good</td></tr><tr><td>S003</td><td>B</td><td>good</td><td>good</td></tr><tr><td>S004</td><td>A</td><td>bad</td><td>bad</td></tr><tr><td>S004</td><td>B</td><td>bad</td><td>bad</td></tr><tr><td>S005</td><td>A</td><td>good</td><td>bad</td></tr><tr><td>S005</td><td>B</td><td>good</td><td>bad</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>answer_key_documents.csv</code></h4><p class="desc">ANSWER KEY (not raw data): latent positions used to generate each document's words.</p><p class="facts">Mimics: Not a real source: the known data-generating process · One row = document · 446 rows × 6 columns · 13 KB · <a href="data/answer_key_documents.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>doc_id</th><th>discourse_tilt</th><th>topic_tilt</th><th>boundary_document</th><th>resubmitted_as</th><th>true_table1_cell</th></tr></thead><tbody><tr><td>S001</td><td>-0.6118</td><td>-0.5278</td><td>0</td><td>S007</td><td class="na"></td></tr><tr><td>S002</td><td>-0.5692</td><td>-0.8655</td><td>0</td><td class="na"></td><td>Win-Win</td></tr><tr><td>S003</td><td>-0.5543</td><td>-0.981</td><td>0</td><td class="na"></td><td>Win-Win</td></tr><tr><td>S004</td><td>-0.5181</td><td>0.0742</td><td>0</td><td class="na"></td><td>Lose-Lose</td></tr><tr><td>S005</td><td>-0.46</td><td>0.9897</td><td>0</td><td class="na"></td><td>Win-Lose</td></tr><tr><td>S006</td><td>-0.4764</td><td>-0.4804</td><td>0</td><td class="na"></td><td>Win-Win</td></tr><tr><td>S007</td><td>-0.6118</td><td>-0.5278</td><td>0</td><td class="na"></td><td>Win-Win</td></tr><tr><td>S008</td><td>-0.6176</td><td>-0.6591</td><td>0</td><td class="na"></td><td>Win-Lose</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<p>Rows marked <em>our reading</em> fill a gap in the editorial; the alternatives are part of Exercise 3.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Survey sample (n = 44)</td>
+<td>Keep <code>status == &quot;complete&quot;</code> in <code>jm_board_survey</code>.</td>
+<td>AM p. 2</td>
+</tr>
+<tr>
+<td>Importance of better-world research</td>
+<td>Mean of <code>q1_importance</code>; share with <code>q1_importance == 7</code>.</td>
+<td>AM p. 2</td>
+</tr>
+<tr>
+<td>Status of the field (Q2, Q3)</td>
+<td>Shares with <code>q2_degree_addressed &lt;= 4</code> and <code>q3_effectiveness &lt;= 4</code>. Also try both and either.</td>
+<td>AM p. 2</td>
+</tr>
+<tr>
+<td>Number of submissions (239)</td>
+<td>Count <code>corpus == &quot;BMBW submission&quot;</code> with <code>submission_status == &quot;submitted&quot;</code>.</td>
+<td>AM p. 3</td>
+</tr>
+<tr>
+<td>The 250 most frequent words</td>
+<td>Drop the withdrawn version. Sum <code>count</code> by <code>term</code> over all three corpora and keep the top 250 (<em>our reading</em>).</td>
+<td>fn. 5</td>
+</tr>
+<tr>
+<td>Two word factors</td>
+<td>1. Pivot <code>term_vectors</code> to a terms × 100 matrix and keep the 250 terms.<br>2. Centre each column and run principal components.<br>3. Keep two components and standardise each to unit variance across the 250 words (<em>our reading</em>).</td>
+<td>fn. 5</td>
+</tr>
+<tr>
+<td>Document positions</td>
+<td>For each document, take the count-weighted mean of its words' factor scores, using only the 250 words (<em>our reading</em>). Pool the 22 textbook chapters into one K&amp;K document first.</td>
+<td>fn. 5</td>
+</tr>
+<tr>
+<td>Clusters and misfits</td>
+<td>1. Run k-means with k = 2 and many random starts on the 239 submissions and 184 UN reports.<br>2. A misfit is a document in the cluster dominated by the other corpus.</td>
+<td>fn. 5</td>
+</tr>
+<tr>
+<td>Intra-, inter- and K&amp;K distances</td>
+<td>Mean pairwise Euclidean distance between documents in factor space (<em>our reading</em>):<br>• within submissions;<br>• within UN reports;<br>• between the two corpora;<br>• from each submission, and from each UN report, to the K&amp;K point.</td>
+<td>fn. 5</td>
+</tr>
+<tr>
+<td>Stakeholders, activities, outcomes</td>
+<td>1. Join <code>term_coding</code> to the counts.<br>2. Within each word class, compute each term's share of the class's tokens by corpus.<br>3. List the top terms.</td>
+<td>AM pp. 11–12; Web Appendix 2</td>
+</tr>
+<tr>
+<td>Table 1 cell (extension)</td>
+<td>1. For each dimension (marketer, society), compute coder agreement and Cohen's kappa.<br>2. Reconcile the two coders by a rule you state.<br>3. Cross-tabulate the four cells.</td>
+<td>AM pp. 9–10, Table 1</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li>
+<p><strong>The survey export has 47 records, not 44.</strong></p>
+<ul>
+<li>44 are complete.</li>
+<li>2 are partial: the respondent stopped after the first question, so Q2 and Q3 are blank.</li>
+<li>1 is the administrator's preview run, dated before the launch.</li>
+</ul>
+<p>Keep everything and the mean importance falls to 6.30, with 59.6% at 7. The editorial's 60% claim then fails.</p>
+</li>
+<li>
+<p><strong>The 80% claim has several readings.</strong> In the complete records:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Reading</th>
+<th>Share at 4 or below</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q2 alone</td>
+<td>84.1%</td>
+</tr>
+<tr>
+<td>Q3 alone</td>
+<td>81.8%</td>
+</tr>
+<tr>
+<td>Both questions</td>
+<td>77.3%</td>
+</tr>
+<tr>
+<td>Either question</td>
+<td>88.6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only some readings pass 80%.</p>
+</li>
+<li>
+<p><strong>The submission export lists 240 manuscripts.</strong> One was withdrawn and later resubmitted under a new number. The withdrawn version is still listed (<code>submission_status = &quot;withdrawn&quot;</code>), and its word counts are almost identical to its twin's. Drop it to get 239.</p>
+</li>
+<li>
+<p><strong>Terms are word forms, not lemmas.</strong></p>
+<ul>
+<li>Singular and plural are separate rows (consumer, consumers), and so are American and British spellings (behavior, behaviour; program, programme; organization, organisation; mobilize, mobilise).</li>
+<li>UN reports mostly use British spelling. The textbook never does.</li>
+<li>Footnote 5 only says that the text was cleaned and pre-processed. Whether to merge forms is your call, and it changes which words make the top 250.</li>
+</ul>
+</li>
+<li>
+<p><strong>The textbook arrives as 22 chapters</strong>, but the editorial treats K&amp;K as one document.</p>
+<ul>
+<li>Pooling the chapters gives the canonical K&amp;K distances.</li>
+<li>Averaging distances over chapters raises the submission–K&amp;K distance from .211 to .233.</li>
+<li>The last two chapters lean towards society-oriented language.</li>
+</ul>
+</li>
+<li>
+<p><strong>UN reports differ widely in length</strong>, from 4 to about 200 pages. Short reports have noisy word profiles. Reports that cover several goals have a blank <code>sdg_goal</code> and <code>sdg_scope = &quot;several goals&quot;</code>.</p>
+</li>
+<li>
+<p><strong>The count file keeps only the 390 most common word forms.</strong></p>
+<ul>
+<li><code>n_tokens_clean</code> counts all tokens after cleaning, so shares computed from the count file are shares of the retained vocabulary.</li>
+<li>Nearly every retained word appears in nearly every document. Presence/absence (binary) weights therefore carry almost no signal: the clusters collapse.</li>
+</ul>
+</li>
+<li>
+<p><strong>Factor signs and scales are arbitrary.</strong></p>
+<ul>
+<li>Your factor 1 may point the opposite way from ours; distances do not change.</li>
+<li>The scale does matter. With raw rather than standardised factor scores, the inter-cluster distance is 1.23 instead of .86.</li>
+<li>The editorial reports distances without units, so you cannot tell which scale it used.</li>
+</ul>
+</li>
+<li>
+<p><strong>Two coders, imperfect agreement (extension file).</strong></p>
+<ul>
+<li>Agreement is 85% on the marketer dimension and 82% on the society dimension, with kappa .68 and .62.</li>
+<li>Some codes are <code>unclear</code>.</li>
+<li>The two coders agree on both dimensions for 163 of 239 submissions.</li>
+</ul>
+</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<p>The checks below use the files as shipped (seed 20270211) and the canonical pipeline in Section 3.</p>
+<ul>
+<li>
+<p><strong>Matched to the editorial, exactly:</strong></p>
+<ul>
+<li><em>Survey.</em> n = 44 complete records; mean importance 6.34; 61.4% at 7. At 4 or below: 84.1% on Q2 and 81.8% on Q3 (AM p. 2).</li>
+<li><em>Counts.</em> 239 submissions (AM p. 3) and 184 UN reports (AM p. 11).</li>
+<li><em>Vectors.</em> 100-dimensional, with the top 250 words used (fn. 5).</li>
+</ul>
+</li>
+<li>
+<p><strong>Matched to the editorial, approximately (fn. 5):</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statistic</th>
+<th>Ours (shipped seed)</th>
+<th>10 generator seeds: mean (range)</th>
+<th>Editorial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Misfits</td>
+<td>4</td>
+<td>4 in every seed</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Intra-cluster, submissions</td>
+<td>.199</td>
+<td>.193 (.180–.199)</td>
+<td>.203</td>
+</tr>
+<tr>
+<td>Intra-cluster, UN reports</td>
+<td>.384</td>
+<td>.397 (.374–.466)</td>
+<td>.396</td>
+</tr>
+<tr>
+<td>Inter-cluster</td>
+<td>.857</td>
+<td>.865 (.829–.891)</td>
+<td>.869</td>
+</tr>
+<tr>
+<td>Submissions to K&amp;K</td>
+<td>.211</td>
+<td>.225 (.210–.244)</td>
+<td>.213</td>
+</tr>
+<tr>
+<td>UN reports to K&amp;K</td>
+<td>.703</td>
+<td>.695 (.650–.746)</td>
+<td>.690</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>
+<p><em>Robustness of the canonical results.</em> They barely move when you merge word forms, use the top 100, 150 or all 390 words, or keep the withdrawn duplicate. They do move when you change the scale or the distance definition: centroid distances are .144, .267 and .792.</p>
+</li>
+<li>
+<p><em>Qualitative patterns (AM pp. 11–12).</em> The top words in each class follow the editorial's examples:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Word class</th>
+<th>Submissions and K&amp;K</th>
+<th>UN reports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stakeholders</td>
+<td>consumer, customer, firm/business</td>
+<td>environment, country, women, government</td>
+</tr>
+<tr>
+<td>Activities</td>
+<td>marketing, control, product, decision, price</td>
+<td>support, ensure, guidance, encourage, policy</td>
+</tr>
+<tr>
+<td>Outcomes</td>
+<td>effect, behavior, sales, results, value</td>
+<td>education, access, growth, engagement, progress</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Built-in relationships (direction only):</strong></p>
+<ul>
+<li>
+<p>Word frequencies depend on two latent document positions:</p>
+<ul>
+<li>a marketing-versus-development axis;</li>
+<li>a people/health-versus-environment/economy axis.</li>
+</ul>
+<p>Submissions and the textbook sit at the marketing end and UN reports at the development end. The textbook sits slightly towards the UN reports.</p>
+</li>
+<li>
+<p>Submissions spread about equally along both factors (SD .11 and .12). UN reports spread mostly along the topic factor (SD .32, against .10 on the first), from health goals to climate and ocean goals.</p>
+</li>
+<li>
+<p>Two submissions written in policy-report language and two UN reports written in plain business language are planted on the other corpus's side. They are the four misfits.</p>
+</li>
+<li>
+<p>Method words are more frequent in submissions, UN boilerplate in UN reports and textbook concepts in the textbook.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Assumed (the editorial is silent):</strong></p>
+<ul>
+<li><em>Survey.</em>
+<ul>
+<li>The full answer distributions behind the four statistics.</li>
+<li>The split of 34 Associate Editors and 10 Advisory Board members.</li>
+<li>The launch date, the partial and preview records, and the answer anchors.</li>
+<li>The coding of the open answers. Its codes follow the editorial's &quot;assumptions&quot; (AM pp. 11–15), and the shares are invented.</li>
+</ul>
+</li>
+<li><em>Documents.</em>
+<ul>
+<li>Document lengths, and the methods and regions of submissions (Web Appendix 1 was not available). The four main submission topics follow AM p. 16; their shares and the other categories are invented.</li>
+<li>SDG coverage and publication years of the UN reports, and the textbook's 22 chapters.</li>
+</ul>
+</li>
+<li><em>Text pipeline.</em>
+<ul>
+<li>The vocabulary of about 280 lemmas (390 forms) and each word's position.</li>
+<li>The word vectors. These are a stand-in, not a trained model: two semantic axes plus noise in 100 dimensions. The two factors explain 18% of the variance of the 250 × 100 matrix; the editorial does not report this figure.</li>
+<li>The document placement and distance definitions in Section 3.</li>
+</ul>
+</li>
+<li><em>Extension.</em> The whole Table 1 file, including the true cell shares (about half Win-Win) and the coders' error rates. It is invented to make the framework measurable, not taken from the editorial.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li>
+<p><strong>Read first.</strong> Read AM pp. 1–3 and pp. 11–12 with footnotes 3–5.</p>
+<ul>
+<li>List every number the editorial reports from data.</li>
+<li>For each, write down the decisions an analyst must make that the text leaves open: which records count, which words, how documents are placed, which distance.</li>
+<li>Compare your list with Section 1.</li>
+</ul>
+</li>
+<li>
+<p><strong>Rebuild the survey figures.</strong> Reproduce the four survey statistics on AM p. 2 from <code>jm_board_survey.csv</code>.</p>
+<ul>
+<li>What happens if you keep the partial and preview records?</li>
+<li>Which reading of the 80% claim did you use, and does the claim survive the others?</li>
+<li>The authors call the sample select (AM p. 2). What can a 44-person, board-only survey tell us about &quot;the field&quot;, and what can it not tell us?</li>
+</ul>
+</li>
+<li>
+<p><strong>Rebuild footnote 5.</strong> Follow Section 3 to get the two factors, the clusters, the misfits and the five distances, then compare them with fn. 5. Change one choice at a time:</p>
+<ul>
+<li>merging word forms;</li>
+<li>the size of the vocabulary;</li>
+<li>pooling the textbook versus averaging over chapters;</li>
+<li>standardised versus raw factor scores;</li>
+<li>pairwise versus centroid distances;</li>
+<li>counts versus presence weights.</li>
+</ul>
+<p>Tabulate which results survive. Which of the editorial's conclusions depend on choices it does not report?</p>
+</li>
+<li>
+<p><strong>Interpret the factors.</strong> Which words sit at the extremes of each factor, and what do the factors mean?</p>
+<ul>
+<li>Reproduce the stakeholder, activity and outcome comparison (AM pp. 11–12) with <code>term_coding.csv</code>.</li>
+<li>The editorial reads the gap as a difference in language. What evidence would separate a difference in language from a difference in topics (the second factor)?</li>
+</ul>
+</li>
+<li>
+<p><strong>Find the outliers.</strong></p>
+<ul>
+<li>Which four documents fall in the other corpus's cluster? Look up their topics and goals in <code>documents.csv</code>.</li>
+<li>Find the withdrawn duplicate by the cosine similarity of word profiles.</li>
+<li>Check both answers against <code>answer_key_documents.csv</code>.</li>
+<li>Then explain why a count of four misfits says little about overlap when the k-means boundary is drawn from the same data.</li>
+</ul>
+</li>
+<li>
+<p><strong>Operationalise Table 1 (extension).</strong> Table 1 (AM pp. 9–10) is a framework, not an analysis.</p>
+<ul>
+<li>Using <code>submission_coding.csv</code>, compute agreement and Cohen's kappa for each dimension.</li>
+<li>Reconcile the two coders and tabulate the four cells.</li>
+<li>Compare with the true cells in the answer key: how much do coder errors move the Win-Win share?</li>
+<li>Finally, turn the recommendation to study all four cells (AM p. 10) into a claim you could test on a sample of published papers, and say what data you would need.</li>
+</ul>
+</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic (seed 20270211, about 1 second); requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>jm_board_survey.csv</code></summary><div class="inner">
+<p>One row per response record in the export of the February 2021 survey of the journal's Associate Editors and Advisory Board members (complete, partial and preview records).</p>
+<ul>
+<li><strong>Mimics:</strong> Online survey platform export (question wording paraphrased; open-ended answers coded by a research assistant, text not shipped)</li>
+<li><strong>Unit of observation:</strong> response record</li>
+<li><strong>Unique key:</strong> <code>response_id</code></li>
+<li><strong>Rows × columns:</strong> 47 × 13</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>response_id</code></td>
+<td>Synthetic response identifier (in order of submission)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (R01 … R47)</td>
+</tr>
+<tr>
+<td><code>submitted_at</code></td>
+<td>Time the record was submitted</td>
+<td>YYYY-MM-DD HH:MM</td>
+<td>date</td>
+<td>0</td>
+<td>2021-02-05 09:00 to 2021-02-22 16:33</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>Record status in the export</td>
+<td>complete / partial (stopped after the first question) / preview (administrator's test run)</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: complete (44), partial (2), preview (1)</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>Board role (missing for the preview run)</td>
+<td>Associate Editor / Advisory Board</td>
+<td>text</td>
+<td>2.1%</td>
+<td>2 distinct; most common: Associate Editor (35), Advisory Board (11)</td>
+</tr>
+<tr>
+<td><code>q1_importance</code></td>
+<td>Importance of better-world research for the marketing discipline (wording paraphrased)</td>
+<td>1-7 (higher = more important; anchors assumed)</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 6.298, sd 1.041, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>q2_degree_addressed</code></td>
+<td>Extent to which marketing research has covered better-world topics so far (wording paraphrased)</td>
+<td>1-7 (higher = more; anchors assumed)</td>
+<td>integer</td>
+<td>4.3%</td>
+<td>mean 3.333, sd 1.187, range [1, 6]</td>
+</tr>
+<tr>
+<td><code>q3_effectiveness</code></td>
+<td>How well marketing research has dealt with better-world topics so far (wording paraphrased)</td>
+<td>1-7 (higher = better; anchors assumed)</td>
+<td>integer</td>
+<td>4.3%</td>
+<td>mean 3.489, sd 1.121, range [1, 6]</td>
+</tr>
+<tr>
+<td><code>left_comment</code></td>
+<td>Respondent wrote an open-ended comment</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.489</td>
+</tr>
+<tr>
+<td><code>comment_mapping</code></td>
+<td>Comment: better-world topics do not fit marketing's usual concepts</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.128</td>
+</tr>
+<tr>
+<td><code>comment_value_laden</code></td>
+<td>Comment: such work is driven by values more than by science</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.043</td>
+</tr>
+<tr>
+<td><code>comment_rigor</code></td>
+<td>Comment: such work is seen as less rigorous</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.128</td>
+</tr>
+<tr>
+<td><code>comment_difficult_junior</code></td>
+<td>Comment: such work is hard to do, above all early in a career</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.191</td>
+</tr>
+<tr>
+<td><code>comment_niche_journals</code></td>
+<td>Comment: such work is placed only in specialised journals</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.149</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>documents.csv</code></summary><div class="inner">
+<p>One row per document in the text analysis: special-issue submissions, sampled UN reports on the Sustainable Development Goals, and textbook chapters.</p>
+<ul>
+<li><strong>Mimics:</strong> Document register kept by the analyst (submission system export, UN publication list, textbook)</li>
+<li><strong>Unit of observation:</strong> document</li>
+<li><strong>Unique key:</strong> <code>doc_id</code></li>
+<li><strong>Rows × columns:</strong> 446 × 12</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>doc_id</code></td>
+<td>Synthetic document identifier (S = submission, U = UN report, T = textbook chapter)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>446 distinct (S001 … U184)</td>
+</tr>
+<tr>
+<td><code>corpus</code></td>
+<td>Corpus</td>
+<td>BMBW submission / UN SDG report / Textbook chapter</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: BMBW submission (240), UN SDG report (184), Textbook chapter (22)</td>
+</tr>
+<tr>
+<td><code>submission_status</code></td>
+<td>Status in the submission system (submissions only)</td>
+<td>submitted / withdrawn</td>
+<td>text</td>
+<td>46.2%</td>
+<td>2 distinct; most common: submitted (239), withdrawn (1)</td>
+</tr>
+<tr>
+<td><code>primary_topic</code></td>
+<td>Submission's primary topic (submissions only; assumed categories)</td>
+<td></td>
+<td>text</td>
+<td>46.2%</td>
+<td>8 distinct; most common: Sustainability and climate (50), Prosocial behavior and giving (39), Poverty and development (39)</td>
+</tr>
+<tr>
+<td><code>primary_method</code></td>
+<td>Submission's primary method (submissions only; assumed categories)</td>
+<td></td>
+<td>text</td>
+<td>46.2%</td>
+<td>6 distinct; most common: Lab or online experiments (87), Archival or secondary data (43), Field experiment (37)</td>
+</tr>
+<tr>
+<td><code>context_region</code></td>
+<td>Where the submission's data come from (submissions only)</td>
+<td></td>
+<td>text</td>
+<td>46.2%</td>
+<td>5 distinct; most common: United States or Canada (117), Emerging markets (45), Europe (34)</td>
+</tr>
+<tr>
+<td><code>sdg_goal</code></td>
+<td>Sustainable Development Goal addressed; missing for submissions, textbook and multi-goal reports</td>
+<td>1-17</td>
+<td>integer</td>
+<td>68.2%</td>
+<td>mean 8.761, sd 5.012, range [1, 17]</td>
+</tr>
+<tr>
+<td><code>publication_year</code></td>
+<td>Publication year (UN reports, textbook)</td>
+<td></td>
+<td>integer</td>
+<td>53.8%</td>
+<td>mean 2,017.5, sd 2.32, range [2,012, 2,020]</td>
+</tr>
+<tr>
+<td><code>chapter_number</code></td>
+<td>Textbook chapter number</td>
+<td></td>
+<td>integer</td>
+<td>95.1%</td>
+<td>mean 11.5, sd 6.494, range [1, 22]</td>
+</tr>
+<tr>
+<td><code>pages</code></td>
+<td>Length of the UN report</td>
+<td>pages</td>
+<td>integer</td>
+<td>58.7%</td>
+<td>mean 40.163, sd 35.791, range [4, 203]</td>
+</tr>
+<tr>
+<td><code>n_tokens_clean</code></td>
+<td>Tokens after cleaning (stop words removed), all words, not only the terms in document_term_counts.csv</td>
+<td>tokens</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 7,772.7, sd 4,705.8, range [568, 43,222]</td>
+</tr>
+<tr>
+<td><code>sdg_scope</code></td>
+<td>Whether a UN report addresses one goal or several</td>
+<td>single goal / several goals</td>
+<td>text</td>
+<td>58.7%</td>
+<td>2 distinct; most common: single goal (142), several goals (42)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>document_term_counts.csv</code></summary><div class="inner">
+<p>One row per document and term with a non-zero count, after cleaning. Terms are surface forms: singular/plural and British/American spellings are not merged.</p>
+<ul>
+<li><strong>Mimics:</strong> Document-term matrix exported from the text-cleaning step (long format)</li>
+<li><strong>Unit of observation:</strong> document-term</li>
+<li><strong>Unique key:</strong> <code>doc_id</code>, <code>term</code></li>
+<li><strong>Rows × columns:</strong> 158,368 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>doc_id</code></td>
+<td>Document identifier (links documents.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>446 distinct (S001 … U184)</td>
+</tr>
+<tr>
+<td><code>term</code></td>
+<td>Cleaned word (surface form)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>390 distinct (access … youth)</td>
+</tr>
+<tr>
+<td><code>count</code></td>
+<td>Number of occurrences in the document</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.804, sd 12.641, range [1, 473]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>term_vectors.csv</code></summary><div class="inner">
+<p>One row per term and embedding dimension: the 100-dimensional word vectors of the trained word2vec model (long format; pivot to a terms x 100 matrix).</p>
+<ul>
+<li><strong>Mimics:</strong> Word-embedding model output (word2vec, 100 dimensions), stand-in for the unshareable text</li>
+<li><strong>Unit of observation:</strong> term-dimension</li>
+<li><strong>Unique key:</strong> <code>term</code>, <code>dim</code></li>
+<li><strong>Rows × columns:</strong> 39,000 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>term</code></td>
+<td>Cleaned word (surface form; links document_term_counts.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>390 distinct (access … youth)</td>
+</tr>
+<tr>
+<td><code>dim</code></td>
+<td>Embedding dimension</td>
+<td>1-100</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>100 distinct (1 … 100)</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>Coordinate of the term on the dimension</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.003, sd 0.395, range [-1.887, 1.578]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>term_coding.csv</code></summary><div class="inner">
+<p>One row per term: the analyst's coding of words into the classes used to compare corpora.</p>
+<ul>
+<li><strong>Mimics:</strong> Research assistant's coding sheet (Web Appendix 2 style comparison of stakeholders, activities, outcomes)</li>
+<li><strong>Unit of observation:</strong> term</li>
+<li><strong>Unique key:</strong> <code>term</code></li>
+<li><strong>Rows × columns:</strong> 390 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>term</code></td>
+<td>Cleaned word (surface form)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>390 distinct (access … youth)</td>
+</tr>
+<tr>
+<td><code>word_class</code></td>
+<td>Word class</td>
+<td>stakeholder / activity / outcome / topic / method / concept / boilerplate / general</td>
+<td>text</td>
+<td>0</td>
+<td>8 distinct; most common: activity (91), stakeholder (71), topic (68)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>submission_coding.csv</code></summary><div class="inner">
+<p>OPERATIONALISATION EXTENSION (not in the editorial): two coders place each submission in the editorial's Table 1 (good for the marketer x good for society).</p>
+<ul>
+<li><strong>Mimics:</strong> Double-coded content-analysis sheet</li>
+<li><strong>Unit of observation:</strong> submission-coder</li>
+<li><strong>Unique key:</strong> <code>doc_id</code>, <code>coder</code></li>
+<li><strong>Rows × columns:</strong> 478 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>doc_id</code></td>
+<td>Submission identifier (links documents.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>239 distinct (S002 … S240)</td>
+</tr>
+<tr>
+<td><code>coder</code></td>
+<td>Coder</td>
+<td>A / B</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (A … B)</td>
+</tr>
+<tr>
+<td><code>marketer_outcome</code></td>
+<td>Long-run outcome of the studied marketing action for the marketer</td>
+<td>good / bad / unclear</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: good (308), bad (155), unclear (15)</td>
+</tr>
+<tr>
+<td><code>society_outcome</code></td>
+<td>Long-run outcome of the studied marketing action for society</td>
+<td>good / bad / unclear</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: good (312), bad (146), unclear (20)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>answer_key_documents.csv</code></summary><div class="inner">
+<p>ANSWER KEY (not raw data): latent positions used to generate each document's words.</p>
+<ul>
+<li><strong>Mimics:</strong> Not a real source: the known data-generating process</li>
+<li><strong>Unit of observation:</strong> document</li>
+<li><strong>Unique key:</strong> <code>doc_id</code></li>
+<li><strong>Rows × columns:</strong> 446 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>doc_id</code></td>
+<td>Document identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>446 distinct (S001 … U184)</td>
+</tr>
+<tr>
+<td><code>discourse_tilt</code></td>
+<td>Latent position from marketing (negative) to development (positive) language</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.054, sd 0.517, range [-0.799, 0.822]</td>
+</tr>
+<tr>
+<td><code>topic_tilt</code></td>
+<td>Latent position from people/health (negative) to environment/economy (positive) topics</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.03, sd 0.815, range [-2.87, 3.462]</td>
+</tr>
+<tr>
+<td><code>boundary_document</code></td>
+<td>Written in the other corpus's register on purpose</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.009</td>
+</tr>
+<tr>
+<td><code>resubmitted_as</code></td>
+<td>For the withdrawn earlier version: the manuscript it was resubmitted as</td>
+<td></td>
+<td>text</td>
+<td>99.8%</td>
+<td>1 distinct; most common: S007 (1)</td>
+</tr>
+<tr>
+<td><code>true_table1_cell</code></td>
+<td>True Table 1 cell (submissions only)</td>
+<td>Win-Win / Win-Lose / Lose-Win / Lose-Lose</td>
+<td>text</td>
+<td>46.4%</td>
+<td>4 distinct; most common: Win-Win (123), Lose-Win (50), Win-Lose (42)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../d_katsikeas_et_al_2016/index.html"><span class="label">← Previous</span>Katsikeas, Morgan, Leonidou &amp; Hult (2016)</a>
+<a href="../../02_marketing_meets_wall_street/a_srivastava_shervani_fahey_1998/index.html" style="text-align:right"><span class="label">Next →</span>Srivastava, Shervani &amp; Fahey (1998)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

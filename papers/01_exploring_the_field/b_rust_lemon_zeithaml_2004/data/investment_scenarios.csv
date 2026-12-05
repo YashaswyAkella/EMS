@@ -1,0 +1,5 @@
+scenario_id,industry,brand,expenditure,items_shifted,rating_shift,region,investment_usd,note
+T5_1,airlines,Airline_A,Upgrade of the coach passenger cabin (more legroom),s_cabin,0.2,national,70000000,Shift is in a quality sub-driver; translate it into the quality driver before using the model
+T5_2,facial_tissues,Tissue_A,Advertising campaign,b_ad_attention,0.3,national,45000000,
+T5_3,airlines,Airline_B,Corporate ethics programme,b_ethics,0.1,national,50000000,
+T5_4,grocery,Grocery_A,Loyalty programme improvements,r_loyalty_invest;r_preferential,0.5,local,100000,Both loyalty-programme items shift by the stated amount

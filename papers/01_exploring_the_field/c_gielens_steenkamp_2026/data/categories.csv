@@ -1,0 +1,86 @@
+category_code,category_name,product_type,in_extract,volume_unit,n_countries_tracked
+COF,Coffee,Food and beverages,1,kg,32
+CSD,Carbonated soft drinks,Food and beverages,1,l,34
+LAU,Laundry detergents,Household care,1,kg or l,31
+TPA,Toothpaste,Personal care,1,l or kg,34
+TEA,Tea,Food and beverages,0,,34
+WAT,Bottled water,Food and beverages,0,,21
+JUI,Fruit juices and nectars,Food and beverages,0,,29
+ENE,Energy drinks,Food and beverages,0,,30
+BEE,Beer,Food and beverages,0,,27
+RTD,Ready-to-drink tea and coffee,Food and beverages,0,,26
+MIL,Milk,Food and beverages,0,,20
+YOG,Yogurt,Food and beverages,0,,24
+CHE,Cheese,Food and beverages,0,,25
+BUT,Butter,Food and beverages,0,,14
+MAR,Margarine and spreads,Food and beverages,0,,15
+CRM,Cream,Food and beverages,0,,27
+EGG,Eggs,Food and beverages,0,,21
+CER,Breakfast cereals,Food and beverages,0,,30
+BRD,Packaged bread,Food and beverages,0,,19
+BIS,Biscuits,Food and beverages,0,,24
+CRA,Crackers,Food and beverages,0,,25
+CHO,Chocolate confectionery,Food and beverages,0,,31
+SUG,Sugar confectionery,Food and beverages,0,,20
+GUM,Chewing gum,Food and beverages,0,,17
+ICE,Ice cream,Food and beverages,0,,14
+SNK,Savory snacks,Food and beverages,0,,31
+NUT,Nuts,Food and beverages,0,,17
+PAS,Pasta,Food and beverages,0,,34
+RIC,Rice,Food and beverages,0,,26
+NOO,Instant noodles,Food and beverages,0,,15
+FLO,Flour,Food and beverages,0,,23
+SGR,Sugar,Food and beverages,0,,24
+OIL,Cooking oil,Food and beverages,0,,26
+SAU,Cooking sauces,Food and beverages,0,,21
+KET,Ketchup,Food and beverages,0,,33
+MAY,Mayonnaise,Food and beverages,0,,27
+SOU,Soups,Food and beverages,0,,14
+CVE,Canned vegetables,Food and beverages,0,,15
+CFI,Canned fish,Food and beverages,0,,16
+FVE,Frozen vegetables,Food and beverages,0,,14
+FRM,Frozen ready meals,Food and beverages,0,,26
+PMT,Processed meat,Food and beverages,0,,15
+BAB,Baby food,Food and beverages,0,,19
+INF,Infant formula,Food and beverages,0,,14
+DOG,Dog food,Food and beverages,0,,26
+CAT,Cat food,Food and beverages,0,,32
+JAM,Jams and honey,Food and beverages,0,,22
+SPR,Sweet spreads,Food and beverages,0,,26
+COC,Cocoa drinks,Food and beverages,0,,17
+PMK,Powdered milk,Food and beverages,0,,15
+SEA,Seasonings,Food and beverages,0,,15
+BOU,Bouillon,Food and beverages,0,,18
+DES,Desserts,Food and beverages,0,,27
+BAR,Cereal bars,Food and beverages,0,,23
+CRE,Coffee creamers,Food and beverages,0,,21
+SOF,Fabric softeners,Household care,0,,15
+DSH,Dishwashing liquids,Household care,0,,25
+ADW,Automatic dishwashing,Household care,0,,14
+SUR,Surface cleaners,Household care,0,,34
+TOI,Toilet cleaners,Household care,0,,16
+BLE,Bleach,Household care,0,,22
+AIR,Air fresheners,Household care,0,,26
+INS,Insecticides,Household care,0,,23
+TIS,Toilet tissue,Household care,0,,15
+KIT,Kitchen towels,Household care,0,,24
+FAC,Facial tissues,Household care,0,,17
+BAG,Refuse bags,Household care,0,,33
+TBR,Toothbrushes,Personal care,0,,33
+MOU,Mouthwash,Personal care,0,,27
+SHA,Shampoo,Personal care,0,,23
+CON,Hair conditioner,Personal care,0,,28
+SHO,Shower gel,Personal care,0,,24
+SOA,Bar soap,Personal care,0,,19
+DEO,Deodorants,Personal care,0,,16
+BOD,Body lotion,Personal care,0,,20
+FCE,Facial care,Personal care,0,,14
+HCO,Hair colorants,Personal care,0,,34
+HST,Hair styling,Personal care,0,,31
+RAZ,Razors and blades,Personal care,0,,16
+SHV,Shaving preparations,Personal care,0,,20
+FEM,Feminine hygiene,Personal care,0,,18
+DIA,Baby diapers,Personal care,0,,26
+WIP,Baby wipes,Personal care,0,,30
+SUN,Sun care,Personal care,0,,28
+HSO,Liquid hand soap,Personal care,0,,31

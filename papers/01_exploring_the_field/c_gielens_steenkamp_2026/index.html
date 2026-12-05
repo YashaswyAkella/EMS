@@ -1,0 +1,2314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gielens &amp; Steenkamp (2026): The Evolution of Marketing-Mix Effectiveness · EMS</title>
+<meta name="description" content="Gielens &amp; Steenkamp (2026): The Evolution of Marketing-Mix Effectiveness. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Gielens &amp; Steenkamp (2026)</nav>
+<article class="content">
+<h1>Gielens &amp; Steenkamp (2026): The Evolution of Marketing-Mix Effectiveness</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/01_exploring_the_field/c_gielens_steenkamp_2026/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/01_exploring_the_field/c_gielens_steenkamp_2026" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Gielens, K., &amp; Steenkamp, J.-B. E. M. (2026). An investigation into the evolution of marketing-mix effectiveness: An empirics-first approach. <em>Journal of Marketing, 90</em>(4), 165–191. <a href="https://doi.org/10.1177/00222429251412261" target="_blank" rel="noopener">https://doi.org/10.1177/00222429251412261</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Exploring the Field of Marketing Strategy (Sessions 1–2)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (household-panel purchases in 34 countries; rolling-window elasticities, brand-level trends, then a moderator regression)</td>
+</tr>
+<tr>
+<td><strong>Source status</strong></td>
+<td><strong>Built from the open-access HTML full text (CC BY 4.0).</strong> The HTML has no page numbers, so the pointers below name sections, tables, equations and footnotes. <strong>Web Appendices A–C</strong> (country coverage, category coverage, summary statistics and correlations) <strong>were not consulted</strong>, and neither were Web Appendices D–I. This version replaces one built from the abstract alone; Section 1 ends with what changed.</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>A &quot;brand&quot; is one brand in one category and one country, observed weekly. Eq. 1 is estimated per brand and 130-week window, Eq. 2 per brand, Eq. 3 across brands. Here: SKU × week purchase records (raw) → brand × week series → brand × window elasticities → one trend per brand and instrument</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>18 CSV files, 816,222 rows in total: 15 raw files (789,416 rows) plus 3 answer keys (26,806 rows); see <a href="#data-dictionary">DATA_DICTIONARY.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this folder is.</strong> A scaled-down set of agency deliveries, as the authors would have received them before any aggregation, generated from a <strong>known</strong> data-generating process (DGP). It covers:</p>
+<ul>
+<li>12 of the 34 countries and 4 of the 85 categories;</li>
+<li>44 category-country cells with 214 national brand lines, of which 189 pass the paper's selection rules (the paper keeps 16,642).</li>
+</ul>
+<p>The deliveries are:</p>
+<ul>
+<li>SKU-week purchase totals with a product dictionary;</li>
+<li>monthly retailer listings and retailer grocery shares;</li>
+<li>category KPIs and a cross-country brand list;</li>
+<li>a Euromonitor channel export, country indicators and CPI.</li>
+</ul>
+<p>You build the weekly brand series, apply the filters and run the paper's three steps yourself. The DGP was calibrated so that this pipeline lands near Tables 6 and 7, and so that brand, category and country factors push the trends in the Table 8 directions. Section 5 lists where it falls short. Answer keys hold the true elasticity paths and moderator effects.</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrased from the full text; pointers are to sections, tables, equations and footnotes.</p>
+<ul>
+<li><strong>Data sources</strong> (Data and Measures → Sample Composition; Acknowledgments; Data availability statement):
+<ul>
+<li>household panels from Kantar, GfK and IRI covering grocery (CPG) purchases in 34 countries, licensed through AiMark and not public;</li>
+<li>the records are individual household purchases with SKU details and dates, which the authors sum to weekly series for each brand in each category and country;</li>
+<li>the Step 3 factors also draw on Euromonitor (e-commerce and discounter shares, population, GDP per capita), the World Bank (Gini) and Hofstede, Hofstede and Minkov (2010) (Table 4).</li>
+</ul>
+</li>
+<li><strong>Countries and period</strong> (Sample Composition; fn. 6):
+<ul>
+<li>six groups: South/East Asia (6 countries), the Middle East (Turkey), South America (7), North America (3, one of them a regional panel for Guatemala, Costa Rica and Panama), Eastern Europe (6) and Western Europe (11);</li>
+<li>Table 7 reports five regions instead (Asia, Eastern Europe, Latin America, North America, Western Europe);</li>
+<li>panels run up to 2020 and average 10 years, from 5 (Ireland, Vietnam) to 16 (Germany, United Kingdom).</li>
+</ul>
+</li>
+<li><strong>Categories</strong> (Sample Composition; fn. 7): 85 categories with provider-harmonized labels. A category is analysed in a country only if at least two brands are consistently on sale there, which leaves about 63 per country.</li>
+<li><strong>Brand selection</strong> (Sample Composition; fn. 8):
+<ul>
+<li>national brands with at least 1% of the category in volume or in units;</li>
+<li>no interruption longer than six months, and at least three years on the market;</li>
+<li>after Step 2, brands outside the 1st–99th percentiles of any of the three mean elasticities are dropped, taking 17,510 brands to 16,642, about seven per category-country.</li>
+</ul>
+</li>
+<li><strong>Variables for Step 1</strong> (Variable Operationalization; fn. 9; Table 3):
+<ul>
+<li>dependent variable: volume market share;</li>
+<li>price: revenue divided by volume, i.e., the average price actually paid, discounts included;</li>
+<li>assortment: the number of the brand's SKUs on the market;</li>
+<li>distribution: measured monthly, so that stockouts are not mistaken for delistings (fn. 9), as the share of the brand's SKUs that each retailer carries, averaged over retailers with last month's grocery market share as weight;</li>
+<li>competitor price, assortment and distribution: averages over the competing brands with at least 1% share;</li>
+<li>gaps of up to two weeks are interpolated; around longer gaps, the most consistent stretch of data is kept;</li>
+<li>Table 3 reports how within-brand SDs and CVs of the three instruments spread across brands.</li>
+</ul>
+</li>
+<li><strong>Step 1, Eq. 1</strong> (Method → Model specification; Endogeneity strategy; Table 5):
+<ul>
+<li>per brand and window, ln volume share is regressed on the logs of:
+<ul>
+<li>own price, assortment and distribution;</li>
+<li>the three competitor indices;</li>
+<li>retail (C3_Ret) and brand (C3_Brand) concentration;</li>
+<li>inflation and a trend;</li>
+</ul>
+</li>
+<li>plus sin and cos of 2πt/52 and six control functions;</li>
+<li>windows are 130 weeks long and move forward 4 weeks at a time;</li>
+<li>the control functions are first-stage residuals. Each of the six mix variables is regressed on its peer-country instrument and on the exogenous variables. The instrument is the average of the same variable for the top three brands of the same category in a nearby or culturally close country, with the focal brand excluded.</li>
+</ul>
+</li>
+<li><strong>Robustness of Step 1</strong> (Robustness checks):
+<ul>
+<li>over 95% of windows pass a unit-root test;</li>
+<li>90-, 150- and 180-week windows give similar results (Web Appendix D);</li>
+<li>adding US advertising and coupon use changes little (Web Appendix E);</li>
+<li>a Kalman filter converges for only about half of the specifications; where it does, its averages correlate above .90 with the rolling-window ones (Web Appendix F).</li>
+</ul>
+</li>
+<li><strong>Step 2, Eq. 2:</strong> per brand and instrument, a weighted regression of the window elasticities on the window's start week, with weights equal to the inverse standard errors. α0 is read as the brand's mean elasticity and α1 as its trend. A linear trend beats quadratic and log trends on AIC.</li>
+<li><strong>Step 3, Eq. 3:</strong> α1 regressed on 28 brand, category and country factors (Table 4), with a category random effect and the same kind of weighting. Effect size is γ times the predictor's SD (Table 8 notes). Fn. 1 and fn. 11 explain the sign conventions: a positive change in a price elasticity means weaker price sensitivity.</li>
+<li><strong>Results we calibrated against:</strong>
+<ul>
+<li>Table 6: mean and median own and competitive elasticities;</li>
+<li>the Univariate Results text: own elasticities significant for 80–90% of brands and trends for about 75–80% per instrument. Only 1.61% of brands have no significant trend; all three elasticities become significantly stronger for 6.1% and weaker for 7.1%. No pair of trends correlates above .057 in absolute value;</li>
+<li>Table 7: the distribution of annual changes overall, by region and by product type;</li>
+<li>Table 8: γ, p-values and effect sizes of the 28 factors.</li>
+</ul>
+</li>
+</ul>
+<p><strong>What changed from the abstract-based version of this folder.</strong> The full text contradicts several guesses in the earlier README:</p>
+<ul>
+<li>data are weekly, with panels ending in 2020, not monthly for 2010–2023;</li>
+<li>the dependent variable is volume share, not volume;</li>
+<li>windows are 130 weeks moved by 4 weeks, not 36 months moved by 12;</li>
+<li>Eq. 1 corrects for endogeneity with control functions built from peer-country instruments;</li>
+<li>distribution comes from SKU listings weighted by last month's retailer grocery shares, not from spending;</li>
+<li>the panel providers (Kantar, GfK, IRI via AiMark) and the 34 countries are named, and the regional split differs from the one we had assumed;</li>
+<li>moderators and their directions now come from Tables 4 and 8, not from the abstract;</li>
+<li>several things were our own invention and have been dropped:
+<ul>
+<li>the business-cycle term inside the window model;</li>
+<li>the currency redenomination;</li>
+<li>the panel re-weighting breaks;</li>
+<li>the delivery gap.</li>
+</ul>
+</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/sku_week_purchases.csv</code></td>
+<td>Household-panel purchase records (Kantar, GfK, IRI via AiMark), summed by SKU and week; panel sample, not projected</td>
+<td>SKU × week with at least one purchase</td>
+<td>582,165</td>
+</tr>
+<tr>
+<td><code>data/products.csv</code></td>
+<td>Provider's item dictionary: pack size, unit, multipack</td>
+<td>SKU</td>
+<td>2,454</td>
+</tr>
+<tr>
+<td><code>data/brands.csv</code></td>
+<td>Provider's brand dictionary: national brands plus a PRIVATE LABEL and an ALL OTHER BRANDS line per cell; no selection applied</td>
+<td>brand × category × country</td>
+<td>302</td>
+</tr>
+<tr>
+<td><code>data/periods.csv</code></td>
+<td>Week calendar (provider's running week numbers)</td>
+<td>week</td>
+<td>835</td>
+</tr>
+<tr>
+<td><code>data/countries.csv</code></td>
+<td>Coverage list of the 34 study countries; panel provider, dates and currency for the 12 delivered</td>
+<td>country</td>
+<td>34</td>
+</tr>
+<tr>
+<td><code>data/categories.csv</code></td>
+<td>List of 85 categories (ours, as Web Appendix B was not consulted) with product type; data for 4</td>
+<td>category</td>
+<td>85</td>
+</tr>
+<tr>
+<td><code>data/retailers.csv</code></td>
+<td>Banner list per country (banner 7 = all other outlets)</td>
+<td>country × banner</td>
+<td>84</td>
+</tr>
+<tr>
+<td><code>data/brand_retailer_month.csv</code></td>
+<td>Monthly listing report: the brand's SKUs on sale at each banner, plus a banner 0 total</td>
+<td>brand × month × banner</td>
+<td>143,578</td>
+</tr>
+<tr>
+<td><code>data/retailer_grocery_share.csv</code></td>
+<td>Banner shares of total grocery spending</td>
+<td>country × banner × month</td>
+<td>10,584</td>
+</tr>
+<tr>
+<td><code>data/category_retailer_month.csv</code></td>
+<td>Category purchases by banner (volume, spend)</td>
+<td>country × category × month × banner</td>
+<td>39,312</td>
+</tr>
+<tr>
+<td><code>data/category_month_kpis.csv</code></td>
+<td>Category KPIs: panel households, buyers, trips, spend, total grocery spend, promoted volume, new items of the top ten brands</td>
+<td>country × category × month</td>
+<td>5,616</td>
+</tr>
+<tr>
+<td><code>data/brand_footprint.csv</code></td>
+<td>Cross-country brand dictionary: where each brand name is sold (all 34 countries, 58 categories)</td>
+<td>brand code × country × category</td>
+<td>1,011</td>
+</tr>
+<tr>
+<td><code>data/euromonitor_channels.csv</code></td>
+<td>Euromonitor channel shares of retail value, exported wide (one column per year, 2005–2020)</td>
+<td>country × category × channel</td>
+<td>308</td>
+</tr>
+<tr>
+<td><code>data/country_indicators.csv</code></td>
+<td>Stacked exports: Euromonitor population and GDP, World Bank Gini, Hofstede scores</td>
+<td>country × indicator × year</td>
+<td>732</td>
+</tr>
+<tr>
+<td><code>data/cpi_monthly.csv</code></td>
+<td>National consumer price index (2015 = 100)</td>
+<td>country × month</td>
+<td>2,316</td>
+</tr>
+<tr>
+<td><code>data/answer_key_brands.csv</code></td>
+<td><strong>Answer key:</strong> selection outcome; true mean elasticities, true annual changes and their parts; true competitive elasticities</td>
+<td>national brand line</td>
+<td>214</td>
+</tr>
+<tr>
+<td><code>data/answer_key_elasticity_paths.csv</code></td>
+<td><strong>Answer key:</strong> true weekly own elasticities, every fourth week</td>
+<td>selected brand × week</td>
+<td>26,508</td>
+</tr>
+<tr>
+<td><code>data/answer_key_moderator_effects.csv</code></td>
+<td><strong>Answer key:</strong> true effect of each Table 4 factor on the annual change</td>
+<td>instrument × moderator</td>
+<td>84</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <code>brand_id</code> is one brand in one category and country, the paper's &quot;brand&quot;. The same <code>brand_code</code> in another country or category is the same brand name.</p>
+<p><code>sku_week_purchases.csv</code> (12.5 MB) is by far the largest file, because the paper's raw unit is the purchase record. The folder is about 18 MB in total.</p>
+<pre><code class="language-mermaid">flowchart LR
+  E1[(Eq. 1 per 130-week window&lt;br/&gt;with control functions)]
+  E2[(Eq. 2 per brand:&lt;br/&gt;mean elasticity and trend)]
+  E3[(Eq. 3 across brands:&lt;br/&gt;trend on 28 factors)]
+  SW[sku_week_purchases] --&gt; BW[brand-week volume,&lt;br/&gt;spend, SKUs bought]
+  PR[products + brands] --&gt; BW
+  BW --&gt; X[ln volume share, ln price,&lt;br/&gt;ln assortment, competitor indices,&lt;br/&gt;C3_Brand]
+  BRM[brand_retailer_month] --&gt; D[ln distribution, monthly]
+  RGS[retailer_grocery_share] --&gt; D
+  CRM[category_retailer_month] --&gt; C3[C3_Ret]
+  CPI[cpi_monthly] --&gt; E1
+  X --&gt; E1
+  D --&gt; E1
+  C3 --&gt; E1
+  PEER[same variables in the peer country] --&gt; E1
+  E1 --&gt; E2
+  E2 --&gt; E3
+  KPI[category_month_kpis] --&gt; F[Table 4 factors]
+  FP[brand_footprint] --&gt; F
+  EU[euromonitor_channels] --&gt; F
+  CI[country_indicators] --&gt; F
+  BW --&gt; F
+  F --&gt; E3
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>countries.csv</code></h4><p class="desc">One row per country of the paper's 34-market design; the panel columns are filled only for the 12 countries delivered in this extract.</p><p class="facts">Mimics: Panel providers' coverage list (Kantar, GfK and IRI household panels via AiMark) · One row = country · 34 rows × 9 columns · 2 KB · <a href="data/countries.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>country_name</th><th>region</th><th>region_table7</th><th>in_extract</th><th>panel_provider</th><th>panel_first_week</th><th>panel_last_week</th><th>currency</th></tr></thead><tbody><tr><td>CN</td><td>China</td><td>South/East Asia</td><td>Asia</td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>IN</td><td>India</td><td>South/East Asia</td><td>Asia</td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>ID</td><td>Indonesia</td><td>South/East Asia</td><td>Asia</td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>TH</td><td>Thailand</td><td>South/East Asia</td><td>Asia</td><td>1</td><td>Kantar</td><td>2011-01-02</td><td>2020-12-27</td><td>THB</td></tr><tr><td>TW</td><td>Taiwan</td><td>South/East Asia</td><td>Asia</td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>VN</td><td>Vietnam</td><td>South/East Asia</td><td>Asia</td><td>1</td><td>Kantar</td><td>2016-01-03</td><td>2020-12-27</td><td>VND</td></tr><tr><td>TR</td><td>Turkey</td><td>Middle East</td><td class="na"></td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>AR</td><td>Argentina</td><td>South America</td><td>Latin America</td><td>0</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>categories.csv</code></h4><p class="desc">One row per category of the 85-category design; panel data are delivered for four.</p><p class="facts">Mimics: Panel provider's harmonized category list · One row = category · 85 rows × 6 columns · 4 KB · <a href="data/categories.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>category_code</th><th>category_name</th><th>product_type</th><th>in_extract</th><th>volume_unit</th><th>n_countries_tracked</th></tr></thead><tbody><tr><td>COF</td><td>Coffee</td><td>Food and beverages</td><td>1</td><td>kg</td><td>32</td></tr><tr><td>CSD</td><td>Carbonated soft drinks</td><td>Food and beverages</td><td>1</td><td>l</td><td>34</td></tr><tr><td>LAU</td><td>Laundry detergents</td><td>Household care</td><td>1</td><td>kg or l</td><td>31</td></tr><tr><td>TPA</td><td>Toothpaste</td><td>Personal care</td><td>1</td><td>l or kg</td><td>34</td></tr><tr><td>TEA</td><td>Tea</td><td>Food and beverages</td><td>0</td><td class="na"></td><td>34</td></tr><tr><td>WAT</td><td>Bottled water</td><td>Food and beverages</td><td>0</td><td class="na"></td><td>21</td></tr><tr><td>JUI</td><td>Fruit juices and nectars</td><td>Food and beverages</td><td>0</td><td class="na"></td><td>29</td></tr><tr><td>ENE</td><td>Energy drinks</td><td>Food and beverages</td><td>0</td><td class="na"></td><td>30</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>periods.csv</code></h4><p class="desc">One row per panel week: the provider's running week number and calendar dates.</p><p class="facts">Mimics: Panel provider's period master (week calendar) · One row = week · 835 rows × 3 columns · 22 KB · <a href="data/periods.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>period_id</th><th>week_start</th><th>week_end</th></tr></thead><tbody><tr><td>783</td><td>2004-12-27</td><td>2005-01-02</td></tr><tr><td>784</td><td>2005-01-03</td><td>2005-01-09</td></tr><tr><td>785</td><td>2005-01-10</td><td>2005-01-16</td></tr><tr><td>786</td><td>2005-01-17</td><td>2005-01-23</td></tr><tr><td>787</td><td>2005-01-24</td><td>2005-01-30</td></tr><tr><td>788</td><td>2005-01-31</td><td>2005-02-06</td></tr><tr><td>789</td><td>2005-02-07</td><td>2005-02-13</td></tr><tr><td>790</td><td>2005-02-14</td><td>2005-02-20</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>retailers.csv</code></h4><p class="desc">One row per retailer (banner) reported in a country panel; banner 7 is the provider's bucket for all other outlets.</p><p class="facts">Mimics: Panel provider's shop-type / banner list (names replaced by codes) · One row = country-retailer · 84 rows × 5 columns · 3 KB · <a href="data/retailers.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>retailer_no</th><th>retailer_name</th><th>format</th><th>sells_private_label</th></tr></thead><tbody><tr><td>DE</td><td>1</td><td>DE banner 1</td><td>supermarket</td><td>1</td></tr><tr><td>DE</td><td>2</td><td>DE banner 2</td><td>discounter</td><td>1</td></tr><tr><td>DE</td><td>3</td><td>DE banner 3</td><td>hypermarket</td><td>1</td></tr><tr><td>DE</td><td>4</td><td>DE banner 4</td><td>supermarket</td><td>1</td></tr><tr><td>DE</td><td>5</td><td>DE banner 5</td><td>discounter</td><td>1</td></tr><tr><td>DE</td><td>6</td><td>DE banner 6</td><td>online</td><td>0</td></tr><tr><td>DE</td><td>7</td><td>All other outlets</td><td>other outlets</td><td>0</td></tr><tr><td>AT</td><td>1</td><td>AT banner 1</td><td>supermarket</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>brands.csv</code></h4><p class="desc">One row per brand line in a country-category panel: national brands, the private-label aggregate and the bucket of all other brands. No selection has been applied.</p><p class="facts">Mimics: Panel provider's brand dictionary for the delivered categories · One row = brand-category-country · 302 rows × 5 columns · 11 KB · <a href="data/brands.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_id</th><th>country</th><th>category_code</th><th>brand_code</th><th>brand_type</th></tr></thead><tbody><tr><td>1001</td><td>DE</td><td>COF</td><td>BR52216</td><td>national brand</td></tr><tr><td>1002</td><td>DE</td><td>COF</td><td>BR74712</td><td>national brand</td></tr><tr><td>1003</td><td>DE</td><td>COF</td><td>BR52299</td><td>national brand</td></tr><tr><td>1004</td><td>DE</td><td>COF</td><td>BR57897</td><td>national brand</td></tr><tr><td>1005</td><td>DE</td><td>COF</td><td>BR99394</td><td>national brand</td></tr><tr><td>1006</td><td>DE</td><td>COF</td><td>BR27704</td><td>national brand</td></tr><tr><td>1007</td><td>DE</td><td>COF</td><td>BR97455</td><td>national brand</td></tr><tr><td>1008</td><td>DE</td><td>COF</td><td>BR49716</td><td>national brand</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>products.csv</code></h4><p class="desc">One row per SKU (item) of the delivered brand lines.</p><p class="facts">Mimics: Panel provider's product (item) dictionary · One row = SKU · 2,454 rows × 5 columns · 49 KB · <a href="data/products.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sku_id</th><th>brand_id</th><th>pack_size</th><th>pack_unit</th><th>multipack</th></tr></thead><tbody><tr><td>10001</td><td>1001</td><td>1000</td><td>g</td><td>1</td></tr><tr><td>10002</td><td>1001</td><td>500</td><td>g</td><td>1</td></tr><tr><td>10003</td><td>1001</td><td>250</td><td>g</td><td>1</td></tr><tr><td>10004</td><td>1001</td><td>500</td><td>g</td><td>1</td></tr><tr><td>10005</td><td>1001</td><td>200</td><td>g</td><td>1</td></tr><tr><td>10006</td><td>1001</td><td>1000</td><td>g</td><td>1</td></tr><tr><td>10007</td><td>1001</td><td>200</td><td>g</td><td>1</td></tr><tr><td>10008</td><td>1001</td><td>1000</td><td>g</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>sku_week_purchases.csv</code></h4><p class="desc">One row per SKU and week with at least one purchase recorded by the panel sample; a missing row means no recorded purchase that week. Totals over panel households, not projected to the population.</p><p class="facts">Mimics: Household-panel purchase records (Kantar / GfK / IRI via AiMark), summed by SKU and week · One row = SKU-week · 582,165 rows × 4 columns · 12.48 MB · <a href="data/sku_week_purchases.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sku_id</th><th>period_id</th><th>units</th><th>spend</th></tr></thead><tbody><tr><td>10001</td><td>783</td><td>108</td><td>778.74</td></tr><tr><td>10001</td><td>784</td><td>117</td><td>841.82</td></tr><tr><td>10001</td><td>785</td><td>54</td><td>277.97</td></tr><tr><td>10001</td><td>786</td><td>38</td><td>195.47</td></tr><tr><td>10001</td><td>787</td><td>77</td><td>544.09</td></tr><tr><td>10001</td><td>788</td><td>66</td><td>505.9</td></tr><tr><td>10001</td><td>789</td><td>33</td><td>203.52</td></tr><tr><td>10001</td><td>790</td><td>63</td><td>465.67</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>brand_retailer_month.csv</code></h4><p class="desc">One row per national brand, month and retailer at which at least one of the brand's SKUs was on sale, plus a retailer_no 0 row with the brand's total number of SKUs on sale anywhere in that month.</p><p class="facts">Mimics: Provider's monthly listing (numeric distribution by item and banner) report · One row = brand-month-retailer · 143,578 rows × 4 columns · 2.44 MB · <a href="data/brand_retailer_month.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_id</th><th>month</th><th>retailer_no</th><th>n_items</th></tr></thead><tbody><tr><td>1001</td><td>2005-01</td><td>0</td><td>7</td></tr><tr><td>1001</td><td>2005-01</td><td>1</td><td>2</td></tr><tr><td>1001</td><td>2005-01</td><td>2</td><td>1</td></tr><tr><td>1001</td><td>2005-01</td><td>3</td><td>3</td></tr><tr><td>1001</td><td>2005-01</td><td>4</td><td>2</td></tr><tr><td>1001</td><td>2005-01</td><td>5</td><td>1</td></tr><tr><td>1001</td><td>2005-01</td><td>6</td><td>4</td></tr><tr><td>1001</td><td>2005-01</td><td>7</td><td>3</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>category_retailer_month.csv</code></h4><p class="desc">One row per country, category, month and retailer: category purchases of the panel sample by retailer.</p><p class="facts">Mimics: Provider's category-by-shop-type purchase report · One row = country-category-month-retailer · 39,312 rows × 6 columns · 1.33 MB · <a href="data/category_retailer_month.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>category_code</th><th>month</th><th>retailer_no</th><th>volume</th><th>spend</th></tr></thead><tbody><tr><td>DE</td><td>COF</td><td>2005-01</td><td>1</td><td>1141.012</td><td>7861.29</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>2</td><td>1121.691</td><td>7733.03</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>3</td><td>1158.053</td><td>8073.67</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>4</td><td>786.735</td><td>5613.14</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>5</td><td>661.5</td><td>4630.19</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>6</td><td>16.668</td><td>116.43</td></tr><tr><td>DE</td><td>COF</td><td>2005-01</td><td>7</td><td>3528.391</td><td>24025.05</td></tr><tr><td>DE</td><td>COF</td><td>2005-02</td><td>1</td><td>835.045</td><td>5627.99</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>retailer_grocery_share.csv</code></h4><p class="desc">One row per country, retailer and month: the retailer's share of total grocery spending (all categories). Starts one month before the panel so a lagged weight exists for the first month.</p><p class="facts">Mimics: Provider's total-grocery shop-share report · One row = country-retailer-month · 10,584 rows × 4 columns · 0.21 MB · <a href="data/retailer_grocery_share.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>retailer_no</th><th>month</th><th>grocery_share_pct</th></tr></thead><tbody><tr><td>DE</td><td>1</td><td>2004-12</td><td>20.781</td></tr><tr><td>DE</td><td>2</td><td>2004-12</td><td>14.73</td></tr><tr><td>DE</td><td>3</td><td>2004-12</td><td>14.095</td></tr><tr><td>DE</td><td>4</td><td>2004-12</td><td>9.387</td></tr><tr><td>DE</td><td>5</td><td>2004-12</td><td>10.764</td></tr><tr><td>DE</td><td>6</td><td>2004-12</td><td>0.321</td></tr><tr><td>DE</td><td>7</td><td>2004-12</td><td>29.922</td></tr><tr><td>DE</td><td>1</td><td>2005-01</td><td>20.933</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>category_month_kpis.csv</code></h4><p class="desc">One row per country, category and month: the provider's standard category measures.</p><p class="facts">Mimics: Provider's monthly category KPI report (buyers, trips, promotion, new items) · One row = country-category-month · 5,616 rows × 10 columns · 0.35 MB · <a href="data/category_month_kpis.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>category_code</th><th>month</th><th>panel_households</th><th>category_buyers</th><th>purchase_occasions</th><th>category_spend</th><th>grocery_spend_all_households</th><th>promo_volume</th><th>new_items_top10_brands</th></tr></thead><tbody><tr><td>DE</td><td>COF</td><td>2005-01</td><td>30203</td><td>17076</td><td>26727</td><td>58450.92</td><td>6926048.0</td><td>1297.448</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-02</td><td>29975</td><td>14481</td><td>22053</td><td>45323.41</td><td>6991878.0</td><td>785.475</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-03</td><td>30037</td><td>13029</td><td>19030</td><td>42353.84</td><td>7029037.0</td><td>899.999</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-04</td><td>30127</td><td>14461</td><td>21158</td><td>40816.03</td><td>7099749.0</td><td>1147.193</td><td>1</td></tr><tr><td>DE</td><td>COF</td><td>2005-05</td><td>30154</td><td>15801</td><td>23604</td><td>47147.72</td><td>6968806.0</td><td>633.483</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-06</td><td>30015</td><td>12961</td><td>19051</td><td>35399.66</td><td>7038020.0</td><td>1152.511</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-07</td><td>29930</td><td>16246</td><td>25441</td><td>46104.23</td><td>6880448.0</td><td>571.069</td><td>0</td></tr><tr><td>DE</td><td>COF</td><td>2005-08</td><td>29475</td><td>12875</td><td>18909</td><td>38063.49</td><td>6826207.0</td><td>526.628</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>brand_footprint.csv</code></h4><p class="desc">One row per brand-name code, country and category in which the name is sold, across all 34 countries and 85 categories (national brands of the delivered categories only).</p><p class="facts">Mimics: Provider's cross-country brand dictionary (which names appear in which panels) · One row = brand-country-category · 1,011 rows × 3 columns · 15 KB · <a href="data/brand_footprint.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_code</th><th>country</th><th>category_code</th></tr></thead><tbody><tr><td>BR10257</td><td>PE</td><td>TPA</td></tr><tr><td>BR10903</td><td>AT</td><td>COF</td></tr><tr><td>BR13528</td><td>BO</td><td>LAU</td></tr><tr><td>BR13528</td><td>CAM</td><td>LAU</td></tr><tr><td>BR13528</td><td>CL</td><td>LAU</td></tr><tr><td>BR13528</td><td>CO</td><td>LAU</td></tr><tr><td>BR13528</td><td>MX</td><td>LAU</td></tr><tr><td>BR13528</td><td>US</td><td>LAU</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>euromonitor_channels.csv</code></h4><p class="desc">One row per country, category and channel, one column per year: the channel's share of retail value sales, as exported.</p><p class="facts">Mimics: Euromonitor Passport channel-share export (wide, one column per year) · One row = country-category-channel · 308 rows × 19 columns · 33 KB · <a href="data/euromonitor_channels.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>category_code</th><th>channel</th><th>2005</th><th>2006</th><th>2007</th><th>2008</th><th>2009</th><th>2010</th><th>2011</th><th>2012</th><th>2013</th><th>2014</th><th>2015</th><th>2016</th><th>2017</th><th>2018</th><th>2019</th><th>2020</th></tr></thead><tbody><tr><td>DE</td><td>COF</td><td>Hypermarkets</td><td>18.74</td><td>18.18</td><td>18.29</td><td>18.02</td><td>17.69</td><td>17.46</td><td>17.23</td><td>16.99</td><td>16.72</td><td>16.41</td><td>16.06</td><td>15.81</td><td>15.6</td><td>15.36</td><td>14.99</td><td>14.7</td></tr><tr><td>DE</td><td>COF</td><td>Supermarkets</td><td>30.24</td><td>30.32</td><td>30.17</td><td>29.94</td><td>29.93</td><td>29.6</td><td>29.49</td><td>29.31</td><td>29.11</td><td>28.95</td><td>28.84</td><td>28.61</td><td>28.27</td><td>28.17</td><td>28.03</td><td>27.64</td></tr><tr><td>DE</td><td>COF</td><td>Discounters</td><td>28.26</td><td>28.87</td><td>29.59</td><td>30.05</td><td>30.57</td><td>30.95</td><td>31.34</td><td>31.83</td><td>32.28</td><td>32.78</td><td>33.17</td><td>33.88</td><td>33.97</td><td>34.42</td><td>35.01</td><td>34.19</td></tr><tr><td>DE</td><td>COF</td><td>Convenience stores</td><td>5.33</td><td>5.37</td><td>5.38</td><td>5.38</td><td>5.39</td><td>5.37</td><td>5.38</td><td>5.38</td><td>5.38</td><td>5.38</td><td>5.38</td><td>5.38</td><td>5.37</td><td>5.36</td><td>5.35</td><td>5.33</td></tr><tr><td>DE</td><td>COF</td><td>Traditional grocery retailers</td><td>9.29</td><td>9.3</td><td>8.61</td><td>8.41</td><td>8.13</td><td>7.95</td><td>7.7</td><td>7.39</td><td>7.14</td><td>6.85</td><td>6.61</td><td>6.2</td><td>6.14</td><td>5.95</td><td>5.57</td><td>5.27</td></tr><tr><td>DE</td><td>COF</td><td>E-commerce</td><td>0.04</td><td>0.04</td><td>0.09</td><td>0.42</td><td>0.73</td><td>1.23</td><td>1.53</td><td>1.92</td><td>2.32</td><td>2.73</td><td>3.13</td><td>3.54</td><td>4.07</td><td>4.39</td><td>4.82</td><td>6.84</td></tr><tr><td>DE</td><td>COF</td><td>Other channels</td><td>8.1</td><td>7.93</td><td>7.86</td><td>7.78</td><td>7.57</td><td>7.45</td><td>7.33</td><td>7.18</td><td>7.05</td><td>6.89</td><td>6.81</td><td>6.58</td><td>6.58</td><td>6.35</td><td>6.22</td><td>6.03</td></tr><tr><td>DE</td><td>CSD</td><td>Hypermarkets</td><td>23.6</td><td>23.72</td><td>23.26</td><td>23.21</td><td>22.98</td><td>22.74</td><td>22.45</td><td>22.17</td><td>21.9</td><td>21.6</td><td>21.24</td><td>21.12</td><td>20.89</td><td>20.4</td><td>20.05</td><td>19.47</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>country_indicators.csv</code></h4><p class="desc">One row per country, indicator and year (no year for the time-invariant cultural scores). Values are synthetic approximations, not published statistics.</p><p class="facts">Mimics: Stacked exports from Euromonitor (population, GDP), the World Bank (Gini) and the Hofstede, Hofstede and Minkov (2010) country scores · One row = country-indicator-year · 732 rows × 6 columns · 42 KB · <a href="data/country_indicators.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>indicator</th><th>year</th><th>value</th><th>unit</th><th>source</th></tr></thead><tbody><tr><td>DE</td><td>population</td><td>2005</td><td>79.856</td><td>million persons</td><td>Euromonitor</td></tr><tr><td>DE</td><td>gdp_per_capita</td><td>2005</td><td>39540.13</td><td>USD, current prices</td><td>Euromonitor</td></tr><tr><td>DE</td><td>real_gdp_growth</td><td>2005</td><td>1.271</td><td>% per year</td><td>Euromonitor</td></tr><tr><td>DE</td><td>population</td><td>2006</td><td>80.016</td><td>million persons</td><td>Euromonitor</td></tr><tr><td>DE</td><td>gdp_per_capita</td><td>2006</td><td>42728.271</td><td>USD, current prices</td><td>Euromonitor</td></tr><tr><td>DE</td><td>real_gdp_growth</td><td>2006</td><td>1.838</td><td>% per year</td><td>Euromonitor</td></tr><tr><td>DE</td><td>population</td><td>2007</td><td>80.176</td><td>million persons</td><td>Euromonitor</td></tr><tr><td>DE</td><td>gdp_per_capita</td><td>2007</td><td>48556.23</td><td>USD, current prices</td><td>Euromonitor</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>cpi_monthly.csv</code></h4><p class="desc">One row per country and month: the consumer price index.</p><p class="facts">Mimics: National statistics office CPI series (as distributed by a macro database) · One row = country-month · 2,316 rows × 3 columns · 42 KB · <a href="data/cpi_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>month</th><th>cpi_2015_100</th></tr></thead><tbody><tr><td>DE</td><td>2004-12</td><td>93.06</td></tr><tr><td>DE</td><td>2005-01</td><td>93.308</td></tr><tr><td>DE</td><td>2005-02</td><td>93.591</td></tr><tr><td>DE</td><td>2005-03</td><td>93.801</td></tr><tr><td>DE</td><td>2005-04</td><td>94.141</td></tr><tr><td>DE</td><td>2005-05</td><td>94.383</td></tr><tr><td>DE</td><td>2005-06</td><td>94.276</td></tr><tr><td>DE</td><td>2005-07</td><td>94.267</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>answer_key_brands.csv</code></h4><p class="desc">ANSWER KEY (not part of any real delivery). One row per national brand line: whether it should pass the paper's selection rules and its true elasticities. True changes are zero for lines that fail the rules.</p><p class="facts">Mimics: Not a real source: the simulator's true parameters · One row = brand-category-country · 214 rows × 20 columns · 28 KB · <a href="data/answer_key_brands.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_id</th><th>passes_selection</th><th>selection_note</th><th>true_base_share</th><th>midpoint_period</th><th>true_mean_price</th><th>true_annual_change_price</th><th>true_change_moderators_price</th><th>true_change_region_price</th><th>true_mean_assort</th><th>true_annual_change_assort</th><th>true_change_moderators_assort</th><th>true_change_region_assort</th><th>true_mean_dist</th><th>true_annual_change_dist</th><th>true_change_moderators_dist</th><th>true_change_region_dist</th><th>true_comp_price</th><th>true_comp_assort</th><th>true_comp_dist</th></tr></thead><tbody><tr><td>1001</td><td>1</td><td class="na"></td><td>0.3122</td><td>1200</td><td>-0.0954</td><td>-0.5851</td><td>-0.303</td><td>-0.0553</td><td>0.1506</td><td>0.1704</td><td>0.1726</td><td>-0.047</td><td>0.0374</td><td>-0.0665</td><td>0.0529</td><td>-0.0399</td><td>0.0287</td><td>-0.2041</td><td>-0.1142</td></tr><tr><td>1002</td><td>1</td><td class="na"></td><td>0.0503</td><td>1386</td><td>-0.467</td><td>-0.1977</td><td>0.1807</td><td>-0.0553</td><td>0.2535</td><td>0.0858</td><td>0.0922</td><td>-0.047</td><td>0.357</td><td>0.2089</td><td>0.1131</td><td>-0.0399</td><td>0.2401</td><td>-0.2367</td><td>-0.0639</td></tr><tr><td>1003</td><td>1</td><td class="na"></td><td>0.0313</td><td>1271</td><td>-1.4194</td><td>0.7719</td><td>0.3901</td><td>-0.0553</td><td>0.094</td><td>0.1357</td><td>0.1166</td><td>-0.047</td><td>0.2984</td><td>-0.0183</td><td>0.0932</td><td>-0.0399</td><td>0.3046</td><td>-0.2204</td><td>-0.0544</td></tr><tr><td>1004</td><td>1</td><td class="na"></td><td>0.139</td><td>1200</td><td>-0.3074</td><td>-0.1718</td><td>0.0051</td><td>-0.0553</td><td>0.155</td><td>0.1552</td><td>0.1393</td><td>-0.047</td><td>0.1772</td><td>0.0499</td><td>0.062</td><td>-0.0399</td><td>0.375</td><td>-0.2943</td><td>-0.18</td></tr><tr><td>1005</td><td>0</td><td>average share below 1%</td><td>0.0032</td><td>1200</td><td>-0.3305</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.6897</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.2113</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0881</td><td>-0.1323</td><td>-0.0922</td></tr><tr><td>1006</td><td>0</td><td>average share below 1%</td><td>0.0029</td><td>1200</td><td>-0.7127</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.1445</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.1577</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.266</td><td>-0.2484</td><td>-0.038</td></tr><tr><td>1007</td><td>0</td><td>fewer than three years of data</td><td>0.0264</td><td>1593</td><td>-0.1588</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.1859</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.2166</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0755</td><td>-0.3234</td><td>-0.0942</td></tr><tr><td>1008</td><td>0</td><td>interruption longer than six months</td><td>0.0292</td><td>1200</td><td>-1.1029</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.3157</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0871</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.2576</td><td>-0.1472</td><td>-0.149</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>answer_key_elasticity_paths.csv</code></h4><p class="desc">ANSWER KEY. One row per brand that passes selection and every fourth week of its span: the true weekly elasticities (linear path plus a slow wiggle).</p><p class="facts">Mimics: Not a real source: the simulator's true elasticity paths · One row = brand-week (every fourth week) · 26,508 rows × 5 columns · 0.84 MB · <a href="data/answer_key_elasticity_paths.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_id</th><th>period_id</th><th>true_price</th><th>true_assort</th><th>true_dist</th></tr></thead><tbody><tr><td>1001</td><td>783</td><td>2.0</td><td>-1.0</td><td>0.5506</td></tr><tr><td>1001</td><td>787</td><td>2.0</td><td>-1.0</td><td>0.522</td></tr><tr><td>1001</td><td>791</td><td>2.0</td><td>-1.0</td><td>0.5023</td></tr><tr><td>1001</td><td>795</td><td>2.0</td><td>-1.0</td><td>0.5716</td></tr><tr><td>1001</td><td>799</td><td>2.0</td><td>-1.0</td><td>0.5828</td></tr><tr><td>1001</td><td>803</td><td>2.0</td><td>-1.0</td><td>0.5951</td></tr><tr><td>1001</td><td>807</td><td>2.0</td><td>-0.9773</td><td>0.552</td></tr><tr><td>1001</td><td>811</td><td>2.0</td><td>-0.9612</td><td>0.512</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>answer_key_moderator_effects.csv</code></h4><p class="desc">ANSWER KEY. One row per instrument and Table 4 moderator: the true effect on the annual change in the elasticity, set from the sign and size in Table 8.</p><p class="facts">Mimics: Not a real source: the simulator's moderator effects · One row = instrument-moderator · 84 rows × 4 columns · 6 KB · <a href="data/answer_key_moderator_effects.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>instrument</th><th>moderator</th><th>true_effect</th><th>scale</th></tr></thead><tbody><tr><td>price</td><td>price_pos</td><td>0.047</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>assort</td><td>price_pos</td><td>0.0</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>dist</td><td>price_pos</td><td>-0.011</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>price</td><td>assort_pos</td><td>0.0</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>assort</td><td>assort_pos</td><td>-0.02</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>dist</td><td>assort_pos</td><td>0.013</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>price</td><td>distri_pos</td><td>0.0</td><td>per SD of the latent moderator across focal brands</td></tr><tr><td>assort</td><td>distri_pos</td><td>-0.018</td><td>per SD of the latent moderator across focal brands</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<p>Rows marked <em>(our choice)</em> fill gaps in the paper's description. The numbers in Section 5 come from exactly these steps, with OLS windows and no control functions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brand series</td>
+<td>Keep <code>brand_type == &quot;national brand&quot;</code> in <code>brands.csv</code>. Weekly volume = Σ <code>units</code> × <code>pack_size</code> × <code>multipack</code> / 1,000 over the brand's SKUs (kg for g packs, litres for ml packs; the simulator counts 1 l as 1 kg) <em>(our choice)</em>. Weekly spend = Σ <code>spend</code></td>
+<td>Sample Composition</td>
+</tr>
+<tr>
+<td>Selection</td>
+<td>Average volume share ≥ 1% over the weeks with purchases; no gap longer than 26 weeks; first to last purchase ≥ 156 weeks. This keeps 189 of 214 lines (compare <code>answer_key_brands.passes_selection</code>)</td>
+<td>Sample Composition; fn. 8</td>
+</tr>
+<tr>
+<td>Volume share (dependent variable)</td>
+<td>Brand volume / category volume in the week. The category total includes the PRIVATE LABEL and ALL OTHER BRANDS lines</td>
+<td>Variable Operationalization; Eq. 1</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Weekly spend / volume, in local currency per kg or litre, nominal. Eq. 1 controls for inflation separately, so do not deflate as well <em>(our reading)</em></td>
+<td>Variable Operationalization</td>
+</tr>
+<tr>
+<td>Assortment</td>
+<td>SKUs on the market in the week. The panel shows only SKUs that were bought, so count an SKU as on the market in weeks it was bought and fill gaps of up to two weeks <em>(our choice)</em>. <code>brand_retailer_month</code> (banner 0) gives the monthly number of SKUs on sale as a check</td>
+<td>Variable Operationalization</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Per month: Σ over banners 1–7 of (<code>n_items</code> at the banner / <code>n_items</code> at banner 0) × last month's <code>grocery_share_pct</code> / 100. Give each week its month's value</td>
+<td>Variable Operationalization; fn. 9</td>
+</tr>
+<tr>
+<td>Competitor price, assortment and distribution</td>
+<td>Mean of the same three variables over the other national brands in the cell with an average share of at least 1% that are on the market that week; then logs</td>
+<td>Variable Operationalization</td>
+</tr>
+<tr>
+<td>C3_Ret</td>
+<td>Share of the month's category volume bought at the three largest banners in <code>category_retailer_month</code> (banners 1–6; banner 7 is a bucket, not a retailer)</td>
+<td>Eq. 1</td>
+</tr>
+<tr>
+<td>C3_Brand</td>
+<td>Summed volume share of the three largest national brands other than the focal one <em>(our choice; including the focal brand ties the control to the dependent variable)</em></td>
+<td>Eq. 1</td>
+</tr>
+<tr>
+<td>Inflation</td>
+<td>ln(<code>cpi_2015_100</code>) of the week's month <em>(our reading of &quot;ln Inflation&quot;; a log of the inflation rate fails in deflation years)</em></td>
+<td>Eq. 1</td>
+</tr>
+<tr>
+<td>Trend and seasonality</td>
+<td>ln of a week counter that starts at 1 in the brand's first week <em>(our choice)</em>; sin and cos of 2πt/52</td>
+<td>Eq. 1</td>
+</tr>
+<tr>
+<td>Control functions</td>
+<td>For each of the six mix variables, regress it on its peer-country instrument and the exogenous variables, and add the residual to Eq. 1. The instrument is the same variable averaged over the top three brands of the same category in the peer country, with the focal brand excluded. Peer pairs here: DE–AT, GB–IE, PL–CZ, TH–VN, CL–PE, MX–US <em>(our choice; the paper does not list its peers)</em></td>
+<td>Endogeneity strategy; Table 5</td>
+</tr>
+<tr>
+<td>Time-varying elasticities</td>
+<td>Eq. 1 by OLS in every 130-week window, moved by 4 weeks. Keep the six mix coefficients and their SEs. Brands whose longest consistent stretch is shorter than 130 weeks get no window</td>
+<td>Model specification</td>
+</tr>
+<tr>
+<td>Mean elasticity α0, trend α1</td>
+<td>Per brand and instrument: WLS of the window estimates on the window start week, weights 1/SE. Centre the start week within the brand so that α0 is the mean elasticity, as the paper reads it <em>(our choice)</em>. α1 × 52 is the annual change of Table 7</td>
+<td>Eq. 2</td>
+</tr>
+<tr>
+<td>Trimming</td>
+<td>Drop brands outside the 1st–99th percentile of α0 for any of the three instruments</td>
+<td>fn. 8</td>
+</tr>
+<tr>
+<td>Significance shares</td>
+<td>Share of brands with |α/SE| &gt; 1.96, for α0 and α1. Also: the share with no significant trend; the shares whose three elasticities all become stronger or all weaker (sign conventions in fn. 1 and 11); and correlations between the three α1</td>
+<td>Univariate Results</td>
+</tr>
+<tr>
+<td>Brand factors</td>
+<td><ul><li><strong>PricePos:</strong> brand unit price / category unit price (all lines) in the same week, averaged.</li><li><strong>AssortPos:</strong> mean SKUs / mean SKUs of the cell's selected brands.</li><li><strong>DistriPos:</strong> presence at the three largest banners (1–6), weighted by lagged grocery share, relative to the cell average.</li><li><strong>CatReach:</strong> number of categories of the <code>brand_code</code> in the country (<code>brand_footprint</code>).</li><li><strong>IntReach:</strong> number of countries of the <code>brand_code</code> in the category / <code>categories.n_countries_tracked</code>; 0 if local.</li><li><strong>Local:</strong> the <code>brand_code</code> is sold in one country only.</li><li><strong>Power:</strong> mean volume share.</li><li><strong>BrandGrowth:</strong> ln of volume per panel household, last year over first year <em>(our choice: a log ratio)</em>.</li><li><strong>OwnEff:</strong> α0 of the same instrument <em>(our reading)</em>.</li><li><strong>CompVul:</strong> |competitive α0| of the same instrument <em>(our reading)</em>.</li></ul></td>
+<td>Table 4; Eq. 3</td>
+</tr>
+<tr>
+<td>Category factors</td>
+<td><ul><li><strong>Ecomm, HardDisc:</strong> the &quot;E-commerce&quot; and &quot;Discounters&quot; rows of <code>euromonitor_channels</code>, averaged over the brand's years.</li><li><strong>PLShare:</strong> private-label volume share, averaged.</li><li><strong>RetailConc:</strong> C3_Ret, averaged.</li><li><strong>BrandConc:</strong> volume share of the top three national brands, averaged.</li><li><strong>CatPromo:</strong> <code>promo_volume</code> / category volume per month, averaged <em>(our choice: a share, see Section 4)</em>.</li><li><strong>CatInno:</strong> <code>new_items_top10_brands</code> per month, averaged.</li><li><strong>CatGrowth:</strong> ln of category volume per panel household, last year over first year.</li><li><strong>CatFreq:</strong> <code>purchase_occasions</code> / <code>panel_households</code>, averaged.</li><li><strong>CatPene:</strong> <code>category_buyers</code> / <code>panel_households</code>, averaged.</li><li><strong>CatSOW:</strong> <code>category_spend</code> / <code>grocery_spend_all_households</code>, averaged <em>(our reading)</em>.</li></ul></td>
+<td>Table 4; Eq. 3</td>
+</tr>
+<tr>
+<td>Country factors</td>
+<td>Over the brand's years:<ul><li><strong>MarketSize:</strong> mean ln <code>population</code>.</li><li><strong>GDPCap:</strong> mean ln <code>gdp_per_capita</code>.</li><li><strong>GDPGrowth:</strong> ln of last-year over first-year GDP per capita.</li><li><strong>Gini:</strong> mean of the available <code>gini_index</code> years.</li><li><strong>PD, UA, MAS:</strong> the Hofstede rows (no year).</li></ul></td>
+<td>Table 4; Eq. 3</td>
+</tr>
+<tr>
+<td>Step 3</td>
+<td>WLS of α1 on the 28 factors, weights 1/SE(α1). The paper uses a category random effect; with four categories, fixed category dummies are the practical choice here. Effect size = γ × SD of the predictor</td>
+<td>Eq. 3; Table 8</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<p><strong>In the files.</strong></p>
+<ul>
+<li><strong>Purchases, not sales.</strong>
+<ul>
+<li><code>sku_week_purchases</code> holds what the panel households bought, not projected to the population.</li>
+<li>It has a row only when an SKU was bought at least once that week, so a missing row means zero purchases. This file alone cannot tell you whether the SKU was on sale.</li>
+<li>Small brands have many empty weeks.</li>
+</ul>
+</li>
+<li><strong>Mixed pack units.</strong>
+<ul>
+<li>Laundry detergents come in powder (g) and liquid (ml) packs in all 10 laundry countries.</li>
+<li>Toothpaste is sold in ml in the six European panels and in g elsewhere.</li>
+<li>12.2% of SKUs are multipacks, and <code>units</code> counts multipacks, not single items.</li>
+</ul>
+</li>
+<li><strong>Local currency at current prices.</strong> Weekly spend on a single SKU reaches 36 million in Vietnam and 1.2 million in Chile. Unit prices compare within a country only.</li>
+<li><strong>Panel size changes.</strong> <code>panel_households</code> (in <code>category_month_kpis</code>) jumps by 24.5% in Mexico (2016-01) and 32% in Vietnam (2018-07), and falls by 10% in the UK (2012-01). Volume shares are unaffected, but brand and category growth computed from raw volumes are not, so divide by panel households.</li>
+<li><strong>Different start dates.</strong>
+<ul>
+<li>Panels start in 2005 (DE, GB), 2008 (US), 2009 (AT), 2010 (PL), 2011 (CZ, TH, MX), 2012 (CL), 2013 (PE) and 2016 (IE, VN).</li>
+<li>All panels end with the week ending 2020-12-27 (<code>period_id</code> 783–1617).</li>
+<li>Some brands enter late or leave early within their panel's span.</li>
+</ul>
+</li>
+<li><strong>Brands to screen out.</strong>
+<ul>
+<li>Of the 214 national brand lines, 15 average below 1% share, 8 have less than three years of data and 2 have a gap of more than six months.</li>
+<li>Selected brands also have one- or two-week supply gaps, and a few have gaps of 3–8 weeks near the start or end of their series. Apply the paper's two-week interpolation rule and keep the longest consistent stretch.</li>
+</ul>
+</li>
+<li><strong>Assortment moves for reasons other than strategy.</strong>
+<ul>
+<li>Non-core SKUs go out of stock for 3–6 weeks at a time.</li>
+<li>About a third of coffee and soft-drink brands sell a seasonal edition for about three months a year.</li>
+<li>Category demand is seasonal, most strongly for soft drinks, and peaks six months later in Chile and Peru than in the northern-hemisphere panels.</li>
+<li>A weekly SKU count picks up all of this; fn. 9 is the paper's reason for measuring distribution monthly.</li>
+</ul>
+</li>
+<li><strong>Listing-file conventions.</strong>
+<ul>
+<li><code>brand_retailer_month</code> has a banner 0 row with the brand's SKUs on sale anywhere in the month (the denominator of distribution). Banner rows exist only where at least one SKU is listed.</li>
+<li>Banner 7, &quot;All other outlets&quot;, is a bucket.</li>
+<li>Online banners and the bucket sell no private label (<code>retailers.sells_private_label</code>).</li>
+<li>Grocery shares start one month before each panel, so the lagged weight exists in the first month.</li>
+<li>Online shares jump from 2020-04.</li>
+</ul>
+</li>
+<li><strong>Euromonitor export.</strong>
+<ul>
+<li>Wide format, one column per year.</li>
+<li>252 cells are empty (the Asian and Latin American markets before 2008).</li>
+<li>Discounters have a share of 0 in the Asian markets.</li>
+<li>Reshape to long and average over each brand's years.</li>
+</ul>
+</li>
+<li><strong>Country indicators.</strong>
+<ul>
+<li>Long format with <code>unit</code> and <code>source</code> columns.</li>
+<li>The Gini index exists for 84 country-years only.</li>
+<li>The six Hofstede dimensions have no year; the paper uses three of them.</li>
+<li>Population and GDP cover 2005–2020 for every country, including years before its panel starts.</li>
+</ul>
+</li>
+<li><strong>Deflation.</strong> 22 country-years have negative annual CPI inflation (mostly 2014–2016 in European and Asian panels). A log of the inflation rate is undefined there; ln CPI is the workable reading of Eq. 1.</li>
+<li><strong>Brand codes are names.</strong>
+<ul>
+<li>There are 134 national brand codes. 111 appear in a single country in <code>brand_footprint</code> (local in Table 4's sense), and 21 appear in more than one of the 12 delivered countries.</li>
+<li><code>brand_footprint</code> spans all 34 countries and 58 categories, so build reach measures from it, not from <code>brands.csv</code>.</li>
+</ul>
+</li>
+</ul>
+<p><strong>In the paper.</strong> Points to settle before choosing a specification or comparing your numbers with the tables.</p>
+<ul>
+<li><strong>Instrument numbering.</strong> Eq. 2 numbers the instruments price (1), distribution (2), assortment (3); Eq. 3 uses price (1), assortment (2), distribution (3). Keep track of which is which when you read the subscripts.</li>
+<li><strong>Trimming.</strong> Fn. 8 calls the removal of brands outside the 1st–99th percentiles &quot;winsorization&quot;, but those brands are dropped (17,510 → 16,642), i.e., trimmed. Trimming and winsorizing give different samples; follow the counts.</li>
+<li><strong>Table 3.</strong> The note mentions p10/p50/p90, but the columns are p25/p50/p75. Compare your Table 3 with the column headings.</li>
+<li><strong>Table 7.</strong> The product-type rows of the distribution panel repeat the numbers of the assortment panel, so they cannot serve as a target for distribution.</li>
+<li><strong>Table 4 definitions.</strong>
+<ul>
+<li>OwnEff, CompVul and CatSOW enter Eq. 3 but are not defined in Table 4; Section 3 gives our readings.</li>
+<li>CatPromo is defined as absolute promoted volume, which does not compare across countries of different size. We use a share of category volume.</li>
+</ul>
+</li>
+<li><strong>Table 8 effect sizes.</strong> Effect size is γ times the predictor's SD. The own-effectiveness effect sizes (−.215, −.189, −.189) and their γs (−.115, −.101, −.101) imply the same SD, about 1.87, for all three instruments. Compute the SD of α0 for each instrument in your own build and see whether that is plausible.</li>
+<li><strong>Table 9 signs.</strong> Table 9 ranks the significant predictors and marks each with (+) or (−). In the price column, 13 of the 19 marks are the opposite of the Table 8 sign (e.g., brand power, local brand) and 6 match it (e.g., penetration, GDP per capita), although brand power and penetration have the same sign in Table 8. Work out the directions from Table 8 and the sign conventions in fn. 1 and fn. 11.</li>
+<li><strong>Table 12 baseline.</strong> The baseline is evaluated at the means of the predictors (−.094, .077, .076), while the Table 7 means are .001, −.009 and .000. Weighting by 1/SE and the category random effect mean that the fitted value at the predictor means need not equal the unweighted mean of α1. Check how large that gap is in your own Step 3.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<p><strong>Scale.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Paper</th>
+<th>This extract</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Countries</td>
+<td>34 (Sample Composition)</td>
+<td>12 delivered: DE, AT, GB, IE (Western Europe); PL, CZ (Eastern Europe); TH, VN (Asia); CL, PE (Latin America); MX, US (North America). All 34 appear in <code>countries.csv</code> and <code>brand_footprint.csv</code></td>
+</tr>
+<tr>
+<td>Categories</td>
+<td>85, about 63 per country</td>
+<td>4 delivered: coffee, carbonated soft drinks, laundry detergents, toothpaste. The 85-category list is ours</td>
+</tr>
+<tr>
+<td>Category-country cells</td>
+<td>about 34 × 63</td>
+<td>44 (coffee is not tracked in CL and PE, laundry not in TH and VN; assumed)</td>
+</tr>
+<tr>
+<td>Brands</td>
+<td>17,510 → 16,642 after trimming; about 7 per cell</td>
+<td>214 national lines → 189 selected (4.3 per cell) → 181 with windows → 171 after trimming</td>
+</tr>
+<tr>
+<td>Years per brand</td>
+<td>about 10 on average (5–16)</td>
+<td>10.7 on average (4.2–16 in the longest consistent stretch)</td>
+</tr>
+<tr>
+<td>Windows per brand</td>
+<td>130 weeks, step 4</td>
+<td>median 99 windows (23–177)</td>
+</tr>
+<tr>
+<td>Providers</td>
+<td>Kantar, GfK, IRI</td>
+<td>GfK (DE, AT, PL, CZ), Kantar (GB, IE, TH, VN, CL, PE, MX), IRI (US); assumed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How the data are generated.</strong></p>
+<ul>
+<li>
+<p><strong>Weekly log volume share</strong> of a national brand is the sum of:</p>
+<ul>
+<li>base share, growth, seasonality, slow momentum and a weekly demand shock;</li>
+<li>own elasticities × ln(own price, SKUs, distribution);</li>
+<li>constant competitive elasticities × ln(competitor indices).</li>
+</ul>
+<p>Private label and the bucket of all other brands share what is left.</p>
+</li>
+<li>
+<p><strong>True own elasticities</strong> follow a linear path (true mean plus true annual change × years from the brand's midpoint) plus a slow wiggle. Paths are clipped to [−8, 2] for price and [−1, 3] for assortment and distribution.</p>
+</li>
+<li>
+<p><strong>True annual change</strong> is the sum of four parts:</p>
+<ul>
+<li>Table 8 effect sizes × the standardized latent factors, for every factor with p &lt; .10 in Table 8, plus a local-brand shift;</li>
+<li>a convergence term −κ × (true mean − average true mean), with κ = .12 / .15 / .15 (price / assortment / distribution);</li>
+<li>a region shift that sets each region's mean change to its Table 7 mean;</li>
+<li>a heavy-tailed idiosyncratic term, scaled by region to approach the Table 7 regional spreads.</li>
+</ul>
+</li>
+<li>
+<p><strong>Endogeneity:</strong></p>
+<ul>
+<li>price reacts slightly to the current demand shock;</li>
+<li>listings follow the brand's slow momentum;</li>
+<li>countries in a peer pair share cost shocks, which makes the peer instruments relevant.</li>
+</ul>
+</li>
+<li>
+<p><strong>Selection:</strong> some cells get a brand below 1% share, a late entrant or a brand with a long interruption, so the filters have work to do.</p>
+</li>
+</ul>
+<p><strong>Matched to the paper.</strong> The main column is seed 20270126, computed from the raw files with the Section 3 steps (OLS windows, no control functions, 171 brands after trimming). Brackets give the mean over seeds 20270126–20270131.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Statistic (source)</th>
+<th>Paper</th>
+<th>This extract [six seeds]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Own price elasticity, mean (median) (Table 6)</td>
+<td>−.640 (−.471)</td>
+<td>−.549 (−.398) [−.618 (−.466)]</td>
+</tr>
+<tr>
+<td>Own assortment elasticity, mean (median)</td>
+<td>.311 (.276)</td>
+<td>.279 (.266) [.293 (.256)]</td>
+</tr>
+<tr>
+<td>Own distribution elasticity, mean (median)</td>
+<td>.213 (.164)</td>
+<td>.210 (.166) [.194 (.160)]</td>
+</tr>
+<tr>
+<td>Competitive price / assortment / distribution elasticity, means (Table 6)</td>
+<td>.274 / −.178 / −.115</td>
+<td>.265 / −.196 / −.083 [.280 / −.182 / −.099]</td>
+</tr>
+<tr>
+<td>Brands with a significant own elasticity (Univariate Results)</td>
+<td>80–90%</td>
+<td>93% / 87% / 86% [93 / 86 / 83%]</td>
+</tr>
+<tr>
+<td>Brands with a significant trend</td>
+<td>about 75–80% per instrument</td>
+<td>95% / 84% / 88% [93 / 85 / 88%]</td>
+</tr>
+<tr>
+<td>No significant trend in any instrument</td>
+<td>1.61%</td>
+<td>0% [0.1%]</td>
+</tr>
+<tr>
+<td>All three significantly stronger / weaker</td>
+<td>6.1% / 7.1%</td>
+<td>5.3% / 8.2% [7.7% / 9.7%]</td>
+</tr>
+<tr>
+<td>Correlations of trends (price–assortment, price–distribution, assortment–distribution)</td>
+<td>none above .057 in absolute value</td>
+<td>−.14, .12, −.09 [.00, .08, .07]</td>
+</tr>
+<tr>
+<td>Annual change in price elasticity: mean; p10, p25, p75, p90 (Table 7)</td>
+<td>.001; −.643, −.220, .231, .633</td>
+<td>.002; −.417, −.231, .245, .478 [−.008; −.459, −.245, .227, .452]</td>
+</tr>
+<tr>
+<td>Annual change in assortment elasticity</td>
+<td>−.009; −.298, −.133, .119, .280</td>
+<td>−.012; −.264, −.131, .113, .252 [−.003; −.281, −.126, .130, .277]</td>
+</tr>
+<tr>
+<td>Annual change in distribution elasticity</td>
+<td>.000; −.258, −.109, .106, .256</td>
+<td>.001; −.214, −.113, .113, .205 [−.002; −.215, −.119, .114, .213]</td>
+</tr>
+</tbody>
+</table></div>
+<p>Table 7, region rows: p10 / p90 of the annual change. Brands per region in this seed: Asia 19, Eastern Europe 32, Latin America 24, North America 30, Western Europe 66.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Price: paper</th>
+<th>Price: here [six seeds]</th>
+<th>Assortment: paper</th>
+<th>Assortment: here [six seeds]</th>
+<th>Distribution: paper</th>
+<th>Distribution: here [six seeds]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asia</td>
+<td>−1.08 / 1.10</td>
+<td>−.61 / .49 [−.64 / .67]</td>
+<td>−.39 / .37</td>
+<td>−.23 / .37 [−.32 / .37]</td>
+<td>−.33 / .40</td>
+<td>−.36 / .32 [−.30 / .31]</td>
+</tr>
+<tr>
+<td>Eastern Europe</td>
+<td>−.76 / .70</td>
+<td>−.54 / .50 [−.52 / .51]</td>
+<td>−.34 / .29</td>
+<td>−.22 / .18 [−.27 / .25]</td>
+<td>−.24 / .24</td>
+<td>−.07 / .18 [−.15 / .24]</td>
+</tr>
+<tr>
+<td>Latin America</td>
+<td>−.41 / .41</td>
+<td>−.44 / .53 [−.38 / .32]</td>
+<td>−.29 / .28</td>
+<td>−.38 / .22 [−.37 / .32]</td>
+<td>−.26 / .25</td>
+<td>−.24 / .24 [−.26 / .20]</td>
+</tr>
+<tr>
+<td>North America</td>
+<td>−.25 / .34</td>
+<td>−.36 / .25 [−.30 / .29]</td>
+<td>−.22 / .23</td>
+<td>−.22 / .26 [−.23 / .25]</td>
+<td>−.24 / .22</td>
+<td>−.18 / .21 [−.21 / .17]</td>
+</tr>
+<tr>
+<td>Western Europe</td>
+<td>−.55 / .53</td>
+<td>−.34 / .44 [−.46 / .44]</td>
+<td>−.25 / .24</td>
+<td>−.26 / .24 [−.24 / .25]</td>
+<td>−.24 / .22</td>
+<td>−.21 / .19 [−.21 / .19]</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>
+<p><strong>Table 8 directions.</strong> Step 3 on this seed uses WLS with category dummies. Take the predictors that are significant at p &lt; .10 in Table 8: 19 for price, 14 for assortment and 23 for distribution.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Same sign as Table 8</th>
+<th>Also significant (p &lt; .10)</th>
+<th>Significant with the opposite sign</th>
+<th>Six-seed mean: same sign</th>
+<th>Six-seed mean: also significant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price</td>
+<td>17 of 19</td>
+<td>6</td>
+<td>0</td>
+<td>15.5</td>
+<td>7.5</td>
+</tr>
+<tr>
+<td>Assortment</td>
+<td>8 of 14</td>
+<td>3</td>
+<td>1</td>
+<td>9.5</td>
+<td>2.8</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>19 of 23</td>
+<td>9</td>
+<td>1</td>
+<td>17.2</td>
+<td>7.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>With 171 brands instead of 16,642, most single effects cannot be detected. Compare your estimates with <code>answer_key_moderator_effects.csv</code> rather than with p-values.</p>
+</li>
+<li>
+<p><strong>Answer key, selected brands.</strong></p>
+<ul>
+<li>True mean elasticities: −.621 (median −.482) for price, .244 (.209) for assortment and .187 (.145) for distribution. True competitive means: .263, −.233 and −.110.</li>
+<li>Estimated and true trends correlate .90, .64 and .78 in this seed.</li>
+</ul>
+</li>
+<li>
+<p><strong>Within-brand variation (Table 3; p25 / p50 / p75 across selected brands).</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Statistic</th>
+<th>This extract</th>
+<th>Paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distribution</td>
+<td>SD</td>
+<td>.042 / .063 / .092</td>
+<td>.038 / .058 / .087</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>CV</td>
+<td>.22 / .29 / .41</td>
+<td>.21 / .33 / .51</td>
+</tr>
+<tr>
+<td>Assortment</td>
+<td>SD</td>
+<td>.68 / .99 / 1.39</td>
+<td>1.02 / 2.03 / 4.04</td>
+</tr>
+<tr>
+<td>Assortment</td>
+<td>CV</td>
+<td>.17 / .24 / .31</td>
+<td>.20 / .29 / .40</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>CV</td>
+<td>.10 / .13 / .15</td>
+<td>.13 / .21 / .34</td>
+</tr>
+</tbody>
+</table></div>
+<p>Price SDs are in local currency and cannot be compared.</p>
+</li>
+</ul>
+<p><strong>Not matched or simplified.</strong></p>
+<ul>
+<li><strong>Price tails.</strong> The tails of the annual change in price elasticity are about 30% narrower than in Table 7, most of all in Asia and Eastern Europe. Wider tails made the true paths implausible over 16 years. Even now, 27.5% of the true weekly price elasticities in <code>answer_key_elasticity_paths.csv</code> are positive (84% of selected brands have at least one positive week). Likewise, 25% of true assortment and 31.5% of true distribution elasticities are negative.</li>
+<li><strong>Significance.</strong> Trends come out significant more often than in the paper, and almost no brand has no significant trend (the paper reports 1.61%). Eq. 2 treats overlapping windows as independent observations, which shrinks its standard errors; see Exercise 3.</li>
+<li><strong>Explanatory power of the factors.</strong>
+<ul>
+<li>The factors explain 49%, 30% and 43% of the variance of the true annual change (price, assortment, distribution), far more than Table 8 implies for the paper. This is deliberate, so that Step 3 has some power with 171 brands.</li>
+<li>In Latin America and North America the idiosyncratic price term is scaled down, so most of their price spread comes from the factors.</li>
+<li>Shared factors can induce correlations between the three trends. These average close to zero across seeds, but in a single seed they reach about ±.15.</li>
+</ul>
+</li>
+<li><strong>Not targeted:</strong> the product-type rows of Table 7 (toothpaste is the only personal-care category here) and the price and assortment spreads of Table 3.</li>
+<li><strong>Control functions and endogeneity.</strong>
+<ul>
+<li>The calibration used OLS windows, not control functions.</li>
+<li>The built-in endogeneity is weak: OLS overstates the mean price elasticity, i.e., biases it toward zero, by only about .02–.03. A stronger price response to demand shocks had produced a bias of about .1 in an earlier draft.</li>
+<li>Expect OLS and control-function estimates to be close.</li>
+</ul>
+</li>
+<li><strong>Missing mechanisms.</strong> There is no advertising, no coupons and no retailer-specific pricing. Promotions enter only through the price paid, as in the paper.</li>
+<li><strong>Synthetic values.</strong>
+<ul>
+<li>All values are synthetic approximations: macro, cultural, Euromonitor, retailer and panel-size figures, and the provider assignment.</li>
+<li>Banners and brands are coded; the category list and the peer pairs are ours.</li>
+</ul>
+</li>
+<li><strong>Answer keys</strong> are not part of any real delivery.</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read Data and Measures and the Method section.
+<ul>
+<li>For each regressor in Eq. 1, write down the files and columns you will use. Section 3 is a partial key.</li>
+<li>Mark every point where the paper leaves a choice, for example: C3_Brand with or without the focal brand, &quot;ln Inflation&quot;, the definitions of OwnEff, CompVul and CatSOW, and how Time is centred in Eq. 2. Decide before you look at any results.</li>
+<li>Draw the paper's framework (Figure 1) as boxes and arrows, and label each box with the columns that measure it.</li>
+</ul>
+</li>
+<li><strong>Build the panel and the sample.</strong>
+<ul>
+<li>From <code>sku_week_purchases</code> and <code>products</code>, build weekly brand volume, spend and SKU counts, then volume shares.</li>
+<li>Apply the three selection rules and compare your result with <code>answer_key_brands.passes_selection</code>.</li>
+<li>Report brands per cell and years per brand next to the paper's numbers, and reproduce Table 3 for your sample.</li>
+</ul>
+</li>
+<li><strong>Rolling windows and trends.</strong>
+<ul>
+<li>Estimate Eq. 1 by OLS in 130-week windows moved by 4 weeks, then Eq. 2. Reproduce Table 6 and the overall and regional rows of Table 7, and check α1 against <code>answer_key_brands.true_annual_change_*</code>.</li>
+<li>Re-run with 90- and 180-week windows.</li>
+<li>Count significant trends twice: with Eq. 2's standard errors, and with a test that respects the overlap (non-overlapping windows, or HAC standard errors). Which count is closer to the paper's 75–80% and 1.61%, and which is right?</li>
+</ul>
+</li>
+<li><strong>Endogeneity.</strong>
+<ul>
+<li>Build the peer-country instruments (top three brands of the same category in the peer country) and the six control functions.</li>
+<li>Compare OLS and control-function estimates of the mean own elasticities. How strong are the first stages?</li>
+<li>What would a poor peer, for example GB for DE, do to your estimates?</li>
+</ul>
+</li>
+<li><strong>Drivers of change (Eq. 3).</strong>
+<ul>
+<li>Build the 28 factors and estimate Eq. 3 with category fixed effects and with a category random effect.</li>
+<li>Compare the signs with Table 8 and the estimates with <code>answer_key_moderator_effects.csv</code>.</li>
+<li>Is the OwnEff effect convergence or regression to the mean? Re-estimate with OwnEff taken from the first half of each brand's windows and the trend from the second half.</li>
+<li>Split the countries into emerging and developed markets with a rule you state (the main text does not list them), re-estimate, and compare with Table 13.</li>
+</ul>
+</li>
+<li><strong>Push further: plausibility and allocation.</strong>
+<ul>
+<li>Start a brand at Table 6's median price elasticity and apply Table 7's p10 and p90 annual changes for ten years. Where does it end up, and what does that say about a linear trend over 16 years? Compare with <code>answer_key_elasticity_paths.csv</code>.</li>
+<li>For one brand, recompute the assortment-versus-distribution allocation of Table 10 (equal unit costs) from its first and last windows. Is the paper's 19.9% a share of the budget or a ratio of the two elasticities?</li>
+</ul>
+</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded (<code>SEED = 20270126</code>) and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root). It takes a few seconds and writes <code>data/*.csv</code>, <code>data/codebook.csv</code> and <code>DATA_DICTIONARY.md</code>.</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>countries.csv</code></summary><div class="inner">
+<p>One row per country of the paper's 34-market design; the panel columns are filled only for the 12 countries delivered in this extract.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel providers' coverage list (Kantar, GfK and IRI household panels via AiMark)</li>
+<li><strong>Unit of observation:</strong> country</li>
+<li><strong>Unique key:</strong> <code>country</code></li>
+<li><strong>Rows × columns:</strong> 34 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code (ISO 3166 alpha-2; CAM = the Central American regional panel)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>34 distinct (AR … VN)</td>
+</tr>
+<tr>
+<td><code>country_name</code></td>
+<td>Country name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>34 distinct; most common: China (1), Germany (1), Poland (1)</td>
+</tr>
+<tr>
+<td><code>region</code></td>
+<td>Region as grouped in the paper's sample description</td>
+<td>South/East Asia / Middle East / South America / North America / Eastern Europe / Western Europe</td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: Western Europe (11), South America (7), South/East Asia (6)</td>
+</tr>
+<tr>
+<td><code>region_table7</code></td>
+<td>Table 7 region row the country falls under (our reading; empty for Turkey, which has no Table 7 row)</td>
+<td>Asia / Eastern Europe / Latin America / North America / Western Europe</td>
+<td>text</td>
+<td>2.9%</td>
+<td>5 distinct; most common: Western Europe (11), Latin America (7), Asia (6)</td>
+</tr>
+<tr>
+<td><code>in_extract</code></td>
+<td>1 if this extract contains panel data for the country</td>
+<td>0 / 1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.353</td>
+</tr>
+<tr>
+<td><code>panel_provider</code></td>
+<td>Household-panel provider (empty outside the extract)</td>
+<td>GfK / Kantar / IRI</td>
+<td>text</td>
+<td>64.7%</td>
+<td>3 distinct; most common: Kantar (7), GfK (4), IRI (1)</td>
+</tr>
+<tr>
+<td><code>panel_first_week</code></td>
+<td>Week-ending date of the first delivered week (empty outside the extract)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>64.7%</td>
+<td>2005-01-02 to 2016-01-03</td>
+</tr>
+<tr>
+<td><code>panel_last_week</code></td>
+<td>Week-ending date of the last delivered week (empty outside the extract)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>64.7%</td>
+<td>2020-12-27 to 2020-12-27</td>
+</tr>
+<tr>
+<td><code>currency</code></td>
+<td>ISO 4217 code of the currency in which spend is reported (empty outside the extract)</td>
+<td></td>
+<td>text</td>
+<td>64.7%</td>
+<td>10 distinct; most common: EUR (3), THB (1), VND (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>categories.csv</code></summary><div class="inner">
+<p>One row per category of the 85-category design; panel data are delivered for four.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel provider's harmonized category list</li>
+<li><strong>Unit of observation:</strong> category</li>
+<li><strong>Unique key:</strong> <code>category_code</code></li>
+<li><strong>Rows × columns:</strong> 85 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code (our own codes; the paper's list is in a web appendix we did not consult)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>85 distinct (ADW … YOG)</td>
+</tr>
+<tr>
+<td><code>category_name</code></td>
+<td>Category name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>85 distinct; most common: Coffee (1), Coffee creamers (1), Insecticides (1)</td>
+</tr>
+<tr>
+<td><code>product_type</code></td>
+<td>Product type, as in the Table 7 panels</td>
+<td>Food and beverages / Household care / Personal care</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Food and beverages (53), Personal care (19), Household care (13)</td>
+</tr>
+<tr>
+<td><code>in_extract</code></td>
+<td>1 if the extract contains panel data for the category</td>
+<td>0 / 1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.047</td>
+</tr>
+<tr>
+<td><code>volume_unit</code></td>
+<td>Base unit in which pack contents add up to volume (empty outside the extract); laundry and toothpaste mix g and ml packs</td>
+<td>kg / l / kg or l / l or kg</td>
+<td>text</td>
+<td>95.3%</td>
+<td>4 distinct; most common: kg (1), l (1), kg or l (1)</td>
+</tr>
+<tr>
+<td><code>n_countries_tracked</code></td>
+<td>Number of the 34 country panels that track the category</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 23.271, sd 6.432, range [14, 34]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>periods.csv</code></summary><div class="inner">
+<p>One row per panel week: the provider's running week number and calendar dates.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel provider's period master (week calendar)</li>
+<li><strong>Unit of observation:</strong> week</li>
+<li><strong>Unique key:</strong> <code>period_id</code></li>
+<li><strong>Rows × columns:</strong> 835 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>period_id</code></td>
+<td>Provider's running week number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>835 distinct (783 … 1,617)</td>
+</tr>
+<tr>
+<td><code>week_start</code></td>
+<td>First day of the week (Monday)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2004-12-27 to 2020-12-21</td>
+</tr>
+<tr>
+<td><code>week_end</code></td>
+<td>Last day of the week (Sunday)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2005-01-02 to 2020-12-27</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>retailers.csv</code></summary><div class="inner">
+<p>One row per retailer (banner) reported in a country panel; banner 7 is the provider's bucket for all other outlets.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel provider's shop-type / banner list (names replaced by codes)</li>
+<li><strong>Unit of observation:</strong> country-retailer</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>retailer_no</code></li>
+<li><strong>Rows × columns:</strong> 84 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code (links countries.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>retailer_no</code></td>
+<td>Retailer number within the country (links the other retailer files)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (1 … 7)</td>
+</tr>
+<tr>
+<td><code>retailer_name</code></td>
+<td>Synthetic banner name; 'All other outlets' for the residual bucket</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>73 distinct; most common: All other outlets (12), DE banner 1 (1), TH banner 4 (1)</td>
+</tr>
+<tr>
+<td><code>format</code></td>
+<td>Store format</td>
+<td>hypermarket / supermarket / discounter / convenience / online / other outlets</td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: supermarket (24), discounter (16), hypermarket (16)</td>
+</tr>
+<tr>
+<td><code>sells_private_label</code></td>
+<td>1 if the banner sells its own private label</td>
+<td>0 / 1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.738</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>brands.csv</code></summary><div class="inner">
+<p>One row per brand line in a country-category panel: national brands, the private-label aggregate and the bucket of all other brands. No selection has been applied.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel provider's brand dictionary for the delivered categories</li>
+<li><strong>Unit of observation:</strong> brand-category-country</li>
+<li><strong>Unique key:</strong> <code>brand_id</code></li>
+<li><strong>Rows × columns:</strong> 302 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_id</code></td>
+<td>Brand-line identifier (one brand in one category and country)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>302 distinct (1,001 … 1,302)</td>
+</tr>
+<tr>
+<td><code>country</code></td>
+<td>Country code (links countries.csv)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>12 distinct; most common: DE (35), GB (33), AT (29)</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code (links categories.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (COF … TPA)</td>
+</tr>
+<tr>
+<td><code>brand_code</code></td>
+<td>Synthetic brand-name code; the same code in another country or category is the same brand name (links brand_footprint.csv). PRIVATE LABEL and ALL OTHER BRANDS are the provider's aggregate lines</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>136 distinct (ALL OTHER BRANDS … PRIVATE LABEL)</td>
+</tr>
+<tr>
+<td><code>brand_type</code></td>
+<td>Line type</td>
+<td>national brand / private label / all other brands</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: national brand (214), private label (44), all other brands (44)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>products.csv</code></summary><div class="inner">
+<p>One row per SKU (item) of the delivered brand lines.</p>
+<ul>
+<li><strong>Mimics:</strong> Panel provider's product (item) dictionary</li>
+<li><strong>Unit of observation:</strong> SKU</li>
+<li><strong>Unique key:</strong> <code>sku_id</code></li>
+<li><strong>Rows × columns:</strong> 2,454 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sku_id</code></td>
+<td>SKU identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,454 distinct (10,001 … 12,454)</td>
+</tr>
+<tr>
+<td><code>brand_id</code></td>
+<td>Brand line of the SKU (links brands.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>302 distinct (1,001 … 1,302)</td>
+</tr>
+<tr>
+<td><code>pack_size</code></td>
+<td>Content of one item</td>
+<td>g or ml (see pack_unit)</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 911.6, sd 1,020.6, range [75, 5,000]</td>
+</tr>
+<tr>
+<td><code>pack_unit</code></td>
+<td>Unit of pack_size</td>
+<td>g / ml</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: ml (1371), g (1083)</td>
+</tr>
+<tr>
+<td><code>multipack</code></td>
+<td>Number of items bundled in one purchased unit</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.399, sd 1.275, range [1, 6]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>sku_week_purchases.csv</code></summary><div class="inner">
+<p>One row per SKU and week with at least one purchase recorded by the panel sample; a missing row means no recorded purchase that week. Totals over panel households, not projected to the population.</p>
+<ul>
+<li><strong>Mimics:</strong> Household-panel purchase records (Kantar / GfK / IRI via AiMark), summed by SKU and week</li>
+<li><strong>Unit of observation:</strong> SKU-week</li>
+<li><strong>Unique key:</strong> <code>sku_id</code>, <code>period_id</code></li>
+<li><strong>Rows × columns:</strong> 582,165 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sku_id</code></td>
+<td>SKU (links products.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,454 distinct (10,001 … 12,454)</td>
+</tr>
+<tr>
+<td><code>period_id</code></td>
+<td>Week (links periods.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>835 distinct (783 … 1,617)</td>
+</tr>
+<tr>
+<td><code>units</code></td>
+<td>Purchased units (one unit = one multipack where multipack &gt; 1)</td>
+<td>units</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 231.5, sd 488.3, range [1, 15,984]</td>
+</tr>
+<tr>
+<td><code>spend</code></td>
+<td>Amount paid for those units, after any discount, nominal</td>
+<td>local currency (see countries.currency)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 61,511.5, sd 657,739.3, range [0.36, 3.6e+07]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>brand_retailer_month.csv</code></summary><div class="inner">
+<p>One row per national brand, month and retailer at which at least one of the brand's SKUs was on sale, plus a retailer_no 0 row with the brand's total number of SKUs on sale anywhere in that month.</p>
+<ul>
+<li><strong>Mimics:</strong> Provider's monthly listing (numeric distribution by item and banner) report</li>
+<li><strong>Unit of observation:</strong> brand-month-retailer</li>
+<li><strong>Unique key:</strong> <code>brand_id</code>, <code>month</code>, <code>retailer_no</code></li>
+<li><strong>Rows × columns:</strong> 143,578 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_id</code></td>
+<td>Brand line (links brands.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>214 distinct (1,001 … 1,300)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>192 distinct; most common: 2018-12 (1149), 2018-07 (1144), 2018-06 (1144)</td>
+</tr>
+<tr>
+<td><code>retailer_no</code></td>
+<td>Retailer (links retailers.csv); 0 = all outlets together</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>8 distinct (0 … 7)</td>
+</tr>
+<tr>
+<td><code>n_items</code></td>
+<td>Number of the brand's SKUs on sale in the month at that retailer (retailer_no 0: anywhere)</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.185, sd 1.966, range [1, 20]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>category_retailer_month.csv</code></summary><div class="inner">
+<p>One row per country, category, month and retailer: category purchases of the panel sample by retailer.</p>
+<ul>
+<li><strong>Mimics:</strong> Provider's category-by-shop-type purchase report</li>
+<li><strong>Unit of observation:</strong> country-category-month-retailer</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>category_code</code>, <code>month</code>, <code>retailer_no</code></li>
+<li><strong>Rows × columns:</strong> 39,312 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (COF … TPA)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>192 distinct; most common: 2020-12 (308), 2018-06 (308), 2018-04 (308)</td>
+</tr>
+<tr>
+<td><code>retailer_no</code></td>
+<td>Retailer (links retailers.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (1 … 7)</td>
+</tr>
+<tr>
+<td><code>volume</code></td>
+<td>Category volume bought at the retailer, panel sample</td>
+<td>category base unit: kg for g packs, litres for ml packs (see categories.volume_unit)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 3,316.2, sd 6,684.1, range [1.046, 76,148.0]</td>
+</tr>
+<tr>
+<td><code>spend</code></td>
+<td>Category spend at the retailer, panel sample, nominal</td>
+<td>local currency (see countries.currency)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 910,929.9, sd 8.82e+06, range [22.34, 2.57e+08]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>retailer_grocery_share.csv</code></summary><div class="inner">
+<p>One row per country, retailer and month: the retailer's share of total grocery spending (all categories). Starts one month before the panel so a lagged weight exists for the first month.</p>
+<ul>
+<li><strong>Mimics:</strong> Provider's total-grocery shop-share report</li>
+<li><strong>Unit of observation:</strong> country-retailer-month</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>retailer_no</code>, <code>month</code></li>
+<li><strong>Rows × columns:</strong> 10,584 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>retailer_no</code></td>
+<td>Retailer (links retailers.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (1 … 7)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>193 distinct; most common: 2020-12 (84), 2017-03 (84), 2018-04 (84)</td>
+</tr>
+<tr>
+<td><code>grocery_share_pct</code></td>
+<td>Retailer's share of grocery spending in the month</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.024, range [0.321, 62.451]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>category_month_kpis.csv</code></summary><div class="inner">
+<p>One row per country, category and month: the provider's standard category measures.</p>
+<ul>
+<li><strong>Mimics:</strong> Provider's monthly category KPI report (buyers, trips, promotion, new items)</li>
+<li><strong>Unit of observation:</strong> country-category-month</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>category_code</code>, <code>month</code></li>
+<li><strong>Rows × columns:</strong> 5,616 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (COF … TPA)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>192 distinct; most common: 2020-12 (44), 2018-06 (44), 2018-04 (44)</td>
+</tr>
+<tr>
+<td><code>panel_households</code></td>
+<td>Households reporting in the panel (average over the month's weeks)</td>
+<td>households</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 18,769.3, sd 16,638.0, range [4,652, 61,195]</td>
+</tr>
+<tr>
+<td><code>category_buyers</code></td>
+<td>Panel households that bought the category at least once in the month</td>
+<td>households</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 8,759.0, sd 8,605.2, range [798, 51,396]</td>
+</tr>
+<tr>
+<td><code>purchase_occasions</code></td>
+<td>Category shopping trips in the month, panel sample</td>
+<td>trips</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 16,777.1, sd 20,106.5, range [908, 136,213]</td>
+</tr>
+<tr>
+<td><code>category_spend</code></td>
+<td>Category spend in the month, panel sample, nominal</td>
+<td>local currency (see countries.currency)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.38e+06, sd 3.64e+07, range [4,951.6, 3.99e+08]</td>
+</tr>
+<tr>
+<td><code>grocery_spend_all_households</code></td>
+<td>Total grocery spend of the panel households in the month, all categories, nominal</td>
+<td>local currency (see countries.currency)</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.54e+08, sd 2.83e+09, range [1,346,488, 2.12e+10]</td>
+</tr>
+<tr>
+<td><code>promo_volume</code></td>
+<td>Category volume bought on promotion in the month, panel sample</td>
+<td>category base unit: kg for g packs, litres for ml packs (see categories.volume_unit)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 5,744.6, sd 12,471.6, range [13.066, 144,095.6]</td>
+</tr>
+<tr>
+<td><code>new_items_top10_brands</code></td>
+<td>SKUs first sold in the month by the category's ten largest brands</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.271, sd 0.575, range [0, 8]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>brand_footprint.csv</code></summary><div class="inner">
+<p>One row per brand-name code, country and category in which the name is sold, across all 34 countries and 85 categories (national brands of the delivered categories only).</p>
+<ul>
+<li><strong>Mimics:</strong> Provider's cross-country brand dictionary (which names appear in which panels)</li>
+<li><strong>Unit of observation:</strong> brand-country-category</li>
+<li><strong>Unique key:</strong> <code>brand_code</code>, <code>country</code>, <code>category_code</code></li>
+<li><strong>Rows × columns:</strong> 1,011 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_code</code></td>
+<td>Brand-name code (links brands.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>134 distinct (BR10257 … BR99394)</td>
+</tr>
+<tr>
+<td><code>country</code></td>
+<td>Country code (links countries.csv; includes countries outside the extract)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>34 distinct (AR … VN)</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code (links categories.csv; includes categories outside the extract)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>58 distinct (ADW … WIP)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>euromonitor_channels.csv</code></summary><div class="inner">
+<p>One row per country, category and channel, one column per year: the channel's share of retail value sales, as exported.</p>
+<ul>
+<li><strong>Mimics:</strong> Euromonitor Passport channel-share export (wide, one column per year)</li>
+<li><strong>Unit of observation:</strong> country-category-channel</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>category_code</code>, <code>channel</code></li>
+<li><strong>Rows × columns:</strong> 308 × 19</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (COF … TPA)</td>
+</tr>
+<tr>
+<td><code>channel</code></td>
+<td>Retail channel</td>
+<td>Hypermarkets / Supermarkets / Discounters / Convenience stores / Traditional grocery retailers / E-commerce / Other channels</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (Convenience stores … Traditional grocery retailers)</td>
+</tr>
+<tr>
+<td><code>2005</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>27.3%</td>
+<td>mean 14.286, sd 10.717, range [0.04, 42.83]</td>
+</tr>
+<tr>
+<td><code>2006</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>27.3%</td>
+<td>mean 14.286, sd 10.686, range [0.04, 43.03]</td>
+</tr>
+<tr>
+<td><code>2007</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>27.3%</td>
+<td>mean 14.285, sd 10.631, range [0.04, 43.9]</td>
+</tr>
+<tr>
+<td><code>2008</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 12.944, range [0, 73.54]</td>
+</tr>
+<tr>
+<td><code>2009</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 12.793, range [0, 72.89]</td>
+</tr>
+<tr>
+<td><code>2010</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 12.627, range [0, 72.18]</td>
+</tr>
+<tr>
+<td><code>2011</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.285, sd 12.449, range [0, 71.51]</td>
+</tr>
+<tr>
+<td><code>2012</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.285, sd 12.277, range [0, 70.7]</td>
+</tr>
+<tr>
+<td><code>2013</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 12.112, range [0, 69.85]</td>
+</tr>
+<tr>
+<td><code>2014</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.962, range [0, 68.94]</td>
+</tr>
+<tr>
+<td><code>2015</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.808, range [0, 67.96]</td>
+</tr>
+<tr>
+<td><code>2016</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.68, range [0, 67.42]</td>
+</tr>
+<tr>
+<td><code>2017</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.572, range [0, 66.51]</td>
+</tr>
+<tr>
+<td><code>2018</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.285, sd 11.492, range [0, 65.51]</td>
+</tr>
+<tr>
+<td><code>2019</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 11.356, range [0, 64.6]</td>
+</tr>
+<tr>
+<td><code>2020</code></td>
+<td>Channel share of the category's retail value sales in that year; missing before 2008 in the Asian and Latin American markets</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 14.286, sd 10.814, range [0, 62.83]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>country_indicators.csv</code></summary><div class="inner">
+<p>One row per country, indicator and year (no year for the time-invariant cultural scores). Values are synthetic approximations, not published statistics.</p>
+<ul>
+<li><strong>Mimics:</strong> Stacked exports from Euromonitor (population, GDP), the World Bank (Gini) and the Hofstede, Hofstede and Minkov (2010) country scores</li>
+<li><strong>Unit of observation:</strong> country-indicator-year</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>indicator</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 732 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>indicator</code></td>
+<td>Indicator</td>
+<td>population / gdp_per_capita / real_gdp_growth / gini_index / power_distance / individualism / masculinity / uncertainty_avoidance / long_term_orientation / indulgence</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>10 distinct (gdp_per_capita … uncertainty_avoidance)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Year (empty for the cultural scores); the Gini index exists for some years only</td>
+<td>year</td>
+<td>integer</td>
+<td>9.8%</td>
+<td>mean 2,012.6, sd 4.607, range [2,005, 2,020]</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>Indicator value, in the unit given in the next column</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 6,831.7, sd 15,191.2, range [-7.452, 82,112.2]</td>
+</tr>
+<tr>
+<td><code>unit</code></td>
+<td>Unit of value</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: million persons (192), USD, current prices (192), % per year (192)</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Source the row imitates</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Euromonitor (576), World Bank (84), Hofstede, Hofstede and Minkov (2010) (72)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>cpi_monthly.csv</code></summary><div class="inner">
+<p>One row per country and month: the consumer price index.</p>
+<ul>
+<li><strong>Mimics:</strong> National statistics office CPI series (as distributed by a macro database)</li>
+<li><strong>Unit of observation:</strong> country-month</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>month</code></li>
+<li><strong>Rows × columns:</strong> 2,316 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (AT … VN)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>193 distinct; most common: 2004-12 (12), 2013-01 (12), 2015-03 (12)</td>
+</tr>
+<tr>
+<td><code>cpi_2015_100</code></td>
+<td>Consumer price index</td>
+<td>2015 average = 100</td>
+<td>float</td>
+<td>0</td>
+<td>mean 95.927, sd 9.78, range [67.145, 123.9]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>answer_key_brands.csv</code></summary><div class="inner">
+<p>ANSWER KEY (not part of any real delivery). One row per national brand line: whether it should pass the paper's selection rules and its true elasticities. True changes are zero for lines that fail the rules.</p>
+<ul>
+<li><strong>Mimics:</strong> Not a real source: the simulator's true parameters</li>
+<li><strong>Unit of observation:</strong> brand-category-country</li>
+<li><strong>Unique key:</strong> <code>brand_id</code></li>
+<li><strong>Rows × columns:</strong> 214 × 20</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_id</code></td>
+<td>Brand line (links brands.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>214 distinct (1,001 … 1,300)</td>
+</tr>
+<tr>
+<td><code>passes_selection</code></td>
+<td>1 if the line meets the share, interruption and length rules</td>
+<td>0 / 1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.883</td>
+</tr>
+<tr>
+<td><code>selection_note</code></td>
+<td>Rule the line fails (empty if it passes)</td>
+<td></td>
+<td>text</td>
+<td>88.3%</td>
+<td>3 distinct; most common: average share below 1% (15), fewer than three years of data (8), interruption longer than six months (2)</td>
+</tr>
+<tr>
+<td><code>true_base_share</code></td>
+<td>Base volume share used by the simulator</td>
+<td>share (0-1)</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.137, sd 0.111, range [0.001, 0.602]</td>
+</tr>
+<tr>
+<td><code>midpoint_period</code></td>
+<td>Centre week of the brand's span, where the linear path equals the true mean</td>
+<td>period_id</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,344.9, sd 102.9, range [1,200, 1,597]</td>
+</tr>
+<tr>
+<td><code>true_mean_price</code></td>
+<td>True price elasticity at the centre of the brand's span</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.671, sd 0.665, range [-4.5, -0.046]</td>
+</tr>
+<tr>
+<td><code>true_annual_change_price</code></td>
+<td>True linear change of the price elasticity per year (target of alpha1 x 52 in Eq. 2)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.005, sd 0.369, range [-0.991, 1.335]</td>
+</tr>
+<tr>
+<td><code>true_change_moderators_price</code></td>
+<td>Part of true_annual_change_price built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -2.8e-06, sd 0.259, range [-0.662, 0.745]</td>
+</tr>
+<tr>
+<td><code>true_change_region_price</code></td>
+<td>Region shift in true_annual_change_price that sets region means to the Table 7 region means</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.016, sd 0.079, range [-0.17, 0.126]</td>
+</tr>
+<tr>
+<td><code>true_mean_assort</code></td>
+<td>True assortment elasticity at the centre of the brand's span</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.241, sd 0.142, range [0.053, 0.978]</td>
+</tr>
+<tr>
+<td><code>true_annual_change_assort</code></td>
+<td>True linear change of the assortment elasticity per year (target of alpha1 x 52 in Eq. 2)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.007, sd 0.165, range [-0.512, 0.497]</td>
+</tr>
+<tr>
+<td><code>true_change_moderators_assort</code></td>
+<td>Part of true_annual_change_assort built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -1.87e-06, sd 0.091, range [-0.238, 0.188]</td>
+</tr>
+<tr>
+<td><code>true_change_region_assort</code></td>
+<td>Region shift in true_annual_change_assort that sets region means to the Table 7 region means</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.008, sd 0.045, range [-0.047, 0.097]</td>
+</tr>
+<tr>
+<td><code>true_mean_dist</code></td>
+<td>True distribution elasticity at the centre of the brand's span</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.187, sd 0.175, range [0.016, 1.183]</td>
+</tr>
+<tr>
+<td><code>true_annual_change_dist</code></td>
+<td>True linear change of the distribution elasticity per year (target of alpha1 x 52 in Eq. 2)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.002, sd 0.132, range [-0.403, 0.375]</td>
+</tr>
+<tr>
+<td><code>true_change_moderators_dist</code></td>
+<td>Part of true_annual_change_dist built from the moderators (effect sizes x standardized moderators, local-brand shift, convergence term)</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean -9.35e-07, sd 0.087, range [-0.216, 0.259]</td>
+</tr>
+<tr>
+<td><code>true_change_region_dist</code></td>
+<td>Region shift in true_annual_change_dist that sets region means to the Table 7 region means</td>
+<td>elasticity per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.008, sd 0.042, range [-0.04, 0.078]</td>
+</tr>
+<tr>
+<td><code>true_comp_price</code></td>
+<td>True competitive price elasticity (constant over time)</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.256, sd 0.151, range [-0.176, 0.635]</td>
+</tr>
+<tr>
+<td><code>true_comp_assort</code></td>
+<td>True competitive assortment elasticity (constant over time)</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.231, sd 0.135, range [-0.909, -0.034]</td>
+</tr>
+<tr>
+<td><code>true_comp_dist</code></td>
+<td>True competitive distribution elasticity (constant over time)</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.112, sd 0.068, range [-0.586, -0.035]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>answer_key_elasticity_paths.csv</code></summary><div class="inner">
+<p>ANSWER KEY. One row per brand that passes selection and every fourth week of its span: the true weekly elasticities (linear path plus a slow wiggle).</p>
+<ul>
+<li><strong>Mimics:</strong> Not a real source: the simulator's true elasticity paths</li>
+<li><strong>Unit of observation:</strong> brand-week (every fourth week)</li>
+<li><strong>Unique key:</strong> <code>brand_id</code>, <code>period_id</code></li>
+<li><strong>Rows × columns:</strong> 26,508 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_id</code></td>
+<td>Brand line (links brands.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>189 distinct (1,001 … 1,298)</td>
+</tr>
+<tr>
+<td><code>period_id</code></td>
+<td>Week (links periods.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>608 distinct (783 … 1,617)</td>
+</tr>
+<tr>
+<td><code>true_price</code></td>
+<td>True own price elasticity in the week</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.639, sd 1.314, range [-8, 2]</td>
+</tr>
+<tr>
+<td><code>true_assort</code></td>
+<td>True own assortment elasticity in the week</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.25, sd 0.543, range [-1, 2.641]</td>
+</tr>
+<tr>
+<td><code>true_dist</code></td>
+<td>True own distribution elasticity in the week</td>
+<td>elasticity</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.194, sd 0.509, range [-1, 3]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>answer_key_moderator_effects.csv</code></summary><div class="inner">
+<p>ANSWER KEY. One row per instrument and Table 4 moderator: the true effect on the annual change in the elasticity, set from the sign and size in Table 8.</p>
+<ul>
+<li><strong>Mimics:</strong> Not a real source: the simulator's moderator effects</li>
+<li><strong>Unit of observation:</strong> instrument-moderator</li>
+<li><strong>Unique key:</strong> <code>instrument</code>, <code>moderator</code></li>
+<li><strong>Rows × columns:</strong> 84 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>instrument</code></td>
+<td>Marketing-mix instrument</td>
+<td>price / assort / dist</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3 distinct (assort … price)</td>
+</tr>
+<tr>
+<td><code>moderator</code></td>
+<td>Moderator name (README Section 3 lists how each one is built from the raw files)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>28 distinct (assort_pos … ua)</td>
+</tr>
+<tr>
+<td><code>true_effect</code></td>
+<td>True effect on the annual change of the elasticity</td>
+<td>see scale</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.015, sd 0.044, range [-0.15, 0.061]</td>
+</tr>
+<tr>
+<td><code>scale</code></td>
+<td>What one unit of the moderator means for true_effect</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: per SD of the latent moderator across focal brands (78), shift for local brands (0/1) (3), per unit of the brand's true mean elasticity (3)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../b_rust_lemon_zeithaml_2004/index.html"><span class="label">← Previous</span>Rust, Lemon &amp; Zeithaml (2004)</a>
+<a href="../d_katsikeas_et_al_2016/index.html" style="text-align:right"><span class="label">Next →</span>Katsikeas, Morgan, Leonidou &amp; Hult (2016)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

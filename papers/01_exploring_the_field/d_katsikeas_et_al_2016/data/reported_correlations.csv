@@ -1,0 +1,237 @@
+article_id,corr_seq,table_ref,measure_a_code,measure_a_label,measure_a_mode,measure_b_code,measure_b_label,measure_b_mode,r
+K0024,1,Appendix,CM_SAT,overall satisfaction rating,subjective,PRF_ROA,return on assets,objective,0.17
+K0044,1,Table 2,PRF_PROF,profitability (rating),subjective,PRF_ROI,return on investment (rating),subjective,0.47
+K0044,2,Table 2,PRF_PROF,profitability (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.36
+K0044,3,Table 2,PRF_ROI,return on investment (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.19
+K0045,1,Appendix,PRF_PROF,overall profitability relative to competitors,subjective,PRF_ROI,ROI relative to competitors,subjective,0.2
+K0045,2,Appendix,PRF_PROF,overall profitability relative to competitors,subjective,REV_SRG,sales growth relative to competitors,subjective,0.08
+K0045,3,Appendix,PRF_PROF,overall profitability relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.39
+K0045,4,Appendix,PRF_ROI,ROI relative to competitors,subjective,REV_SRG,sales growth relative to competitors,subjective,0.43
+K0045,5,Appendix,PRF_ROI,ROI relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.47
+K0045,6,Appendix,REV_SRG,sales growth relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.05
+K0046,1,Table 1,MISC,export performance satisfaction,subjective,CO_OVR,overall performance (rating),subjective,0.72
+K0055,1,Table 2,CM_PQ,perceived service quality,subjective,PRF_ROA,return on assets,objective,0.19
+K0056,1,Table 2,RET_TSR,total shareholder return,objective,RSK_SYS,systematic risk (beta),objective,0.51
+K0056,2,Table 2,RET_TSR,total shareholder return,objective,RSK_OTH,downside risk,objective,0.63
+K0056,3,Table 2,RSK_SYS,systematic risk (beta),objective,RSK_OTH,downside risk,objective,0.23
+K0064,1,Table 2,REV_SR,sales revenue (annual report),objective,CM_SAT,satisfaction relative to competitors,subjective,0.31
+K0064,2,Table 2,REV_SR,sales revenue (annual report),objective,CO_OVR,overall performance relative to objectives,subjective,0.34
+K0064,3,Table 2,CM_SAT,satisfaction relative to competitors,subjective,CO_OVR,overall performance relative to objectives,subjective,0.49
+K0067,1,Table 2,PRF_PROF,profitability (rating),subjective,PRF_ROS,return on sales (rating),subjective,0.44
+K0084,1,Table 3,REV_SR,sales revenue (annual report),objective,CM_SAT,satisfaction relative to competitors,subjective,0.05
+K0084,2,Table 3,REV_SR,sales revenue (annual report),objective,CO_OVR,overall performance (rating),subjective,0.88
+K0084,3,Table 3,CM_SAT,satisfaction relative to competitors,subjective,CO_OVR,overall performance (rating),subjective,0.99
+K0085,1,Table 1,RSK_SYS,systematic risk (beta),objective,RET_OTH,stock return,objective,-0.35
+K0090,1,Table 2,CFL_CF,operating cash flow,objective,PRF_ROS,return on sales,objective,0.79
+K0090,2,Table 2,CFL_CF,operating cash flow,objective,REV_SR,sales revenue (annual report),objective,0.32
+K0090,3,Table 2,PRF_ROS,return on sales,objective,REV_SR,sales revenue (annual report),objective,0.67
+K0093,1,Table 2,PRF_PROF,profitability (rating),subjective,PRF_ROS,return on sales (rating),subjective,0.13
+K0094,1,Table 2,CL_OTH,value of customer base (manager rating),subjective,SHR_MS,market share achievement,subjective,0.52
+K0099,1,Table 3,PRF_PROF,profitability (rating),subjective,PRF_ROI,return on investment (rating),subjective,0.01
+K0114,1,Table 2,CM_SAT,customer satisfaction (multi-item scale),subjective,PRF_PROF,profitability (rating),subjective,0.31
+K0115,1,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,CB_WOM,word of mouth (customer survey),subjective,0.56
+K0116,1,Appendix,CFL_CF,operating cash flow,objective,RET_TQ,Tobin's q,objective,0.13
+K0116,2,Appendix,CFL_CF,operating cash flow,objective,RET_STAR,cumulative abnormal return (event window),objective,0.29
+K0116,3,Appendix,RET_TQ,Tobin's q,objective,RET_STAR,cumulative abnormal return (event window),objective,-0.02
+K0130,1,Table 2,CO_OVR,overall performance (rating),subjective,CO_GRO,business growth (rating),subjective,0.75
+K0130,2,Table 2,CO_OVR,overall performance (rating),subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.73
+K0130,3,Table 2,CO_OVR,overall performance (rating),subjective,SHR_MS,market share achievement,subjective,0.62
+K0130,4,Table 2,CO_GRO,business growth (rating),subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.56
+K0130,5,Table 2,CO_GRO,business growth (rating),subjective,SHR_MS,market share achievement,subjective,0.74
+K0130,6,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.88
+K0153,1,Table 2,CL_PRF,profitability of key customers (manager rating),subjective,PRF_ROI,ROI relative to competitors,subjective,0.45
+K0203,1,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,CM_SAT,overall satisfaction rating,subjective,-0.01
+K0203,2,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,CM_AL,repurchase intention,subjective,0.01
+K0203,3,Table 2,CM_SAT,overall satisfaction rating,subjective,CM_AL,repurchase intention,subjective,0.56
+K0204,1,Appendix,SAL_US,unit sales,objective,SHR_MS,market share (value),objective,0.52
+K0214,1,Table 1,CL_OTH,value of customer base (manager rating),subjective,CM_SAT,overall satisfaction rating,subjective,-0.01
+K0229,1,Table 2,CM_SAT,customer satisfaction (multi-item scale),subjective,PRF_PROF,profitability (rating),subjective,0.13
+K0229,2,Table 2,CM_SAT,customer satisfaction (multi-item scale),subjective,REV_SRG,sales growth relative to competitors,subjective,0.12
+K0229,3,Table 2,PRF_PROF,profitability (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.29
+K0248,1,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,PRF_ROI,return on investment (rating),subjective,0.07
+K0248,2,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,REV_SRG,sales growth relative to competitors,subjective,0.2
+K0248,3,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.41
+K0248,4,Table 2,PRF_ROI,return on investment (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.49
+K0248,5,Table 2,PRF_ROI,return on investment (rating),subjective,SHR_MS,market share achievement,subjective,0.3
+K0248,6,Table 2,REV_SRG,sales growth relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.81
+K0261,1,Table 2,CM_PQ,perceived service quality,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.59
+K0263,1,Table 2,REV_SR,net sales,objective,CM_SAT,overall satisfaction rating,subjective,0.3
+K0263,2,Table 2,REV_SR,net sales,objective,CO_OVR,overall performance relative to objectives,subjective,0.12
+K0263,3,Table 2,CM_SAT,overall satisfaction rating,subjective,CO_OVR,overall performance relative to objectives,subjective,0.51
+K0291,1,Table 1,PRF_PROF,overall profitability relative to competitors,subjective,PRF_PM,profit margin relative to competitors,subjective,0.35
+K0311,1,Table 3,CB_RET,customer loyalty (self-reported behaviour),subjective,SHR_MS,market share achievement,subjective,0.48
+K0321,1,Table 2,CL_OTH,value of customer base (manager rating),subjective,CM_SAT,overall satisfaction rating,subjective,0.36
+K0347,1,Table 1,CM_PQ,perceived service quality,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.22
+K0348,1,Table 1,PRF_ROE,return on equity,objective,PRF_ROI,return on investment (accounting),objective,0.21
+K0348,2,Table 1,PRF_ROE,return on equity,objective,REV_SR,sales revenue (annual report),objective,0.39
+K0348,3,Table 1,PRF_ROE,return on equity,objective,CFL_CF,operating cash flow,objective,0.68
+K0348,4,Table 1,PRF_ROI,return on investment (accounting),objective,REV_SR,sales revenue (annual report),objective,0.38
+K0348,5,Table 1,PRF_ROI,return on investment (accounting),objective,CFL_CF,operating cash flow,objective,0.74
+K0348,6,Table 1,REV_SR,sales revenue (annual report),objective,CFL_CF,operating cash flow,objective,0.11
+K0350,1,Table 2,MISC,relationship performance,subjective,CO_OVR,overall performance relative to objectives,subjective,0.56
+K0371,1,Table 1,CB_RET,customer retention relative to competitors,subjective,CB_WOM,recommendation behaviour,subjective,0.43
+K0372,1,Appendix,PRF_PROF,profitability (rating),subjective,PRF_ROI,ROI relative to competitors,subjective,0.45
+K0372,2,Appendix,PRF_PROF,profitability (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.26
+K0372,3,Appendix,PRF_PROF,profitability (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.08
+K0372,4,Appendix,PRF_ROI,ROI relative to competitors,subjective,REV_SRG,sales growth relative to competitors,subjective,0.34
+K0372,5,Appendix,PRF_ROI,ROI relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.46
+K0372,6,Appendix,REV_SRG,sales growth relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.46
+K0375,1,Table 2,CM_PQ,perceived product quality,subjective,PRF_ROS,return on sales,objective,0.22
+K0377,1,Table 2,PRF_PROF,profitability (rating),subjective,PRF_ROI,ROI relative to competitors,subjective,0.63
+K0382,1,Table 2,CFL_CF,operating cash flow,objective,PRF_PM,gross margin,objective,0.67
+K0382,2,Table 2,CFL_CF,operating cash flow,objective,PRF_ROE,return on equity,objective,0.47
+K0382,3,Table 2,PRF_PM,gross margin,objective,PRF_ROE,return on equity,objective,0.24
+K0408,1,Table 2,CM_SAT,satisfaction relative to competitors,subjective,PRF_PROF,profitability (rating),subjective,0.33
+K0408,2,Table 2,CM_SAT,satisfaction relative to competitors,subjective,REV_SR,sales revenue (self-reported),subjective,0.55
+K0408,3,Table 2,PRF_PROF,profitability (rating),subjective,REV_SR,sales revenue (self-reported),subjective,0.32
+K0412,1,Table 1,CL_OTH,value of customer base (manager rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.47
+K0415,1,Table 2,PRF_PROF,profitability (rating),subjective,PRF_PM,profit margin relative to competitors,subjective,0.67
+K0415,2,Table 2,PRF_PROF,profitability (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.38
+K0415,3,Table 2,PRF_PM,profit margin relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,-0.06
+K0443,1,Table 2,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.82
+K0443,2,Table 2,CO_OVR,overall performance relative to objectives,subjective,PRF_PROF,profitability (rating),subjective,0.54
+K0443,3,Table 2,CO_OVR,overall performance relative to objectives,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.98
+K0443,4,Table 2,CO_GRO,business growth (rating),subjective,PRF_PROF,profitability (rating),subjective,0.65
+K0443,5,Table 2,CO_GRO,business growth (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.79
+K0443,6,Table 2,PRF_PROF,profitability (rating),subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.36
+K0446,1,Table 1,CM_SAT,overall satisfaction rating,subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.33
+K0449,1,Table 2,CM_PQ,perceived product quality,subjective,SHR_MS,market share achievement,subjective,0.47
+K0450,1,Table 1,REV_SR,net sales,objective,CM_SAT,customer satisfaction (multi-item scale),subjective,0.43
+K0450,2,Table 1,REV_SR,net sales,objective,CO_OVR,overall performance relative to objectives,subjective,0.27
+K0450,3,Table 1,CM_SAT,customer satisfaction (multi-item scale),subjective,CO_OVR,overall performance relative to objectives,subjective,0.84
+K0499,1,Table 3,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.91
+K0499,2,Table 3,CO_OVR,overall performance relative to objectives,subjective,CO_OTH,business unit effectiveness,subjective,0.57
+K0499,3,Table 3,CO_GRO,business growth (rating),subjective,CO_OTH,business unit effectiveness,subjective,0.85
+K0504,1,Table 3,PRF_ROA,return on assets,objective,RET_TQ,Tobin's q,objective,-0.33
+K0504,2,Table 3,PRF_ROA,return on assets,objective,RET_TSR,total shareholder return,objective,0.18
+K0504,3,Table 3,RET_TQ,Tobin's q,objective,RET_TSR,total shareholder return,objective,0.03
+K0601,1,Table 2,CO_OVR,overall performance (rating),subjective,CO_GRO,business growth (rating),subjective,0.8
+K0601,2,Table 2,CO_OVR,overall performance (rating),subjective,CO_IMG,corporate image (rating),subjective,0.76
+K0601,3,Table 2,CO_GRO,business growth (rating),subjective,CO_IMG,corporate image (rating),subjective,0.7
+K0608,1,Table 1,CM_SAT,satisfaction relative to competitors,subjective,CM_AL,commitment to the brand,subjective,0.37
+K0608,2,Table 1,CM_SAT,satisfaction relative to competitors,subjective,CB_WOM,word of mouth (customer survey),subjective,0.66
+K0608,3,Table 1,CM_AL,commitment to the brand,subjective,CB_WOM,word of mouth (customer survey),subjective,0.52
+K0609,1,Table 2,SHR_MS,market share (volume),objective,PRF_ROA,return on assets,objective,0.34
+K0609,2,Table 2,SHR_MS,market share (volume),objective,REV_SR,sales revenue (annual report),objective,0.15
+K0609,3,Table 2,PRF_ROA,return on assets,objective,REV_SR,sales revenue (annual report),objective,0.03
+K0619,1,Table 3,PRF_PROF,profitability (rating),subjective,PRF_ROI,ROI relative to competitors,subjective,0.66
+K0619,2,Table 3,PRF_PROF,profitability (rating),subjective,SHR_MS,market share achievement,subjective,0.2
+K0619,3,Table 3,PRF_ROI,ROI relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.68
+K0621,1,Table 3,RSK_SYS,systematic risk (beta),objective,RET_MTB,market-to-book ratio,objective,0.22
+K0624,1,Table 2,SAL_US,sales volume (units),objective,SHR_MS,market share (value),objective,0.38
+K0639,1,Table 1,CO_OVR,overall performance relative to objectives,subjective,PRD_NPS,new product performance,subjective,0.62
+K0639,2,Table 1,CO_OVR,overall performance relative to objectives,subjective,MISC,relationship performance,subjective,0.96
+K0639,3,Table 1,PRD_NPS,new product performance,subjective,MISC,relationship performance,subjective,0.66
+K0647,1,Table 2,RET_TQ,Tobin's q,objective,RET_OTH,stock return,objective,0.07
+K0662,1,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,PRF_ROI,return on investment (rating),subjective,0.01
+K0668,1,Table 2,SAL_US,sales volume relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.7
+K0699,1,Table 1,CL_OTH,value of customer base (manager rating),subjective,CB_WOM,recommendation behaviour,subjective,0.61
+K0700,1,Table 1,REV_SRG,sales growth (annual % change),objective,REV_SR,net sales,objective,0.06
+K0700,2,Table 1,REV_SRG,sales growth (annual % change),objective,PRF_ROI,return on investment (accounting),objective,0.09
+K0700,3,Table 1,REV_SR,net sales,objective,PRF_ROI,return on investment (accounting),objective,0.33
+K0714,1,Table 3,CL_OTH,customer equity,objective,CL_OTH,revenue per customer,objective,0.25
+K0714,2,Table 3,CL_OTH,customer equity,objective,CL_OTH,customer lifetime revenue,objective,0.34
+K0714,3,Table 3,CL_OTH,revenue per customer,objective,CL_OTH,customer lifetime revenue,objective,0.09
+K0721,1,Table 3,CL_SOW,share of wallet (focal category),objective,CL_SOW,share of wallet (all purchases),objective,0.25
+K0727,1,Table 3,CM_SAT,overall satisfaction rating,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.58
+K0754,1,Appendix,PRF_ROI,return on investment (accounting),objective,PRF_ROS,return on sales,objective,0.24
+K0754,2,Appendix,PRF_ROI,return on investment (accounting),objective,CFL_CF,operating cash flow,objective,0.41
+K0754,3,Appendix,PRF_ROI,return on investment (accounting),objective,PRF_ROA,return on assets,objective,0.74
+K0754,4,Appendix,PRF_ROS,return on sales,objective,CFL_CF,operating cash flow,objective,0.13
+K0754,5,Appendix,PRF_ROS,return on sales,objective,PRF_ROA,return on assets,objective,0.37
+K0754,6,Appendix,CFL_CF,operating cash flow,objective,PRF_ROA,return on assets,objective,0.22
+K0769,1,Table 3,CO_OVR,overall performance relative to objectives,subjective,PRD_NPS,new product performance,subjective,0.71
+K0769,2,Table 3,CO_OVR,overall performance relative to objectives,subjective,MISC,relationship performance,subjective,0.82
+K0769,3,Table 3,PRD_NPS,new product performance,subjective,MISC,relationship performance,subjective,0.61
+K0783,1,Table 2,RET_TQ,Tobin's q,objective,RSK_SYS,systematic risk (beta),objective,-0.01
+K0783,2,Table 2,RET_TQ,Tobin's q,objective,RSK_OTH,downside risk,objective,0.1
+K0783,3,Table 2,RSK_SYS,systematic risk (beta),objective,RSK_OTH,downside risk,objective,0.06
+K0834,1,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,CM_SAT,customer satisfaction (multi-item scale),subjective,0.15
+K0834,2,Table 2,CL_SOW,share of customer category spending (self-reported),subjective,CM_PV,value for money (customer rating),subjective,0.16
+K0834,3,Table 2,CM_SAT,customer satisfaction (multi-item scale),subjective,CM_PV,value for money (customer rating),subjective,0.71
+K0838,1,Appendix,CL_PRF,profitability of key customers (manager rating),subjective,PRF_PROF,profitability (rating),subjective,-0.22
+K0870,1,Table 2,PRF_PROF,net income,objective,PRF_ROI,return on investment (accounting),objective,0.46
+K0870,2,Table 2,PRF_PROF,net income,objective,REV_SRG,sales growth (annual % change),objective,0.12
+K0870,3,Table 2,PRF_PROF,net income,objective,CFL_CF,operating cash flow,objective,0.23
+K0870,4,Table 2,PRF_ROI,return on investment (accounting),objective,REV_SRG,sales growth (annual % change),objective,0.47
+K0870,5,Table 2,PRF_ROI,return on investment (accounting),objective,CFL_CF,operating cash flow,objective,0.5
+K0870,6,Table 2,REV_SRG,sales growth (annual % change),objective,CFL_CF,operating cash flow,objective,0.6
+K0879,1,Appendix,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.75
+K0879,2,Appendix,CO_OVR,overall performance relative to objectives,subjective,CO_IMG,corporate image (rating),subjective,0.78
+K0879,3,Appendix,CO_GRO,business growth (rating),subjective,CO_IMG,corporate image (rating),subjective,0.66
+K0887,1,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,PRF_ROI,return on investment (rating),subjective,0.03
+K0887,2,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.3
+K0887,3,Table 2,PRF_ROI,return on investment (rating),subjective,SHR_MS,market share achievement,subjective,0.27
+K0894,1,Table 3,PRF_PROF,profitability (rating),subjective,PRF_ROI,return on investment (rating),subjective,0.17
+K0894,2,Table 3,PRF_PROF,profitability (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.54
+K0894,3,Table 3,PRF_PROF,profitability (rating),subjective,SHR_MS,market share achievement,subjective,0.31
+K0894,4,Table 3,PRF_ROI,return on investment (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.19
+K0894,5,Table 3,PRF_ROI,return on investment (rating),subjective,SHR_MS,market share achievement,subjective,0.79
+K0894,6,Table 3,REV_SRG,sales growth relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.25
+K0902,1,Table 2,CM_SAT,overall satisfaction rating,subjective,CB_RET,customer loyalty (self-reported behaviour),subjective,0.52
+K0902,2,Table 2,CM_SAT,overall satisfaction rating,subjective,CB_WOM,word of mouth (customer survey),subjective,0.97
+K0902,3,Table 2,CM_SAT,overall satisfaction rating,subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.06
+K0902,4,Table 2,CB_RET,customer loyalty (self-reported behaviour),subjective,CB_WOM,word of mouth (customer survey),subjective,0.56
+K0902,5,Table 2,CB_RET,customer loyalty (self-reported behaviour),subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.63
+K0902,6,Table 2,CB_WOM,word of mouth (customer survey),subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.63
+K0903,1,Table 1,SAL_US,sales volume relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.69
+K0930,1,Table 3,CL_OTH,value of customer base (manager rating),subjective,PRF_PROF,overall profitability relative to competitors,subjective,0.02
+K0932,1,Table 2,CB_RET,customer loyalty (self-reported behaviour),subjective,CB_OTH,customer complaints (manager rating),subjective,0.39
+K0937,1,Table 3,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.87
+K0947,1,Appendix,RET_TQ,Tobin's q,objective,RET_LTAR,long-run abnormal stock return,objective,0.04
+K0948,1,Table 2,CL_PRF,customer profitability (gross margin basis),objective,CL_PRF,customer profitability (net of service costs),objective,-0.27
+K0957,1,Table 3,CM_SAT,satisfaction relative to competitors,subjective,PRF_PROF,profitability (rating),subjective,0.35
+K0957,2,Table 3,CM_SAT,satisfaction relative to competitors,subjective,REV_SRG,sales growth relative to competitors,subjective,0.53
+K0957,3,Table 3,PRF_PROF,profitability (rating),subjective,REV_SRG,sales growth relative to competitors,subjective,0.24
+K0960,1,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,PRF_ROI,ROI relative to competitors,subjective,0.53
+K0960,2,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,-0.51
+K0960,3,Table 2,PRF_ROI,ROI relative to competitors,subjective,SHR_MS,market share relative to largest competitor (rating),subjective,0.27
+K0977,1,Table 2,PRF_ROS,return on sales,objective,PRF_PM,gross margin,objective,0.63
+K0977,2,Table 2,PRF_ROS,return on sales,objective,PRF_ROA,return on assets,objective,0.48
+K0977,3,Table 2,PRF_ROS,return on sales,objective,CFL_CF,operating cash flow,objective,0.33
+K0977,4,Table 2,PRF_PM,gross margin,objective,PRF_ROA,return on assets,objective,0.52
+K0977,5,Table 2,PRF_PM,gross margin,objective,CFL_CF,operating cash flow,objective,0.46
+K0977,6,Table 2,PRF_ROA,return on assets,objective,CFL_CF,operating cash flow,objective,0.14
+K0986,1,Appendix,PRF_ROI,return on investment (accounting),objective,PRF_PM,operating margin,objective,0.68
+K0986,2,Appendix,PRF_ROI,return on investment (accounting),objective,REV_SRG,sales growth (annual % change),objective,0.17
+K0986,3,Appendix,PRF_PM,operating margin,objective,REV_SRG,sales growth (annual % change),objective,0.23
+K0989,1,Appendix,PRF_ROA,return on assets,objective,PRF_ROI,return on investment (accounting),objective,0.53
+K0989,2,Appendix,PRF_ROA,return on assets,objective,REV_SR,net sales,objective,0.31
+K0989,3,Appendix,PRF_ROI,return on investment (accounting),objective,REV_SR,net sales,objective,0.3
+K1017,1,Table 3,PRF_ROS,return on sales,objective,RET_TQ,Tobin's q,objective,0.01
+K1017,2,Table 3,PRF_ROS,return on sales,objective,RET_STAR,cumulative abnormal return (event window),objective,0.21
+K1017,3,Table 3,RET_TQ,Tobin's q,objective,RET_STAR,cumulative abnormal return (event window),objective,0.04
+K1021,1,Table 2,SHR_MS,market share (value),objective,PRF_ROS,return on sales,objective,0.58
+K1021,2,Table 2,SHR_MS,market share (value),objective,REV_SR,net sales,objective,0.46
+K1021,3,Table 2,PRF_ROS,return on sales,objective,REV_SR,net sales,objective,-0.5
+K1057,1,Table 3,CM_PQ,perceived service quality,subjective,PRF_ROS,return on sales,objective,0.19
+K1084,1,Table 2,CL_OTH,customer equity,objective,PRF_ROA,return on assets,objective,-0.3
+K1085,1,Table 2,PRF_PROF,overall profitability relative to competitors,subjective,PRF_ROI,ROI relative to competitors,subjective,-0.16
+K1087,1,Table 3,CB_RET,customer retention relative to competitors,subjective,SHR_MS,market share achievement,subjective,0.35
+K1091,1,Table 2,PRF_ROA,return on assets,objective,RET_TQ,Tobin's q,objective,0.25
+K1091,2,Table 2,PRF_ROA,return on assets,objective,RET_TSR,total shareholder return,objective,-0.39
+K1091,3,Table 2,RET_TQ,Tobin's q,objective,RET_TSR,total shareholder return,objective,0.17
+K1101,1,Table 1,REV_SRG,sales growth (annual % change),objective,PRF_ROE,return on equity,objective,0.46
+K1101,2,Table 1,REV_SRG,sales growth (annual % change),objective,PRF_ROI,return on investment (accounting),objective,0.42
+K1101,3,Table 1,PRF_ROE,return on equity,objective,PRF_ROI,return on investment (accounting),objective,0.04
+K1117,1,Table 2,PRF_ROS,return on sales,objective,RET_TQ,Tobin's q,objective,-0.17
+K1117,2,Table 2,PRF_ROS,return on sales,objective,RET_STAR,cumulative abnormal return (event window),objective,-0.12
+K1117,3,Table 2,RET_TQ,Tobin's q,objective,RET_STAR,cumulative abnormal return (event window),objective,-0.07
+K1138,1,Table 1,PRF_ROA,return on assets,objective,REV_SR,net sales,objective,0.49
+K1138,2,Table 1,PRF_ROA,return on assets,objective,PRF_ROS,return on sales,objective,0.12
+K1138,3,Table 1,REV_SR,net sales,objective,PRF_ROS,return on sales,objective,0.19
+K1147,1,Table 2,CB_WOM,word of mouth (customer survey),subjective,SHR_MS,market share achievement,subjective,0.59
+K1148,1,Table 3,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.52
+K1148,2,Table 3,CO_OVR,overall performance relative to objectives,subjective,CO_IMG,corporate image (rating),subjective,0.79
+K1148,3,Table 3,CO_GRO,business growth (rating),subjective,CO_IMG,corporate image (rating),subjective,0.76
+K1169,1,Table 1,CB_RET,customer loyalty (self-reported behaviour),subjective,CB_OTH,customer complaints (manager rating),subjective,0.54
+K1170,1,Table 2,PRF_ROE,return on equity,objective,RET_MTB,market-to-book ratio,objective,0.39
+K1170,2,Table 2,PRF_ROE,return on equity,objective,RET_OTH,stock return,objective,0.38
+K1170,3,Table 2,RET_MTB,market-to-book ratio,objective,RET_OTH,stock return,objective,0.12
+K1177,1,Appendix,PRF_ROI,return on investment (accounting),objective,PRF_PM,gross margin,objective,0.1
+K1212,1,Table 2,PRF_ROI,return on investment (accounting),objective,PRF_ROA,return on assets,objective,0.03
+K1224,1,Table 2,CO_OVR,overall performance relative to objectives,subjective,CO_GRO,business growth (rating),subjective,0.81
+K1237,1,Table 2,CL_OTH,customer equity,objective,PRF_ROA,return on assets,objective,-0.2
+K1245,1,Table 2,SHR_MS,market share (value),objective,PRF_ROS,return on sales,objective,0.18
+K1245,2,Table 2,SHR_MS,market share (value),objective,REV_SR,sales revenue (annual report),objective,0.09
+K1245,3,Table 2,PRF_ROS,return on sales,objective,REV_SR,sales revenue (annual report),objective,0.98

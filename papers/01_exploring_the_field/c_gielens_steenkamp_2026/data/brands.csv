@@ -1,0 +1,303 @@
+brand_id,country,category_code,brand_code,brand_type
+1001,DE,COF,BR52216,national brand
+1002,DE,COF,BR74712,national brand
+1003,DE,COF,BR52299,national brand
+1004,DE,COF,BR57897,national brand
+1005,DE,COF,BR99394,national brand
+1006,DE,COF,BR27704,national brand
+1007,DE,COF,BR97455,national brand
+1008,DE,COF,BR49716,national brand
+1009,DE,COF,PRIVATE LABEL,private label
+1010,DE,COF,ALL OTHER BRANDS,all other brands
+1011,DE,CSD,BR34747,national brand
+1012,DE,CSD,BR46492,national brand
+1013,DE,CSD,BR65324,national brand
+1014,DE,CSD,BR56494,national brand
+1015,DE,CSD,BR41478,national brand
+1016,DE,CSD,BR30280,national brand
+1017,DE,CSD,PRIVATE LABEL,private label
+1018,DE,CSD,ALL OTHER BRANDS,all other brands
+1019,DE,LAU,BR69760,national brand
+1020,DE,LAU,BR39378,national brand
+1021,DE,LAU,BR50501,national brand
+1022,DE,LAU,BR30696,national brand
+1023,DE,LAU,BR82548,national brand
+1024,DE,LAU,PRIVATE LABEL,private label
+1025,DE,LAU,ALL OTHER BRANDS,all other brands
+1026,DE,TPA,BR76429,national brand
+1027,DE,TPA,BR41722,national brand
+1028,DE,TPA,BR32387,national brand
+1029,DE,TPA,BR56980,national brand
+1030,DE,TPA,BR78019,national brand
+1031,DE,TPA,BR54037,national brand
+1032,DE,TPA,BR93067,national brand
+1033,DE,TPA,BR40905,national brand
+1034,DE,TPA,PRIVATE LABEL,private label
+1035,DE,TPA,ALL OTHER BRANDS,all other brands
+1036,AT,COF,BR52216,national brand
+1037,AT,COF,BR10903,national brand
+1038,AT,COF,BR33808,national brand
+1039,AT,COF,BR38754,national brand
+1040,AT,COF,PRIVATE LABEL,private label
+1041,AT,COF,ALL OTHER BRANDS,all other brands
+1042,AT,CSD,BR34747,national brand
+1043,AT,CSD,BR46492,national brand
+1044,AT,CSD,BR56494,national brand
+1045,AT,CSD,BR87826,national brand
+1046,AT,CSD,BR83531,national brand
+1047,AT,CSD,PRIVATE LABEL,private label
+1048,AT,CSD,ALL OTHER BRANDS,all other brands
+1049,AT,LAU,BR69760,national brand
+1050,AT,LAU,BR39378,national brand
+1051,AT,LAU,BR55296,national brand
+1052,AT,LAU,BR26679,national brand
+1053,AT,LAU,BR37595,national brand
+1054,AT,LAU,PRIVATE LABEL,private label
+1055,AT,LAU,ALL OTHER BRANDS,all other brands
+1056,AT,TPA,BR58559,national brand
+1057,AT,TPA,BR78318,national brand
+1058,AT,TPA,BR41722,national brand
+1059,AT,TPA,BR36051,national brand
+1060,AT,TPA,BR73556,national brand
+1061,AT,TPA,BR25742,national brand
+1062,AT,TPA,BR54368,national brand
+1063,AT,TPA,PRIVATE LABEL,private label
+1064,AT,TPA,ALL OTHER BRANDS,all other brands
+1065,GB,COF,BR74712,national brand
+1066,GB,COF,BR62807,national brand
+1067,GB,COF,BR92180,national brand
+1068,GB,COF,BR47176,national brand
+1069,GB,COF,BR60580,national brand
+1070,GB,COF,BR57628,national brand
+1071,GB,COF,BR44944,national brand
+1072,GB,COF,PRIVATE LABEL,private label
+1073,GB,COF,ALL OTHER BRANDS,all other brands
+1074,GB,CSD,BR34747,national brand
+1075,GB,CSD,BR46492,national brand
+1076,GB,CSD,BR65324,national brand
+1077,GB,CSD,BR41688,national brand
+1078,GB,CSD,BR90895,national brand
+1079,GB,CSD,PRIVATE LABEL,private label
+1080,GB,CSD,ALL OTHER BRANDS,all other brands
+1081,GB,LAU,BR69760,national brand
+1082,GB,LAU,BR50501,national brand
+1083,GB,LAU,BR78783,national brand
+1084,GB,LAU,BR18264,national brand
+1085,GB,LAU,BR78398,national brand
+1086,GB,LAU,BR65889,national brand
+1087,GB,LAU,BR55601,national brand
+1088,GB,LAU,PRIVATE LABEL,private label
+1089,GB,LAU,ALL OTHER BRANDS,all other brands
+1090,GB,TPA,BR78318,national brand
+1091,GB,TPA,BR76429,national brand
+1092,GB,TPA,BR41722,national brand
+1093,GB,TPA,BR87608,national brand
+1094,GB,TPA,BR55831,national brand
+1095,GB,TPA,BR48902,national brand
+1096,GB,TPA,PRIVATE LABEL,private label
+1097,GB,TPA,ALL OTHER BRANDS,all other brands
+1098,IE,COF,BR52216,national brand
+1099,IE,COF,BR62807,national brand
+1100,IE,COF,BR68131,national brand
+1101,IE,COF,BR79124,national brand
+1102,IE,COF,PRIVATE LABEL,private label
+1103,IE,COF,ALL OTHER BRANDS,all other brands
+1104,IE,CSD,BR34747,national brand
+1105,IE,CSD,BR46492,national brand
+1106,IE,CSD,BR65324,national brand
+1107,IE,CSD,BR31787,national brand
+1108,IE,CSD,PRIVATE LABEL,private label
+1109,IE,CSD,ALL OTHER BRANDS,all other brands
+1110,IE,LAU,BR69760,national brand
+1111,IE,LAU,BR92724,national brand
+1112,IE,LAU,BR62652,national brand
+1113,IE,LAU,PRIVATE LABEL,private label
+1114,IE,LAU,ALL OTHER BRANDS,all other brands
+1115,IE,TPA,BR58559,national brand
+1116,IE,TPA,BR76429,national brand
+1117,IE,TPA,BR41722,national brand
+1118,IE,TPA,BR65200,national brand
+1119,IE,TPA,PRIVATE LABEL,private label
+1120,IE,TPA,ALL OTHER BRANDS,all other brands
+1121,PL,COF,BR61299,national brand
+1122,PL,COF,BR52216,national brand
+1123,PL,COF,BR14519,national brand
+1124,PL,COF,PRIVATE LABEL,private label
+1125,PL,COF,ALL OTHER BRANDS,all other brands
+1126,PL,CSD,BR34747,national brand
+1127,PL,CSD,BR46492,national brand
+1128,PL,CSD,BR68901,national brand
+1129,PL,CSD,BR84546,national brand
+1130,PL,CSD,PRIVATE LABEL,private label
+1131,PL,CSD,ALL OTHER BRANDS,all other brands
+1132,PL,LAU,BR69760,national brand
+1133,PL,LAU,BR39378,national brand
+1134,PL,LAU,BR78783,national brand
+1135,PL,LAU,BR56139,national brand
+1136,PL,LAU,BR35903,national brand
+1137,PL,LAU,BR70887,national brand
+1138,PL,LAU,PRIVATE LABEL,private label
+1139,PL,LAU,ALL OTHER BRANDS,all other brands
+1140,PL,TPA,BR78318,national brand
+1141,PL,TPA,BR76429,national brand
+1142,PL,TPA,BR41722,national brand
+1143,PL,TPA,BR14503,national brand
+1144,PL,TPA,BR54241,national brand
+1145,PL,TPA,PRIVATE LABEL,private label
+1146,PL,TPA,ALL OTHER BRANDS,all other brands
+1147,CZ,COF,BR52216,national brand
+1148,CZ,COF,BR74712,national brand
+1149,CZ,COF,BR62807,national brand
+1150,CZ,COF,BR67228,national brand
+1151,CZ,COF,BR97899,national brand
+1152,CZ,COF,BR15588,national brand
+1153,CZ,COF,PRIVATE LABEL,private label
+1154,CZ,COF,ALL OTHER BRANDS,all other brands
+1155,CZ,CSD,BR34747,national brand
+1156,CZ,CSD,BR65324,national brand
+1157,CZ,CSD,BR19873,national brand
+1158,CZ,CSD,BR19576,national brand
+1159,CZ,CSD,PRIVATE LABEL,private label
+1160,CZ,CSD,ALL OTHER BRANDS,all other brands
+1161,CZ,LAU,BR39378,national brand
+1162,CZ,LAU,BR42174,national brand
+1163,CZ,LAU,BR85266,national brand
+1164,CZ,LAU,BR87282,national brand
+1165,CZ,LAU,PRIVATE LABEL,private label
+1166,CZ,LAU,ALL OTHER BRANDS,all other brands
+1167,CZ,TPA,BR78318,national brand
+1168,CZ,TPA,BR76429,national brand
+1169,CZ,TPA,BR20334,national brand
+1170,CZ,TPA,BR42233,national brand
+1171,CZ,TPA,PRIVATE LABEL,private label
+1172,CZ,TPA,ALL OTHER BRANDS,all other brands
+1173,VN,COF,BR52216,national brand
+1174,VN,COF,BR74712,national brand
+1175,VN,COF,BR15727,national brand
+1176,VN,COF,BR68245,national brand
+1177,VN,COF,BR69988,national brand
+1178,VN,COF,PRIVATE LABEL,private label
+1179,VN,COF,ALL OTHER BRANDS,all other brands
+1180,VN,CSD,BR34747,national brand
+1181,VN,CSD,BR68901,national brand
+1182,VN,CSD,BR56494,national brand
+1183,VN,CSD,BR93437,national brand
+1184,VN,CSD,BR62748,national brand
+1185,VN,CSD,BR38980,national brand
+1186,VN,CSD,PRIVATE LABEL,private label
+1187,VN,CSD,ALL OTHER BRANDS,all other brands
+1188,VN,TPA,BR41722,national brand
+1189,VN,TPA,BR92762,national brand
+1190,VN,TPA,BR98705,national brand
+1191,VN,TPA,PRIVATE LABEL,private label
+1192,VN,TPA,ALL OTHER BRANDS,all other brands
+1193,TH,COF,BR61299,national brand
+1194,TH,COF,BR52216,national brand
+1195,TH,COF,BR18477,national brand
+1196,TH,COF,BR63916,national brand
+1197,TH,COF,BR39503,national brand
+1198,TH,COF,PRIVATE LABEL,private label
+1199,TH,COF,ALL OTHER BRANDS,all other brands
+1200,TH,CSD,BR34747,national brand
+1201,TH,CSD,BR68901,national brand
+1202,TH,CSD,BR43876,national brand
+1203,TH,CSD,BR49054,national brand
+1204,TH,CSD,PRIVATE LABEL,private label
+1205,TH,CSD,ALL OTHER BRANDS,all other brands
+1206,TH,TPA,BR29892,national brand
+1207,TH,TPA,BR64461,national brand
+1208,TH,TPA,BR86404,national brand
+1209,TH,TPA,PRIVATE LABEL,private label
+1210,TH,TPA,ALL OTHER BRANDS,all other brands
+1211,CL,CSD,BR34747,national brand
+1212,CL,CSD,BR68901,national brand
+1213,CL,CSD,BR67175,national brand
+1214,CL,CSD,BR87160,national brand
+1215,CL,CSD,BR71875,national brand
+1216,CL,CSD,PRIVATE LABEL,private label
+1217,CL,CSD,ALL OTHER BRANDS,all other brands
+1218,CL,LAU,BR78783,national brand
+1219,CL,LAU,BR13528,national brand
+1220,CL,LAU,BR77345,national brand
+1221,CL,LAU,BR85216,national brand
+1222,CL,LAU,BR17875,national brand
+1223,CL,LAU,PRIVATE LABEL,private label
+1224,CL,LAU,ALL OTHER BRANDS,all other brands
+1225,CL,TPA,BR68842,national brand
+1226,CL,TPA,BR78318,national brand
+1227,CL,TPA,BR41722,national brand
+1228,CL,TPA,BR38795,national brand
+1229,CL,TPA,BR69697,national brand
+1230,CL,TPA,PRIVATE LABEL,private label
+1231,CL,TPA,ALL OTHER BRANDS,all other brands
+1232,PE,CSD,BR34747,national brand
+1233,PE,CSD,BR64498,national brand
+1234,PE,CSD,BR53185,national brand
+1235,PE,CSD,PRIVATE LABEL,private label
+1236,PE,CSD,ALL OTHER BRANDS,all other brands
+1237,PE,LAU,BR69760,national brand
+1238,PE,LAU,BR42174,national brand
+1239,PE,LAU,BR65968,national brand
+1240,PE,LAU,BR64162,national brand
+1241,PE,LAU,PRIVATE LABEL,private label
+1242,PE,LAU,ALL OTHER BRANDS,all other brands
+1243,PE,TPA,BR68842,national brand
+1244,PE,TPA,BR78318,national brand
+1245,PE,TPA,BR41722,national brand
+1246,PE,TPA,BR10257,national brand
+1247,PE,TPA,BR21718,national brand
+1248,PE,TPA,BR79891,national brand
+1249,PE,TPA,BR62404,national brand
+1250,PE,TPA,PRIVATE LABEL,private label
+1251,PE,TPA,ALL OTHER BRANDS,all other brands
+1252,MX,COF,BR37737,national brand
+1253,MX,COF,BR52216,national brand
+1254,MX,COF,BR25191,national brand
+1255,MX,COF,PRIVATE LABEL,private label
+1256,MX,COF,ALL OTHER BRANDS,all other brands
+1257,MX,CSD,BR34747,national brand
+1258,MX,CSD,BR34296,national brand
+1259,MX,CSD,BR43017,national brand
+1260,MX,CSD,PRIVATE LABEL,private label
+1261,MX,CSD,ALL OTHER BRANDS,all other brands
+1262,MX,LAU,BR69760,national brand
+1263,MX,LAU,BR78783,national brand
+1264,MX,LAU,BR13528,national brand
+1265,MX,LAU,BR35392,national brand
+1266,MX,LAU,PRIVATE LABEL,private label
+1267,MX,LAU,ALL OTHER BRANDS,all other brands
+1268,MX,TPA,BR58559,national brand
+1269,MX,TPA,BR67955,national brand
+1270,MX,TPA,BR43759,national brand
+1271,MX,TPA,BR24170,national brand
+1272,MX,TPA,PRIVATE LABEL,private label
+1273,MX,TPA,ALL OTHER BRANDS,all other brands
+1274,US,COF,BR37737,national brand
+1275,US,COF,BR52216,national brand
+1276,US,COF,BR61903,national brand
+1277,US,COF,BR32054,national brand
+1278,US,COF,BR28377,national brand
+1279,US,COF,PRIVATE LABEL,private label
+1280,US,COF,ALL OTHER BRANDS,all other brands
+1281,US,CSD,BR34747,national brand
+1282,US,CSD,BR26765,national brand
+1283,US,CSD,BR20830,national brand
+1284,US,CSD,BR88252,national brand
+1285,US,CSD,PRIVATE LABEL,private label
+1286,US,CSD,ALL OTHER BRANDS,all other brands
+1287,US,LAU,BR69760,national brand
+1288,US,LAU,BR50501,national brand
+1289,US,LAU,BR78783,national brand
+1290,US,LAU,BR13528,national brand
+1291,US,LAU,BR90496,national brand
+1292,US,LAU,PRIVATE LABEL,private label
+1293,US,LAU,ALL OTHER BRANDS,all other brands
+1294,US,TPA,BR58559,national brand
+1295,US,TPA,BR68842,national brand
+1296,US,TPA,BR78318,national brand
+1297,US,TPA,BR41722,national brand
+1298,US,TPA,BR18825,national brand
+1299,US,TPA,BR82878,national brand
+1300,US,TPA,BR68949,national brand
+1301,US,TPA,PRIVATE LABEL,private label
+1302,US,TPA,ALL OTHER BRANDS,all other brands

@@ -1,0 +1,35 @@
+country,country_name,region,region_table7,in_extract,panel_provider,panel_first_week,panel_last_week,currency
+CN,China,South/East Asia,Asia,0,,,,
+IN,India,South/East Asia,Asia,0,,,,
+ID,Indonesia,South/East Asia,Asia,0,,,,
+TH,Thailand,South/East Asia,Asia,1,Kantar,2011-01-02,2020-12-27,THB
+TW,Taiwan,South/East Asia,Asia,0,,,,
+VN,Vietnam,South/East Asia,Asia,1,Kantar,2016-01-03,2020-12-27,VND
+TR,Turkey,Middle East,,0,,,,
+AR,Argentina,South America,Latin America,0,,,,
+BO,Bolivia,South America,Latin America,0,,,,
+BR,Brazil,South America,Latin America,0,,,,
+CL,Chile,South America,Latin America,1,Kantar,2012-01-01,2020-12-27,CLP
+CO,Colombia,South America,Latin America,0,,,,
+EC,Ecuador,South America,Latin America,0,,,,
+PE,Peru,South America,Latin America,1,Kantar,2013-01-06,2020-12-27,PEN
+CAM,"Central American region (Guatemala, Costa Rica, Panama)",North America,North America,0,,,,
+MX,Mexico,North America,North America,1,Kantar,2011-01-02,2020-12-27,MXN
+US,United States,North America,North America,1,IRI,2008-01-06,2020-12-27,USD
+CZ,Czech Republic,Eastern Europe,Eastern Europe,1,GfK,2011-01-02,2020-12-27,CZK
+HU,Hungary,Eastern Europe,Eastern Europe,0,,,,
+PL,Poland,Eastern Europe,Eastern Europe,1,GfK,2010-01-03,2020-12-27,PLN
+RO,Romania,Eastern Europe,Eastern Europe,0,,,,
+RU,Russia,Eastern Europe,Eastern Europe,0,,,,
+SK,Slovakia,Eastern Europe,Eastern Europe,0,,,,
+AT,Austria,Western Europe,Western Europe,1,GfK,2009-01-04,2020-12-27,EUR
+BE,Belgium,Western Europe,Western Europe,0,,,,
+DE,Germany,Western Europe,Western Europe,1,GfK,2005-01-02,2020-12-27,EUR
+DK,Denmark,Western Europe,Western Europe,0,,,,
+ES,Spain,Western Europe,Western Europe,0,,,,
+FR,France,Western Europe,Western Europe,0,,,,
+IE,Ireland,Western Europe,Western Europe,1,Kantar,2016-01-03,2020-12-27,EUR
+IT,Italy,Western Europe,Western Europe,0,,,,
+NL,Netherlands,Western Europe,Western Europe,0,,,,
+SE,Sweden,Western Europe,Western Europe,0,,,,
+GB,United Kingdom,Western Europe,Western Europe,1,Kantar,2005-01-02,2020-12-27,GBP

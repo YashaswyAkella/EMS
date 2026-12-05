@@ -1,0 +1,733 @@
+country,indicator,year,value,unit,source
+DE,population,2005,79.856,million persons,Euromonitor
+DE,gdp_per_capita,2005,39540.13,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2005,1.271,% per year,Euromonitor
+DE,population,2006,80.016,million persons,Euromonitor
+DE,gdp_per_capita,2006,42728.271,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2006,1.838,% per year,Euromonitor
+DE,population,2007,80.176,million persons,Euromonitor
+DE,gdp_per_capita,2007,48556.23,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2007,0.956,% per year,Euromonitor
+DE,population,2008,80.337,million persons,Euromonitor
+DE,gdp_per_capita,2008,46112.64,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2008,1.547,% per year,Euromonitor
+DE,population,2009,80.497,million persons,Euromonitor
+DE,gdp_per_capita,2009,43049.503,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2009,-3.307,% per year,Euromonitor
+DE,population,2010,80.659,million persons,Euromonitor
+DE,gdp_per_capita,2010,40788.366,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2010,0.903,% per year,Euromonitor
+DE,population,2011,80.82,million persons,Euromonitor
+DE,gdp_per_capita,2011,41368.356,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2011,0.858,% per year,Euromonitor
+DE,population,2012,80.982,million persons,Euromonitor
+DE,gdp_per_capita,2012,41565.13,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2012,2.608,% per year,Euromonitor
+DE,population,2013,81.144,million persons,Euromonitor
+DE,gdp_per_capita,2013,34639.897,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2013,1.007,% per year,Euromonitor
+DE,population,2014,81.306,million persons,Euromonitor
+DE,gdp_per_capita,2014,36954.985,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2014,0.727,% per year,Euromonitor
+DE,population,2015,81.469,million persons,Euromonitor
+DE,gdp_per_capita,2015,35864.059,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2015,2.007,% per year,Euromonitor
+DE,population,2016,81.632,million persons,Euromonitor
+DE,gdp_per_capita,2016,36171.725,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2016,2.1,% per year,Euromonitor
+DE,population,2017,81.796,million persons,Euromonitor
+DE,gdp_per_capita,2017,37454.132,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2017,2.253,% per year,Euromonitor
+DE,population,2018,81.959,million persons,Euromonitor
+DE,gdp_per_capita,2018,40607.951,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2018,-0.914,% per year,Euromonitor
+DE,population,2019,82.124,million persons,Euromonitor
+DE,gdp_per_capita,2019,40017.558,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2019,1.178,% per year,Euromonitor
+DE,population,2020,82.288,million persons,Euromonitor
+DE,gdp_per_capita,2020,36199.525,"USD, current prices",Euromonitor
+DE,real_gdp_growth,2020,-6.005,% per year,Euromonitor
+DE,gini_index,2005,33.058,0-100,World Bank
+DE,gini_index,2006,32.35,0-100,World Bank
+DE,gini_index,2007,31.804,0-100,World Bank
+DE,gini_index,2008,31.401,0-100,World Bank
+DE,gini_index,2012,30.308,0-100,World Bank
+DE,gini_index,2014,31.334,0-100,World Bank
+DE,gini_index,2015,30.805,0-100,World Bank
+DE,gini_index,2017,32.355,0-100,World Bank
+DE,gini_index,2018,31.736,0-100,World Bank
+DE,gini_index,2019,32.022,0-100,World Bank
+DE,gini_index,2020,32.557,0-100,World Bank
+DE,power_distance,,42.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+DE,individualism,,77.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+DE,masculinity,,45.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+DE,uncertainty_avoidance,,59.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+DE,long_term_orientation,,41.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+DE,indulgence,,30.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,population,2005,8.246,million persons,Euromonitor
+AT,gdp_per_capita,2005,26615.948,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2005,2.654,% per year,Euromonitor
+AT,population,2006,8.296,million persons,Euromonitor
+AT,gdp_per_capita,2006,28758.056,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2006,2.908,% per year,Euromonitor
+AT,population,2007,8.346,million persons,Euromonitor
+AT,gdp_per_capita,2007,29934.191,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2007,-0.478,% per year,Euromonitor
+AT,population,2008,8.396,million persons,Euromonitor
+AT,gdp_per_capita,2008,32501.769,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2008,0.733,% per year,Euromonitor
+AT,population,2009,8.446,million persons,Euromonitor
+AT,gdp_per_capita,2009,37328.609,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2009,-3.288,% per year,Euromonitor
+AT,population,2010,8.497,million persons,Euromonitor
+AT,gdp_per_capita,2010,42526.722,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2010,3.421,% per year,Euromonitor
+AT,population,2011,8.548,million persons,Euromonitor
+AT,gdp_per_capita,2011,45422.536,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2011,3.9,% per year,Euromonitor
+AT,population,2012,8.6,million persons,Euromonitor
+AT,gdp_per_capita,2012,45797.508,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2012,1.485,% per year,Euromonitor
+AT,population,2013,8.651,million persons,Euromonitor
+AT,gdp_per_capita,2013,43754.991,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2013,0.258,% per year,Euromonitor
+AT,population,2014,8.704,million persons,Euromonitor
+AT,gdp_per_capita,2014,45715.654,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2014,2.457,% per year,Euromonitor
+AT,population,2015,8.756,million persons,Euromonitor
+AT,gdp_per_capita,2015,42167.979,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2015,1.416,% per year,Euromonitor
+AT,population,2016,8.809,million persons,Euromonitor
+AT,gdp_per_capita,2016,42474.265,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2016,1.352,% per year,Euromonitor
+AT,population,2017,8.862,million persons,Euromonitor
+AT,gdp_per_capita,2017,47210.544,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2017,0.866,% per year,Euromonitor
+AT,population,2018,8.915,million persons,Euromonitor
+AT,gdp_per_capita,2018,49370.719,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2018,0.011,% per year,Euromonitor
+AT,population,2019,8.969,million persons,Euromonitor
+AT,gdp_per_capita,2019,47903.174,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2019,1.065,% per year,Euromonitor
+AT,population,2020,9.023,million persons,Euromonitor
+AT,gdp_per_capita,2020,43642.915,"USD, current prices",Euromonitor
+AT,real_gdp_growth,2020,-5.256,% per year,Euromonitor
+AT,gini_index,2006,36.086,0-100,World Bank
+AT,gini_index,2014,36.917,0-100,World Bank
+AT,gini_index,2017,36.958,0-100,World Bank
+AT,gini_index,2019,36.462,0-100,World Bank
+AT,power_distance,,36.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,individualism,,73.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,masculinity,,50.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,uncertainty_avoidance,,53.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,long_term_orientation,,47.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+AT,indulgence,,10.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,population,2005,62.661,million persons,Euromonitor
+GB,gdp_per_capita,2005,44175.75,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2005,3.122,% per year,Euromonitor
+GB,population,2006,63.038,million persons,Euromonitor
+GB,gdp_per_capita,2006,44935.455,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2006,-0.128,% per year,Euromonitor
+GB,population,2007,63.417,million persons,Euromonitor
+GB,gdp_per_capita,2007,41962.135,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2007,1.336,% per year,Euromonitor
+GB,population,2008,63.799,million persons,Euromonitor
+GB,gdp_per_capita,2008,43407.583,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2008,2.393,% per year,Euromonitor
+GB,population,2009,64.183,million persons,Euromonitor
+GB,gdp_per_capita,2009,38943.416,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2009,-2.928,% per year,Euromonitor
+GB,population,2010,64.569,million persons,Euromonitor
+GB,gdp_per_capita,2010,38792.296,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2010,3.5,% per year,Euromonitor
+GB,population,2011,64.958,million persons,Euromonitor
+GB,gdp_per_capita,2011,42436.02,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2011,2.0,% per year,Euromonitor
+GB,population,2012,65.349,million persons,Euromonitor
+GB,gdp_per_capita,2012,42027.053,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2012,2.923,% per year,Euromonitor
+GB,population,2013,65.742,million persons,Euromonitor
+GB,gdp_per_capita,2013,48985.263,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2013,1.545,% per year,Euromonitor
+GB,population,2014,66.138,million persons,Euromonitor
+GB,gdp_per_capita,2014,50433.519,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2014,2.689,% per year,Euromonitor
+GB,population,2015,66.536,million persons,Euromonitor
+GB,gdp_per_capita,2015,51317.576,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2015,0.678,% per year,Euromonitor
+GB,population,2016,66.936,million persons,Euromonitor
+GB,gdp_per_capita,2016,50134.772,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2016,0.806,% per year,Euromonitor
+GB,population,2017,67.339,million persons,Euromonitor
+GB,gdp_per_capita,2017,52976.281,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2017,1.817,% per year,Euromonitor
+GB,population,2018,67.744,million persons,Euromonitor
+GB,gdp_per_capita,2018,50253.997,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2018,1.355,% per year,Euromonitor
+GB,population,2019,68.152,million persons,Euromonitor
+GB,gdp_per_capita,2019,50083.968,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2019,1.951,% per year,Euromonitor
+GB,population,2020,68.562,million persons,Euromonitor
+GB,gdp_per_capita,2020,47333.991,"USD, current prices",Euromonitor
+GB,real_gdp_growth,2020,-6.211,% per year,Euromonitor
+GB,gini_index,2010,33.359,0-100,World Bank
+GB,gini_index,2011,32.747,0-100,World Bank
+GB,gini_index,2013,33.17,0-100,World Bank
+GB,gini_index,2019,33.173,0-100,World Bank
+GB,power_distance,,48.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,individualism,,65.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,masculinity,,56.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,uncertainty_avoidance,,64.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,long_term_orientation,,62.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+GB,indulgence,,70.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,population,2005,4.244,million persons,Euromonitor
+IE,gdp_per_capita,2005,37897.113,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2005,5.7,% per year,Euromonitor
+IE,population,2006,4.295,million persons,Euromonitor
+IE,gdp_per_capita,2006,44282.338,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2006,6.0,% per year,Euromonitor
+IE,population,2007,4.347,million persons,Euromonitor
+IE,gdp_per_capita,2007,46051.715,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2007,4.835,% per year,Euromonitor
+IE,population,2008,4.4,million persons,Euromonitor
+IE,gdp_per_capita,2008,46435.599,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2008,4.849,% per year,Euromonitor
+IE,population,2009,4.453,million persons,Euromonitor
+IE,gdp_per_capita,2009,44932.317,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2009,1.101,% per year,Euromonitor
+IE,population,2010,4.506,million persons,Euromonitor
+IE,gdp_per_capita,2010,49337.112,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2010,4.303,% per year,Euromonitor
+IE,population,2011,4.561,million persons,Euromonitor
+IE,gdp_per_capita,2011,52775.829,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2011,6.434,% per year,Euromonitor
+IE,population,2012,4.616,million persons,Euromonitor
+IE,gdp_per_capita,2012,55941.388,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2012,5.327,% per year,Euromonitor
+IE,population,2013,4.672,million persons,Euromonitor
+IE,gdp_per_capita,2013,55195.32,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2013,5.769,% per year,Euromonitor
+IE,population,2014,4.728,million persons,Euromonitor
+IE,gdp_per_capita,2014,61746.519,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2014,5.953,% per year,Euromonitor
+IE,population,2015,4.785,million persons,Euromonitor
+IE,gdp_per_capita,2015,61963.154,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2015,3.617,% per year,Euromonitor
+IE,population,2016,4.843,million persons,Euromonitor
+IE,gdp_per_capita,2016,63831.418,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2016,5.354,% per year,Euromonitor
+IE,population,2017,4.901,million persons,Euromonitor
+IE,gdp_per_capita,2017,69636.374,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2017,4.297,% per year,Euromonitor
+IE,population,2018,4.96,million persons,Euromonitor
+IE,gdp_per_capita,2018,74290.016,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2018,5.188,% per year,Euromonitor
+IE,population,2019,5.02,million persons,Euromonitor
+IE,gdp_per_capita,2019,82112.178,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2019,6.14,% per year,Euromonitor
+IE,population,2020,5.081,million persons,Euromonitor
+IE,gdp_per_capita,2020,79109.881,"USD, current prices",Euromonitor
+IE,real_gdp_growth,2020,-1.146,% per year,Euromonitor
+IE,gini_index,2009,29.353,0-100,World Bank
+IE,gini_index,2012,30.649,0-100,World Bank
+IE,gini_index,2013,28.531,0-100,World Bank
+IE,gini_index,2016,29.162,0-100,World Bank
+IE,gini_index,2019,29.075,0-100,World Bank
+IE,power_distance,,43.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,individualism,,69.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,masculinity,,70.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,uncertainty_avoidance,,52.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,long_term_orientation,,48.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+IE,indulgence,,25.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,population,2005,36.407,million persons,Euromonitor
+PL,gdp_per_capita,2005,8307.53,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2005,1.896,% per year,Euromonitor
+PL,population,2006,36.371,million persons,Euromonitor
+PL,gdp_per_capita,2006,8983.654,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2006,2.618,% per year,Euromonitor
+PL,population,2007,36.335,million persons,Euromonitor
+PL,gdp_per_capita,2007,11167.316,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2007,4.374,% per year,Euromonitor
+PL,population,2008,36.298,million persons,Euromonitor
+PL,gdp_per_capita,2008,11229.431,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2008,4.849,% per year,Euromonitor
+PL,population,2009,36.262,million persons,Euromonitor
+PL,gdp_per_capita,2009,12542.482,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2009,0.213,% per year,Euromonitor
+PL,population,2010,36.226,million persons,Euromonitor
+PL,gdp_per_capita,2010,11746.034,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2010,3.234,% per year,Euromonitor
+PL,population,2011,36.19,million persons,Euromonitor
+PL,gdp_per_capita,2011,11308.858,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2011,2.398,% per year,Euromonitor
+PL,population,2012,36.154,million persons,Euromonitor
+PL,gdp_per_capita,2012,13406.462,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2012,2.848,% per year,Euromonitor
+PL,population,2013,36.117,million persons,Euromonitor
+PL,gdp_per_capita,2013,14136.108,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2013,3.335,% per year,Euromonitor
+PL,population,2014,36.081,million persons,Euromonitor
+PL,gdp_per_capita,2014,17016.538,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2014,3.349,% per year,Euromonitor
+PL,population,2015,36.045,million persons,Euromonitor
+PL,gdp_per_capita,2015,18069.678,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2015,3.31,% per year,Euromonitor
+PL,population,2016,36.009,million persons,Euromonitor
+PL,gdp_per_capita,2016,16915.573,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2016,4.622,% per year,Euromonitor
+PL,population,2017,35.973,million persons,Euromonitor
+PL,gdp_per_capita,2017,20291.653,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2017,5.311,% per year,Euromonitor
+PL,population,2018,35.937,million persons,Euromonitor
+PL,gdp_per_capita,2018,21269.854,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2018,3.12,% per year,Euromonitor
+PL,population,2019,35.901,million persons,Euromonitor
+PL,gdp_per_capita,2019,22891.026,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2019,2.214,% per year,Euromonitor
+PL,population,2020,35.865,million persons,Euromonitor
+PL,gdp_per_capita,2020,21792.668,"USD, current prices",Euromonitor
+PL,real_gdp_growth,2020,-0.596,% per year,Euromonitor
+PL,gini_index,2007,32.805,0-100,World Bank
+PL,gini_index,2010,31.709,0-100,World Bank
+PL,gini_index,2011,33.308,0-100,World Bank
+PL,gini_index,2018,32.813,0-100,World Bank
+PL,gini_index,2020,33.409,0-100,World Bank
+PL,power_distance,,62.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,individualism,,66.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,masculinity,,64.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,uncertainty_avoidance,,85.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,long_term_orientation,,20.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PL,indulgence,,54.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,population,2005,10.541,million persons,Euromonitor
+CZ,gdp_per_capita,2005,14005.318,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2005,1.855,% per year,Euromonitor
+CZ,population,2006,10.562,million persons,Euromonitor
+CZ,gdp_per_capita,2006,15885.001,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2006,4.136,% per year,Euromonitor
+CZ,population,2007,10.583,million persons,Euromonitor
+CZ,gdp_per_capita,2007,15436.971,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2007,2.16,% per year,Euromonitor
+CZ,population,2008,10.604,million persons,Euromonitor
+CZ,gdp_per_capita,2008,16669.47,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2008,2.552,% per year,Euromonitor
+CZ,population,2009,10.626,million persons,Euromonitor
+CZ,gdp_per_capita,2009,17326.825,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2009,-4.587,% per year,Euromonitor
+CZ,population,2010,10.647,million persons,Euromonitor
+CZ,gdp_per_capita,2010,19975.219,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2010,2.82,% per year,Euromonitor
+CZ,population,2011,10.668,million persons,Euromonitor
+CZ,gdp_per_capita,2011,20638.738,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2011,2.426,% per year,Euromonitor
+CZ,population,2012,10.689,million persons,Euromonitor
+CZ,gdp_per_capita,2012,19554.807,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2012,1.466,% per year,Euromonitor
+CZ,population,2013,10.711,million persons,Euromonitor
+CZ,gdp_per_capita,2013,19639.8,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2013,3.053,% per year,Euromonitor
+CZ,population,2014,10.732,million persons,Euromonitor
+CZ,gdp_per_capita,2014,20266.624,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2014,-0.632,% per year,Euromonitor
+CZ,population,2015,10.754,million persons,Euromonitor
+CZ,gdp_per_capita,2015,19456.586,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2015,2.19,% per year,Euromonitor
+CZ,population,2016,10.775,million persons,Euromonitor
+CZ,gdp_per_capita,2016,21942.202,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2016,0.88,% per year,Euromonitor
+CZ,population,2017,10.797,million persons,Euromonitor
+CZ,gdp_per_capita,2017,20921.598,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2017,2.029,% per year,Euromonitor
+CZ,population,2018,10.819,million persons,Euromonitor
+CZ,gdp_per_capita,2018,22073.979,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2018,1.519,% per year,Euromonitor
+CZ,population,2019,10.84,million persons,Euromonitor
+CZ,gdp_per_capita,2019,23051.637,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2019,2.932,% per year,Euromonitor
+CZ,population,2020,10.862,million persons,Euromonitor
+CZ,gdp_per_capita,2020,22334.541,"USD, current prices",Euromonitor
+CZ,real_gdp_growth,2020,-2.755,% per year,Euromonitor
+CZ,gini_index,2008,31.025,0-100,World Bank
+CZ,gini_index,2010,31.833,0-100,World Bank
+CZ,gini_index,2011,32.328,0-100,World Bank
+CZ,gini_index,2015,30.837,0-100,World Bank
+CZ,gini_index,2019,30.956,0-100,World Bank
+CZ,gini_index,2020,32.908,0-100,World Bank
+CZ,power_distance,,74.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,individualism,,41.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,masculinity,,63.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,uncertainty_avoidance,,57.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,long_term_orientation,,20.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CZ,indulgence,,44.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,population,2005,83.635,million persons,Euromonitor
+VN,gdp_per_capita,2005,1298.346,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2005,6.383,% per year,Euromonitor
+VN,population,2006,84.475,million persons,Euromonitor
+VN,gdp_per_capita,2006,1425.373,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2006,4.761,% per year,Euromonitor
+VN,population,2007,85.324,million persons,Euromonitor
+VN,gdp_per_capita,2007,1407.946,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2007,8.301,% per year,Euromonitor
+VN,population,2008,86.182,million persons,Euromonitor
+VN,gdp_per_capita,2008,1639.117,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2008,5.275,% per year,Euromonitor
+VN,population,2009,87.048,million persons,Euromonitor
+VN,gdp_per_capita,2009,1527.182,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2009,3.914,% per year,Euromonitor
+VN,population,2010,87.923,million persons,Euromonitor
+VN,gdp_per_capita,2010,1719.385,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2010,7.653,% per year,Euromonitor
+VN,population,2011,88.807,million persons,Euromonitor
+VN,gdp_per_capita,2011,1746.048,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2011,4.096,% per year,Euromonitor
+VN,population,2012,89.699,million persons,Euromonitor
+VN,gdp_per_capita,2012,2004.866,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2012,6.396,% per year,Euromonitor
+VN,population,2013,90.601,million persons,Euromonitor
+VN,gdp_per_capita,2013,2170.405,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2013,5.129,% per year,Euromonitor
+VN,population,2014,91.511,million persons,Euromonitor
+VN,gdp_per_capita,2014,2148.869,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2014,6.372,% per year,Euromonitor
+VN,population,2015,92.431,million persons,Euromonitor
+VN,gdp_per_capita,2015,2457.714,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2015,7.383,% per year,Euromonitor
+VN,population,2016,93.36,million persons,Euromonitor
+VN,gdp_per_capita,2016,2843.934,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2016,6.272,% per year,Euromonitor
+VN,population,2017,94.298,million persons,Euromonitor
+VN,gdp_per_capita,2017,3069.463,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2017,7.019,% per year,Euromonitor
+VN,population,2018,95.246,million persons,Euromonitor
+VN,gdp_per_capita,2018,3225.082,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2018,6.215,% per year,Euromonitor
+VN,population,2019,96.203,million persons,Euromonitor
+VN,gdp_per_capita,2019,2992.552,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2019,6.983,% per year,Euromonitor
+VN,population,2020,97.17,million persons,Euromonitor
+VN,gdp_per_capita,2020,3148.104,"USD, current prices",Euromonitor
+VN,real_gdp_growth,2020,1.378,% per year,Euromonitor
+VN,gini_index,2008,46.007,0-100,World Bank
+VN,gini_index,2011,45.383,0-100,World Bank
+VN,gini_index,2012,46.457,0-100,World Bank
+VN,gini_index,2013,45.685,0-100,World Bank
+VN,gini_index,2014,46.724,0-100,World Bank
+VN,gini_index,2015,45.081,0-100,World Bank
+VN,gini_index,2016,46.316,0-100,World Bank
+VN,gini_index,2017,47.693,0-100,World Bank
+VN,gini_index,2018,44.246,0-100,World Bank
+VN,gini_index,2019,47.066,0-100,World Bank
+VN,gini_index,2020,46.041,0-100,World Bank
+VN,power_distance,,83.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,individualism,,20.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,masculinity,,68.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,uncertainty_avoidance,,54.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,long_term_orientation,,50.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+VN,indulgence,,35.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,population,2005,66.043,million persons,Euromonitor
+TH,gdp_per_capita,2005,4901.384,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2005,2.746,% per year,Euromonitor
+TH,population,2006,66.308,million persons,Euromonitor
+TH,gdp_per_capita,2006,4876.269,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2006,3.018,% per year,Euromonitor
+TH,population,2007,66.574,million persons,Euromonitor
+TH,gdp_per_capita,2007,4923.823,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2007,2.99,% per year,Euromonitor
+TH,population,2008,66.841,million persons,Euromonitor
+TH,gdp_per_capita,2008,5390.033,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2008,4.027,% per year,Euromonitor
+TH,population,2009,67.109,million persons,Euromonitor
+TH,gdp_per_capita,2009,5480.664,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2009,1.912,% per year,Euromonitor
+TH,population,2010,67.378,million persons,Euromonitor
+TH,gdp_per_capita,2010,5557.99,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2010,3.067,% per year,Euromonitor
+TH,population,2011,67.648,million persons,Euromonitor
+TH,gdp_per_capita,2011,5866.693,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2011,3.235,% per year,Euromonitor
+TH,population,2012,67.919,million persons,Euromonitor
+TH,gdp_per_capita,2012,5894.44,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2012,1.805,% per year,Euromonitor
+TH,population,2013,68.191,million persons,Euromonitor
+TH,gdp_per_capita,2013,6529.173,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2013,3.864,% per year,Euromonitor
+TH,population,2014,68.464,million persons,Euromonitor
+TH,gdp_per_capita,2014,6909.893,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2014,2.655,% per year,Euromonitor
+TH,population,2015,68.739,million persons,Euromonitor
+TH,gdp_per_capita,2015,7315.546,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2015,4.044,% per year,Euromonitor
+TH,population,2016,69.014,million persons,Euromonitor
+TH,gdp_per_capita,2016,7568.847,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2016,3.942,% per year,Euromonitor
+TH,population,2017,69.291,million persons,Euromonitor
+TH,gdp_per_capita,2017,7260.698,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2017,2.456,% per year,Euromonitor
+TH,population,2018,69.569,million persons,Euromonitor
+TH,gdp_per_capita,2018,6879.992,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2018,2.513,% per year,Euromonitor
+TH,population,2019,69.847,million persons,Euromonitor
+TH,gdp_per_capita,2019,6670.063,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2019,2.994,% per year,Euromonitor
+TH,population,2020,70.127,million persons,Euromonitor
+TH,gdp_per_capita,2020,6454.857,"USD, current prices",Euromonitor
+TH,real_gdp_growth,2020,0.272,% per year,Euromonitor
+TH,gini_index,2008,41.224,0-100,World Bank
+TH,gini_index,2010,41.129,0-100,World Bank
+TH,gini_index,2013,39.692,0-100,World Bank
+TH,gini_index,2014,41.237,0-100,World Bank
+TH,gini_index,2015,42.663,0-100,World Bank
+TH,gini_index,2016,41.699,0-100,World Bank
+TH,gini_index,2017,41.091,0-100,World Bank
+TH,gini_index,2018,40.312,0-100,World Bank
+TH,gini_index,2019,41.783,0-100,World Bank
+TH,gini_index,2020,39.766,0-100,World Bank
+TH,power_distance,,77.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,individualism,,14.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,masculinity,,42.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,uncertainty_avoidance,,66.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,long_term_orientation,,65.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+TH,indulgence,,59.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,population,2005,15.673,million persons,Euromonitor
+CL,gdp_per_capita,2005,13350.594,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2005,0.344,% per year,Euromonitor
+CL,population,2006,15.814,million persons,Euromonitor
+CL,gdp_per_capita,2006,14303.728,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2006,3.069,% per year,Euromonitor
+CL,population,2007,15.957,million persons,Euromonitor
+CL,gdp_per_capita,2007,14914.628,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2007,3.439,% per year,Euromonitor
+CL,population,2008,16.101,million persons,Euromonitor
+CL,gdp_per_capita,2008,16978.083,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2008,5.414,% per year,Euromonitor
+CL,population,2009,16.247,million persons,Euromonitor
+CL,gdp_per_capita,2009,15855.755,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2009,-0.575,% per year,Euromonitor
+CL,population,2010,16.394,million persons,Euromonitor
+CL,gdp_per_capita,2010,16476.552,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2010,0.481,% per year,Euromonitor
+CL,population,2011,16.542,million persons,Euromonitor
+CL,gdp_per_capita,2011,16583.842,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2011,2.14,% per year,Euromonitor
+CL,population,2012,16.692,million persons,Euromonitor
+CL,gdp_per_capita,2012,15045.8,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2012,3.06,% per year,Euromonitor
+CL,population,2013,16.843,million persons,Euromonitor
+CL,gdp_per_capita,2013,15913.113,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2013,0.524,% per year,Euromonitor
+CL,population,2014,16.995,million persons,Euromonitor
+CL,gdp_per_capita,2014,15627.79,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2014,2.813,% per year,Euromonitor
+CL,population,2015,17.148,million persons,Euromonitor
+CL,gdp_per_capita,2015,16891.849,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2015,4.274,% per year,Euromonitor
+CL,population,2016,17.304,million persons,Euromonitor
+CL,gdp_per_capita,2016,16387.34,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2016,0.913,% per year,Euromonitor
+CL,population,2017,17.46,million persons,Euromonitor
+CL,gdp_per_capita,2017,15518.533,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2017,2.755,% per year,Euromonitor
+CL,population,2018,17.618,million persons,Euromonitor
+CL,gdp_per_capita,2018,15607.392,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2018,2.281,% per year,Euromonitor
+CL,population,2019,17.777,million persons,Euromonitor
+CL,gdp_per_capita,2019,15283.712,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2019,3.169,% per year,Euromonitor
+CL,population,2020,17.938,million persons,Euromonitor
+CL,gdp_per_capita,2020,12939.701,"USD, current prices",Euromonitor
+CL,real_gdp_growth,2020,-7.452,% per year,Euromonitor
+CL,gini_index,2007,48.144,0-100,World Bank
+CL,gini_index,2009,47.583,0-100,World Bank
+CL,gini_index,2013,47.797,0-100,World Bank
+CL,gini_index,2019,47.408,0-100,World Bank
+CL,power_distance,,84.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,individualism,,35.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,masculinity,,42.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,uncertainty_avoidance,,86.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,long_term_orientation,,77.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+CL,indulgence,,35.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,population,2005,28.652,million persons,Euromonitor
+PE,gdp_per_capita,2005,4866.159,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2005,2.852,% per year,Euromonitor
+PE,population,2006,28.998,million persons,Euromonitor
+PE,gdp_per_capita,2006,4484.349,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2006,3.945,% per year,Euromonitor
+PE,population,2007,29.348,million persons,Euromonitor
+PE,gdp_per_capita,2007,4317.036,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2007,2.423,% per year,Euromonitor
+PE,population,2008,29.703,million persons,Euromonitor
+PE,gdp_per_capita,2008,5301.183,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2008,4.117,% per year,Euromonitor
+PE,population,2009,30.061,million persons,Euromonitor
+PE,gdp_per_capita,2009,5719.725,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2009,1.568,% per year,Euromonitor
+PE,population,2010,30.424,million persons,Euromonitor
+PE,gdp_per_capita,2010,5940.127,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2010,3.327,% per year,Euromonitor
+PE,population,2011,30.791,million persons,Euromonitor
+PE,gdp_per_capita,2011,6385.978,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2011,1.947,% per year,Euromonitor
+PE,population,2012,31.163,million persons,Euromonitor
+PE,gdp_per_capita,2012,6446.664,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2012,4.467,% per year,Euromonitor
+PE,population,2013,31.539,million persons,Euromonitor
+PE,gdp_per_capita,2013,6692.946,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2013,3.087,% per year,Euromonitor
+PE,population,2014,31.92,million persons,Euromonitor
+PE,gdp_per_capita,2014,7084.526,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2014,2.278,% per year,Euromonitor
+PE,population,2015,32.305,million persons,Euromonitor
+PE,gdp_per_capita,2015,7167.798,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2015,5.091,% per year,Euromonitor
+PE,population,2016,32.695,million persons,Euromonitor
+PE,gdp_per_capita,2016,6950.242,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2016,0.971,% per year,Euromonitor
+PE,population,2017,33.09,million persons,Euromonitor
+PE,gdp_per_capita,2017,6894.732,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2017,2.862,% per year,Euromonitor
+PE,population,2018,33.49,million persons,Euromonitor
+PE,gdp_per_capita,2018,6927.135,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2018,4.428,% per year,Euromonitor
+PE,population,2019,33.894,million persons,Euromonitor
+PE,gdp_per_capita,2019,7619.225,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2019,4.338,% per year,Euromonitor
+PE,population,2020,34.303,million persons,Euromonitor
+PE,gdp_per_capita,2020,6456.171,"USD, current prices",Euromonitor
+PE,real_gdp_growth,2020,-4.044,% per year,Euromonitor
+PE,gini_index,2006,46.33,0-100,World Bank
+PE,gini_index,2008,49.255,0-100,World Bank
+PE,gini_index,2011,47.13,0-100,World Bank
+PE,gini_index,2012,48.729,0-100,World Bank
+PE,gini_index,2015,48.766,0-100,World Bank
+PE,gini_index,2018,49.075,0-100,World Bank
+PE,gini_index,2019,48.355,0-100,World Bank
+PE,gini_index,2020,47.365,0-100,World Bank
+PE,power_distance,,47.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,individualism,,24.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,masculinity,,51.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,uncertainty_avoidance,,85.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,long_term_orientation,,31.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+PE,indulgence,,54.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,population,2005,111.78,million persons,Euromonitor
+MX,gdp_per_capita,2005,7186.296,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2005,-2.182,% per year,Euromonitor
+MX,population,2006,113.129,million persons,Euromonitor
+MX,gdp_per_capita,2006,8197.615,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2006,3.386,% per year,Euromonitor
+MX,population,2007,114.495,million persons,Euromonitor
+MX,gdp_per_capita,2007,8653.61,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2007,3.295,% per year,Euromonitor
+MX,population,2008,115.877,million persons,Euromonitor
+MX,gdp_per_capita,2008,8548.613,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2008,2.833,% per year,Euromonitor
+MX,population,2009,117.276,million persons,Euromonitor
+MX,gdp_per_capita,2009,8193.783,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2009,-1.61,% per year,Euromonitor
+MX,population,2010,118.692,million persons,Euromonitor
+MX,gdp_per_capita,2010,8679.272,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2010,2.011,% per year,Euromonitor
+MX,population,2011,120.125,million persons,Euromonitor
+MX,gdp_per_capita,2011,10093.353,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2011,2.38,% per year,Euromonitor
+MX,population,2012,121.575,million persons,Euromonitor
+MX,gdp_per_capita,2012,10428.925,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2012,2.611,% per year,Euromonitor
+MX,population,2013,123.043,million persons,Euromonitor
+MX,gdp_per_capita,2013,12044.891,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2013,1.802,% per year,Euromonitor
+MX,population,2014,124.528,million persons,Euromonitor
+MX,gdp_per_capita,2014,12254.761,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2014,1.433,% per year,Euromonitor
+MX,population,2015,126.032,million persons,Euromonitor
+MX,gdp_per_capita,2015,12580.182,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2015,4.08,% per year,Euromonitor
+MX,population,2016,127.553,million persons,Euromonitor
+MX,gdp_per_capita,2016,13210.793,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2016,1.973,% per year,Euromonitor
+MX,population,2017,129.093,million persons,Euromonitor
+MX,gdp_per_capita,2017,12354.383,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2017,0.087,% per year,Euromonitor
+MX,population,2018,130.651,million persons,Euromonitor
+MX,gdp_per_capita,2018,14244.459,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2018,3.677,% per year,Euromonitor
+MX,population,2019,132.229,million persons,Euromonitor
+MX,gdp_per_capita,2019,15248.168,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2019,2.107,% per year,Euromonitor
+MX,population,2020,133.825,million persons,Euromonitor
+MX,gdp_per_capita,2020,14278.167,"USD, current prices",Euromonitor
+MX,real_gdp_growth,2020,-1.954,% per year,Euromonitor
+MX,gini_index,2006,40.954,0-100,World Bank
+MX,gini_index,2007,38.659,0-100,World Bank
+MX,gini_index,2008,39.172,0-100,World Bank
+MX,gini_index,2011,40.55,0-100,World Bank
+MX,gini_index,2012,40.509,0-100,World Bank
+MX,gini_index,2013,39.829,0-100,World Bank
+MX,gini_index,2014,41.66,0-100,World Bank
+MX,gini_index,2015,39.93,0-100,World Bank
+MX,gini_index,2016,40.329,0-100,World Bank
+MX,gini_index,2019,39.633,0-100,World Bank
+MX,power_distance,,47.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,individualism,,59.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,masculinity,,60.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,uncertainty_avoidance,,67.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,long_term_orientation,,71.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+MX,indulgence,,35.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,population,2005,316.693,million persons,Euromonitor
+US,gdp_per_capita,2005,51021.594,"USD, current prices",Euromonitor
+US,real_gdp_growth,2005,2.681,% per year,Euromonitor
+US,population,2006,318.918,million persons,Euromonitor
+US,gdp_per_capita,2006,47259.495,"USD, current prices",Euromonitor
+US,real_gdp_growth,2006,2.536,% per year,Euromonitor
+US,population,2007,321.158,million persons,Euromonitor
+US,gdp_per_capita,2007,48258.027,"USD, current prices",Euromonitor
+US,real_gdp_growth,2007,1.394,% per year,Euromonitor
+US,population,2008,323.414,million persons,Euromonitor
+US,gdp_per_capita,2008,49872.412,"USD, current prices",Euromonitor
+US,real_gdp_growth,2008,4.238,% per year,Euromonitor
+US,population,2009,325.686,million persons,Euromonitor
+US,gdp_per_capita,2009,49485.848,"USD, current prices",Euromonitor
+US,real_gdp_growth,2009,-2.76,% per year,Euromonitor
+US,population,2010,327.974,million persons,Euromonitor
+US,gdp_per_capita,2010,51254.59,"USD, current prices",Euromonitor
+US,real_gdp_growth,2010,1.626,% per year,Euromonitor
+US,population,2011,330.278,million persons,Euromonitor
+US,gdp_per_capita,2011,50026.758,"USD, current prices",Euromonitor
+US,real_gdp_growth,2011,1.597,% per year,Euromonitor
+US,population,2012,332.598,million persons,Euromonitor
+US,gdp_per_capita,2012,53266.034,"USD, current prices",Euromonitor
+US,real_gdp_growth,2012,2.418,% per year,Euromonitor
+US,population,2013,334.934,million persons,Euromonitor
+US,gdp_per_capita,2013,51093.432,"USD, current prices",Euromonitor
+US,real_gdp_growth,2013,2.763,% per year,Euromonitor
+US,population,2014,337.287,million persons,Euromonitor
+US,gdp_per_capita,2014,55914.166,"USD, current prices",Euromonitor
+US,real_gdp_growth,2014,0.917,% per year,Euromonitor
+US,population,2015,339.656,million persons,Euromonitor
+US,gdp_per_capita,2015,55679.201,"USD, current prices",Euromonitor
+US,real_gdp_growth,2015,2.494,% per year,Euromonitor
+US,population,2016,342.042,million persons,Euromonitor
+US,gdp_per_capita,2016,54017.832,"USD, current prices",Euromonitor
+US,real_gdp_growth,2016,0.51,% per year,Euromonitor
+US,population,2017,344.445,million persons,Euromonitor
+US,gdp_per_capita,2017,53350.987,"USD, current prices",Euromonitor
+US,real_gdp_growth,2017,3.492,% per year,Euromonitor
+US,population,2018,346.864,million persons,Euromonitor
+US,gdp_per_capita,2018,49362.099,"USD, current prices",Euromonitor
+US,real_gdp_growth,2018,2.534,% per year,Euromonitor
+US,population,2019,349.301,million persons,Euromonitor
+US,gdp_per_capita,2019,45534.626,"USD, current prices",Euromonitor
+US,real_gdp_growth,2019,2.201,% per year,Euromonitor
+US,population,2020,351.755,million persons,Euromonitor
+US,gdp_per_capita,2020,50801.863,"USD, current prices",Euromonitor
+US,real_gdp_growth,2020,-2.907,% per year,Euromonitor
+US,gini_index,2005,37.278,0-100,World Bank
+US,gini_index,2007,38.258,0-100,World Bank
+US,gini_index,2008,39.525,0-100,World Bank
+US,gini_index,2009,38.386,0-100,World Bank
+US,gini_index,2014,38.381,0-100,World Bank
+US,gini_index,2015,38.176,0-100,World Bank
+US,power_distance,,60.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,individualism,,67.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,masculinity,,64.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,uncertainty_avoidance,,39.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,long_term_orientation,,59.0,index score,"Hofstede, Hofstede and Minkov (2010)"
+US,indulgence,,29.0,index score,"Hofstede, Hofstede and Minkov (2010)"

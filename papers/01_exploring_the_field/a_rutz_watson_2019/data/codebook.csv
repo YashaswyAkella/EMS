@@ -1,0 +1,96 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+wos_query_hits.csv,query_term,Phrase searched in the topic field (the seven search terms plus the excluded 'structural equation model'),8 phrases,identifier/code,1397,0,,,,,8 distinct (control function … structural model)
+wos_query_hits.csv,ut,Synthetic accession number (SYN-WOS-nnnnnn); identifies a record across queries,,identifier/code,1397,0,,,,,927 distinct (SYN-WOS-000001 … SYN-WOS-000927)
+wos_query_hits.csv,source_title,"Journal, as WoS prints it",,text,1397,0,,,,,"6 distinct; most common: JOURNAL OF THE ACADEMY OF MARKETING SCIENCE (334), JOURNAL OF MARKETING (298), JOURNAL OF MARKETING RESEARCH (258)"
+wos_query_hits.csv,publication_year,Publication year,year,integer,1397,0,2008.8833214030064,5.77106093030033,1997.0,2017.0,"mean 2,008.9, sd 5.771, range [1,997, 2,017]"
+wos_query_hits.csv,document_type,WoS document type (Article; Review; Article; Proceedings Paper; Editorial Material; Correction; Book Review),,text,1397,0,,,,,"6 distinct; most common: Article (1290), Review (47), Editorial Material (27)"
+wos_journal_totals.csv,source_title,"Journal, as WoS prints it",,identifier/code,126,0,,,,,6 distinct (JOURNAL OF CONSUMER RESEARCH … MARKETING SCIENCE)
+wos_journal_totals.csv,publication_year,Publication year,year,integer,126,0,2007.0,6.079473661428265,1997.0,2017.0,"mean 2,007, sd 6.079, range [1,997, 2,017]"
+wos_journal_totals.csv,n_article,Records with document type Article,count,integer,126,0,55.42857142857143,22.206099548161475,14.0,111.0,"mean 55.429, sd 22.206, range [14, 111]"
+wos_journal_totals.csv,n_review,Records with document type Review,count,integer,126,0,0.6984126984126984,0.9488505995769093,0.0,4.0,"mean 0.698, sd 0.949, range [0, 4]"
+wos_journal_totals.csv,n_other_doc_types,"Editorials, corrections, book reviews and other items",count,integer,126,0,3.142857142857143,1.8448383591601105,0.0,9.0,"mean 3.143, sd 1.845, range [0, 9]"
+markets.csv,market_id,Synthetic market code,,identifier/code,24,0,,,,,24 distinct (M01 … M24)
+markets.csv,census_region,US census region (real category),,text,24,0,,,,,"4 distinct; most common: Northeast (6), Midwest (6), South (6)"
+markets.csv,adjacent_market_id,Neighbouring market whose ad costs share regional shocks,,identifier/code,24,0,,,,,24 distinct (M01 … M24)
+markets.csv,distant_market_id,Market in the same region but a different pair,,identifier/code,24,0,,,,,24 distinct (M01 … M24)
+markets.csv,households_m,Households in the market,millions,float,24,0,2.2741666666666664,1.6974275080036663,0.56,6.95,"mean 2.274, sd 1.697, range [0.56, 6.95]"
+firms.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,560,0,,,,,"560 distinct (900,001 … 900,560)"
+firms.csv,conm,Synthetic company name,,text,560,0,,,,,"560 distinct; most common: E-RETAILER 0001 INC (1), E-RETAILER 0377 INC (1), E-RETAILER 0371 INC (1)"
+firms.csv,vertical,Product category (real category),,text,560,0,,,,,"6 distinct; most common: Apparel & accessories (155), Home & garden (92), Consumer electronics (91)"
+firms.csv,sic,SIC code (real codes; 5961 = catalog and mail-order houses),,identifier/code,560,0,,,,,"7 distinct (4,724 … 5,999)"
+firms.csv,home_market_id,Market where the firm buys most of its search advertising (links to markets.csv),,identifier/code,560,0,,,,,24 distinct (M01 … M24)
+firms.csv,fyr,Fiscal year-end month,"12 = December, 1 = January",integer,560,0,9.525,4.597512355272944,1.0,12.0,"mean 9.525, sd 4.598, range [1, 12]"
+firms.csv,first_fyear,First fiscal year in the database (listing),year,integer,560,0,2008.2464285714286,0.671410627727015,2008.0,2011.0,"mean 2,008.2, sd 0.671, range [2,008, 2,011]"
+firms.csv,last_fyear,Last fiscal year in the database (delisting or 2019),year,integer,560,0,2018.6839285714286,1.1575801027799995,2012.0,2019.0,"mean 2,018.7, sd 1.158, range [2,012, 2,019]"
+financials_annual.csv,gvkey,Synthetic firm key,,identifier/code,6405,0,,,,,"560 distinct (900,001 … 900,560)"
+financials_annual.csv,fyear,Fiscal year,year,integer,6405,0,2013.503981264637,3.3894872856541896,2008.0,2019.0,"mean 2,013.5, sd 3.389, range [2,008, 2,019]"
+financials_annual.csv,datadate,Fiscal year-end date,,date,6405,0,,,,,2008-12-31 to 2020-01-31
+financials_annual.csv,fyr,Fiscal year-end month,,integer,6405,0,9.516627634660422,4.599267368892311,1.0,12.0,"mean 9.517, sd 4.599, range [1, 12]"
+financials_annual.csv,sale,Net sales,USD millions,float,6405,0,1131.4066843091334,2794.985803849397,5.972,46104.282,"mean 1,131.4, sd 2,795.0, range [5.972, 46,104.3]"
+financials_annual.csv,cogs,Cost of goods sold,USD millions,float,6405,0,642.7922590163934,1624.2502482929137,2.584,25807.771,"mean 642.8, sd 1,624.3, range [2.584, 25,807.8]"
+financials_annual.csv,xad,Advertising expense as reported (online only for these firms); missing when not disclosed,USD millions,float,6405,727,78.17519232123988,218.23752798587608,0.115,4783.757,"mean 78.175, sd 218.2, range [0.115, 4,783.8]"
+financials_annual.csv,at,Total assets,USD millions,float,6405,0,727.8494457455114,1742.0701255553615,3.534,25024.785,"mean 727.8, sd 1,742.1, range [3.534, 25,024.8]"
+financials_annual.csv,emp,Employees,thousands,float,6405,252,2.6705516008451164,6.742029777795839,0.01,110.156,"mean 2.671, sd 6.742, range [0.01, 110.2]"
+competitor_price_index.csv,market_id,Market code,,identifier/code,6929,0,,,,,24 distinct (M01 … M24)
+competitor_price_index.csv,vertical,Product category,,identifier/code,6929,0,,,,,6 distinct (Apparel & accessories … Travel & lodging)
+competitor_price_index.csv,quarter,Calendar quarter (YYYYQn),,text,6929,0,,,,,"48 distinct; most common: 2014Q1 (161), 2008Q2 (144), 2014Q3 (144)"
+competitor_price_index.csv,base_period,Quarter in which the index equals 100,,identifier/code,6929,0,,,,,2 distinct (2008Q1 … 2014Q1)
+competitor_price_index.csv,price_index,Competitor price index,base period = 100,float,6929,0,109.45038100736036,13.305877943434433,76.88,164.74,"mean 109.5, sd 13.306, range [76.88, 164.7]"
+competitor_price_index.csv,n_products_tracked,Number of competitor products in the basket,count,integer,6929,0,51.41853081252706,11.953034661615334,26.0,81.0,"mean 51.419, sd 11.953, range [26, 81]"
+keyword_cpc_quarterly.csv,market_id,Market code,,identifier/code,6912,0,,,,,24 distinct (M01 … M24)
+keyword_cpc_quarterly.csv,vertical,Product category,,identifier/code,6912,0,,,,,6 distinct (Apparel & accessories … Travel & lodging)
+keyword_cpc_quarterly.csv,quarter,Calendar quarter (YYYYQn),,text,6912,0,,,,,"48 distinct; most common: 2008Q1 (144), 2008Q2 (144), 2014Q3 (144)"
+keyword_cpc_quarterly.csv,avg_cpc_usd,Average cost per click; missing when search volume was too low to report,USD,float,6912,102,0.9665026431718061,0.3407126183926506,0.295,2.715,"mean 0.967, sd 0.341, range [0.295, 2.715]"
+keyword_cpc_quarterly.csv,volume_flag,Reporting flag,ok; insufficient volume,text,6912,0,,,,,"2 distinct; most common: ok (6810), insufficient volume (102)"
+auction_policy_changes.csv,market_id,Market code,,identifier/code,24,0,,,,,24 distinct (M01 … M24)
+auction_policy_changes.csv,announce_date,Date the change was announced,,date,24,0,,,,,2013-02-16 to 2016-05-23
+auction_policy_changes.csv,effective_date,Date the change took effect,,date,24,0,,,,,2013-04-01 to 2016-07-01
+auction_policy_changes.csv,change,Description of the change,,text,24,0,,,,,1 distinct; most common: minimum bid floor raised for retail search keywords (24)
+ad_tracker_quarterly.csv,advertiser_id,Tracker's advertiser (brand) code; some firms have two brands,,identifier/code,84208,0,,,,,639 distinct (ADV00001 … ADV00639)
+ad_tracker_quarterly.csv,parent_gvkey,Parent firm (links to firms.csv),,identifier/code,84208,0,,,,,"560 distinct (900,001 … 900,560)"
+ad_tracker_quarterly.csv,quarter,Calendar quarter (YYYYQn),,text,84208,0,,,,,"48 distinct; most common: 2012Q4 (1917), 2010Q3 (1917), 2012Q3 (1917)"
+ad_tracker_quarterly.csv,channel,Ad channel,search; display; social,identifier/code,84208,0,,,,,3 distinct (display … social)
+ad_tracker_quarterly.csv,est_spend_usd_k,Estimated spend,USD thousands,float,84208,0,4395.741434305529,19137.921783737238,0.2,1271168.3,"mean 4,395.7, sd 19,137.9, range [0.2, 1.27e+06]"
+platform_vendors.csv,vendor_id,Synthetic vendor code,,identifier/code,8,0,,,,,8 distinct (V01 … V08)
+platform_vendors.csv,vendor_tier,Market segment the vendor serves,enterprise; mid-market; SMB,text,8,0,,,,,"3 distinct; most common: mid-market (3), SMB (3), enterprise (2)"
+platform_vendors.csv,loyalty_module_release_date,Release date of the loyalty module (blank = not released by 2019),,date,8,1,,,,,2014-02-17 to 2018-06-04
+vendor_client_history.csv,gvkey,Synthetic firm key,,identifier/code,606,0,,,,,"560 distinct (900,001 … 900,560)"
+vendor_client_history.csv,vendor_id,Vendor code,,identifier/code,606,0,,,,,8 distinct (V01 … V08)
+vendor_client_history.csv,start_year,First year on this vendor,year,integer,606,0,2005.8465346534654,3.7717365013992117,2002.0,2018.0,"mean 2,005.8, sd 3.772, range [2,002, 2,018]"
+vendor_client_history.csv,end_year,Last year on this vendor (blank = still a client at the end of 2019),year,integer,606,509,2015.8453608247423,1.654162717368714,2012.0,2018.0,"mean 2,015.8, sd 1.654, range [2,012, 2,018]"
+loyalty_announcements.csv,announcement_id,Item identifier,,identifier/code,278,0,,,,,278 distinct (LA0001 … LA0278)
+loyalty_announcements.csv,gvkey,Synthetic firm key,,identifier/code,278,0,,,,,"207 distinct (900,002 … 900,560)"
+loyalty_announcements.csv,date,Date of the item,,date,278,0,,,,,2014-02-17 to 2014-12-14
+loyalty_announcements.csv,event_type,Type of item,pre-announcement; launch,text,278,0,,,,,"2 distinct; most common: launch (212), pre-announcement (66)"
+loyalty_announcements.csv,source,Source,press release; trade press,text,278,0,,,,,"2 distinct; most common: press release (201), trade press (77)"
+geo_experiment.csv,geo_id,Synthetic geographic unit,,identifier/code,2520,0,,,,,210 distinct (G001 … G210)
+geo_experiment.csv,block_id,"Randomisation block: three geos of similar size, one per arm",,identifier/code,2520,0,,,,,70 distinct (1 … 70)
+geo_experiment.csv,households_k,Households in the geo,thousands,float,2520,0,170.0047619047619,105.84995894283846,15.1,543.1,"mean 170.0, sd 105.8, range [15.1, 543.1]"
+geo_experiment.csv,week_start,Monday of the week,,identifier/code,2520,0,,,,,12 distinct (2019-03-04 … 2019-05-20)
+geo_experiment.csv,phase,Experiment phase,pre; test,text,2520,0,,,,,"2 distinct; most common: test (1680), pre (840)"
+geo_experiment.csv,arm,Randomised arm,control; spend +50%; spend +100%,text,2520,0,,,,,"3 distinct; most common: spend +50% (840), control (840), spend +100% (840)"
+geo_experiment.csv,planned_spend_usd,Planned online ad spend,USD,integer,2520,0,4530.2444444444445,3247.4440003943932,302.0,20764.0,"mean 4,530.2, sd 3,247.4, range [302, 20,764]"
+geo_experiment.csv,delivered_spend_usd,Spend the platform actually delivered,USD,float,2520,0,4532.940857142857,3250.465122679838,291.62,22822.03,"mean 4,532.9, sd 3,250.5, range [291.6, 22,822.0]"
+geo_experiment.csv,sales_usd,Partner's online sales in the geo,USD,float,2520,0,68792.8973452381,43778.999394488455,4530.16,269466.71,"mean 68,792.9, sd 43,779.0, range [4,530.2, 269,466.7]"
+geo_experiment.csv,competitor_ad_index,Main competitor's ad activity from a monitoring service; missing when not observed,pre-period mean = 100,float,2520,246,110.68966578715919,27.45121006571755,85.2,205.1,"mean 110.7, sd 27.451, range [85.2, 205.1]"
+true_parameters.csv,parameter,"Parameter name (see README, Section 5)",,identifier/code,59,0,,,,,59 distinct (beta_ad … wos_growth_factor)
+true_parameters.csv,value,True value,,float,59,0,0.496977966101695,0.9907652933844133,-0.95,5.0,"mean 0.497, sd 0.991, range [-0.95, 5]"
+true_parameters.csv,block,Part of the DGP the parameter belongs to,,text,59,0,,,,,"9 distinct; most common: ad budget (16), sales (8), ad costs (7)"
+true_parameters.csv,description,What the parameter means,,text,59,0,,,,,"59 distinct; most common: Elasticity of sales with respect to online ad spend: the target of every estimator (1), Probit constant of the 2014 launch decision (1), AR(1) of the adjacent-pair component (1)"
+true_parameters.csv,paper_anchor,Where in the paper the mechanism is discussed,,text,59,0,,,,,"28 distinct; most common: assumed (25), Eq. 3.2 (3), p. 487; fn. 13 (2)"
+answer_key_firm_year.csv,gvkey,Synthetic firm key,,identifier/code,6405,0,,,,,"560 distinct (900,001 … 900,560)"
+answer_key_firm_year.csv,fyear,Fiscal year,year,integer,6405,0,2013.503981264637,3.3894872856541896,2008.0,2019.0,"mean 2,013.5, sd 3.389, range [2,008, 2,019]"
+answer_key_firm_year.csv,quality_q,Unobserved firm quality (omitted variable),,float,6405,0,0.026502217017954723,0.9766870484054109,-2.3868,2.9625,"mean 0.027, sd 0.977, range [-2.387, 2.962]"
+answer_key_firm_year.csv,growth_shift_g,Firm-specific sales shift from 2015 on (unobserved; drives self-selection),,float,6405,0,-0.0027646213895394225,0.05858760163068211,-0.247,0.1558,"mean -0.003, sd 0.059, range [-0.247, 0.156]"
+answer_key_firm_year.csv,demand_shock_market_d,Market x vertical demand shock in the sales equation,,float,6405,0,0.003102248243559719,0.04290228141628666,-0.1315,0.1512,"mean 0.003, sd 0.043, range [-0.132, 0.151]"
+answer_key_firm_year.csv,demand_shock_firm_e,Firm demand shock in the sales equation,,float,6405,0,0.00035704918032786876,0.08124496407228203,-0.2786,0.2937,"mean 0.000357, sd 0.081, range [-0.279, 0.294]"
+answer_key_firm_year.csv,error_total_eps,Total sales-equation error d + e + g x post,,float,6405,0,0.00242007806401249,0.09957671848136347,-0.3474,0.363,"mean 0.002, sd 0.1, range [-0.347, 0.363]"
+answer_key_firm_year.csv,budget_index_xi,Index that drives ad spend through the convex h(),,float,6405,0,-0.06856766588602653,1.043943025438301,-4.9287,3.5675,"mean -0.069, sd 1.044, range [-4.929, 3.567]"
+answer_key_firm_year.csv,log_adspend_true,True log ad spend (USD millions); equals log(xad) when xad is reported,,float,6405,0,2.850218782201405,1.7125359565358726,-2.1779,8.473,"mean 2.85, sd 1.713, range [-2.178, 8.473]"
+answer_key_firm_year.csv,log_sales_true,Log sales (USD millions); equals log(sale),,float,6405,0,5.8057438407494155,1.5614166033161738,1.787,10.7387,"mean 5.806, sd 1.561, range [1.787, 10.739]"
+answer_key_firm_year.csv,log_sales_without_lp,Counterfactual log sales had the firm not launched a loyalty programme,,float,6405,0,5.797432896174863,1.5559883625960949,1.787,10.6862,"mean 5.797, sd 1.556, range [1.787, 10.686]"
+answer_key_firm_year.csv,lp_active,1 if the firm's loyalty programme is active in this fiscal year,,binary 0/1,6405,0,,,,,share = 1: 0.153
+answer_key_firm_year.csv,module_available_2014,1 if the firm's 2014 vendor had released its loyalty module by 30 June 2014,,binary 0/1,6405,0,,,,,share = 1: 0.533
+answer_key_firm_year.csv,launched_lp_2014,1 if the firm launched a programme in 2014,,binary 0/1,6405,0,,,,,share = 1: 0.363
+answer_key_firm_year.csv,cost_index_own_market,Annual own-market log CPC deviation used in the DGP,,float,6405,0,0.02640535519125683,0.1490273964466927,-0.5242,0.515,"mean 0.026, sd 0.149, range [-0.524, 0.515]"
+answer_key_firm_year.csv,competitor_price_log,Annual log competitor price (DGP scale),,float,6405,0,-0.005827166276346604,0.08724770062157547,-0.2733,0.3019,"mean -0.006, sd 0.087, range [-0.273, 0.302]"

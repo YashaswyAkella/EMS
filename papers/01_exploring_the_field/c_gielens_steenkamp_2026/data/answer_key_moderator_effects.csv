@@ -1,0 +1,85 @@
+instrument,moderator,true_effect,scale
+price,price_pos,0.047,per SD of the latent moderator across focal brands
+assort,price_pos,0.0,per SD of the latent moderator across focal brands
+dist,price_pos,-0.011,per SD of the latent moderator across focal brands
+price,assort_pos,0.0,per SD of the latent moderator across focal brands
+assort,assort_pos,-0.02,per SD of the latent moderator across focal brands
+dist,assort_pos,0.013,per SD of the latent moderator across focal brands
+price,distri_pos,0.0,per SD of the latent moderator across focal brands
+assort,distri_pos,-0.018,per SD of the latent moderator across focal brands
+dist,distri_pos,0.0,per SD of the latent moderator across focal brands
+price,cat_reach,-0.048,per SD of the latent moderator across focal brands
+assort,cat_reach,0.0,per SD of the latent moderator across focal brands
+dist,cat_reach,0.016,per SD of the latent moderator across focal brands
+price,int_reach,-0.047,per SD of the latent moderator across focal brands
+assort,int_reach,0.0,per SD of the latent moderator across focal brands
+dist,int_reach,-0.015,per SD of the latent moderator across focal brands
+price,local,-0.101,shift for local brands (0/1)
+assort,local,-0.053,shift for local brands (0/1)
+dist,local,-0.04,shift for local brands (0/1)
+price,power,-0.131,per SD of the latent moderator across focal brands
+assort,power,0.044,per SD of the latent moderator across focal brands
+dist,power,-0.046,per SD of the latent moderator across focal brands
+price,brand_growth,-0.072,per SD of the latent moderator across focal brands
+assort,brand_growth,0.028,per SD of the latent moderator across focal brands
+dist,brand_growth,0.015,per SD of the latent moderator across focal brands
+price,own_eff,-0.12,per unit of the brand's true mean elasticity
+assort,own_eff,-0.15,per unit of the brand's true mean elasticity
+dist,own_eff,-0.15,per unit of the brand's true mean elasticity
+price,comp_vul,0.061,per SD of the latent moderator across focal brands
+assort,comp_vul,-0.009,per SD of the latent moderator across focal brands
+dist,comp_vul,-0.022,per SD of the latent moderator across focal brands
+price,ecomm,0.0,per SD of the latent moderator across focal brands
+assort,ecomm,0.0,per SD of the latent moderator across focal brands
+dist,ecomm,0.044,per SD of the latent moderator across focal brands
+price,hard_disc,0.0,per SD of the latent moderator across focal brands
+assort,hard_disc,0.032,per SD of the latent moderator across focal brands
+dist,hard_disc,0.016,per SD of the latent moderator across focal brands
+price,pl_share,0.0,per SD of the latent moderator across focal brands
+assort,pl_share,0.0,per SD of the latent moderator across focal brands
+dist,pl_share,0.0,per SD of the latent moderator across focal brands
+price,retail_conc,0.0,per SD of the latent moderator across focal brands
+assort,retail_conc,0.0,per SD of the latent moderator across focal brands
+dist,retail_conc,-0.04,per SD of the latent moderator across focal brands
+price,brand_conc,0.059,per SD of the latent moderator across focal brands
+assort,brand_conc,-0.036,per SD of the latent moderator across focal brands
+dist,brand_conc,-0.019,per SD of the latent moderator across focal brands
+price,cat_promo,-0.085,per SD of the latent moderator across focal brands
+assort,cat_promo,0.043,per SD of the latent moderator across focal brands
+dist,cat_promo,0.0,per SD of the latent moderator across focal brands
+price,cat_inno,0.033,per SD of the latent moderator across focal brands
+assort,cat_inno,0.0,per SD of the latent moderator across focal brands
+dist,cat_inno,-0.015,per SD of the latent moderator across focal brands
+price,cat_growth,-0.047,per SD of the latent moderator across focal brands
+assort,cat_growth,0.0,per SD of the latent moderator across focal brands
+dist,cat_growth,0.017,per SD of the latent moderator across focal brands
+price,cat_freq,0.059,per SD of the latent moderator across focal brands
+assort,cat_freq,-0.035,per SD of the latent moderator across focal brands
+dist,cat_freq,0.044,per SD of the latent moderator across focal brands
+price,cat_pene,-0.09,per SD of the latent moderator across focal brands
+assort,cat_pene,0.0,per SD of the latent moderator across focal brands
+dist,cat_pene,0.0,per SD of the latent moderator across focal brands
+price,cat_sow,-0.057,per SD of the latent moderator across focal brands
+assort,cat_sow,0.03,per SD of the latent moderator across focal brands
+dist,cat_sow,-0.057,per SD of the latent moderator across focal brands
+price,market_size,0.037,per SD of the latent moderator across focal brands
+assort,market_size,0.0,per SD of the latent moderator across focal brands
+dist,market_size,-0.016,per SD of the latent moderator across focal brands
+price,gdp_cap,-0.087,per SD of the latent moderator across focal brands
+assort,gdp_cap,0.0,per SD of the latent moderator across focal brands
+dist,gdp_cap,-0.047,per SD of the latent moderator across focal brands
+price,gdp_growth,-0.064,per SD of the latent moderator across focal brands
+assort,gdp_growth,-0.035,per SD of the latent moderator across focal brands
+dist,gdp_growth,0.0,per SD of the latent moderator across focal brands
+price,gini,0.0,per SD of the latent moderator across focal brands
+assort,gini,0.0,per SD of the latent moderator across focal brands
+dist,gini,-0.024,per SD of the latent moderator across focal brands
+price,pd,-0.052,per SD of the latent moderator across focal brands
+assort,pd,0.0,per SD of the latent moderator across focal brands
+dist,pd,-0.035,per SD of the latent moderator across focal brands
+price,ua,0.0,per SD of the latent moderator across focal brands
+assort,ua,0.0,per SD of the latent moderator across focal brands
+dist,ua,0.017,per SD of the latent moderator across focal brands
+price,mas,0.0,per SD of the latent moderator across focal brands
+assort,mas,-0.016,per SD of the latent moderator across focal brands
+dist,mas,-0.043,per SD of the latent moderator across focal brands

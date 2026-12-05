@@ -1,0 +1,1271 @@
+record_id,article_id,journal,pub_year,issue,first_page,doc_type,data_type,perf_role,perf_unit,marketing_iv,choice_model,outcome_note
+S00001,K0001,Industrial Marketing Management,1980,2,161,article,primary,dependent variable,firm,1,0,market share
+S00002,K0002,Industrial Marketing Management,1980,5,641,article,primary,dependent variable,firm,1,0,sales growth
+S00003,K0003,Industrial Marketing Management,1982,3,321,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00004,K0004,Industrial Marketing Management,1983,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00005,K0005,Industrial Marketing Management,1983,4,481,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00006,K0006,Industrial Marketing Management,1984,5,641,article,primary,independent variable only,firm,1,0,market share
+S00007,K0007,Industrial Marketing Management,1987,3,321,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00008,K0008,Industrial Marketing Management,1988,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00009,K0009,Industrial Marketing Management,1988,6,801,article,secondary,dependent variable,firm,1,0,return on assets
+S00010,K0010,Industrial Marketing Management,1989,3,321,article,primary,dependent variable,business unit,1,0,share of distribution (rating); revenue achievement
+S00011,K0011,Industrial Marketing Management,1990,7,961,article,secondary,dependent variable,product/brand,1,0,sales volume (units); market share (volume)
+S00012,K0012,Industrial Marketing Management,1991,6,801,research note,primary,dependent variable,relationship/alliance,1,0,market share achievement; sales revenue (self-reported)
+S00013,K0013,Industrial Marketing Management,1992,7,961,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00014,K0014,Industrial Marketing Management,1993,7,961,article,simulated,dependent variable,firm,1,0,simulated profits
+S00015,K0015,Industrial Marketing Management,1994,5,641,article,primary,dependent variable,export venture,1,0,export performance satisfaction
+S00016,K0016,Industrial Marketing Management,1995,2,161,review,none,dependent variable,firm,1,0,review of performance studies
+S00017,K0017,Industrial Marketing Management,1995,3,321,research note,primary,dependent variable,relationship/alliance,1,0,customer satisfaction (multi-item scale); customer loyalty (self-reported behaviour)
+S00018,K0018,Industrial Marketing Management,1995,5,641,article,primary,dependent variable,business unit,1,0,repurchase intention; profit margin relative to competitors
+S00019,K0019,Industrial Marketing Management,1996,5,641,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S00020,K0020,Industrial Marketing Management,1996,5,653,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00021,K0021,Industrial Marketing Management,1996,6,801,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00022,K0022,Industrial Marketing Management,1996,6,822,article,primary,dependent variable,relationship/alliance,1,0,satisfaction relative to competitors; customer loyalty (self-reported behaviour)
+S00023,K0023,Industrial Marketing Management,1996,8,1121,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00024,K0024,Industrial Marketing Management,1997,2,161,research note,secondary,dependent variable,business unit,1,0,overall satisfaction rating; return on assets
+S00025,K0025,Industrial Marketing Management,1997,4,481,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00026,K0026,Industrial Marketing Management,1997,6,801,article,primary,dependent variable,product/brand,1,0,customer retention relative to competitors; market share achievement
+S00027,K0027,Industrial Marketing Management,1997,7,961,article,primary,dependent variable,customer,1,0,customer loyalty (self-reported behaviour)
+S00028,K0028,Industrial Marketing Management,1998,1,1,article,primary,dependent variable,product/brand,1,0,sales volume (units); market share (volume)
+S00029,K0029,Industrial Marketing Management,1998,3,321,article,primary,dependent variable,export venture,1,0,satisfaction relative to competitors; sales revenue (self-reported)
+S00030,K0030,Industrial Marketing Management,1998,5,641,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00031,K0031,Industrial Marketing Management,1998,8,1121,article,secondary,dependent variable,firm,1,0,revenue per employee; operating profit
+S00032,K0032,Industrial Marketing Management,2000,1,1,article,secondary,dependent variable,business unit,1,0,sales growth (annual % change); net income
+S00033,K0033,Industrial Marketing Management,2000,6,801,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00034,K0034,Industrial Marketing Management,2001,1,1,article,primary,dependent variable,other,1,0,charitable donations received
+S00035,K0035,Industrial Marketing Management,2001,2,161,article,primary,dependent variable,business unit,1,0,customer loyalty (self-reported behaviour); overall performance (rating)
+S00036,K0036,Industrial Marketing Management,2001,6,801,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00037,K0037,Industrial Marketing Management,2001,8,1121,article,primary,dependent variable,relationship/alliance,1,0,customer satisfaction (multi-item scale); word of mouth (customer survey)
+S00038,K0038,Industrial Marketing Management,2002,2,161,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00039,K0039,Industrial Marketing Management,2002,4,481,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00040,K0040,Industrial Marketing Management,2002,4,490,research note,primary,dependent variable,business unit,1,0,new product development output; profitability (rating)
+S00041,K0041,Industrial Marketing Management,2003,1,1,article,primary,dependent variable,export venture,1,0,sales volume relative to competitors; sales revenue (self-reported)
+S00042,K0042,Industrial Marketing Management,2003,1,19,article,primary,independent variable only,firm,1,0,market share
+S00043,K0043,Industrial Marketing Management,2003,2,161,research note,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00044,K0044,Industrial Marketing Management,2004,4,481,article,primary,dependent variable,firm,1,0,profitability (rating); return on investment (rating)
+S00045,K0045,Industrial Marketing Management,2004,5,641,article,primary,dependent variable,relationship/alliance,1,0,overall profitability relative to competitors; ROI relative to competitors
+S00046,K0046,Industrial Marketing Management,2004,6,801,article,primary,dependent variable,export venture,1,0,export performance satisfaction; overall performance (rating)
+S00047,K0047,Industrial Marketing Management,2004,7,961,article,primary,dependent variable,business unit,1,0,customer retention relative to competitors; sales growth relative to competitors
+S00048,K0048,Industrial Marketing Management,2004,8,1121,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00049,K0049,Industrial Marketing Management,2005,1,1,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00050,K0050,Industrial Marketing Management,2005,5,641,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00051,K0051,Industrial Marketing Management,2005,5,664,article,primary,dependent variable,firm,1,0,operating margin
+S00052,K0052,Industrial Marketing Management,2005,6,801,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; sales revenue (self-reported)
+S00053,K0053,Industrial Marketing Management,2005,7,961,article,primary and secondary,dependent variable,firm,1,0,satisfaction relative to competitors; market share achievement
+S00054,K0054,Industrial Marketing Management,2005,8,1121,article,primary,dependent variable,business unit,1,0,strategic performance (rating)
+S00055,K0055,Industrial Marketing Management,2005,8,1134,article,primary,dependent variable,firm,1,0,perceived service quality; return on assets
+S00056,K0056,Industrial Marketing Management,2006,1,1,research note,primary and secondary,dependent variable,firm,1,0,total shareholder return; systematic risk (beta)
+S00057,K0057,Industrial Marketing Management,2006,2,161,research note,primary,dependent variable,business unit,1,0,market share achievement; sales growth relative to competitors
+S00058,K0058,Industrial Marketing Management,2006,4,481,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00059,K0059,Industrial Marketing Management,2006,4,490,article,primary,dependent variable,export venture,1,0,export performance satisfaction
+S00060,K0060,Industrial Marketing Management,2006,6,801,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); market share achievement
+S00061,K0061,Industrial Marketing Management,2006,7,961,article,primary,dependent variable,product/brand,1,0,new product sales share; number of new product introductions
+S00062,K0062,Industrial Marketing Management,2007,3,321,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); customer-based brand equity scale
+S00063,K0063,Industrial Marketing Management,2007,4,481,article,secondary,dependent variable,firm,1,0,market share (value)
+S00064,K0064,Industrial Marketing Management,2007,4,496,article,primary,dependent variable,business unit,1,0,sales revenue (annual report); satisfaction relative to competitors
+S00065,K0065,Industrial Marketing Management,2007,5,641,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S00066,K0066,Industrial Marketing Management,2007,8,1121,article,secondary,dependent variable,product/brand,1,0,market share (value); number of new product introductions
+S00067,K0067,Industrial Marketing Management,2007,8,1138,article,primary,dependent variable,relationship/alliance,1,0,profitability (rating); return on sales (rating)
+S00068,K0068,Industrial Marketing Management,2008,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00069,K0069,Industrial Marketing Management,2008,1,14,article,primary,dependent variable,export venture,1,0,sales volume relative to competitors; market share growth (rating)
+S00070,K0070,Industrial Marketing Management,2008,2,161,article,secondary,dependent variable,product/brand,1,0,market share (value); new product sales share
+S00071,K0071,Industrial Marketing Management,2008,3,321,article,primary,dependent variable,export venture,1,0,customer satisfaction (multi-item scale); sales effectiveness
+S00072,K0072,Industrial Marketing Management,2008,4,481,article,primary,dependent variable,relationship/alliance,1,0,success in acquiring new customers; revenue achievement
+S00073,K0073,Industrial Marketing Management,2008,5,641,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); overall profitability relative to competitors
+S00074,K0074,Industrial Marketing Management,2008,6,801,article,primary,dependent variable,other,1,0,museum attendance
+S00075,K0075,Industrial Marketing Management,2008,7,961,article,primary,dependent variable,business unit,1,0,satisfaction relative to competitors; perceived product quality
+S00076,K0076,Industrial Marketing Management,2008,7,971,article,primary,dependent variable,export venture,1,0,overall satisfaction rating; success in acquiring new customers
+S00077,K0077,Industrial Marketing Management,2009,1,1,article,primary,dependent variable,business unit,1,0,revenue achievement
+S00078,K0078,Industrial Marketing Management,2009,1,19,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00079,K0079,Industrial Marketing Management,2009,1,29,article,primary,dependent variable,firm,1,0,return on assets; long-run abnormal stock return
+S00080,K0080,Industrial Marketing Management,2009,1,50,article,primary,dependent variable,relationship/alliance,1,0,overall satisfaction rating; market share achievement
+S00081,K0081,Industrial Marketing Management,2009,3,321,article,primary,dependent variable,customer,1,0,purchase frequency (panel data)
+S00082,K0082,Industrial Marketing Management,2009,5,641,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00083,K0083,Industrial Marketing Management,2009,5,663,article,primary,dependent variable,product/brand,1,0,unit sales; market share relative to largest competitor (rating)
+S00084,K0084,Industrial Marketing Management,2009,5,674,article,secondary,dependent variable,business unit,1,0,sales revenue (annual report); satisfaction relative to competitors
+S00085,K0085,Industrial Marketing Management,2009,5,696,article,secondary,dependent variable,firm,1,0,systematic risk (beta); stock return
+S00086,K0086,Industrial Marketing Management,2009,5,719,article,secondary,dependent variable,relationship/alliance,1,0,sales revenue (annual report); sales growth (annual % change)
+S00087,K0087,Industrial Marketing Management,2009,5,733,article,primary,dependent variable,export venture,1,0,sales effectiveness; sales growth relative to competitors
+S00088,K0088,Industrial Marketing Management,2009,5,747,article,secondary,dependent variable,relationship/alliance,1,0,market share (value); patents granted
+S00089,K0089,Industrial Marketing Management,2009,6,801,article,primary,dependent variable,firm,1,0,return on assets; SG&A to sales
+S00090,K0090,Industrial Marketing Management,2009,7,961,article,secondary,dependent variable,firm,1,0,operating cash flow; return on sales
+S00091,K0091,Industrial Marketing Management,2009,7,970,article,primary,dependent variable,firm,1,0,sales revenue (annual report); operating profit
+S00092,K0092,Industrial Marketing Management,2009,7,980,research note,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00093,K0093,Industrial Marketing Management,2009,8,1121,article,primary,dependent variable,business unit,1,0,profitability (rating); return on sales (rating)
+S00094,K0094,Industrial Marketing Management,2009,8,1135,article,primary,dependent variable,relationship/alliance,1,0,value of customer base (manager rating); market share achievement
+S00095,K0095,Industrial Marketing Management,2010,1,1,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profitability (rating)
+S00096,K0096,Industrial Marketing Management,2010,2,161,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00097,K0097,Industrial Marketing Management,2010,3,321,article,secondary,dependent variable,firm,1,0,customer retention rate (company records); sales growth (annual % change)
+S00098,K0098,Industrial Marketing Management,2010,5,641,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00099,K0099,Industrial Marketing Management,2010,8,1121,article,primary,dependent variable,business unit,1,0,profitability (rating); return on investment (rating)
+S00100,K0100,Industrial Marketing Management,2011,1,1,article,primary,dependent variable,business unit,1,0,market share achievement; product advantage
+S00101,K0101,Industrial Marketing Management,2011,1,23,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); ROA (self-reported)
+S00102,K0102,Industrial Marketing Management,2011,1,38,article,primary,dependent variable,product/brand,1,0,market share achievement; speed to market (rating)
+S00103,K0103,Industrial Marketing Management,2011,1,58,article,unclear (empirical),dependent variable,product/brand,1,0,new product performance
+S00104,K0104,Industrial Marketing Management,2011,1,70,article,primary,dependent variable,export venture,1,0,market share achievement; market share growth (rating)
+S00105,K0105,Industrial Marketing Management,2011,2,161,research note,secondary,dependent variable,product/brand,1,0,unit sales; market share (value)
+S00106,K0106,Industrial Marketing Management,2011,2,181,article,secondary,dependent variable,firm,1,0,net income; return on investment (accounting)
+S00107,K0107,Industrial Marketing Management,2011,3,321,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00108,K0108,Industrial Marketing Management,2011,5,641,article,primary,dependent variable,customer,1,0,perceived value
+S00109,K0109,Industrial Marketing Management,2011,5,653,article,primary,dependent variable,business unit,1,0,return on investment (rating)
+S00110,K0110,Industrial Marketing Management,2011,6,801,article,primary and secondary,dependent variable,export venture,1,0,relationship performance
+S00111,K0111,Industrial Marketing Management,2011,6,822,article,primary,dependent variable,export venture,1,0,export intensity
+S00112,K0112,Industrial Marketing Management,2011,6,835,article,primary,dependent variable,export venture,1,0,unit sales; market share (value)
+S00113,K0113,Industrial Marketing Management,2011,6,851,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00114,K0114,Industrial Marketing Management,2011,7,961,research note,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); profitability (rating)
+S00115,K0115,Industrial Marketing Management,2011,7,970,article,primary,dependent variable,customer,1,0,share of customer category spending (self-reported); word of mouth (customer survey)
+S00116,K0116,Industrial Marketing Management,2011,7,992,research note,secondary,dependent variable,firm,1,0,operating cash flow; Tobin's q
+S00117,K0117,Industrial Marketing Management,2011,8,1121,article,primary,dependent variable,business unit,1,0,satisfaction relative to competitors; customer loyalty (self-reported behaviour)
+S00118,K0118,Industrial Marketing Management,2012,2,161,article,primary,dependent variable,firm,1,0,profit margin relative to competitors
+S00119,K0119,Industrial Marketing Management,2012,2,174,article,primary,dependent variable,customer,1,0,customer retention relative to competitors
+S00120,K0120,Industrial Marketing Management,2012,3,321,article,secondary,dependent variable,firm,1,0,net income
+S00121,K0121,Industrial Marketing Management,2012,3,338,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); sales growth relative to competitors
+S00122,K0122,Industrial Marketing Management,2012,3,354,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00123,K0123,Industrial Marketing Management,2012,4,481,article,primary,dependent variable,firm,1,0,product advantage; sales revenue (self-reported)
+S00124,K0124,Industrial Marketing Management,2012,4,499,article,primary,dependent variable,business unit,1,0,success in acquiring new customers; sales revenue (self-reported)
+S00125,K0125,Industrial Marketing Management,2012,4,508,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); sales revenue (self-reported)
+S00126,K0126,Industrial Marketing Management,2012,5,641,article,primary,dependent variable,firm,1,0,strategic performance (rating)
+S00127,K0127,Industrial Marketing Management,2012,5,652,article,primary,dependent variable,business unit,1,0,market share achievement; sales revenue (self-reported)
+S00128,K0128,Industrial Marketing Management,2012,6,801,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00129,K0129,Industrial Marketing Management,2012,6,815,article,primary,dependent variable,export venture,1,0,sales volume relative to competitors; market share relative to largest competitor (rating)
+S00130,K0130,Industrial Marketing Management,2012,7,961,article,primary,dependent variable,business unit,1,0,overall performance (rating); business growth (rating)
+S00131,K0131,Industrial Marketing Management,2012,8,1121,article,secondary,dependent variable,firm,1,0,unit cost reduction
+S00132,K0132,Industrial Marketing Management,2012,8,1132,article,secondary,dependent variable,relationship/alliance,1,0,new customers acquired (company records); customer retention rate (company records)
+S00133,K0133,Industrial Marketing Management,2013,1,1,article,secondary,dependent variable,firm,1,0,change in market share; overall performance (rating)
+S00134,K0134,Industrial Marketing Management,2013,1,11,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); overall performance (rating)
+S00135,K0135,Industrial Marketing Management,2013,3,321,article,primary,dependent variable,firm,1,0,market share achievement; sales growth relative to competitors
+S00136,K0136,Industrial Marketing Management,2013,4,481,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share growth (rating)
+S00137,K0137,Industrial Marketing Management,2013,4,492,article,secondary,dependent variable,relationship/alliance,1,0,market share relative to largest competitor (rating); sales growth relative to competitors
+S00138,K0138,Industrial Marketing Management,2013,5,641,article,primary,dependent variable,export venture,1,0,success in acquiring new customers; value of customer base (manager rating)
+S00139,K0139,Industrial Marketing Management,2013,5,664,article,primary,dependent variable,customer,1,0,customer retention relative to competitors
+S00140,K0140,Industrial Marketing Management,2013,7,961,research note,primary,dependent variable,business unit,1,0,return on investment (rating); corporate image (rating)
+S00141,K0141,Industrial Marketing Management,2013,8,1121,article,primary,dependent variable,export venture,1,0,export performance satisfaction
+S00142,K0142,Industrial Marketing Management,2013,8,1138,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profitability (rating)
+S00143,K0143,Industrial Marketing Management,2013,8,1157,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors; financial performance (rating)
+S00144,K0144,Industrial Marketing Management,2013,8,1172,research note,primary,dependent variable,business unit,1,0,customer trust; customer loyalty (self-reported behaviour)
+S00145,K0145,Industrial Marketing Management,2013,8,1191,article,secondary,dependent variable,firm,1,0,profit growth
+S00146,K0146,Industrial Marketing Management,2014,1,1,article,primary,dependent variable,firm,1,0,sales growth (annual % change)
+S00147,K0147,Industrial Marketing Management,2014,3,321,research note,secondary,dependent variable,relationship/alliance,1,0,churn rate (reversed); change in market share
+S00148,K0148,Industrial Marketing Management,2014,4,481,article,primary,dependent variable,relationship/alliance,1,0,customer complaints (manager rating); market share relative to largest competitor (rating)
+S00149,K0149,Industrial Marketing Management,2014,4,494,article,primary,dependent variable,business unit,1,0,overall performance (rating)
+S00150,K0150,Industrial Marketing Management,2014,4,505,article,primary,dependent variable,customer,1,0,customer equity
+S00151,K0151,Industrial Marketing Management,2014,5,641,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00152,K0152,Industrial Marketing Management,2014,5,655,research note,primary,dependent variable,export venture,1,0,satisfaction relative to competitors; perceived service quality
+S00153,K0153,Industrial Marketing Management,2014,7,961,article,primary,dependent variable,relationship/alliance,1,0,profitability of key customers (manager rating); ROI relative to competitors
+S00154,K0154,Industrial Marketing Management,2014,8,1121,article,primary and secondary,dependent variable,relationship/alliance,1,0,customer satisfaction (multi-item scale); commitment to the brand
+S00155,K0155,Industrial Marketing Management,2014,8,1131,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00156,K0156,Industrial Marketing Management,2015,7,961,article,primary,dependent variable,firm,1,0,sales growth
+S00157,K0157,International Journal of Research in Marketing,1984,2,161,article,primary,independent variable only,firm,1,0,market share
+S00158,K0158,International Journal of Research in Marketing,1985,3,321,article,primary,independent variable only,firm,1,0,market share
+S00159,K0159,International Journal of Research in Marketing,1985,4,481,article,primary,dependent variable,firm,1,0,return on investment (accounting)
+S00160,K0160,International Journal of Research in Marketing,1986,2,161,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00161,K0161,International Journal of Research in Marketing,1986,3,321,article,primary,dependent variable,business unit,1,0,customer retention relative to competitors; market share achievement
+S00162,K0162,International Journal of Research in Marketing,1987,2,161,article,primary,dependent variable,business unit,1,0,revenue per employee; return on sales
+S00163,K0163,International Journal of Research in Marketing,1988,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00164,K0164,International Journal of Research in Marketing,1990,4,481,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share achievement
+S00165,K0165,International Journal of Research in Marketing,1991,1,1,article,secondary,dependent variable,firm,1,0,market share (value)
+S00166,K0166,International Journal of Research in Marketing,1995,2,161,article,primary,dependent variable,other,1,0,store layout performance
+S00167,K0167,International Journal of Research in Marketing,1995,4,481,article,primary,dependent variable,firm,1,0,share of distribution (rating); innovation performance
+S00168,K0168,International Journal of Research in Marketing,1996,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00169,K0169,International Journal of Research in Marketing,1996,3,330,article,primary,dependent variable,product/brand,1,0,unit sales; market share (value)
+S00170,K0170,International Journal of Research in Marketing,1996,4,481,article,primary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); new product success (multi-item)
+S00171,K0171,International Journal of Research in Marketing,1997,2,161,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); market share relative to largest competitor (rating)
+S00172,K0172,International Journal of Research in Marketing,1997,4,481,article,primary,dependent variable,other,1,0,physician prescribing volume
+S00173,K0173,International Journal of Research in Marketing,1998,3,321,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00174,K0174,International Journal of Research in Marketing,1999,4,481,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); perceived value
+S00175,K0175,International Journal of Research in Marketing,2000,2,161,article,secondary,dependent variable,firm,1,0,market share (value); sales growth (annual % change)
+S00176,K0176,International Journal of Research in Marketing,2000,4,481,article,secondary,dependent variable,firm,1,0,market share (volume); change in market share
+S00177,K0177,International Journal of Research in Marketing,2002,1,1,article,secondary,dependent variable,firm,1,0,net sales
+S00178,K0178,International Journal of Research in Marketing,2002,2,161,article,primary,independent variable only,firm,1,0,ROA
+S00179,K0179,International Journal of Research in Marketing,2002,3,321,article,secondary,dependent variable,firm,1,0,market share (value); revenue per employee
+S00180,K0180,International Journal of Research in Marketing,2002,4,481,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); customer retention relative to competitors
+S00181,K0181,International Journal of Research in Marketing,2002,4,493,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00182,K0182,International Journal of Research in Marketing,2003,1,1,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); revenue per employee
+S00183,K0183,International Journal of Research in Marketing,2003,1,18,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00184,K0184,International Journal of Research in Marketing,2003,4,481,article,primary,independent variable only,firm,1,0,sales growth
+S00185,K0185,International Journal of Research in Marketing,2004,3,321,article,primary,dependent variable,product/brand,1,0,market share achievement; new product performance
+S00186,K0186,International Journal of Research in Marketing,2004,3,344,article,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; commitment to the brand
+S00187,K0187,International Journal of Research in Marketing,2005,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); return on assets
+S00188,K0188,International Journal of Research in Marketing,2005,3,338,article,simulated,dependent variable,firm,1,0,simulated profits
+S00189,K0189,International Journal of Research in Marketing,2005,4,481,article,secondary,dependent variable,firm,1,0,market share (value)
+S00190,K0190,International Journal of Research in Marketing,2005,4,491,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S00191,K0191,International Journal of Research in Marketing,2006,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00192,K0192,International Journal of Research in Marketing,2006,4,481,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); business growth (rating)
+S00193,K0193,International Journal of Research in Marketing,2007,1,1,article,primary,dependent variable,firm,1,0,profit growth (rating); return on investment (rating)
+S00194,K0194,International Journal of Research in Marketing,2007,1,18,article,secondary,dependent variable,customer,1,0,new customers acquired (company records)
+S00195,K0195,International Journal of Research in Marketing,2007,2,161,article,secondary,dependent variable,firm,1,0,market share (value); operating profit
+S00196,K0196,International Journal of Research in Marketing,2008,1,1,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S00197,K0197,International Journal of Research in Marketing,2008,1,21,article,secondary,dependent variable,firm,1,0,overall performance relative to objectives
+S00198,K0198,International Journal of Research in Marketing,2008,1,43,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); sales growth relative to competitors
+S00199,K0199,International Journal of Research in Marketing,2008,2,161,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); sales growth relative to competitors
+S00200,K0200,International Journal of Research in Marketing,2008,2,177,article,secondary,dependent variable,customer,1,0,new customers acquired (company records)
+S00201,K0201,International Journal of Research in Marketing,2008,2,199,article,primary,dependent variable,firm,1,0,market share growth (rating); sales revenue (self-reported)
+S00202,K0202,International Journal of Research in Marketing,2008,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00203,K0203,International Journal of Research in Marketing,2009,1,1,article,primary,dependent variable,customer,1,0,share of customer category spending (self-reported); overall satisfaction rating
+S00204,K0204,International Journal of Research in Marketing,2009,1,19,article,secondary,dependent variable,product/brand,1,0,unit sales; market share (value)
+S00205,K0205,International Journal of Research in Marketing,2009,2,161,article,primary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); speed to market (rating)
+S00206,K0206,International Journal of Research in Marketing,2009,4,481,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00207,K0207,International Journal of Research in Marketing,2009,4,491,article,secondary,dependent variable,firm,1,0,sales revenue (annual report)
+S00208,K0208,International Journal of Research in Marketing,2010,1,1,article,secondary,dependent variable,firm,1,0,change in market share; market-to-book ratio
+S00209,K0209,International Journal of Research in Marketing,2010,1,24,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); market share relative to largest competitor (rating)
+S00210,K0210,International Journal of Research in Marketing,2010,1,39,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors; profitability (rating)
+S00211,K0211,International Journal of Research in Marketing,2010,2,161,article,primary,dependent variable,firm,1,0,sales growth (annual % change); profit growth
+S00212,K0212,International Journal of Research in Marketing,2010,2,170,article,primary,dependent variable,firm,1,0,profitability (rating); profit margin relative to competitors
+S00213,K0213,International Journal of Research in Marketing,2011,2,161,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00214,K0214,International Journal of Research in Marketing,2011,2,184,article,primary,dependent variable,customer,1,0,value of customer base (manager rating); overall satisfaction rating
+S00215,K0215,International Journal of Research in Marketing,2011,3,321,article,primary,dependent variable,business unit,1,0,alliance termination (reversed)
+S00216,K0216,International Journal of Research in Marketing,2011,3,336,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); overall profitability relative to competitors
+S00217,K0217,International Journal of Research in Marketing,2011,3,359,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00218,K0218,International Journal of Research in Marketing,2011,3,381,article,primary,dependent variable,customer,1,0,customer satisfaction (multi-item scale); success in acquiring new customers
+S00219,K0219,International Journal of Research in Marketing,2011,3,402,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00220,K0220,International Journal of Research in Marketing,2011,4,481,article,primary,dependent variable,business unit,1,0,profit growth (rating)
+S00221,K0221,International Journal of Research in Marketing,2012,3,321,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00222,K0222,International Journal of Research in Marketing,2012,4,481,article,secondary,dependent variable,firm,1,0,alliance termination (reversed)
+S00223,K0223,International Journal of Research in Marketing,2012,4,491,article,primary,dependent variable,other,1,0,trade show performance
+S00224,K0224,International Journal of Research in Marketing,2013,3,321,article,secondary,dependent variable,firm,1,0,operating cash flow
+S00225,K0225,International Journal of Research in Marketing,2013,3,330,article,primary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); new product success (multi-item)
+S00226,K0226,International Journal of Research in Marketing,2013,3,348,article,secondary,dependent variable,firm,1,0,net sales; operating cash flow
+S00227,K0227,International Journal of Research in Marketing,2014,1,1,article,primary and secondary,dependent variable,firm,1,0,new product development output; sales growth relative to competitors
+S00228,K0228,International Journal of Research in Marketing,2014,1,15,article,secondary,dependent variable,product/brand,1,0,market share (volume); new product sales share
+S00229,K0229,International Journal of Research in Marketing,2014,1,35,research note,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); profitability (rating)
+S00230,K0230,International Journal of Research in Marketing,2014,2,161,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profitability (rating)
+S00231,K0231,International Journal of Research in Marketing,2014,3,321,article,secondary,dependent variable,firm,1,0,market share (volume); number of new product introductions
+S00232,K0232,International Journal of Research in Marketing,2014,4,481,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S00233,K0233,Journal of Advertising,1984,4,481,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00234,K0234,Journal of Advertising,1988,3,321,article,secondary,dependent variable,firm,1,0,market share (value); sales growth (annual % change)
+S00235,K0235,Journal of Advertising,1997,3,321,article,primary,dependent variable,other,1,0,museum attendance
+S00236,K0236,Journal of Advertising,1998,1,1,article,primary,dependent variable,firm,1,0,export performance satisfaction
+S00237,K0237,Journal of Advertising,1998,4,481,review,none,dependent variable,firm,1,0,review of performance studies
+S00238,K0238,Journal of Advertising,2000,3,321,article,primary,dependent variable,other,1,0,charitable donations received
+S00239,K0239,Journal of Advertising,2001,1,1,article,primary,dependent variable,firm,1,0,market share achievement
+S00240,K0240,Journal of Advertising,2006,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00241,K0241,Journal of Advertising,2008,1,1,article,primary,dependent variable,firm,1,0,market share achievement; market share growth (rating)
+S00242,K0242,Journal of Advertising,2008,4,481,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); product advantage
+S00243,K0243,Journal of Advertising,2011,2,161,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); return on investment (rating)
+S00244,K0244,Journal of Advertising,2013,2,161,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00245,K0245,Journal of Advertising,2013,4,481,review,none,dependent variable,firm,1,0,review of performance studies
+S00246,K0246,Journal of Advertising,2013,4,502,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; profit growth (rating)
+S00247,K0247,Journal of Advertising,2014,2,161,article,primary and secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00248,K0248,Journal of Advertising,2014,3,321,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; return on investment (rating)
+S00249,K0249,Journal of Advertising Research,1979,1,1,article,primary,dependent variable,firm,1,0,ROA
+S00250,K0250,Journal of Advertising Research,1980,3,321,article,primary,dependent variable,firm,1,0,ROA
+S00251,K0251,Journal of Advertising Research,1982,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00252,K0252,Journal of Advertising Research,1986,3,321,article,primary,dependent variable,customer,1,0,customer retention relative to competitors
+S00253,K0253,Journal of Advertising Research,1987,3,321,review,none,dependent variable,firm,1,0,review of performance studies
+S00254,K0254,Journal of Advertising Research,1991,4,481,article,primary,dependent variable,other,1,0,charitable donations received
+S00255,K0255,Journal of Advertising Research,1992,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00256,K0256,Journal of Advertising Research,1996,4,481,article,primary,dependent variable,other,1,0,trade show performance
+S00257,K0257,Journal of Advertising Research,1996,4,499,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00258,K0258,Journal of Advertising Research,1996,4,510,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S00259,K0259,Journal of Advertising Research,1999,3,321,article,secondary,dependent variable,firm,1,0,return on investment (accounting)
+S00260,K0260,Journal of Advertising Research,2000,4,481,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00261,K0261,Journal of Advertising Research,2001,2,161,article,primary,dependent variable,firm,1,0,perceived service quality; market share relative to largest competitor (rating)
+S00262,K0262,Journal of Advertising Research,2001,4,481,article,secondary,dependent variable,firm,1,0,revenue per employee; return on investment (accounting)
+S00263,K0263,Journal of Advertising Research,2004,1,1,article,primary,dependent variable,business unit,1,0,net sales; overall satisfaction rating
+S00264,K0264,Journal of Advertising Research,2004,4,481,article,secondary,dependent variable,firm,1,0,return on investment (accounting)
+S00265,K0265,Journal of Advertising Research,2005,3,321,article,primary,independent variable only,firm,1,0,sales growth
+S00266,K0266,Journal of Advertising Research,2005,4,481,article,secondary,dependent variable,product/brand,1,0,market share (value); revenue premium versus private label
+S00267,K0267,Journal of Advertising Research,2007,2,161,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00268,K0268,Journal of Advertising Research,2008,1,1,research note,secondary,dependent variable,firm,1,0,net sales; sales growth (annual % change)
+S00269,K0269,Journal of Advertising Research,2009,2,161,article,secondary,dependent variable,firm,1,0,net sales; Tobin's q
+S00270,K0270,Journal of Advertising Research,2009,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00271,K0271,Journal of Advertising Research,2010,1,1,research note,secondary,dependent variable,firm,1,0,cross-buying; customer profitability (CRM data)
+S00272,K0272,Journal of Advertising Research,2010,2,161,article,secondary,dependent variable,firm,1,0,market share (value); sales revenue (annual report)
+S00273,K0273,Journal of Advertising Research,2010,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00274,K0274,Journal of Advertising Research,2011,1,1,article,secondary,dependent variable,firm,1,0,net sales; operating profit
+S00275,K0275,Journal of Advertising Research,2011,2,161,article,secondary,dependent variable,firm,1,0,net income; gross margin
+S00276,K0276,Journal of Advertising Research,2012,4,481,article,primary,dependent variable,firm,1,0,overall satisfaction rating; sales revenue (self-reported)
+S00277,K0277,Journal of Advertising Research,2013,1,1,article,primary,dependent variable,firm,1,0,ROA (self-reported)
+S00278,K0278,Journal of Advertising Research,2013,1,12,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; customer loyalty (self-reported behaviour)
+S00279,K0279,Journal of Advertising Research,2013,3,321,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00280,K0280,Journal of Advertising Research,2013,3,331,article,primary,dependent variable,firm,1,0,export sales intensity; export performance satisfaction
+S00281,K0281,Journal of Advertising Research,2014,3,321,article,primary,dependent variable,firm,1,0,number of new product introductions; patents granted
+S00282,K0282,Journal of Business Research,1980,10,1441,article,primary,dependent variable,firm,1,0,market share
+S00283,K0283,Journal of Business Research,1981,6,801,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00284,K0284,Journal of Business Research,1981,9,1281,article,secondary,dependent variable,business unit,1,0,return on investment (accounting); economic value added
+S00285,K0285,Journal of Business Research,1981,10,1441,article,primary,dependent variable,product/brand,1,0,sales volume (units); market share (value)
+S00286,K0286,Journal of Business Research,1981,11,1601,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00287,K0287,Journal of Business Research,1982,5,641,research note,primary,dependent variable,export venture,1,0,market share achievement; net sales
+S00288,K0288,Journal of Business Research,1982,7,961,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00289,K0289,Journal of Business Research,1983,6,801,review,none,dependent variable,firm,1,0,review of performance studies
+S00290,K0290,Journal of Business Research,1983,12,1761,review,none,dependent variable,firm,1,0,review of performance studies
+S00291,K0291,Journal of Business Research,1985,1,1,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; profit margin relative to competitors
+S00292,K0292,Journal of Business Research,1985,2,161,article,primary,dependent variable,export venture,1,0,sales volume relative to competitors; sales revenue (self-reported)
+S00293,K0293,Journal of Business Research,1986,3,321,article,primary,dependent variable,other,1,0,trade show performance
+S00294,K0294,Journal of Business Research,1986,12,1761,article,primary,dependent variable,customer,1,0,brand awareness
+S00295,K0295,Journal of Business Research,1987,1,1,article,primary,dependent variable,business unit,1,0,share of customer category spending (self-reported); market share achievement
+S00296,K0296,Journal of Business Research,1987,12,1761,article,primary,dependent variable,firm,1,0,return on equity; return on sales
+S00297,K0297,Journal of Business Research,1988,8,1121,article,primary,dependent variable,business unit,1,0,return on investment (rating)
+S00298,K0298,Journal of Business Research,1989,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00299,K0299,Journal of Business Research,1990,5,641,article,primary,dependent variable,other,1,0,museum attendance
+S00300,K0300,Journal of Business Research,1990,5,661,article,primary,dependent variable,other,1,0,museum attendance
+S00301,K0301,Journal of Business Research,1991,12,1761,article,primary,dependent variable,other,1,0,trade show performance
+S00302,K0302,Journal of Business Research,1992,7,961,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00303,K0303,Journal of Business Research,1992,11,1601,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); return on assets
+S00304,K0304,Journal of Business Research,1994,3,321,article,primary and secondary,dependent variable,firm,1,0,market share (value); sales revenue (annual report)
+S00305,K0305,Journal of Business Research,1994,7,961,article,primary,independent variable only,firm,1,0,sales growth
+S00306,K0306,Journal of Business Research,1994,8,1121,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00307,K0307,Journal of Business Research,1994,9,1281,article,primary,dependent variable,business unit,1,0,reputation ranking score
+S00308,K0308,Journal of Business Research,1994,12,1761,review,none,dependent variable,firm,1,0,review of performance studies
+S00309,K0309,Journal of Business Research,1995,2,161,article,primary,dependent variable,customer,1,0,customer retention relative to competitors
+S00310,K0310,Journal of Business Research,1995,3,321,article,secondary,dependent variable,firm,1,0,net sales; revenue per employee
+S00311,K0311,Journal of Business Research,1995,4,481,article,primary,dependent variable,business unit,1,0,customer loyalty (self-reported behaviour); market share achievement
+S00312,K0312,Journal of Business Research,1995,5,641,research note,primary,dependent variable,firm,1,0,sales effectiveness; market share relative to largest competitor (rating)
+S00313,K0313,Journal of Business Research,1996,1,1,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S00314,K0314,Journal of Business Research,1996,1,19,article,primary,dependent variable,export venture,1,0,customer retention relative to competitors; sales volume relative to competitors
+S00315,K0315,Journal of Business Research,1996,10,1441,article,secondary,dependent variable,product/brand,1,0,unit sales
+S00316,K0316,Journal of Business Research,1997,8,1121,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); market share growth (rating)
+S00317,K0317,Journal of Business Research,1997,9,1281,article,primary,dependent variable,customer,1,0,customer satisfaction (multi-item scale)
+S00318,K0318,Journal of Business Research,1997,12,1761,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00319,K0319,Journal of Business Research,1998,4,481,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00320,K0320,Journal of Business Research,1998,8,1121,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors
+S00321,K0321,Journal of Business Research,1998,10,1441,article,primary,dependent variable,customer,1,0,value of customer base (manager rating); overall satisfaction rating
+S00322,K0322,Journal of Business Research,1998,11,1601,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; financial performance (rating)
+S00323,K0323,Journal of Business Research,1999,1,1,article,primary,dependent variable,export venture,1,0,revenue achievement; profitability (rating)
+S00324,K0324,Journal of Business Research,1999,3,321,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); overall profitability relative to competitors
+S00325,K0325,Journal of Business Research,1999,4,481,article,primary,independent variable only,firm,1,0,ROA
+S00326,K0326,Journal of Business Research,1999,5,641,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00327,K0327,Journal of Business Research,1999,6,801,research note,primary and secondary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S00328,K0328,Journal of Business Research,1999,7,961,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00329,K0329,Journal of Business Research,1999,10,1441,article,primary,dependent variable,business unit,1,0,satisfaction relative to competitors; market share growth (rating)
+S00330,K0330,Journal of Business Research,1999,10,1463,article,primary,dependent variable,business unit,1,0,cost control effectiveness
+S00331,K0331,Journal of Business Research,2000,2,161,article,primary,dependent variable,export venture,1,0,overall satisfaction rating; sales revenue (self-reported)
+S00332,K0332,Journal of Business Research,2000,7,961,article,primary,dependent variable,product/brand,1,0,customer satisfaction index (third-party survey); cross-buying
+S00333,K0333,Journal of Business Research,2000,7,973,review,none,dependent variable,firm,1,0,review of performance studies
+S00334,K0334,Journal of Business Research,2000,9,1281,article,primary,dependent variable,export venture,1,0,overall satisfaction rating; export performance satisfaction
+S00335,K0335,Journal of Business Research,2002,3,321,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profitability (rating)
+S00336,K0336,Journal of Business Research,2002,5,641,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00337,K0337,Journal of Business Research,2002,9,1281,article,primary,dependent variable,business unit,1,0,business growth (rating)
+S00338,K0338,Journal of Business Research,2002,11,1601,article,primary,dependent variable,export venture,1,0,satisfaction relative to competitors; customer loyalty (self-reported behaviour)
+S00339,K0339,Journal of Business Research,2003,5,641,article,primary,independent variable only,firm,1,0,sales growth
+S00340,K0340,Journal of Business Research,2003,6,801,article,secondary,dependent variable,firm,1,0,churn rate (reversed); net income
+S00341,K0341,Journal of Business Research,2003,6,817,article,primary,dependent variable,product/brand,1,0,market share achievement; new product performance
+S00342,K0342,Journal of Business Research,2003,9,1281,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00343,K0343,Journal of Business Research,2003,9,1292,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); overall profitability relative to competitors
+S00344,K0344,Journal of Business Research,2003,10,1441,article,primary,dependent variable,firm,1,0,product advantage
+S00345,K0345,Journal of Business Research,2003,10,1453,research note,primary,dependent variable,export venture,1,0,customer satisfaction (multi-item scale); customer retention relative to competitors
+S00346,K0346,Journal of Business Research,2003,11,1601,article,primary,dependent variable,firm,1,0,market share achievement; sales revenue (self-reported)
+S00347,K0347,Journal of Business Research,2003,12,1761,article,primary,dependent variable,business unit,1,0,perceived service quality; market share relative to largest competitor (rating)
+S00348,K0348,Journal of Business Research,2003,12,1773,article,secondary,dependent variable,firm,1,0,return on equity; return on investment (accounting)
+S00349,K0349,Journal of Business Research,2004,3,321,article,primary,dependent variable,export venture,1,0,channel performance
+S00350,K0350,Journal of Business Research,2004,6,801,research note,primary,dependent variable,export venture,1,0,relationship performance; overall performance relative to objectives
+S00351,K0351,Journal of Business Research,2004,7,961,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profitability (rating)
+S00352,K0352,Journal of Business Research,2004,9,1281,research note,primary,dependent variable,business unit,1,0,customer retention relative to competitors; sales growth relative to competitors
+S00353,K0353,Journal of Business Research,2005,1,1,research note,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; value of customer base (manager rating)
+S00354,K0354,Journal of Business Research,2005,2,161,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00355,K0355,Journal of Business Research,2005,3,321,research note,primary,dependent variable,firm,1,0,ROA (self-reported); financial performance (rating)
+S00356,K0356,Journal of Business Research,2005,3,340,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00357,K0357,Journal of Business Research,2005,6,801,article,primary,dependent variable,business unit,1,0,strategic performance (rating)
+S00358,K0358,Journal of Business Research,2005,6,815,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00359,K0359,Journal of Business Research,2005,8,1121,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00360,K0360,Journal of Business Research,2005,10,1441,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00361,K0361,Journal of Business Research,2005,11,1601,article,primary,dependent variable,export venture,1,0,export performance satisfaction
+S00362,K0362,Journal of Business Research,2005,12,1761,article,primary,dependent variable,firm,1,0,market share achievement
+S00363,K0363,Journal of Business Research,2005,12,1779,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); success in acquiring new customers
+S00364,K0364,Journal of Business Research,2006,2,161,article,primary,dependent variable,firm,1,0,net sales; net income
+S00365,K0365,Journal of Business Research,2006,3,321,article,primary and secondary,dependent variable,product/brand,1,0,market share achievement; product performance (manager rating)
+S00366,K0366,Journal of Business Research,2006,6,801,article,primary,dependent variable,business unit,1,0,market share (volume); overall performance relative to objectives
+S00367,K0367,Journal of Business Research,2006,6,811,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); profit growth
+S00368,K0368,Journal of Business Research,2006,8,1121,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00369,K0369,Journal of Business Research,2006,8,1133,article,primary,dependent variable,business unit,1,0,profitability (rating)
+S00370,K0370,Journal of Business Research,2006,11,1601,research note,secondary,dependent variable,firm,1,0,return on assets
+S00371,K0371,Journal of Business Research,2006,12,1761,article,primary,dependent variable,customer,1,0,customer retention relative to competitors; recommendation behaviour
+S00372,K0372,Journal of Business Research,2006,12,1772,article,primary,dependent variable,business unit,1,0,profitability (rating); ROI relative to competitors
+S00373,K0373,Journal of Business Research,2007,3,321,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00374,K0374,Journal of Business Research,2007,3,334,article,primary,dependent variable,export venture,1,0,relationship performance
+S00375,K0375,Journal of Business Research,2007,3,345,article,primary,dependent variable,business unit,1,0,perceived product quality; return on sales
+S00376,K0376,Journal of Business Research,2007,4,481,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); return on assets
+S00377,K0377,Journal of Business Research,2007,5,641,article,primary,dependent variable,business unit,1,0,profitability (rating); ROI relative to competitors
+S00378,K0378,Journal of Business Research,2007,6,801,article,primary,dependent variable,business unit,1,0,market share achievement
+S00379,K0379,Journal of Business Research,2007,7,961,article,secondary,dependent variable,business unit,1,0,return on assets
+S00380,K0380,Journal of Business Research,2007,7,974,article,primary,dependent variable,firm,1,0,profit margin relative to competitors
+S00381,K0381,Journal of Business Research,2007,7,988,article,primary,dependent variable,product/brand,1,0,new product success (multi-item); new product development output
+S00382,K0382,Journal of Business Research,2007,8,1121,article,secondary,dependent variable,firm,1,0,operating cash flow; gross margin
+S00383,K0383,Journal of Business Research,2007,9,1281,article,primary,dependent variable,firm,1,0,market share (value); return on assets
+S00384,K0384,Journal of Business Research,2007,9,1303,research note,secondary,dependent variable,product/brand,1,0,sales volume (units); sales penetration
+S00385,K0385,Journal of Business Research,2007,10,1441,article,secondary,dependent variable,firm,1,0,market value of equity
+S00386,K0386,Journal of Business Research,2007,12,1761,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S00387,K0387,Journal of Business Research,2008,1,1,article,primary and secondary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00388,K0388,Journal of Business Research,2008,1,15,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00389,K0389,Journal of Business Research,2008,2,161,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); revenue per employee
+S00390,K0390,Journal of Business Research,2008,3,321,article,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; share of customer category spending (self-reported)
+S00391,K0391,Journal of Business Research,2008,3,340,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); value for money (customer rating)
+S00392,K0392,Journal of Business Research,2008,3,359,article,secondary,dependent variable,export venture,1,0,unit sales growth; change in market share
+S00393,K0393,Journal of Business Research,2008,3,376,article,primary,independent variable only,firm,1,0,ROA
+S00394,K0394,Journal of Business Research,2008,7,961,article,primary,dependent variable,firm,1,0,strategic performance (rating)
+S00395,K0395,Journal of Business Research,2008,8,1121,research note,secondary,dependent variable,product/brand,1,0,months from concept to launch; patents granted
+S00396,K0396,Journal of Business Research,2008,8,1132,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00397,K0397,Journal of Business Research,2008,11,1601,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); profit growth
+S00398,K0398,Journal of Business Research,2008,11,1623,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); sales growth relative to competitors
+S00399,K0399,Journal of Business Research,2008,11,1636,review,none,dependent variable,firm,1,0,review of performance studies
+S00400,K0400,Journal of Business Research,2008,12,1761,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00401,K0401,Journal of Business Research,2008,12,1783,article,primary,dependent variable,export venture,1,0,satisfaction relative to competitors; customer retention relative to competitors
+S00402,K0402,Journal of Business Research,2009,1,1,research note,primary,dependent variable,firm,1,0,market share (volume); operating profit
+S00403,K0403,Journal of Business Research,2009,2,161,article,primary and secondary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); customer retention relative to competitors
+S00404,K0404,Journal of Business Research,2009,4,481,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); market share growth (rating)
+S00405,K0405,Journal of Business Research,2009,8,1121,article,primary,dependent variable,firm,1,0,market share achievement
+S00406,K0406,Journal of Business Research,2009,9,1281,article,primary,dependent variable,business unit,1,0,ROA (self-reported)
+S00407,K0407,Journal of Business Research,2009,10,1441,article,primary,dependent variable,firm,1,0,market share achievement
+S00408,K0408,Journal of Business Research,2009,11,1601,research note,primary,dependent variable,firm,1,0,satisfaction relative to competitors; profitability (rating)
+S00409,K0409,Journal of Business Research,2009,11,1611,article,primary,dependent variable,export venture,1,0,overall profitability relative to competitors; return on investment (rating)
+S00410,K0410,Journal of Business Research,2009,12,1761,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S00411,K0411,Journal of Business Research,2010,2,161,article,primary,dependent variable,business unit,1,0,profitability (rating)
+S00412,K0412,Journal of Business Research,2010,3,321,article,primary,dependent variable,business unit,1,0,value of customer base (manager rating); market share relative to largest competitor (rating)
+S00413,K0413,Journal of Business Research,2010,4,481,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profit growth (rating)
+S00414,K0414,Journal of Business Research,2010,4,492,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00415,K0415,Journal of Business Research,2010,4,509,article,primary,dependent variable,business unit,1,0,profitability (rating); profit margin relative to competitors
+S00416,K0416,Journal of Business Research,2010,5,641,article,secondary,dependent variable,export venture,1,0,relationship performance
+S00417,K0417,Journal of Business Research,2010,5,652,article,primary,dependent variable,product/brand,1,0,customer satisfaction (multi-item scale); perceived value
+S00418,K0418,Journal of Business Research,2010,7,961,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00419,K0419,Journal of Business Research,2010,10,1441,article,primary,dependent variable,export venture,1,0,market share growth (rating); channel performance
+S00420,K0420,Journal of Business Research,2010,11,1601,research note,secondary,dependent variable,firm,1,0,market share (value); sales revenue (annual report)
+S00421,K0421,Journal of Business Research,2011,1,1,article,primary,dependent variable,export venture,1,0,overall profitability relative to competitors; relationship performance
+S00422,K0422,Journal of Business Research,2011,2,161,article,secondary,dependent variable,export venture,1,0,sales volume relative to competitors; market share achievement
+S00423,K0423,Journal of Business Research,2011,2,173,article,primary,dependent variable,export venture,1,0,market share achievement; sales revenue (self-reported)
+S00424,K0424,Journal of Business Research,2011,2,194,article,primary,dependent variable,business unit,1,0,market share achievement
+S00425,K0425,Journal of Business Research,2011,3,321,research note,primary,dependent variable,business unit,1,0,strategic performance (rating)
+S00426,K0426,Journal of Business Research,2011,4,481,article,primary,dependent variable,customer,1,0,commitment to the brand
+S00427,K0427,Journal of Business Research,2011,5,641,article,primary,independent variable only,firm,1,0,ROA
+S00428,K0428,Journal of Business Research,2011,6,801,article,primary,dependent variable,firm,1,0,customer-based brand equity scale; profitability (rating)
+S00429,K0429,Journal of Business Research,2011,7,961,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); market share relative to largest competitor (rating)
+S00430,K0430,Journal of Business Research,2011,8,1121,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00431,K0431,Journal of Business Research,2011,8,1130,research note,secondary,dependent variable,business unit,1,0,sales growth (annual % change); profit growth
+S00432,K0432,Journal of Business Research,2011,9,1281,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); ROI relative to competitors
+S00433,K0433,Journal of Business Research,2012,1,1,article,primary,dependent variable,customer,1,0,success in acquiring new customers; customer retention relative to competitors
+S00434,K0434,Journal of Business Research,2012,2,161,article,primary,dependent variable,firm,1,0,market share (value); change in market share
+S00435,K0435,Journal of Business Research,2012,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); net income
+S00436,K0436,Journal of Business Research,2012,4,481,research note,primary,dependent variable,customer,1,0,customer complaints (manager rating)
+S00437,K0437,Journal of Business Research,2012,6,801,article,primary,dependent variable,business unit,1,0,customer loyalty (self-reported behaviour); market share relative to largest competitor (rating)
+S00438,K0438,Journal of Business Research,2012,7,961,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00439,K0439,Journal of Business Research,2012,7,976,article,primary,dependent variable,business unit,1,0,market share achievement; strategic performance (rating)
+S00440,K0440,Journal of Business Research,2012,8,1121,article,primary,dependent variable,firm,1,0,market share achievement
+S00441,K0441,Journal of Business Research,2012,11,1601,article,primary,dependent variable,product/brand,1,0,share of distribution (rating); new product success (multi-item)
+S00442,K0442,Journal of Business Research,2012,11,1617,article,primary,dependent variable,business unit,1,0,economic value added
+S00443,K0443,Journal of Business Research,2012,12,1761,article,primary,dependent variable,business unit,1,0,overall performance relative to objectives; business growth (rating)
+S00444,K0444,Journal of Business Research,2012,12,1784,article,secondary,dependent variable,firm,1,0,net income
+S00445,K0445,Journal of Business Research,2012,12,1795,article,primary,dependent variable,export venture,1,0,sales volume relative to competitors; market share achievement
+S00446,K0446,Journal of Business Research,2013,1,1,research note,primary,dependent variable,business unit,1,0,overall satisfaction rating; overall profitability relative to competitors
+S00447,K0447,Journal of Business Research,2013,1,21,article,secondary,dependent variable,firm,1,0,net sales; net income
+S00448,K0448,Journal of Business Research,2013,1,35,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; success in acquiring new customers
+S00449,K0449,Journal of Business Research,2013,2,161,article,primary,dependent variable,firm,1,0,perceived product quality; market share achievement
+S00450,K0450,Journal of Business Research,2013,4,481,article,primary,dependent variable,firm,1,0,net sales; customer satisfaction (multi-item scale)
+S00451,K0451,Journal of Business Research,2013,4,494,article,secondary,dependent variable,firm,1,0,market share (volume); sales growth (annual % change)
+S00452,K0452,Journal of Business Research,2013,5,641,article,primary,dependent variable,export venture,1,0,relationship performance
+S00453,K0453,Journal of Business Research,2013,7,961,article,primary,dependent variable,firm,1,0,net sales; revenue per employee
+S00454,K0454,Journal of Business Research,2013,9,1281,article,primary,dependent variable,export venture,1,0,customer complaints (manager rating); sales revenue (self-reported)
+S00455,K0455,Journal of Business Research,2013,11,1601,article,primary,dependent variable,firm,1,0,customer-based brand equity scale; customer complaints (manager rating)
+S00456,K0456,Journal of Business Research,2013,11,1619,article,primary,dependent variable,firm,1,0,sales growth (annual % change); operating cash flow
+S00457,K0457,Journal of Business Research,2013,11,1634,article,secondary,dependent variable,firm,1,0,market share (volume)
+S00458,K0458,Journal of Business Research,2014,2,161,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00459,K0459,Journal of Business Research,2014,3,321,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S00460,K0460,Journal of Business Research,2014,3,331,article,primary,dependent variable,product/brand,1,0,product performance index; patents granted
+S00461,K0461,Journal of Business Research,2014,4,481,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00462,K0462,Journal of Business Research,2014,5,641,article,primary,dependent variable,business unit,1,0,cost efficiency
+S00463,K0463,Journal of Business Research,2014,6,801,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); market share growth (rating)
+S00464,K0464,Journal of Business Research,2014,8,1121,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); return on sales
+S00465,K0465,Journal of Business Research,2014,9,1281,article,primary,dependent variable,firm,1,0,market share growth (rating); sales revenue (self-reported)
+S00466,K0466,Journal of Business Research,2014,10,1441,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share relative to largest competitor (rating)
+S00467,K0467,Journal of Business Research,2014,10,1460,research note,primary,dependent variable,business unit,1,0,innovation performance
+S00468,K0468,Journal of Consumer Research,1979,1,1,article,primary,dependent variable,consumer,1,1,consumer choice
+S00469,K0469,Journal of Consumer Research,1982,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00470,K0470,Journal of Consumer Research,1982,3,330,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00471,K0471,Journal of Consumer Research,1986,2,161,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00472,K0472,Journal of Consumer Research,1986,3,321,article,primary,independent variable only,consumer,1,1,consumer choice
+S00473,K0473,Journal of Consumer Research,1986,3,334,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00474,K0474,Journal of Consumer Research,1989,1,1,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00475,K0475,Journal of Consumer Research,1990,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00476,K0476,Journal of Consumer Research,1991,1,1,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00477,K0477,Journal of Consumer Research,1991,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00478,K0478,Journal of Consumer Research,1995,1,1,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00479,K0479,Journal of Consumer Research,1995,3,321,article,primary,dependent variable,consumer,1,1,consumer choice
+S00480,K0480,Journal of Consumer Research,1999,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00481,K0481,Journal of Consumer Research,2002,2,161,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00482,K0482,Journal of Consumer Research,2009,3,321,article,primary,independent variable only,consumer,1,1,consumer choice
+S00483,K0483,Journal of Consumer Research,2012,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00484,K0484,Journal of Consumer Research,2014,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00485,K0485,Journal of International Business Studies,1979,1,1,article,primary,dependent variable,firm,1,0,market share
+S00486,K0486,Journal of International Business Studies,1979,1,17,article,primary,dependent variable,firm,1,0,ROA
+S00487,K0487,Journal of International Business Studies,1982,3,321,article,primary,dependent variable,export venture,1,0,channel performance
+S00488,K0488,Journal of International Business Studies,1983,5,641,article,primary,dependent variable,export venture,1,0,overall performance relative to objectives
+S00489,K0489,Journal of International Business Studies,1984,6,801,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00490,K0490,Journal of International Business Studies,1986,1,1,article,simulated,dependent variable,firm,1,0,simulated profits
+S00491,K0491,Journal of International Business Studies,1989,3,321,research note,primary,dependent variable,export venture,1,0,net income; residual income
+S00492,K0492,Journal of International Business Studies,1991,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00493,K0493,Journal of International Business Studies,1993,5,641,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00494,K0494,Journal of International Business Studies,1995,2,161,article,primary,dependent variable,export venture,1,0,corporate image (rating)
+S00495,K0495,Journal of International Business Studies,1998,1,1,article,primary,dependent variable,export venture,1,0,market share (value); firm growth (employees)
+S00496,K0496,Journal of International Business Studies,2000,3,321,article,primary,dependent variable,export venture,1,0,market share relative to largest competitor (rating); new product performance
+S00497,K0497,Journal of International Business Studies,2000,4,481,article,primary,dependent variable,export venture,1,0,profitability (rating)
+S00498,K0498,Journal of International Business Studies,2002,3,321,article,primary,dependent variable,export venture,1,0,customer satisfaction index (third-party survey); sales growth (annual % change)
+S00499,K0499,Journal of International Business Studies,2004,6,801,article,primary,dependent variable,export venture,1,0,overall performance relative to objectives; business growth (rating)
+S00500,K0500,Journal of International Business Studies,2005,6,801,article,secondary,dependent variable,export venture,1,0,return on capital employed
+S00501,K0501,Journal of International Business Studies,2005,6,811,article,primary,dependent variable,export venture,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S00502,K0502,Journal of International Business Studies,2006,3,321,article,primary,dependent variable,export venture,1,0,overall performance (rating); relationship performance
+S00503,K0503,Journal of International Business Studies,2008,5,641,review,none,dependent variable,firm,1,0,review of performance studies
+S00504,K0504,Journal of International Business Studies,2010,6,801,article,secondary,dependent variable,export venture,1,0,return on assets; Tobin's q
+S00505,K0505,Journal of International Business Studies,2011,4,481,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00506,K0506,Journal of International Business Studies,2011,5,641,article,primary,dependent variable,other,1,0,museum attendance
+S00507,K0507,Journal of International Business Studies,2012,1,1,article,secondary,dependent variable,export venture,1,0,sales revenue (annual report)
+S00508,K0508,Journal of International Business Studies,2012,5,641,article,primary,dependent variable,export venture,1,0,sales growth (annual % change); operating profit
+S00509,K0509,Journal of International Business Studies,2013,1,1,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00510,K0510,Journal of International Business Studies,2013,2,161,article,secondary,dependent variable,export venture,1,0,market share (value); return on assets
+S00511,K0511,Journal of International Business Studies,2013,2,173,article,primary,dependent variable,export venture,1,0,profitability (rating)
+S00512,K0512,Journal of International Business Studies,2014,3,321,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00513,K0513,Journal of Marketing,1980,1,1,article,primary,dependent variable,firm,1,0,market share
+S00514,K0514,Journal of Marketing,1980,3,321,article,primary,dependent variable,firm,1,0,market share
+S00515,K0515,Journal of Marketing,1981,4,481,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00516,K0516,Journal of Marketing,1982,1,1,article,simulated,dependent variable,firm,1,0,simulated profits
+S00517,K0517,Journal of Marketing,1982,1,12,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); profitability (rating)
+S00518,K0518,Journal of Marketing,1982,3,321,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00519,K0519,Journal of Marketing,1982,3,333,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00520,K0520,Journal of Marketing,1982,3,346,article,primary,dependent variable,firm,1,0,patents granted; sales revenue (annual report)
+S00521,K0521,Journal of Marketing,1982,3,363,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00522,K0522,Journal of Marketing,1982,4,481,article,secondary,dependent variable,firm,1,0,net income
+S00523,K0523,Journal of Marketing,1983,1,1,article,secondary,dependent variable,firm,1,0,brand value estimate (third-party valuation)
+S00524,K0524,Journal of Marketing,1983,1,14,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00525,K0525,Journal of Marketing,1983,4,481,article,primary,independent variable only,firm,1,0,market share
+S00526,K0526,Journal of Marketing,1984,2,161,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00527,K0527,Journal of Marketing,1985,1,1,article,secondary,dependent variable,product/brand,1,0,online review volume; new product sales share
+S00528,K0528,Journal of Marketing,1985,2,161,review,none,dependent variable,firm,1,0,review of performance studies
+S00529,K0529,Journal of Marketing,1985,3,321,article,primary,dependent variable,firm,1,0,net sales; return on assets
+S00530,K0530,Journal of Marketing,1985,4,481,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00531,K0531,Journal of Marketing,1986,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00532,K0532,Journal of Marketing,1988,1,1,review,none,dependent variable,firm,1,0,review of performance studies
+S00533,K0533,Journal of Marketing,1988,2,161,article,primary,dependent variable,business unit,1,0,firm growth (employees)
+S00534,K0534,Journal of Marketing,1988,4,481,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); overall profitability relative to competitors
+S00535,K0535,Journal of Marketing,1988,4,500,article,primary,dependent variable,firm,1,0,market share achievement
+S00536,K0536,Journal of Marketing,1989,1,1,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00537,K0537,Journal of Marketing,1989,2,161,article,secondary,dependent variable,firm,1,0,revenue per employee; return on assets
+S00538,K0538,Journal of Marketing,1990,1,1,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S00539,K0539,Journal of Marketing,1990,1,18,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); return on equity
+S00540,K0540,Journal of Marketing,1990,3,321,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00541,K0541,Journal of Marketing,1990,4,481,article,secondary,dependent variable,firm,1,0,return on investment (accounting)
+S00542,K0542,Journal of Marketing,1990,4,495,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); ROI relative to competitors
+S00543,K0543,Journal of Marketing,1991,2,161,research note,primary,dependent variable,business unit,1,0,business growth (rating)
+S00544,K0544,Journal of Marketing,1991,3,321,article,primary,independent variable only,firm,1,0,sales growth
+S00545,K0545,Journal of Marketing,1991,3,343,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00546,K0546,Journal of Marketing,1991,4,481,article,secondary,dependent variable,firm,1,0,market share relative to largest competitor (rating); revenue achievement
+S00547,K0547,Journal of Marketing,1991,4,500,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; ROI relative to competitors
+S00548,K0548,Journal of Marketing,1992,4,481,article,primary,dependent variable,product/brand,1,0,unit sales; sales growth (annual % change)
+S00549,K0549,Journal of Marketing,1993,3,321,article,primary,dependent variable,other,1,0,museum attendance
+S00550,K0550,Journal of Marketing,1993,3,337,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); return on investment (rating)
+S00551,K0551,Journal of Marketing,1993,3,346,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); return on equity
+S00552,K0552,Journal of Marketing,1995,1,1,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00553,K0553,Journal of Marketing,1995,1,11,article,primary,dependent variable,business unit,1,0,share of wallet (transaction data); firm survival
+S00554,K0554,Journal of Marketing,1995,1,28,article,simulated,dependent variable,firm,1,0,simulated profits
+S00555,K0555,Journal of Marketing,1995,1,40,article,primary,dependent variable,business unit,1,0,sales revenue (annual report); operating profit
+S00556,K0556,Journal of Marketing,1995,2,161,article,primary,dependent variable,firm,1,0,revenue achievement
+S00557,K0557,Journal of Marketing,1995,2,171,article,primary,independent variable only,firm,1,0,market share
+S00558,K0558,Journal of Marketing,1995,3,321,article,primary,independent variable only,firm,1,0,sales growth
+S00559,K0559,Journal of Marketing,1995,4,481,article,primary,dependent variable,firm,1,0,market share achievement; share of distribution (rating)
+S00560,K0560,Journal of Marketing,1995,4,501,article,primary,dependent variable,firm,1,0,net sales
+S00561,K0561,Journal of Marketing,1996,1,1,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00562,K0562,Journal of Marketing,1996,3,321,article,secondary,dependent variable,firm,1,0,return on assets
+S00563,K0563,Journal of Marketing,1996,3,343,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00564,K0564,Journal of Marketing,1997,1,1,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00565,K0565,Journal of Marketing,1997,2,161,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00566,K0566,Journal of Marketing,1997,3,321,article,primary,dependent variable,firm,1,0,sales revenue (annual report); profit growth (rating)
+S00567,K0567,Journal of Marketing,1997,3,343,article,primary,dependent variable,product/brand,1,0,sales volume (units)
+S00568,K0568,Journal of Marketing,1997,3,360,article,primary,dependent variable,product/brand,1,0,unit sales; market-to-book ratio
+S00569,K0569,Journal of Marketing,1997,4,481,article,primary,dependent variable,customer,1,0,overall satisfaction rating
+S00570,K0570,Journal of Marketing,1997,4,503,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; return on investment (rating)
+S00571,K0571,Journal of Marketing,1998,1,1,research note,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S00572,K0572,Journal of Marketing,1998,1,15,article,secondary,dependent variable,firm,1,0,market share (volume)
+S00573,K0573,Journal of Marketing,1998,1,28,article,secondary,dependent variable,firm,1,0,alliance termination (reversed)
+S00574,K0574,Journal of Marketing,1998,1,43,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00575,K0575,Journal of Marketing,1998,2,161,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; profit margin relative to competitors
+S00576,K0576,Journal of Marketing,1998,2,183,article,primary,dependent variable,firm,1,0,market share achievement
+S00577,K0577,Journal of Marketing,1998,4,481,article,secondary,dependent variable,firm,1,0,firm growth (employees)
+S00578,K0578,Journal of Marketing,1998,4,497,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00579,K0579,Journal of Marketing,1999,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00580,K0580,Journal of Marketing,1999,4,481,article,primary,dependent variable,firm,1,0,profit margin relative to competitors; ROA (self-reported)
+S00581,K0581,Journal of Marketing,1999,4,503,article,secondary,dependent variable,firm,1,0,return on assets
+S00582,K0582,Journal of Marketing,1999,4,523,article,primary,dependent variable,firm,1,0,value for money (customer rating); market share relative to largest competitor (rating)
+S00583,K0583,Journal of Marketing,1999,4,536,article,primary,dependent variable,business unit,1,0,market share growth (rating)
+S00584,K0584,Journal of Marketing,2000,1,1,article,primary,independent variable only,firm,1,0,ROA
+S00585,K0585,Journal of Marketing,2000,2,161,article,primary,dependent variable,firm,1,0,sales revenue (annual report); revenue per employee
+S00586,K0586,Journal of Marketing,2000,2,178,article,primary and secondary,dependent variable,firm,1,0,financial performance (rating)
+S00587,K0587,Journal of Marketing,2000,2,199,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); operating profit
+S00588,K0588,Journal of Marketing,2000,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00589,K0589,Journal of Marketing,2000,3,334,article,secondary,dependent variable,firm,1,0,operating profit; return on investment (accounting)
+S00590,K0590,Journal of Marketing,2001,1,1,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); market share achievement
+S00591,K0591,Journal of Marketing,2001,1,15,article,primary,dependent variable,firm,1,0,sales revenue (annual report)
+S00592,K0592,Journal of Marketing,2002,1,1,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S00593,K0593,Journal of Marketing,2002,2,161,article,primary,dependent variable,firm,1,0,market share achievement
+S00594,K0594,Journal of Marketing,2002,2,182,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00595,K0595,Journal of Marketing,2002,3,321,article,simulated,dependent variable,firm,1,0,simulated profits
+S00596,K0596,Journal of Marketing,2002,3,344,article,secondary,dependent variable,firm,1,0,net sales
+S00597,K0597,Journal of Marketing,2002,3,360,research note,primary,dependent variable,firm,1,0,churn rate (reversed); cross-buying
+S00598,K0598,Journal of Marketing,2002,4,481,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00599,K0599,Journal of Marketing,2002,4,491,article,primary,dependent variable,firm,1,0,customer loyalty (self-reported behaviour); share of customer category spending (self-reported)
+S00600,K0600,Journal of Marketing,2002,4,502,article,primary,dependent variable,other,1,0,charitable donations received
+S00601,K0601,Journal of Marketing,2002,4,521,article,primary,dependent variable,business unit,1,0,overall performance (rating); business growth (rating)
+S00602,K0602,Journal of Marketing,2003,1,1,article,secondary,dependent variable,firm,1,0,gross margin; return on assets
+S00603,K0603,Journal of Marketing,2003,1,20,article,primary,dependent variable,firm,1,0,perceived product quality; customer retention relative to competitors
+S00604,K0604,Journal of Marketing,2003,1,41,article,secondary,dependent variable,firm,1,0,market share (volume)
+S00605,K0605,Journal of Marketing,2003,1,63,article,secondary,dependent variable,firm,1,0,new customers acquired (company records); churn rate (reversed)
+S00606,K0606,Journal of Marketing,2003,1,83,article,secondary,dependent variable,firm,1,0,market share (volume); Tobin's q
+S00607,K0607,Journal of Marketing,2003,2,161,article,primary,dependent variable,firm,1,0,perceived service quality; value for money (customer rating)
+S00608,K0608,Journal of Marketing,2003,2,184,article,primary,dependent variable,customer,1,0,satisfaction relative to competitors; commitment to the brand
+S00609,K0609,Journal of Marketing,2003,2,198,article,primary,dependent variable,business unit,1,0,market share (volume); return on assets
+S00610,K0610,Journal of Marketing,2003,3,321,article,secondary,dependent variable,firm,1,0,net income
+S00611,K0611,Journal of Marketing,2003,3,331,article,secondary,dependent variable,product/brand,1,0,new product sales share; patents granted
+S00612,K0612,Journal of Marketing,2003,3,345,article,primary and secondary,dependent variable,firm,1,0,sales revenue (self-reported); overall profitability relative to competitors
+S00613,K0613,Journal of Marketing,2003,3,361,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00614,K0614,Journal of Marketing,2004,1,1,article,primary,dependent variable,firm,1,0,market share (value); revenue per employee
+S00615,K0615,Journal of Marketing,2004,2,161,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00616,K0616,Journal of Marketing,2004,2,173,article,primary,dependent variable,product/brand,1,0,overall satisfaction rating; customer loyalty (self-reported behaviour)
+S00617,K0617,Journal of Marketing,2005,1,1,article,primary,dependent variable,business unit,1,0,sales growth (annual % change)
+S00618,K0618,Journal of Marketing,2005,1,20,article,primary,dependent variable,firm,1,0,cross-buying; systematic risk (beta)
+S00619,K0619,Journal of Marketing,2005,1,34,article,primary,dependent variable,firm,1,0,profitability (rating); ROI relative to competitors
+S00620,K0620,Journal of Marketing,2005,2,161,article,secondary,dependent variable,firm,1,0,cash flow volatility
+S00621,K0621,Journal of Marketing,2005,2,173,article,secondary,dependent variable,firm,1,0,systematic risk (beta); market-to-book ratio
+S00622,K0622,Journal of Marketing,2005,3,321,article,primary,dependent variable,firm,1,0,net income
+S00623,K0623,Journal of Marketing,2005,3,335,article,primary,dependent variable,customer,1,0,word of mouth (customer survey)
+S00624,K0624,Journal of Marketing,2005,4,481,article,secondary,dependent variable,product/brand,1,0,sales volume (units); market share (value)
+S00625,K0625,Journal of Marketing,2005,4,490,article,primary,dependent variable,firm,1,0,net sales; net income
+S00626,K0626,Journal of Marketing,2006,1,1,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00627,K0627,Journal of Marketing,2006,1,23,article,primary,dependent variable,customer,1,0,customer satisfaction (multi-item scale)
+S00628,K0628,Journal of Marketing,2006,1,32,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); market share achievement
+S00629,K0629,Journal of Marketing,2006,1,55,article,secondary,dependent variable,customer,1,0,value for money (customer rating); cross-buying
+S00630,K0630,Journal of Marketing,2006,1,69,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S00631,K0631,Journal of Marketing,2006,2,161,review,none,dependent variable,firm,1,0,review of performance studies
+S00632,K0632,Journal of Marketing,2006,2,172,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); return on investment (rating)
+S00633,K0633,Journal of Marketing,2006,3,321,article,primary,dependent variable,business unit,1,0,channel performance
+S00634,K0634,Journal of Marketing,2006,3,334,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00635,K0635,Journal of Marketing,2006,3,344,review,none,dependent variable,firm,1,0,review of performance studies
+S00636,K0636,Journal of Marketing,2006,3,361,article,secondary,dependent variable,firm,1,0,cost of goods sold ratio
+S00637,K0637,Journal of Marketing,2006,4,481,article,primary,dependent variable,firm,1,0,total shareholder return
+S00638,K0638,Journal of Marketing,2007,1,1,article,primary,dependent variable,business unit,1,0,new product development output; business growth (rating)
+S00639,K0639,Journal of Marketing,2007,1,21,article,primary,dependent variable,product/brand,1,0,overall performance relative to objectives; new product performance
+S00640,K0640,Journal of Marketing,2007,1,39,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00641,K0641,Journal of Marketing,2007,3,321,research note,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00642,K0642,Journal of Marketing,2007,3,331,article,secondary,dependent variable,product/brand,1,0,unit sales
+S00643,K0643,Journal of Marketing,2007,3,353,article,primary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); attitudinal loyalty
+S00644,K0644,Journal of Marketing,2007,3,371,article,primary,dependent variable,firm,1,0,sales revenue (annual report); cost of goods sold ratio
+S00645,K0645,Journal of Marketing,2007,3,394,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00646,K0646,Journal of Marketing,2007,3,408,article,primary,dependent variable,firm,1,0,total shareholder return
+S00647,K0647,Journal of Marketing,2007,4,481,article,secondary,dependent variable,firm,1,0,Tobin's q; stock return
+S00648,K0648,Journal of Marketing,2007,4,502,article,primary,independent variable only,firm,1,0,market share
+S00649,K0649,Journal of Marketing,2007,4,520,article,secondary,dependent variable,firm,1,0,net sales; operating margin
+S00650,K0650,Journal of Marketing,2008,1,1,article,primary,dependent variable,firm,1,0,cost of goods sold ratio
+S00651,K0651,Journal of Marketing,2008,1,15,article,primary,dependent variable,firm,1,0,return on investment (rating)
+S00652,K0652,Journal of Marketing,2008,1,32,article,secondary,dependent variable,firm,1,0,unit sales growth
+S00653,K0653,Journal of Marketing,2008,1,44,article,secondary,dependent variable,product/brand,1,0,unit sales; sales growth (annual % change)
+S00654,K0654,Journal of Marketing,2008,3,321,article,secondary,dependent variable,firm,1,0,profit growth; cash flow volatility
+S00655,K0655,Journal of Marketing,2008,3,330,research note,primary,dependent variable,firm,1,0,repurchase intention; customer retention relative to competitors
+S00656,K0656,Journal of Marketing,2008,4,481,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00657,K0657,Journal of Marketing,2008,4,492,article,primary,dependent variable,customer,1,0,attitudinal loyalty
+S00658,K0658,Journal of Marketing,2008,4,509,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00659,K0659,Journal of Marketing,2008,4,529,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S00660,K0660,Journal of Marketing,2008,4,544,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); brand value estimate (third-party valuation)
+S00661,K0661,Journal of Marketing,2008,4,565,article,secondary,dependent variable,customer,1,0,new customers acquired (company records)
+S00662,K0662,Journal of Marketing,2008,4,585,article,primary,dependent variable,business unit,1,0,share of customer category spending (self-reported); return on investment (rating)
+S00663,K0663,Journal of Marketing,2009,1,1,article,primary,dependent variable,customer,1,0,customer complaints (manager rating)
+S00664,K0664,Journal of Marketing,2009,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00665,K0665,Journal of Marketing,2009,2,179,article,primary,dependent variable,firm,1,0,value for money (customer rating); customer loyalty (self-reported behaviour)
+S00666,K0666,Journal of Marketing,2009,2,195,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors; ROI relative to competitors
+S00667,K0667,Journal of Marketing,2009,2,214,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00668,K0668,Journal of Marketing,2009,3,321,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share relative to largest competitor (rating)
+S00669,K0669,Journal of Marketing,2009,4,481,article,secondary,dependent variable,firm,1,0,operating profit; residual income
+S00670,K0670,Journal of Marketing,2009,4,503,article,secondary,dependent variable,firm,1,0,downside risk
+S00671,K0671,Journal of Marketing,2009,4,516,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00672,K0672,Journal of Marketing,2009,4,525,article,primary,dependent variable,firm,1,0,ROI relative to competitors
+S00673,K0673,Journal of Marketing,2010,1,1,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00674,K0674,Journal of Marketing,2010,1,22,article,primary,dependent variable,firm,1,0,new customers acquired (company records); market share (value)
+S00675,K0675,Journal of Marketing,2010,1,32,article,primary,independent variable only,firm,1,0,ROA
+S00676,K0676,Journal of Marketing,2010,1,53,article,secondary,dependent variable,firm,1,0,market share (value); sales growth (annual % change)
+S00677,K0677,Journal of Marketing,2010,2,161,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); operating profit
+S00678,K0678,Journal of Marketing,2010,2,180,article,primary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00679,K0679,Journal of Marketing,2010,3,321,research note,secondary,dependent variable,product/brand,1,0,sales volume (units)
+S00680,K0680,Journal of Marketing,2010,3,333,article,primary,dependent variable,customer,1,0,customer satisfaction (multi-item scale)
+S00681,K0681,Journal of Marketing,2010,4,481,review,none,dependent variable,firm,1,0,review of performance studies
+S00682,K0682,Journal of Marketing,2010,4,499,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00683,K0683,Journal of Marketing,2010,4,513,research note,secondary,dependent variable,firm,1,0,revenue per employee; return on assets
+S00684,K0684,Journal of Marketing,2010,4,523,article,primary,dependent variable,customer,1,0,commitment to the brand
+S00685,K0685,Journal of Marketing,2010,4,539,article,secondary,dependent variable,firm,1,0,cash flow volatility
+S00686,K0686,Journal of Marketing,2011,1,1,article,primary,dependent variable,firm,1,0,overall performance (rating)
+S00687,K0687,Journal of Marketing,2011,1,21,article,primary,dependent variable,other,1,0,store layout performance
+S00688,K0688,Journal of Marketing,2011,1,35,article,secondary,dependent variable,firm,1,0,economic value added; free cash flow yield
+S00689,K0689,Journal of Marketing,2011,2,161,article,secondary,dependent variable,firm,1,0,market share (volume)
+S00690,K0690,Journal of Marketing,2011,2,181,article,secondary,dependent variable,firm,1,0,net sales; operating profit
+S00691,K0691,Journal of Marketing,2011,3,321,article,secondary,dependent variable,firm,1,0,customer lifetime value (model-based); total shareholder return
+S00692,K0692,Journal of Marketing,2011,4,481,article,primary,dependent variable,firm,1,0,Tobin's q
+S00693,K0693,Journal of Marketing,2012,1,1,article,secondary,dependent variable,firm,1,0,return on sales
+S00694,K0694,Journal of Marketing,2012,1,13,article,secondary,dependent variable,customer,1,0,customer retention rate (company records); referrals recorded
+S00695,K0695,Journal of Marketing,2012,2,161,article,secondary,dependent variable,firm,1,0,sales revenue (annual report)
+S00696,K0696,Journal of Marketing,2012,2,178,article,secondary,dependent variable,firm,1,0,net sales
+S00697,K0697,Journal of Marketing,2012,2,189,research note,primary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); customer retention rate (company records)
+S00698,K0698,Journal of Marketing,2012,2,209,article,primary,dependent variable,product/brand,1,0,sales volume (units); stock return
+S00699,K0699,Journal of Marketing,2012,2,225,article,primary,dependent variable,customer,1,0,value of customer base (manager rating); recommendation behaviour
+S00700,K0700,Journal of Marketing,2012,3,321,research note,secondary,dependent variable,firm,1,0,sales growth (annual % change); net sales
+S00701,K0701,Journal of Marketing,2012,3,331,article,secondary,dependent variable,firm,1,0,market-to-book ratio
+S00702,K0702,Journal of Marketing,2012,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00703,K0703,Journal of Marketing,2012,4,490,article,primary,dependent variable,firm,1,0,relationship performance
+S00704,K0704,Journal of Marketing,2012,4,508,article,secondary,dependent variable,firm,1,0,systematic risk (beta)
+S00705,K0705,Journal of Marketing,2012,4,520,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); new customers acquired (company records)
+S00706,K0706,Journal of Marketing,2013,1,1,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00707,K0707,Journal of Marketing,2013,1,14,article,secondary,dependent variable,firm,1,0,net sales
+S00708,K0708,Journal of Marketing,2013,1,31,research note,secondary,dependent variable,firm,1,0,total shareholder return
+S00709,K0709,Journal of Marketing,2013,2,161,article,secondary,dependent variable,firm,1,0,revenue achievement
+S00710,K0710,Journal of Marketing,2013,2,170,article,primary and secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S00711,K0711,Journal of Marketing,2013,2,190,article,primary,dependent variable,firm,1,0,net sales
+S00712,K0712,Journal of Marketing,2013,3,321,article,primary,dependent variable,customer,1,0,customer retention rate (company records)
+S00713,K0713,Journal of Marketing,2013,3,331,article,secondary,dependent variable,product/brand,1,0,unit sales; change in market share
+S00714,K0714,Journal of Marketing,2013,3,352,article,secondary,dependent variable,customer,1,0,customer equity; revenue per customer
+S00715,K0715,Journal of Marketing,2013,4,481,article,primary,dependent variable,firm,1,0,profitability (rating); profit margin relative to competitors
+S00716,K0716,Journal of Marketing,2013,4,503,article,primary,dependent variable,business unit,1,0,export sales intensity; profitability (rating)
+S00717,K0717,Journal of Marketing,2014,1,1,article,primary,dependent variable,firm,1,0,sales revenue (annual report); operating profit
+S00718,K0718,Journal of Marketing,2014,1,14,article,secondary,dependent variable,firm,1,0,operating cash flow; cash flow volatility
+S00719,K0719,Journal of Marketing,2014,1,23,article,secondary,dependent variable,product/brand,1,0,sales volume (units); market share (value)
+S00720,K0720,Journal of Marketing,2014,2,161,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); export intensity
+S00721,K0721,Journal of Marketing,2014,2,181,research note,secondary,dependent variable,customer,1,0,share of wallet (focal category); share of wallet (all purchases)
+S00722,K0722,Journal of Marketing,2014,2,201,article,primary and secondary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00723,K0723,Journal of Marketing,2014,3,321,research note,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S00724,K0724,Journal of Marketing,2014,3,334,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00725,K0725,Journal of Marketing,2014,3,349,article,primary,dependent variable,firm,1,0,perceived product quality; market share achievement
+S00726,K0726,Journal of Marketing,2014,3,364,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S00727,K0727,Journal of Marketing,2014,3,373,article,primary,dependent variable,firm,1,0,overall satisfaction rating; market share relative to largest competitor (rating)
+S00728,K0728,Journal of Marketing,2014,4,481,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); profitability (rating)
+S00729,K0729,Journal of Marketing,2014,4,504,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00730,K0730,Journal of Marketing,2014,4,515,article,primary,dependent variable,firm,1,0,revenue per employee; net income
+S00731,K0731,Journal of Marketing,2014,4,531,article,secondary,dependent variable,firm,1,0,market-to-book ratio
+S00732,K0732,Journal of Marketing,2014,4,542,article,secondary,dependent variable,firm,1,0,net sales; return on sales
+S00733,K0733,Journal of Marketing,2014,4,553,article,primary,dependent variable,product/brand,1,0,new product success (multi-item)
+S00734,K0734,Journal of Marketing Research,1981,2,161,article,primary,dependent variable,customer,1,0,referrals recorded
+S00735,K0735,Journal of Marketing Research,1983,1,1,article,secondary,dependent variable,firm,1,0,net income
+S00736,K0736,Journal of Marketing Research,1983,4,481,review,none,dependent variable,firm,1,0,review of performance studies
+S00737,K0737,Journal of Marketing Research,1985,1,1,article,primary,dependent variable,firm,1,0,net sales; net income
+S00738,K0738,Journal of Marketing Research,1986,1,1,article,primary,dependent variable,firm,1,0,market share (volume); change in market share
+S00739,K0739,Journal of Marketing Research,1986,2,161,article,primary,dependent variable,business unit,1,0,business growth (rating)
+S00740,K0740,Journal of Marketing Research,1986,3,321,article,primary,dependent variable,firm,1,0,return on investment (accounting)
+S00741,K0741,Journal of Marketing Research,1987,1,1,article,primary,dependent variable,firm,1,0,market share achievement
+S00742,K0742,Journal of Marketing Research,1988,2,161,article,primary,dependent variable,firm,1,0,return on assets
+S00743,K0743,Journal of Marketing Research,1988,2,171,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00744,K0744,Journal of Marketing Research,1989,4,481,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00745,K0745,Journal of Marketing Research,1991,4,481,research note,secondary,dependent variable,firm,1,0,market share (volume); total shareholder return
+S00746,K0746,Journal of Marketing Research,1992,4,481,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S00747,K0747,Journal of Marketing Research,1994,3,321,article,secondary,dependent variable,firm,1,0,stock return; export intensity
+S00748,K0748,Journal of Marketing Research,1994,4,481,article,secondary,dependent variable,product/brand,1,0,months from concept to launch
+S00749,K0749,Journal of Marketing Research,1995,2,161,article,primary,dependent variable,firm,1,0,Tobin's q
+S00750,K0750,Journal of Marketing Research,1995,2,172,research note,primary,dependent variable,product/brand,1,0,customer satisfaction (multi-item scale); sales volume relative to competitors
+S00751,K0751,Journal of Marketing Research,1996,4,481,review,none,dependent variable,firm,1,0,review of performance studies
+S00752,K0752,Journal of Marketing Research,1997,2,161,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); share of distribution (rating)
+S00753,K0753,Journal of Marketing Research,1997,4,481,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S00754,K0754,Journal of Marketing Research,1997,4,492,research note,primary,dependent variable,firm,1,0,return on investment (accounting); return on sales
+S00755,K0755,Journal of Marketing Research,1997,4,512,article,primary and secondary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00756,K0756,Journal of Marketing Research,1998,1,1,article,secondary,dependent variable,firm,1,0,return on sales
+S00757,K0757,Journal of Marketing Research,1998,1,17,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; financial performance (rating)
+S00758,K0758,Journal of Marketing Research,1998,2,161,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; value of customer base (manager rating)
+S00759,K0759,Journal of Marketing Research,1998,3,321,article,primary,dependent variable,firm,1,0,overall performance relative to objectives
+S00760,K0760,Journal of Marketing Research,1999,2,161,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00761,K0761,Journal of Marketing Research,1999,4,481,article,secondary,dependent variable,firm,1,0,net income
+S00762,K0762,Journal of Marketing Research,2000,2,161,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00763,K0763,Journal of Marketing Research,2000,3,321,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00764,K0764,Journal of Marketing Research,2001,1,1,article,primary,dependent variable,firm,1,0,share of distribution (rating); export sales intensity
+S00765,K0765,Journal of Marketing Research,2001,2,161,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; return on sales (rating)
+S00766,K0766,Journal of Marketing Research,2001,2,176,article,secondary,dependent variable,customer,1,0,customer retention rate (company records)
+S00767,K0767,Journal of Marketing Research,2001,3,321,article,primary,dependent variable,firm,1,0,net sales
+S00768,K0768,Journal of Marketing Research,2002,2,161,article,primary,dependent variable,firm,1,0,market share (volume); sales growth (annual % change)
+S00769,K0769,Journal of Marketing Research,2002,3,321,article,primary,dependent variable,product/brand,1,0,overall performance relative to objectives; new product performance
+S00770,K0770,Journal of Marketing Research,2002,3,332,article,secondary,dependent variable,firm,1,0,market share (volume); sales revenue (annual report)
+S00771,K0771,Journal of Marketing Research,2003,2,161,article,primary,dependent variable,customer,1,0,perceived service quality
+S00772,K0772,Journal of Marketing Research,2003,4,481,article,primary,dependent variable,product/brand,1,0,customer retention relative to competitors; customer complaints (manager rating)
+S00773,K0773,Journal of Marketing Research,2004,4,481,article,primary,dependent variable,firm,1,0,profit margin relative to competitors; return on investment (rating)
+S00774,K0774,Journal of Marketing Research,2005,2,161,article,primary,dependent variable,firm,1,0,operating cash flow; cash flow growth
+S00775,K0775,Journal of Marketing Research,2005,2,172,article,secondary,dependent variable,firm,1,0,total shareholder return; alliance termination (reversed)
+S00776,K0776,Journal of Marketing Research,2005,3,321,article,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; customer retention relative to competitors
+S00777,K0777,Journal of Marketing Research,2005,4,481,research note,secondary,dependent variable,firm,1,0,financial performance (rating)
+S00778,K0778,Journal of Marketing Research,2006,1,1,article,secondary,dependent variable,customer,1,0,value for money (customer rating); customer retention rate (company records)
+S00779,K0779,Journal of Marketing Research,2006,2,161,article,primary,dependent variable,business unit,1,0,commitment to the brand; referrals recorded
+S00780,K0780,Journal of Marketing Research,2006,3,321,article,primary,dependent variable,customer,1,0,overall satisfaction rating; recommendation behaviour
+S00781,K0781,Journal of Marketing Research,2006,3,336,article,primary,dependent variable,customer,1,0,customer loyalty (self-reported behaviour)
+S00782,K0782,Journal of Marketing Research,2006,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00783,K0783,Journal of Marketing Research,2008,1,1,article,primary,dependent variable,firm,1,0,Tobin's q; systematic risk (beta)
+S00784,K0784,Journal of Marketing Research,2008,1,22,article,secondary,dependent variable,firm,1,0,market share (value); sales growth (annual % change)
+S00785,K0785,Journal of Marketing Research,2008,1,32,article,secondary,dependent variable,product/brand,1,0,sales volume (units)
+S00786,K0786,Journal of Marketing Research,2008,2,161,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00787,K0787,Journal of Marketing Research,2008,4,481,article,secondary,dependent variable,firm,1,0,net income
+S00788,K0788,Journal of Marketing Research,2008,4,504,article,primary,dependent variable,business unit,1,0,sales growth relative to competitors
+S00789,K0789,Journal of Marketing Research,2009,2,161,article,secondary,dependent variable,firm,1,0,market share (volume); net sales
+S00790,K0790,Journal of Marketing Research,2009,2,182,article,secondary,dependent variable,product/brand,1,0,unit sales; net sales
+S00791,K0791,Journal of Marketing Research,2009,2,198,article,secondary,dependent variable,customer,1,0,customer profitability (CRM data)
+S00792,K0792,Journal of Marketing Research,2009,2,213,article,primary,independent variable only,firm,1,0,sales growth
+S00793,K0793,Journal of Marketing Research,2009,3,321,article,primary,dependent variable,firm,1,0,sales growth (annual % change)
+S00794,K0794,Journal of Marketing Research,2010,2,161,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S00795,K0795,Journal of Marketing Research,2010,2,171,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S00796,K0796,Journal of Marketing Research,2010,2,188,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S00797,K0797,Journal of Marketing Research,2010,3,321,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00798,K0798,Journal of Marketing Research,2010,4,481,article,secondary,dependent variable,product/brand,1,0,sales volume (units)
+S00799,K0799,Journal of Marketing Research,2011,2,161,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00800,K0800,Journal of Marketing Research,2011,3,321,article,primary,dependent variable,other,1,0,trade show performance
+S00801,K0801,Journal of Marketing Research,2011,4,481,article,secondary,dependent variable,firm,1,0,net income
+S00802,K0802,Journal of Marketing Research,2011,4,495,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S00803,K0803,Journal of Marketing Research,2012,1,1,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00804,K0804,Journal of Marketing Research,2012,1,18,article,secondary,dependent variable,firm,1,0,alliance termination (reversed)
+S00805,K0805,Journal of Marketing Research,2012,4,481,article,primary,dependent variable,firm,1,0,Tobin's q
+S00806,K0806,Journal of Marketing Research,2012,4,502,article,primary,dependent variable,customer,1,0,value for money (customer rating)
+S00807,K0807,Journal of Marketing Research,2013,2,161,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S00808,K0808,Journal of Marketing Research,2013,3,321,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S00809,K0809,Journal of Marketing Research,2013,3,339,article,secondary,dependent variable,product/brand,1,0,sales volume (units)
+S00810,K0810,Journal of Marketing Research,2013,3,362,article,primary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00811,K0811,Journal of Marketing Research,2014,1,1,article,primary,dependent variable,other,1,0,charitable donations received
+S00812,K0812,Journal of Marketing Research,2014,2,161,article,secondary,dependent variable,firm,1,0,net sales; net income
+S00813,K0813,Journal of Marketing Research,2014,2,184,article,primary,dependent variable,firm,1,0,operating cash flow
+S00814,K0814,Journal of Marketing Research,2014,2,202,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S00815,K0815,Journal of Marketing Research,2014,3,321,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00816,K0816,Journal of Marketing Research,2014,4,481,article,primary,dependent variable,firm,1,0,net sales
+S00817,K0817,Journal of Marketing Research,2014,4,501,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00818,K0818,Journal of Marketing Research,2014,4,522,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); churn rate (reversed)
+S00819,K0819,Journal of Marketing Research,2015,2,161,article,primary,dependent variable,firm,1,0,ROA
+S00820,K0820,Journal of Personal Selling & Sales Management,1981,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00821,K0821,Journal of Personal Selling & Sales Management,1984,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00822,K0822,Journal of Personal Selling & Sales Management,1991,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00823,K0823,Journal of Personal Selling & Sales Management,1991,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00824,K0824,Journal of Personal Selling & Sales Management,1992,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00825,K0825,Journal of Personal Selling & Sales Management,1992,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00826,K0826,Journal of Personal Selling & Sales Management,1994,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00827,K0827,Journal of Personal Selling & Sales Management,1994,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00828,K0828,Journal of Personal Selling & Sales Management,1996,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00829,K0829,Journal of Personal Selling & Sales Management,1998,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00830,K0830,Journal of Personal Selling & Sales Management,1999,3,321,article,primary,independent variable only,firm,1,0,sales growth
+S00831,K0831,Journal of Personal Selling & Sales Management,2000,1,1,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S00832,K0832,Journal of Personal Selling & Sales Management,2000,3,321,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00833,K0833,Journal of Personal Selling & Sales Management,2003,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00834,K0834,Journal of Personal Selling & Sales Management,2005,3,321,article,primary,dependent variable,customer,1,0,share of customer category spending (self-reported); customer satisfaction (multi-item scale)
+S00835,K0835,Journal of Personal Selling & Sales Management,2006,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00836,K0836,Journal of Personal Selling & Sales Management,2007,1,1,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; channel performance
+S00837,K0837,Journal of Personal Selling & Sales Management,2008,1,1,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); sales revenue (self-reported)
+S00838,K0838,Journal of Personal Selling & Sales Management,2010,2,161,article,primary,dependent variable,firm,1,0,profitability of key customers (manager rating); profitability (rating)
+S00839,K0839,Journal of Personal Selling & Sales Management,2012,3,321,article,secondary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S00840,K0840,Journal of Personal Selling & Sales Management,2014,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00841,K0841,Journal of Product Innovation Management,1980,1,1,article,primary,dependent variable,firm,1,0,ROA
+S00842,K0842,Journal of Product Innovation Management,1984,1,1,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; ROA (self-reported)
+S00843,K0843,Journal of Product Innovation Management,1984,3,321,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00844,K0844,Journal of Product Innovation Management,1984,3,339,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00845,K0845,Journal of Product Innovation Management,1985,2,161,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00846,K0846,Journal of Product Innovation Management,1985,2,180,article,secondary,dependent variable,product/brand,1,0,sales volume (units); market share (value)
+S00847,K0847,Journal of Product Innovation Management,1985,5,641,article,primary,independent variable only,firm,1,0,profitability (rating)
+S00848,K0848,Journal of Product Innovation Management,1986,5,641,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00849,K0849,Journal of Product Innovation Management,1989,2,161,article,primary,independent variable only,firm,1,0,market share
+S00850,K0850,Journal of Product Innovation Management,1989,2,174,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00851,K0851,Journal of Product Innovation Management,1989,4,481,article,secondary,dependent variable,firm,1,0,revenue per employee; return on investment (accounting)
+S00852,K0852,Journal of Product Innovation Management,1990,6,801,article,secondary,dependent variable,firm,1,0,patents granted
+S00853,K0853,Journal of Product Innovation Management,1991,1,1,article,primary,dependent variable,business unit,1,0,corporate image (rating)
+S00854,K0854,Journal of Product Innovation Management,1991,1,22,review,none,dependent variable,firm,1,0,review of performance studies
+S00855,K0855,Journal of Product Innovation Management,1993,3,321,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S00856,K0856,Journal of Product Innovation Management,1994,4,481,article,primary,dependent variable,business unit,1,0,market share achievement; market share growth (rating)
+S00857,K0857,Journal of Product Innovation Management,1994,6,801,article,secondary,dependent variable,business unit,1,0,number of new product introductions
+S00858,K0858,Journal of Product Innovation Management,1995,3,321,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; profitability (rating)
+S00859,K0859,Journal of Product Innovation Management,1996,5,641,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; growth in sales volume (rating)
+S00860,K0860,Journal of Product Innovation Management,1997,4,481,article,primary,dependent variable,other,1,0,charitable donations received
+S00861,K0861,Journal of Product Innovation Management,1997,5,641,article,primary,dependent variable,product/brand,1,0,overall satisfaction rating; customer-based brand equity scale
+S00862,K0862,Journal of Product Innovation Management,1997,6,801,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00863,K0863,Journal of Product Innovation Management,1998,1,1,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); return on sales (rating)
+S00864,K0864,Journal of Product Innovation Management,1998,4,481,article,primary,dependent variable,product/brand,1,0,new product success (multi-item); innovation performance
+S00865,K0865,Journal of Product Innovation Management,1998,4,504,article,primary,dependent variable,product/brand,1,0,new product success (multi-item)
+S00866,K0866,Journal of Product Innovation Management,1998,5,641,article,secondary,dependent variable,product/brand,1,0,customer retention rate (company records); market share (value)
+S00867,K0867,Journal of Product Innovation Management,1998,5,650,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S00868,K0868,Journal of Product Innovation Management,1998,6,801,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00869,K0869,Journal of Product Innovation Management,1998,6,821,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00870,K0870,Journal of Product Innovation Management,1999,1,1,article,secondary,dependent variable,firm,1,0,net income; return on investment (accounting)
+S00871,K0871,Journal of Product Innovation Management,1999,1,20,article,primary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); new product success (multi-item)
+S00872,K0872,Journal of Product Innovation Management,1999,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00873,K0873,Journal of Product Innovation Management,1999,4,481,article,primary,dependent variable,product/brand,1,0,customer satisfaction (multi-item scale); perceived value
+S00874,K0874,Journal of Product Innovation Management,1999,5,641,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S00875,K0875,Journal of Product Innovation Management,1999,5,659,article,primary,dependent variable,business unit,1,0,market share growth (rating); product advantage
+S00876,K0876,Journal of Product Innovation Management,1999,6,801,article,secondary,dependent variable,firm,1,0,overall profitability relative to competitors
+S00877,K0877,Journal of Product Innovation Management,2000,3,321,article,primary,independent variable only,firm,1,0,ROA
+S00878,K0878,Journal of Product Innovation Management,2000,5,641,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); sales revenue (self-reported)
+S00879,K0879,Journal of Product Innovation Management,2001,1,1,article,primary,dependent variable,business unit,1,0,overall performance relative to objectives; business growth (rating)
+S00880,K0880,Journal of Product Innovation Management,2001,5,641,article,secondary,dependent variable,firm,1,0,change in market share; sales revenue (annual report)
+S00881,K0881,Journal of Product Innovation Management,2001,5,662,article,primary,dependent variable,product/brand,1,0,new product performance; profitability (rating)
+S00882,K0882,Journal of Product Innovation Management,2002,1,1,article,primary,dependent variable,business unit,1,0,channel performance
+S00883,K0883,Journal of Product Innovation Management,2003,4,481,article,primary and secondary,dependent variable,firm,1,0,profit margin relative to competitors
+S00884,K0884,Journal of Product Innovation Management,2003,6,801,article,secondary,dependent variable,firm,1,0,market share (value); patents granted
+S00885,K0885,Journal of Product Innovation Management,2004,4,481,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S00886,K0886,Journal of Product Innovation Management,2004,5,641,article,primary,dependent variable,business unit,1,0,return on investment (rating)
+S00887,K0887,Journal of Product Innovation Management,2004,6,801,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; return on investment (rating)
+S00888,K0888,Journal of Product Innovation Management,2004,6,822,article,primary,dependent variable,business unit,1,0,recommendation behaviour; share of distribution (rating)
+S00889,K0889,Journal of Product Innovation Management,2005,1,1,article,primary,dependent variable,product/brand,1,0,new product success (multi-item)
+S00890,K0890,Journal of Product Innovation Management,2005,2,161,article,primary,dependent variable,business unit,1,0,profitability (rating); return on capital (rating)
+S00891,K0891,Journal of Product Innovation Management,2005,4,481,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); return on investment (rating)
+S00892,K0892,Journal of Product Innovation Management,2005,4,497,article,secondary,dependent variable,firm,1,0,net income; return on assets
+S00893,K0893,Journal of Product Innovation Management,2005,4,514,article,primary,dependent variable,firm,1,0,value for money (customer rating); success in acquiring new customers
+S00894,K0894,Journal of Product Innovation Management,2005,6,801,article,primary,dependent variable,firm,1,0,profitability (rating); return on investment (rating)
+S00895,K0895,Journal of Product Innovation Management,2006,1,1,article,secondary,dependent variable,firm,1,0,net sales; operating profit
+S00896,K0896,Journal of Product Innovation Management,2006,1,15,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); new product development output
+S00897,K0897,Journal of Product Innovation Management,2006,1,35,article,secondary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00898,K0898,Journal of Product Innovation Management,2006,1,54,article,primary,dependent variable,firm,1,0,market share (value)
+S00899,K0899,Journal of Product Innovation Management,2006,2,161,article,primary,dependent variable,business unit,1,0,business unit effectiveness
+S00900,K0900,Journal of Product Innovation Management,2006,2,176,article,secondary,dependent variable,product/brand,1,0,change in market share; product performance index
+S00901,K0901,Journal of Product Innovation Management,2006,2,188,article,primary,dependent variable,product/brand,1,0,share of distribution (rating); speed to market (rating)
+S00902,K0902,Journal of Product Innovation Management,2006,3,321,article,primary,dependent variable,business unit,1,0,overall satisfaction rating; customer loyalty (self-reported behaviour)
+S00903,K0903,Journal of Product Innovation Management,2006,3,338,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share achievement
+S00904,K0904,Journal of Product Innovation Management,2006,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00905,K0905,Journal of Product Innovation Management,2006,4,497,article,primary,dependent variable,business unit,1,0,business unit effectiveness
+S00906,K0906,Journal of Product Innovation Management,2006,4,508,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00907,K0907,Journal of Product Innovation Management,2006,4,531,article,primary,dependent variable,business unit,1,0,new product development output
+S00908,K0908,Journal of Product Innovation Management,2006,4,548,article,primary,dependent variable,business unit,1,0,share of distribution (rating); new product development output
+S00909,K0909,Journal of Product Innovation Management,2006,4,571,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share growth (rating)
+S00910,K0910,Journal of Product Innovation Management,2006,5,641,article,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; brand awareness
+S00911,K0911,Journal of Product Innovation Management,2007,1,1,research note,secondary,dependent variable,product/brand,1,0,new product sales share; sales growth (annual % change)
+S00912,K0912,Journal of Product Innovation Management,2007,2,161,article,primary,dependent variable,business unit,1,0,satisfaction relative to competitors; business unit effectiveness
+S00913,K0913,Journal of Product Innovation Management,2007,3,321,article,primary and secondary,dependent variable,firm,1,0,share of customer category spending (self-reported); sales revenue (self-reported)
+S00914,K0914,Journal of Product Innovation Management,2007,4,481,article,primary,dependent variable,firm,1,0,commitment to the brand; customer-based brand equity scale
+S00915,K0915,Journal of Product Innovation Management,2007,5,641,article,primary,dependent variable,firm,1,0,net income; return on sales
+S00916,K0916,Journal of Product Innovation Management,2007,5,651,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); sales revenue (self-reported)
+S00917,K0917,Journal of Product Innovation Management,2007,6,801,article,primary,dependent variable,customer,1,0,overall satisfaction rating
+S00918,K0918,Journal of Product Innovation Management,2008,2,161,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); channel performance
+S00919,K0919,Journal of Product Innovation Management,2008,3,321,article,secondary,dependent variable,firm,1,0,Tobin's q
+S00920,K0920,Journal of Product Innovation Management,2008,3,342,article,secondary,dependent variable,business unit,1,0,perceived value; commitment to the brand
+S00921,K0921,Journal of Product Innovation Management,2008,4,481,article,secondary,dependent variable,firm,1,0,net income; return on sales
+S00922,K0922,Journal of Product Innovation Management,2008,5,641,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); overall profitability relative to competitors
+S00923,K0923,Journal of Product Innovation Management,2008,5,656,article,primary,dependent variable,business unit,1,0,commitment to the brand; word of mouth (customer survey)
+S00924,K0924,Journal of Product Innovation Management,2008,6,801,article,primary,dependent variable,firm,1,0,value of customer base (manager rating); market share achievement
+S00925,K0925,Journal of Product Innovation Management,2009,2,161,article,primary,dependent variable,business unit,1,0,profit margin relative to competitors; cost efficiency
+S00926,K0926,Journal of Product Innovation Management,2009,2,171,article,primary,dependent variable,product/brand,1,0,market share growth (rating); new product performance
+S00927,K0927,Journal of Product Innovation Management,2009,3,321,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00928,K0928,Journal of Product Innovation Management,2009,3,340,article,secondary,dependent variable,firm,1,0,net income
+S00929,K0929,Journal of Product Innovation Management,2009,3,356,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00930,K0930,Journal of Product Innovation Management,2009,4,481,article,primary,dependent variable,business unit,1,0,value of customer base (manager rating); overall profitability relative to competitors
+S00931,K0931,Journal of Product Innovation Management,2009,5,641,article,primary,dependent variable,product/brand,1,0,satisfaction relative to competitors; market share relative to largest competitor (rating)
+S00932,K0932,Journal of Product Innovation Management,2009,6,801,article,primary,dependent variable,customer,1,0,customer loyalty (self-reported behaviour); customer complaints (manager rating)
+S00933,K0933,Journal of Product Innovation Management,2009,6,813,article,primary,dependent variable,firm,1,0,cost reduction achieved
+S00934,K0934,Journal of Product Innovation Management,2009,6,833,article,primary,dependent variable,firm,1,0,change in market share; number of new product introductions
+S00935,K0935,Journal of Product Innovation Management,2010,1,1,article,secondary,dependent variable,firm,1,0,change in market share
+S00936,K0936,Journal of Product Innovation Management,2010,1,22,article,primary,dependent variable,firm,1,0,market share growth (rating); sales growth relative to competitors
+S00937,K0937,Journal of Product Innovation Management,2010,1,41,article,primary,dependent variable,business unit,1,0,overall performance relative to objectives; business growth (rating)
+S00938,K0938,Journal of Product Innovation Management,2010,2,161,article,primary,independent variable only,firm,1,0,ROA
+S00939,K0939,Journal of Product Innovation Management,2010,2,173,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S00940,K0940,Journal of Product Innovation Management,2010,3,321,article,primary,dependent variable,business unit,1,0,market share achievement; market share growth (rating)
+S00941,K0941,Journal of Product Innovation Management,2010,4,481,article,secondary,dependent variable,firm,1,0,patents granted
+S00942,K0942,Journal of Product Innovation Management,2010,5,641,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00943,K0943,Journal of Product Innovation Management,2011,1,1,article,primary,dependent variable,firm,1,0,revenue achievement; profitability (rating)
+S00944,K0944,Journal of Product Innovation Management,2011,1,12,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profit growth (rating)
+S00945,K0945,Journal of Product Innovation Management,2011,1,21,article,primary,dependent variable,firm,1,0,net sales; net income
+S00946,K0946,Journal of Product Innovation Management,2011,1,42,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00947,K0947,Journal of Product Innovation Management,2011,2,161,article,secondary,dependent variable,firm,1,0,Tobin's q; long-run abnormal stock return
+S00948,K0948,Journal of Product Innovation Management,2011,2,171,article,secondary,dependent variable,customer,1,0,customer profitability (gross margin basis); customer profitability (net of service costs)
+S00949,K0949,Journal of Product Innovation Management,2011,2,183,review,none,dependent variable,firm,1,0,review of performance studies
+S00950,K0950,Journal of Product Innovation Management,2011,3,321,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; profit growth
+S00951,K0951,Journal of Product Innovation Management,2011,4,481,article,primary,dependent variable,firm,1,0,new product development output; sales growth relative to competitors
+S00952,K0952,Journal of Product Innovation Management,2011,4,500,article,secondary,dependent variable,firm,1,0,new product development output; product advantage
+S00953,K0953,Journal of Product Innovation Management,2011,5,641,research note,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); perceived value
+S00954,K0954,Journal of Product Innovation Management,2011,6,801,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); sales revenue (self-reported)
+S00955,K0955,Journal of Product Innovation Management,2011,6,817,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); operating profit
+S00956,K0956,Journal of Product Innovation Management,2012,1,1,review,none,dependent variable,firm,1,0,review of performance studies
+S00957,K0957,Journal of Product Innovation Management,2012,1,20,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; profitability (rating)
+S00958,K0958,Journal of Product Innovation Management,2012,2,161,article,secondary,dependent variable,product/brand,1,0,unit sales; unit sales growth
+S00959,K0959,Journal of Product Innovation Management,2012,3,321,research note,primary,dependent variable,business unit,1,0,overall performance relative to objectives
+S00960,K0960,Journal of Product Innovation Management,2012,3,333,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; ROI relative to competitors
+S00961,K0961,Journal of Product Innovation Management,2012,3,349,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00962,K0962,Journal of Product Innovation Management,2012,4,481,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); business growth (rating)
+S00963,K0963,Journal of Product Innovation Management,2012,5,641,article,secondary,dependent variable,firm,1,0,revenue per customer; sales growth (annual % change)
+S00964,K0964,Journal of Product Innovation Management,2012,5,653,article,primary,independent variable only,firm,1,0,ROA
+S00965,K0965,Journal of Product Innovation Management,2012,5,671,article,secondary,dependent variable,firm,1,0,return on assets
+S00966,K0966,Journal of Product Innovation Management,2012,6,801,article,secondary,dependent variable,business unit,1,0,market share growth (rating); number of new product introductions
+S00967,K0967,Journal of Product Innovation Management,2012,6,814,research note,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S00968,K0968,Journal of Product Innovation Management,2013,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S00969,K0969,Journal of Product Innovation Management,2013,1,13,article,primary,dependent variable,firm,1,0,new product development output; sales revenue (self-reported)
+S00970,K0970,Journal of Product Innovation Management,2013,1,36,article,primary,dependent variable,firm,1,0,market share achievement; market share growth (rating)
+S00971,K0971,Journal of Product Innovation Management,2013,2,161,article,primary,dependent variable,firm,1,0,profitability (rating); ROI relative to competitors
+S00972,K0972,Journal of Product Innovation Management,2013,3,321,article,primary,dependent variable,business unit,1,0,innovation performance; sales revenue (self-reported)
+S00973,K0973,Journal of Product Innovation Management,2013,3,343,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00974,K0974,Journal of Product Innovation Management,2013,4,481,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S00975,K0975,Journal of Product Innovation Management,2013,4,492,article,primary,dependent variable,firm,1,0,market share achievement; sales growth relative to competitors
+S00976,K0976,Journal of Product Innovation Management,2013,4,506,article,primary,dependent variable,firm,1,0,share of distribution (rating); relationship performance
+S00977,K0977,Journal of Product Innovation Management,2013,5,641,article,secondary,dependent variable,firm,1,0,return on sales; gross margin
+S00978,K0978,Journal of Product Innovation Management,2013,5,658,article,primary and secondary,dependent variable,firm,1,0,market share achievement; sales revenue (self-reported)
+S00979,K0979,Journal of Product Innovation Management,2013,5,681,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); success in acquiring new customers
+S00980,K0980,Journal of Product Innovation Management,2013,5,698,article,primary,dependent variable,firm,1,0,channel performance
+S00981,K0981,Journal of Product Innovation Management,2013,6,801,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00982,K0982,Journal of Product Innovation Management,2013,6,810,article,primary and secondary,dependent variable,business unit,1,0,sales revenue (self-reported)
+S00983,K0983,Journal of Product Innovation Management,2013,6,831,article,primary,dependent variable,firm,1,0,channel performance
+S00984,K0984,Journal of Product Innovation Management,2013,6,843,article,secondary,dependent variable,firm,1,0,net sales
+S00985,K0985,Journal of Product Innovation Management,2014,1,1,article,primary,dependent variable,product/brand,1,0,value for money (customer rating); product performance (manager rating)
+S00986,K0986,Journal of Product Innovation Management,2014,1,19,article,secondary,dependent variable,firm,1,0,return on investment (accounting); operating margin
+S00987,K0987,Journal of Product Innovation Management,2014,2,161,article,secondary,dependent variable,firm,1,0,net sales; operating profit
+S00988,K0988,Journal of Product Innovation Management,2014,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); operating profit
+S00989,K0989,Journal of Product Innovation Management,2014,4,481,article,secondary,dependent variable,firm,1,0,return on assets; return on investment (accounting)
+S00990,K0990,Journal of Product Innovation Management,2014,5,641,article,secondary,dependent variable,industry,1,0,industry-level sales
+S00991,K0991,Journal of Product Innovation Management,2014,5,661,article,primary,dependent variable,product/brand,1,0,market share (value); new product sales share
+S00992,K0992,Journal of Product Innovation Management,2014,6,801,article,primary,dependent variable,firm,1,0,overall performance (rating)
+S00993,K0993,Journal of Product Innovation Management,2014,6,813,article,secondary,dependent variable,firm,1,0,profit growth; return on sales
+S00994,K0994,Journal of Product Innovation Management,2015,6,801,article,primary,dependent variable,firm,1,0,profitability (rating)
+S00995,K0995,Journal of Retailing,1979,2,161,article,primary,dependent variable,firm,1,0,sales growth
+S00996,K0996,Journal of Retailing,1981,1,1,article,secondary,dependent variable,firm,1,0,net income; return on assets
+S00997,K0997,Journal of Retailing,1984,3,321,article,primary,dependent variable,business unit,1,0,export performance satisfaction
+S00998,K0998,Journal of Retailing,1985,1,1,research note,primary,dependent variable,firm,1,0,export performance satisfaction
+S00999,K0999,Journal of Retailing,1988,3,321,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors; market share relative to largest competitor (rating)
+S01000,K1000,Journal of Retailing,1990,3,321,article,primary,dependent variable,business unit,1,0,customer retention relative to competitors; market share relative to largest competitor (rating)
+S01001,K1001,Journal of Retailing,1990,4,481,article,secondary,dependent variable,firm,1,0,channel performance
+S01002,K1002,Journal of Retailing,1991,2,161,article,primary,dependent variable,firm,1,0,return on assets; operating cash flow
+S01003,K1003,Journal of Retailing,1991,3,321,article,secondary,dependent variable,firm,1,0,return on assets
+S01004,K1004,Journal of Retailing,1993,1,1,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01005,K1005,Journal of Retailing,1994,4,481,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S01006,K1006,Journal of Retailing,1994,4,492,article,primary,dependent variable,firm,1,0,sales revenue (annual report); sales growth (annual % change)
+S01007,K1007,Journal of Retailing,1996,2,161,article,primary,dependent variable,business unit,1,0,return on sales (rating)
+S01008,K1008,Journal of Retailing,1996,2,179,article,primary and secondary,dependent variable,customer,1,0,online review volume
+S01009,K1009,Journal of Retailing,1997,2,161,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; export performance satisfaction
+S01010,K1010,Journal of Retailing,1998,1,1,article,secondary,dependent variable,industry,1,0,industry-level sales
+S01011,K1011,Journal of Retailing,1999,1,1,article,secondary,dependent variable,product/brand,1,0,unit sales growth; market share (volume)
+S01012,K1012,Journal of Retailing,1999,1,18,article,secondary,dependent variable,firm,1,0,return on investment (accounting)
+S01013,K1013,Journal of Retailing,2002,2,161,article,secondary,dependent variable,firm,1,0,return on assets; return on equity
+S01014,K1014,Journal of Retailing,2002,2,177,article,secondary,dependent variable,firm,1,0,return on investment (accounting); return on assets
+S01015,K1015,Journal of Retailing,2003,4,481,article,primary and secondary,dependent variable,business unit,1,0,profitability (rating)
+S01016,K1016,Journal of Retailing,2004,2,161,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating)
+S01017,K1017,Journal of Retailing,2004,4,481,article,primary,dependent variable,firm,1,0,return on sales; Tobin's q
+S01018,K1018,Journal of Retailing,2004,4,492,article,secondary,dependent variable,firm,1,0,attitudinal loyalty; net sales
+S01019,K1019,Journal of Retailing,2006,2,161,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); success in acquiring new customers
+S01020,K1020,Journal of Retailing,2008,2,161,article,primary,independent variable only,firm,1,0,sales growth
+S01021,K1021,Journal of Retailing,2008,3,321,article,secondary,dependent variable,firm,1,0,market share (value); return on sales
+S01022,K1022,Journal of Retailing,2008,4,481,article,primary,dependent variable,firm,1,0,revenue achievement
+S01023,K1023,Journal of Retailing,2010,2,161,article,primary,dependent variable,firm,1,0,gross margin
+S01024,K1024,Journal of Retailing,2011,4,481,article,primary,dependent variable,firm,1,0,attitudinal loyalty; profitability (rating)
+S01025,K1025,Journal of Retailing,2011,4,503,article,simulated,dependent variable,firm,1,0,simulated profits
+S01026,K1026,Journal of Retailing,2012,1,1,article,secondary,dependent variable,customer,1,0,churn rate (reversed)
+S01027,K1027,Journal of Retailing,2012,2,161,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S01028,K1028,Journal of Retailing,2012,2,171,article,secondary,dependent variable,firm,1,0,export performance satisfaction
+S01029,K1029,Journal of Retailing,2013,2,161,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); return on assets
+S01030,K1030,Journal of Retailing,2013,4,481,article,secondary,dependent variable,firm,1,0,total shareholder return
+S01031,K1031,Journal of Retailing,2013,4,491,article,secondary,dependent variable,firm,1,0,market share (volume); sales growth (annual % change)
+S01032,K1032,Journal of Retailing,2014,1,1,article,primary,dependent variable,firm,1,0,value for money (customer rating); overall profitability relative to competitors
+S01033,K1033,Journal of Retailing,2014,1,23,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01034,K1034,Journal of the Academy of Marketing Science,1980,1,1,article,primary,dependent variable,firm,1,0,ROA
+S01035,K1035,Journal of the Academy of Marketing Science,1981,3,321,article,primary,dependent variable,other,1,0,trade show performance
+S01036,K1036,Journal of the Academy of Marketing Science,1983,2,161,article,primary,dependent variable,other,1,0,trade show performance
+S01037,K1037,Journal of the Academy of Marketing Science,1984,3,321,article,secondary,dependent variable,firm,1,0,revenue per employee; operating profit
+S01038,K1038,Journal of the Academy of Marketing Science,1985,3,321,meta-analysis,secondary,dependent variable,firm,1,0,meta-analytic effect sizes
+S01039,K1039,Journal of the Academy of Marketing Science,1985,4,481,article,primary,independent variable only,firm,1,0,profitability (rating)
+S01040,K1040,Journal of the Academy of Marketing Science,1985,4,504,article,secondary,dependent variable,firm,1,0,revenue per employee; net income
+S01041,K1041,Journal of the Academy of Marketing Science,1986,4,481,article,simulated,dependent variable,firm,1,0,simulated profits
+S01042,K1042,Journal of the Academy of Marketing Science,1988,2,161,article,primary,dependent variable,firm,1,0,net sales; return on assets
+S01043,K1043,Journal of the Academy of Marketing Science,1988,4,481,article,primary,independent variable only,firm,1,0,sales growth
+S01044,K1044,Journal of the Academy of Marketing Science,1989,1,1,article,secondary,dependent variable,customer,1,0,customer satisfaction index (third-party survey)
+S01045,K1045,Journal of the Academy of Marketing Science,1989,2,161,article,primary,independent variable only,firm,1,0,sales growth
+S01046,K1046,Journal of the Academy of Marketing Science,1990,1,1,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01047,K1047,Journal of the Academy of Marketing Science,1990,2,161,review,none,dependent variable,firm,1,0,review of performance studies
+S01048,K1048,Journal of the Academy of Marketing Science,1991,2,161,article,primary,dependent variable,business unit,1,0,market share (volume); return on assets
+S01049,K1049,Journal of the Academy of Marketing Science,1991,3,321,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01050,K1050,Journal of the Academy of Marketing Science,1992,3,321,article,secondary,dependent variable,firm,1,0,market share (value); sales growth (annual % change)
+S01051,K1051,Journal of the Academy of Marketing Science,1993,2,161,article,primary,dependent variable,other,1,0,trade show performance
+S01052,K1052,Journal of the Academy of Marketing Science,1995,4,481,article,primary,dependent variable,product/brand,1,0,success in acquiring new customers; sales volume relative to competitors
+S01053,K1053,Journal of the Academy of Marketing Science,1995,4,491,article,secondary,dependent variable,product/brand,1,0,unit sales; market share (value)
+S01054,K1054,Journal of the Academy of Marketing Science,1996,2,161,article,primary,dependent variable,firm,1,0,profitability (rating); ROI relative to competitors
+S01055,K1055,Journal of the Academy of Marketing Science,1996,4,481,article,primary,dependent variable,firm,1,0,relationship performance
+S01056,K1056,Journal of the Academy of Marketing Science,1998,1,1,article,secondary,dependent variable,product/brand,1,0,new product sales share; patents granted
+S01057,K1057,Journal of the Academy of Marketing Science,1999,2,161,article,primary,dependent variable,business unit,1,0,perceived service quality; return on sales
+S01058,K1058,Journal of the Academy of Marketing Science,1999,3,321,article,primary,dependent variable,business unit,1,0,growth in sales volume (rating); sales growth relative to competitors
+S01059,K1059,Journal of the Academy of Marketing Science,2000,3,321,research note,primary,dependent variable,firm,1,0,market share (value); relative market share
+S01060,K1060,Journal of the Academy of Marketing Science,2000,4,481,article,secondary,dependent variable,firm,1,0,market share achievement
+S01061,K1061,Journal of the Academy of Marketing Science,2001,1,1,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01062,K1062,Journal of the Academy of Marketing Science,2001,1,21,article,primary,dependent variable,firm,1,0,growth in sales volume (rating); sales growth relative to competitors
+S01063,K1063,Journal of the Academy of Marketing Science,2001,2,161,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01064,K1064,Journal of the Academy of Marketing Science,2001,4,481,article,secondary,dependent variable,firm,1,0,operating profit
+S01065,K1065,Journal of the Academy of Marketing Science,2004,1,1,article,primary,dependent variable,product/brand,1,0,customer satisfaction index (third-party survey); market share (volume)
+S01066,K1066,Journal of the Academy of Marketing Science,2004,1,22,article,primary,dependent variable,business unit,1,0,ROI relative to competitors
+S01067,K1067,Journal of the Academy of Marketing Science,2004,1,42,article,secondary,dependent variable,firm,1,0,purchase frequency (panel data); sales revenue (annual report)
+S01068,K1068,Journal of the Academy of Marketing Science,2004,2,161,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); ROI relative to competitors
+S01069,K1069,Journal of the Academy of Marketing Science,2004,3,321,article,primary,dependent variable,other,1,0,store layout performance
+S01070,K1070,Journal of the Academy of Marketing Science,2005,1,1,article,primary,dependent variable,other,1,0,museum attendance
+S01071,K1071,Journal of the Academy of Marketing Science,2005,2,161,article,primary,dependent variable,business unit,1,0,profitability (rating)
+S01072,K1072,Journal of the Academy of Marketing Science,2005,2,170,article,secondary,dependent variable,firm,1,0,unit sales growth; market share achievement
+S01073,K1073,Journal of the Academy of Marketing Science,2005,4,481,article,primary,dependent variable,firm,1,0,customer-based brand equity scale; customer retention relative to competitors
+S01074,K1074,Journal of the Academy of Marketing Science,2006,1,1,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); return on assets
+S01075,K1075,Journal of the Academy of Marketing Science,2006,1,10,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating)
+S01076,K1076,Journal of the Academy of Marketing Science,2006,1,21,article,primary,dependent variable,product/brand,1,0,new product performance; innovation performance
+S01077,K1077,Journal of the Academy of Marketing Science,2006,1,37,article,secondary,dependent variable,firm,1,0,unit sales growth; market share (volume)
+S01078,K1078,Journal of the Academy of Marketing Science,2006,2,161,article,primary,dependent variable,firm,1,0,overall performance (rating)
+S01079,K1079,Journal of the Academy of Marketing Science,2006,2,174,article,primary,dependent variable,product/brand,1,0,customer retention rate (company records); sales volume (units)
+S01080,K1080,Journal of the Academy of Marketing Science,2006,3,321,article,primary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S01081,K1081,Journal of the Academy of Marketing Science,2006,3,341,article,primary,dependent variable,firm,1,0,perceived value; revenue per customer
+S01082,K1082,Journal of the Academy of Marketing Science,2006,4,481,article,primary,dependent variable,firm,1,0,overall satisfaction rating; sales revenue (self-reported)
+S01083,K1083,Journal of the Academy of Marketing Science,2007,1,1,article,primary,dependent variable,firm,1,0,overall satisfaction rating; customer-based brand equity scale
+S01084,K1084,Journal of the Academy of Marketing Science,2007,1,23,article,primary,dependent variable,firm,1,0,customer equity; return on assets
+S01085,K1085,Journal of the Academy of Marketing Science,2007,2,161,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; ROI relative to competitors
+S01086,K1086,Journal of the Academy of Marketing Science,2007,3,321,article,secondary,dependent variable,firm,1,0,brand value estimate (third-party valuation); net sales
+S01087,K1087,Journal of the Academy of Marketing Science,2007,3,333,article,primary,dependent variable,business unit,1,0,customer retention relative to competitors; market share achievement
+S01088,K1088,Journal of the Academy of Marketing Science,2007,4,481,article,secondary,dependent variable,firm,1,0,return on assets; return on sales
+S01089,K1089,Journal of the Academy of Marketing Science,2008,1,1,article,primary,dependent variable,firm,1,0,market share achievement; sales growth relative to competitors
+S01090,K1090,Journal of the Academy of Marketing Science,2008,1,11,research note,primary,dependent variable,business unit,1,0,success in acquiring new customers; sales revenue (self-reported)
+S01091,K1091,Journal of the Academy of Marketing Science,2008,3,321,article,secondary,dependent variable,firm,1,0,return on assets; Tobin's q
+S01092,K1092,Journal of the Academy of Marketing Science,2008,3,334,article,primary,dependent variable,business unit,1,0,customer satisfaction (multi-item scale); market share achievement
+S01093,K1093,Journal of the Academy of Marketing Science,2008,4,481,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); sales revenue (self-reported)
+S01094,K1094,Journal of the Academy of Marketing Science,2009,2,161,article,primary,dependent variable,customer,1,0,customer satisfaction (multi-item scale); success in acquiring new customers
+S01095,K1095,Journal of the Academy of Marketing Science,2009,2,184,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); value for money (customer rating)
+S01096,K1096,Journal of the Academy of Marketing Science,2009,3,321,article,secondary,dependent variable,firm,1,0,market share (volume); net sales
+S01097,K1097,Journal of the Academy of Marketing Science,2009,3,333,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; return on investment (rating)
+S01098,K1098,Journal of the Academy of Marketing Science,2009,3,342,article,secondary,dependent variable,product/brand,1,0,unit sales; credit rating
+S01099,K1099,Journal of the Academy of Marketing Science,2009,3,359,article,secondary,dependent variable,firm,1,0,reputation ranking score
+S01100,K1100,Journal of the Academy of Marketing Science,2009,4,481,article,primary,dependent variable,business unit,1,0,SG&A to sales
+S01101,K1101,Journal of the Academy of Marketing Science,2010,1,1,article,primary,dependent variable,firm,1,0,sales growth (annual % change); return on equity
+S01102,K1102,Journal of the Academy of Marketing Science,2010,1,12,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); operating profit
+S01103,K1103,Journal of the Academy of Marketing Science,2010,2,161,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); market share (value)
+S01104,K1104,Journal of the Academy of Marketing Science,2010,2,171,article,secondary,dependent variable,customer,1,0,customer lifetime value (model-based)
+S01105,K1105,Journal of the Academy of Marketing Science,2010,2,180,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S01106,K1106,Journal of the Academy of Marketing Science,2010,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change)
+S01107,K1107,Journal of the Academy of Marketing Science,2010,3,339,article,primary,dependent variable,business unit,1,0,net income; return on investment (accounting)
+S01108,K1108,Journal of the Academy of Marketing Science,2010,3,359,article,primary,dependent variable,business unit,1,0,profitability (rating)
+S01109,K1109,Journal of the Academy of Marketing Science,2010,4,481,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); churn rate (reversed)
+S01110,K1110,Journal of the Academy of Marketing Science,2010,4,501,article,primary,dependent variable,firm,1,0,market share growth (rating); product advantage
+S01111,K1111,Journal of the Academy of Marketing Science,2010,4,519,article,secondary,dependent variable,firm,1,0,operating profit
+S01112,K1112,Journal of the Academy of Marketing Science,2010,4,539,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S01113,K1113,Journal of the Academy of Marketing Science,2011,1,1,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors
+S01114,K1114,Journal of the Academy of Marketing Science,2011,1,23,article,secondary,dependent variable,firm,1,0,net income
+S01115,K1115,Journal of the Academy of Marketing Science,2011,1,38,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); channel performance
+S01116,K1116,Journal of the Academy of Marketing Science,2011,2,161,article,secondary,dependent variable,firm,1,0,change in market share
+S01117,K1117,Journal of the Academy of Marketing Science,2011,3,321,article,secondary,dependent variable,firm,1,0,return on sales; Tobin's q
+S01118,K1118,Journal of the Academy of Marketing Science,2011,3,334,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); profitability (rating)
+S01119,K1119,Journal of the Academy of Marketing Science,2011,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01120,K1120,Journal of the Academy of Marketing Science,2011,4,500,article,secondary,dependent variable,product/brand,1,0,unit sales; market share (volume)
+S01121,K1121,Journal of the Academy of Marketing Science,2012,1,1,article,primary,dependent variable,firm,1,0,sales penetration
+S01122,K1122,Journal of the Academy of Marketing Science,2012,1,20,article,primary,independent variable only,firm,1,0,market share
+S01123,K1123,Journal of the Academy of Marketing Science,2012,2,161,article,secondary,dependent variable,firm,1,0,net sales; net income
+S01124,K1124,Journal of the Academy of Marketing Science,2012,3,321,article,primary,dependent variable,business unit,1,0,customer retention relative to competitors; market share achievement
+S01125,K1125,Journal of the Academy of Marketing Science,2012,3,340,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S01126,K1126,Journal of the Academy of Marketing Science,2012,3,362,article,primary,dependent variable,product/brand,1,0,success in acquiring new customers; market share relative to largest competitor (rating)
+S01127,K1127,Journal of the Academy of Marketing Science,2012,4,481,article,primary,dependent variable,firm,1,0,change in market share; sales growth (annual % change)
+S01128,K1128,Journal of the Academy of Marketing Science,2012,4,504,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); new customers acquired (company records)
+S01129,K1129,Journal of the Academy of Marketing Science,2012,4,515,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; success in acquiring new customers
+S01130,K1130,Journal of the Academy of Marketing Science,2012,4,537,article,primary,dependent variable,firm,1,0,sales growth relative to competitors
+S01131,K1131,Journal of the Academy of Marketing Science,2013,1,1,article,primary,dependent variable,firm,1,0,market share achievement
+S01132,K1132,Journal of the Academy of Marketing Science,2013,2,161,article,primary,dependent variable,firm,1,0,market share achievement; overall performance (rating)
+S01133,K1133,Journal of the Academy of Marketing Science,2013,2,183,article,primary,dependent variable,firm,1,0,export performance satisfaction
+S01134,K1134,Journal of the Academy of Marketing Science,2013,3,321,article,primary,dependent variable,firm,1,0,customer loyalty (self-reported behaviour); market share relative to largest competitor (rating)
+S01135,K1135,Journal of the Academy of Marketing Science,2013,3,343,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); sales growth relative to competitors
+S01136,K1136,Journal of the Academy of Marketing Science,2013,3,362,article,primary,dependent variable,firm,1,0,gross margin
+S01137,K1137,Journal of the Academy of Marketing Science,2013,3,375,article,primary,dependent variable,business unit,1,0,business growth (rating)
+S01138,K1138,Journal of the Academy of Marketing Science,2013,3,396,article,secondary,dependent variable,firm,1,0,return on assets; net sales
+S01139,K1139,Journal of the Academy of Marketing Science,2013,4,481,article,primary,dependent variable,firm,1,0,cost reduction achieved; cost efficiency
+S01140,K1140,Journal of the Academy of Marketing Science,2013,4,490,research note,primary,dependent variable,firm,1,0,overall profitability relative to competitors; financial performance (rating)
+S01141,K1141,Journal of the Academy of Marketing Science,2014,2,161,article,primary,dependent variable,firm,1,0,market share relative to largest competitor (rating); new product development output
+S01142,K1142,Journal of the Academy of Marketing Science,2014,3,321,research note,secondary,dependent variable,firm,1,0,net sales; profit growth
+S01143,K1143,Journal of the Academy of Marketing Science,2014,3,337,article,primary,dependent variable,firm,1,0,sales growth relative to competitors; profit margin relative to competitors
+S01144,K1144,Journal of the Academy of Marketing Science,2014,3,348,article,secondary,dependent variable,firm,1,0,net sales; operating profit
+S01145,K1145,Journal of the Academy of Marketing Science,2014,3,368,article,primary,dependent variable,firm,1,0,market share achievement; corporate image (rating)
+S01146,K1146,Journal of the Academy of Marketing Science,2014,4,481,article,primary,dependent variable,business unit,1,0,return on investment (rating)
+S01147,K1147,Journal of the Academy of Marketing Science,2014,4,501,article,primary,dependent variable,business unit,1,0,word of mouth (customer survey); market share achievement
+S01148,K1148,Journal of the Academy of Marketing Science,2014,4,511,article,primary,dependent variable,firm,1,0,overall performance relative to objectives; business growth (rating)
+S01149,K1149,Management Science,1983,1,1,article,secondary,dependent variable,firm,1,0,net income; operating cash flow
+S01150,K1150,Management Science,1988,12,1761,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01151,K1151,Management Science,1989,12,1761,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); market share growth (rating)
+S01152,K1152,Management Science,1990,5,641,article,secondary,dependent variable,firm,1,0,return on sales; operating cash flow
+S01153,K1153,Management Science,1990,9,1281,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); operating margin
+S01154,K1154,Management Science,1991,11,1601,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors
+S01155,K1155,Management Science,1992,11,1601,article,simulated,dependent variable,firm,1,0,simulated profits
+S01156,K1156,Management Science,1996,1,1,article,secondary,dependent variable,firm,1,0,net sales; net income
+S01157,K1157,Management Science,1998,3,321,article,primary,dependent variable,business unit,1,0,revenue per employee; profit growth
+S01158,K1158,Management Science,1998,5,641,article,secondary,dependent variable,firm,1,0,gross margin; total shareholder return
+S01159,K1159,Management Science,1999,2,161,article,secondary,dependent variable,firm,1,0,churn rate (reversed); market share (volume)
+S01160,K1160,Management Science,1999,8,1121,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); churn rate (reversed)
+S01161,K1161,Management Science,2001,7,961,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); return on assets
+S01162,K1162,Management Science,2001,7,973,article,primary,dependent variable,firm,1,0,overall profitability relative to competitors; return on investment (rating)
+S01163,K1163,Management Science,2001,9,1281,article,primary,dependent variable,business unit,1,0,market share (value); revenue per employee
+S01164,K1164,Management Science,2002,12,1761,article,primary,dependent variable,firm,1,0,export performance satisfaction
+S01165,K1165,Management Science,2003,4,481,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01166,K1166,Management Science,2003,5,641,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating); product advantage
+S01167,K1167,Management Science,2004,3,321,article,primary,dependent variable,firm,1,0,overall satisfaction rating; profitability (rating)
+S01168,K1168,Management Science,2004,7,961,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); economic value added
+S01169,K1169,Management Science,2005,1,1,article,primary,dependent variable,customer,1,0,customer loyalty (self-reported behaviour); customer complaints (manager rating)
+S01170,K1170,Management Science,2005,2,161,article,secondary,dependent variable,firm,1,0,return on equity; market-to-book ratio
+S01171,K1171,Management Science,2007,2,161,article,primary,dependent variable,business unit,1,0,sales revenue (self-reported); profitability (rating)
+S01172,K1172,Management Science,2007,6,801,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); sales growth (annual % change)
+S01173,K1173,Management Science,2007,6,815,article,secondary,dependent variable,firm,1,0,net sales
+S01174,K1174,Management Science,2007,8,1121,article,primary,dependent variable,business unit,1,0,market share achievement; sales growth relative to competitors
+S01175,K1175,Management Science,2009,4,481,article,secondary,dependent variable,firm,1,0,customer lifetime value (model-based); operating profit
+S01176,K1176,Management Science,2009,6,801,article,secondary,dependent variable,firm,1,0,sales penetration; market share (volume)
+S01177,K1177,Management Science,2011,12,1761,article,secondary,dependent variable,firm,1,0,return on investment (accounting); gross margin
+S01178,K1178,Management Science,2012,4,481,article,primary,dependent variable,firm,1,0,overall satisfaction rating; brand awareness
+S01179,K1179,Management Science,2014,8,1121,article,secondary,dependent variable,firm,1,0,market share (volume); patents granted
+S01180,K1180,Management Science,2014,11,1601,article,primary and secondary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); product performance (manager rating)
+S01181,K1181,Marketing Science,1980,3,321,article,primary,dependent variable,firm,1,0,profitability (rating)
+S01182,K1182,Marketing Science,1982,4,481,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S01183,K1183,Marketing Science,1984,3,321,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01184,K1184,Marketing Science,1984,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01185,K1185,Marketing Science,1985,1,1,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01186,K1186,Marketing Science,1986,1,1,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01187,K1187,Marketing Science,1986,1,21,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01188,K1188,Marketing Science,1988,4,481,article,secondary,dependent variable,firm,1,0,return on capital employed
+S01189,K1189,Marketing Science,1989,3,321,article,secondary,dependent variable,firm,1,0,export intensity
+S01190,K1190,Marketing Science,1989,4,481,article,secondary,dependent variable,firm,1,0,return on assets
+S01191,K1191,Marketing Science,1990,4,481,article,primary,independent variable only,firm,1,0,profitability (rating)
+S01192,K1192,Marketing Science,1991,1,1,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01193,K1193,Marketing Science,1991,3,321,article,primary,dependent variable,firm,1,0,market share (volume); operating profit
+S01194,K1194,Marketing Science,1991,3,336,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01195,K1195,Marketing Science,1992,2,161,article,secondary,dependent variable,product/brand,1,0,unit sales
+S01196,K1196,Marketing Science,1992,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01197,K1197,Marketing Science,1992,4,500,article,primary,dependent variable,firm,1,0,product advantage
+S01198,K1198,Marketing Science,1992,4,510,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S01199,K1199,Marketing Science,1993,1,1,article,primary,dependent variable,product/brand,1,0,sales volume relative to competitors
+S01200,K1200,Marketing Science,1994,2,161,article,secondary,dependent variable,firm,1,0,market share (volume)
+S01201,K1201,Marketing Science,1997,1,1,article,secondary,dependent variable,firm,1,0,net income; return on assets
+S01202,K1202,Marketing Science,1997,2,161,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S01203,K1203,Marketing Science,1998,1,1,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S01204,K1204,Marketing Science,1998,1,23,article,primary,dependent variable,other,1,0,charitable donations received
+S01205,K1205,Marketing Science,1998,4,481,article,primary,dependent variable,firm,1,0,net income; gross margin
+S01206,K1206,Marketing Science,1999,1,1,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01207,K1207,Marketing Science,1999,3,321,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01208,K1208,Marketing Science,1999,3,340,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
+S01209,K1209,Marketing Science,2000,2,161,article,secondary,dependent variable,product/brand,1,0,customer retention rate (company records); sales volume (units)
+S01210,K1210,Marketing Science,2001,1,1,article,primary,dependent variable,firm,1,0,customer satisfaction (multi-item scale); customer loyalty (self-reported behaviour)
+S01211,K1211,Marketing Science,2001,3,321,article,primary,dependent variable,firm,1,0,new customers acquired (company records); customer retention rate (company records)
+S01212,K1212,Marketing Science,2001,3,344,article,secondary,dependent variable,firm,1,0,return on investment (accounting); return on assets
+S01213,K1213,Marketing Science,2002,1,1,article,none,dependent variable,firm,1,0,conceptual framework; no data
+S01214,K1214,Marketing Science,2002,2,161,article,primary,independent variable only,firm,1,0,ROA
+S01215,K1215,Marketing Science,2002,3,321,review,none,dependent variable,firm,1,0,review of performance studies
+S01216,K1216,Marketing Science,2003,2,161,research note,secondary,dependent variable,firm,1,0,market share (volume); sales growth (annual % change)
+S01217,K1217,Marketing Science,2005,1,1,article,primary,dependent variable,customer,1,0,perceived value
+S01218,K1218,Marketing Science,2005,3,321,article,primary,dependent variable,firm,1,0,sales revenue (self-reported); ROI relative to competitors
+S01219,K1219,Marketing Science,2005,4,481,article,primary,dependent variable,customer,1,0,value of customer base (manager rating)
+S01220,K1220,Marketing Science,2005,4,495,article,secondary,dependent variable,firm,1,0,operating profit; return on assets
+S01221,K1221,Marketing Science,2006,1,1,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01222,K1222,Marketing Science,2006,2,161,article,secondary,dependent variable,customer,1,0,churn rate (reversed)
+S01223,K1223,Marketing Science,2006,4,481,article,primary,dependent variable,business unit,1,0,market share relative to largest competitor (rating)
+S01224,K1224,Marketing Science,2007,1,1,article,primary,dependent variable,firm,1,0,overall performance relative to objectives; business growth (rating)
+S01225,K1225,Marketing Science,2007,1,23,article,secondary,dependent variable,industry,1,0,industry-level sales
+S01226,K1226,Marketing Science,2008,2,161,article,secondary,dependent variable,firm,1,0,market value of equity
+S01227,K1227,Marketing Science,2008,2,172,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S01228,K1228,Marketing Science,2008,4,481,article,secondary,dependent variable,firm,1,0,return on investment (accounting)
+S01229,K1229,Marketing Science,2009,1,1,article,secondary,dependent variable,firm,1,0,customer satisfaction index (third-party survey); revenue per employee
+S01230,K1230,Marketing Science,2009,1,21,article,primary,dependent variable,firm,1,0,export intensity
+S01231,K1231,Marketing Science,2009,2,161,article,primary,dependent variable,business unit,1,0,satisfaction relative to competitors; sales revenue (self-reported)
+S01232,K1232,Marketing Science,2009,3,321,article,primary,dependent variable,firm,1,0,net income; return on assets
+S01233,K1233,Marketing Science,2009,3,330,article,secondary,dependent variable,firm,1,0,return on assets
+S01234,K1234,Marketing Science,2009,4,481,article,secondary,dependent variable,product/brand,1,0,new product sales share
+S01235,K1235,Marketing Science,2009,4,495,article,secondary,dependent variable,firm,1,0,market value of equity
+S01236,K1236,Marketing Science,2009,4,506,article,secondary,dependent variable,customer,1,0,customer satisfaction (multi-item scale)
+S01237,K1237,Marketing Science,2010,1,1,research note,secondary,dependent variable,firm,1,0,customer equity; return on assets
+S01238,K1238,Marketing Science,2010,1,13,article,secondary,dependent variable,firm,1,0,return on assets
+S01239,K1239,Marketing Science,2010,1,23,article,secondary,dependent variable,firm,1,0,long-run abnormal stock return
+S01240,K1240,Marketing Science,2010,1,36,article,secondary,dependent variable,firm,1,0,return on equity
+S01241,K1241,Marketing Science,2010,2,161,article,secondary,dependent variable,customer,1,0,customer profitability (CRM data)
+S01242,K1242,Marketing Science,2010,2,172,article,secondary,dependent variable,firm,1,0,commitment to the brand; referrals recorded
+S01243,K1243,Marketing Science,2010,3,321,article,secondary,dependent variable,firm,1,0,operating cash flow
+S01244,K1244,Marketing Science,2010,4,481,article,secondary,dependent variable,firm,1,0,profit growth
+S01245,K1245,Marketing Science,2010,4,501,article,secondary,dependent variable,firm,1,0,market share (value); return on sales
+S01246,K1246,Marketing Science,2010,4,519,article,primary,dependent variable,salesperson,1,0,salesperson performance
+S01247,K1247,Marketing Science,2011,1,1,research note,secondary,dependent variable,product/brand,1,0,sales volume (units); sales revenue (annual report)
+S01248,K1248,Marketing Science,2011,3,321,article,secondary,dependent variable,product/brand,1,0,unit sales; sales growth (annual % change)
+S01249,K1249,Marketing Science,2011,4,481,article,primary,independent variable only,firm,1,0,sales growth
+S01250,K1250,Marketing Science,2012,3,321,article,secondary,dependent variable,firm,1,0,sales growth (annual % change); operating profit
+S01251,K1251,Marketing Science,2012,3,340,article,secondary,dependent variable,firm,1,0,firm survival
+S01252,K1252,Marketing Science,2013,1,1,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
+S01253,K1253,Marketing Science,2013,1,17,article,secondary,dependent variable,firm,1,0,systematic risk (beta)
+S01254,K1254,Marketing Science,2013,2,161,article,secondary,dependent variable,firm,1,0,perceived value; commitment to the brand
+S01255,K1255,Marketing Science,2013,3,321,article,secondary,dependent variable,firm,1,0,sales revenue (annual report)
+S01256,K1256,Marketing Science,2013,3,330,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
+S01257,K1257,Marketing Science,2013,4,481,article,secondary,dependent variable,product/brand,1,0,unit sales; sales revenue (annual report)
+S01258,K1258,Marketing Science,2014,1,1,article,primary,dependent variable,firm,1,0,business growth (rating)
+S01259,K1259,Marketing Science,2014,1,14,article,secondary,dependent variable,firm,1,0,cumulative abnormal return (event window)
+S01260,K1260,Marketing Science,2014,1,36,article,primary,dependent variable,firm,1,0,sales revenue (self-reported)
+S01261,K1261,Marketing Science,2014,2,161,article,secondary,dependent variable,firm,1,0,systematic risk (beta)
+S01262,K1262,Marketing Science,2014,3,321,article,secondary,dependent variable,firm,1,0,market share (value)
+S01263,K1263,Marketing Science,2015,1,1,article,primary,dependent variable,firm,1,0,ROA
+S01264,K1264,Marketing Science,2015,4,481,article,primary,dependent variable,firm,1,0,ROA
+S01265,K1265,J. Business Research,1999,6,801,research note,primary and secondary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
+S01266,K1266,J. Personal Selling and Sales Mgmt,2007,1,1,article,primary,dependent variable,firm,1,0,satisfaction relative to competitors; channel performance
+S01267,K1267,J. Product Innovation Mgmt,2006,2,188,article,primary,dependent variable,product/brand,1,0,share of distribution (rating); speed to market (rating)
+S01268,K1268,J. of Marketing,1998,2,161,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; profit margin relative to competitors
+S01269,K1269,Jnl of Business Research,2011,2,173,article,primary,dependent variable,export venture,1,0,market share achievement; sales revenue (self-reported)
+S01270,K1270,MARKETING SCIENCE,2010,1,1,research note,secondary,dependent variable,firm,1,0,customer equity; return on assets

@@ -1,0 +1,85 @@
+country,retailer_no,retailer_name,format,sells_private_label
+DE,1,DE banner 1,supermarket,1
+DE,2,DE banner 2,discounter,1
+DE,3,DE banner 3,hypermarket,1
+DE,4,DE banner 4,supermarket,1
+DE,5,DE banner 5,discounter,1
+DE,6,DE banner 6,online,0
+DE,7,All other outlets,other outlets,0
+AT,1,AT banner 1,supermarket,1
+AT,2,AT banner 2,discounter,1
+AT,3,AT banner 3,hypermarket,1
+AT,4,AT banner 4,supermarket,1
+AT,5,AT banner 5,discounter,1
+AT,6,AT banner 6,online,0
+AT,7,All other outlets,other outlets,0
+GB,1,GB banner 1,supermarket,1
+GB,2,GB banner 2,discounter,1
+GB,3,GB banner 3,hypermarket,1
+GB,4,GB banner 4,supermarket,1
+GB,5,GB banner 5,discounter,1
+GB,6,GB banner 6,online,0
+GB,7,All other outlets,other outlets,0
+IE,1,IE banner 1,supermarket,1
+IE,2,IE banner 2,discounter,1
+IE,3,IE banner 3,hypermarket,1
+IE,4,IE banner 4,supermarket,1
+IE,5,IE banner 5,discounter,1
+IE,6,IE banner 6,online,0
+IE,7,All other outlets,other outlets,0
+PL,1,PL banner 1,discounter,1
+PL,2,PL banner 2,hypermarket,1
+PL,3,PL banner 3,supermarket,1
+PL,4,PL banner 4,discounter,1
+PL,5,PL banner 5,supermarket,1
+PL,6,PL banner 6,convenience,1
+PL,7,All other outlets,other outlets,0
+CZ,1,CZ banner 1,discounter,1
+CZ,2,CZ banner 2,hypermarket,1
+CZ,3,CZ banner 3,supermarket,1
+CZ,4,CZ banner 4,discounter,1
+CZ,5,CZ banner 5,supermarket,1
+CZ,6,CZ banner 6,convenience,1
+CZ,7,All other outlets,other outlets,0
+VN,1,VN banner 1,hypermarket,1
+VN,2,VN banner 2,convenience,1
+VN,3,VN banner 3,supermarket,1
+VN,4,VN banner 4,supermarket,1
+VN,5,VN banner 5,hypermarket,1
+VN,6,VN banner 6,online,0
+VN,7,All other outlets,other outlets,0
+TH,1,TH banner 1,hypermarket,1
+TH,2,TH banner 2,convenience,1
+TH,3,TH banner 3,supermarket,1
+TH,4,TH banner 4,supermarket,1
+TH,5,TH banner 5,hypermarket,1
+TH,6,TH banner 6,online,0
+TH,7,All other outlets,other outlets,0
+CL,1,CL banner 1,hypermarket,1
+CL,2,CL banner 2,supermarket,1
+CL,3,CL banner 3,supermarket,1
+CL,4,CL banner 4,discounter,1
+CL,5,CL banner 5,convenience,1
+CL,6,CL banner 6,online,0
+CL,7,All other outlets,other outlets,0
+PE,1,PE banner 1,hypermarket,1
+PE,2,PE banner 2,supermarket,1
+PE,3,PE banner 3,supermarket,1
+PE,4,PE banner 4,discounter,1
+PE,5,PE banner 5,convenience,1
+PE,6,PE banner 6,online,0
+PE,7,All other outlets,other outlets,0
+MX,1,MX banner 1,hypermarket,1
+MX,2,MX banner 2,supermarket,1
+MX,3,MX banner 3,supermarket,1
+MX,4,MX banner 4,hypermarket,1
+MX,5,MX banner 5,discounter,1
+MX,6,MX banner 6,online,0
+MX,7,All other outlets,other outlets,0
+US,1,US banner 1,hypermarket,1
+US,2,US banner 2,supermarket,1
+US,3,US banner 3,supermarket,1
+US,4,US banner 4,hypermarket,1
+US,5,US banner 5,discounter,1
+US,6,US banner 6,online,0
+US,7,All other outlets,other outlets,0

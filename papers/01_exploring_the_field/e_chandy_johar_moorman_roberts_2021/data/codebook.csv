@@ -1,0 +1,44 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+jm_board_survey.csv,response_id,Synthetic response identifier (in order of submission),,identifier/code,47,0,,,,,47 distinct (R01 … R47)
+jm_board_survey.csv,submitted_at,Time the record was submitted,YYYY-MM-DD HH:MM,date,47,0,,,,,2021-02-05 09:00 to 2021-02-22 16:33
+jm_board_survey.csv,status,Record status in the export,complete / partial (stopped after the first question) / preview (administrator's test run),text,47,0,,,,,"3 distinct; most common: complete (44), partial (2), preview (1)"
+jm_board_survey.csv,role,Board role (missing for the preview run),Associate Editor / Advisory Board,text,47,1,,,,,"2 distinct; most common: Associate Editor (35), Advisory Board (11)"
+jm_board_survey.csv,q1_importance,Importance of better-world research for the marketing discipline (wording paraphrased),1-7 (higher = more important; anchors assumed),integer,47,0,6.297872340425532,1.0407959666612456,3.0,7.0,"mean 6.298, sd 1.041, range [3, 7]"
+jm_board_survey.csv,q2_degree_addressed,Extent to which marketing research has covered better-world topics so far (wording paraphrased),1-7 (higher = more; anchors assumed),integer,47,2,3.3333333333333335,1.1870513506545997,1.0,6.0,"mean 3.333, sd 1.187, range [1, 6]"
+jm_board_survey.csv,q3_effectiveness,How well marketing research has dealt with better-world topics so far (wording paraphrased),1-7 (higher = better; anchors assumed),integer,47,2,3.488888888888889,1.1205157542647741,1.0,6.0,"mean 3.489, sd 1.121, range [1, 6]"
+jm_board_survey.csv,left_comment,Respondent wrote an open-ended comment,0/1,binary 0/1,47,0,,,,,share = 1: 0.489
+jm_board_survey.csv,comment_mapping,Comment: better-world topics do not fit marketing's usual concepts,0/1,binary 0/1,47,0,,,,,share = 1: 0.128
+jm_board_survey.csv,comment_value_laden,Comment: such work is driven by values more than by science,0/1,binary 0/1,47,0,,,,,share = 1: 0.043
+jm_board_survey.csv,comment_rigor,Comment: such work is seen as less rigorous,0/1,binary 0/1,47,0,,,,,share = 1: 0.128
+jm_board_survey.csv,comment_difficult_junior,"Comment: such work is hard to do, above all early in a career",0/1,binary 0/1,47,0,,,,,share = 1: 0.191
+jm_board_survey.csv,comment_niche_journals,Comment: such work is placed only in specialised journals,0/1,binary 0/1,47,0,,,,,share = 1: 0.149
+documents.csv,doc_id,"Synthetic document identifier (S = submission, U = UN report, T = textbook chapter)",,identifier/code,446,0,,,,,446 distinct (S001 … U184)
+documents.csv,corpus,Corpus,BMBW submission / UN SDG report / Textbook chapter,text,446,0,,,,,"3 distinct; most common: BMBW submission (240), UN SDG report (184), Textbook chapter (22)"
+documents.csv,submission_status,Status in the submission system (submissions only),submitted / withdrawn,text,446,206,,,,,"2 distinct; most common: submitted (239), withdrawn (1)"
+documents.csv,primary_topic,Submission's primary topic (submissions only; assumed categories),,text,446,206,,,,,"8 distinct; most common: Sustainability and climate (50), Prosocial behavior and giving (39), Poverty and development (39)"
+documents.csv,primary_method,Submission's primary method (submissions only; assumed categories),,text,446,206,,,,,"6 distinct; most common: Lab or online experiments (87), Archival or secondary data (43), Field experiment (37)"
+documents.csv,context_region,Where the submission's data come from (submissions only),,text,446,206,,,,,"5 distinct; most common: United States or Canada (117), Emerging markets (45), Europe (34)"
+documents.csv,sdg_goal,"Sustainable Development Goal addressed; missing for submissions, textbook and multi-goal reports",1-17,integer,446,304,8.76056338028169,5.011942584934294,1.0,17.0,"mean 8.761, sd 5.012, range [1, 17]"
+documents.csv,publication_year,"Publication year (UN reports, textbook)",,integer,446,240,2017.495145631068,2.3201084348408894,2012.0,2020.0,"mean 2,017.5, sd 2.32, range [2,012, 2,020]"
+documents.csv,chapter_number,Textbook chapter number,,integer,446,424,11.5,6.493586579592718,1.0,22.0,"mean 11.5, sd 6.494, range [1, 22]"
+documents.csv,pages,Length of the UN report,pages,integer,446,262,40.16304347826087,35.79091595647649,4.0,203.0,"mean 40.163, sd 35.791, range [4, 203]"
+documents.csv,n_tokens_clean,"Tokens after cleaning (stop words removed), all words, not only the terms in document_term_counts.csv",tokens,integer,446,0,7772.742152466368,4705.8108729067635,568.0,43222.0,"mean 7,772.7, sd 4,705.8, range [568, 43,222]"
+documents.csv,sdg_scope,Whether a UN report addresses one goal or several,single goal / several goals,text,446,262,,,,,"2 distinct; most common: single goal (142), several goals (42)"
+document_term_counts.csv,doc_id,Document identifier (links documents.csv),,identifier/code,158368,0,,,,,446 distinct (S001 … U184)
+document_term_counts.csv,term,Cleaned word (surface form),,identifier/code,158368,0,,,,,390 distinct (access … youth)
+document_term_counts.csv,count,Number of occurrences in the document,count,integer,158368,0,9.804196554859567,12.640799043954587,1.0,473.0,"mean 9.804, sd 12.641, range [1, 473]"
+term_vectors.csv,term,Cleaned word (surface form; links document_term_counts.csv),,identifier/code,39000,0,,,,,390 distinct (access … youth)
+term_vectors.csv,dim,Embedding dimension,1-100,identifier/code,39000,0,,,,,100 distinct (1 … 100)
+term_vectors.csv,value,Coordinate of the term on the dimension,,float,39000,0,-0.0033625333333333336,0.3950354582574755,-1.8875,1.5777,"mean -0.003, sd 0.395, range [-1.887, 1.578]"
+term_coding.csv,term,Cleaned word (surface form),,identifier/code,390,0,,,,,390 distinct (access … youth)
+term_coding.csv,word_class,Word class,stakeholder / activity / outcome / topic / method / concept / boilerplate / general,text,390,0,,,,,"8 distinct; most common: activity (91), stakeholder (71), topic (68)"
+submission_coding.csv,doc_id,Submission identifier (links documents.csv),,identifier/code,478,0,,,,,239 distinct (S002 … S240)
+submission_coding.csv,coder,Coder,A / B,identifier/code,478,0,,,,,2 distinct (A … B)
+submission_coding.csv,marketer_outcome,Long-run outcome of the studied marketing action for the marketer,good / bad / unclear,text,478,0,,,,,"3 distinct; most common: good (308), bad (155), unclear (15)"
+submission_coding.csv,society_outcome,Long-run outcome of the studied marketing action for society,good / bad / unclear,text,478,0,,,,,"3 distinct; most common: good (312), bad (146), unclear (20)"
+answer_key_documents.csv,doc_id,Document identifier,,identifier/code,446,0,,,,,446 distinct (S001 … U184)
+answer_key_documents.csv,discourse_tilt,Latent position from marketing (negative) to development (positive) language,,float,446,0,-0.053606950672645794,0.5165835970035757,-0.7992,0.8218,"mean -0.054, sd 0.517, range [-0.799, 0.822]"
+answer_key_documents.csv,topic_tilt,Latent position from people/health (negative) to environment/economy (positive) topics,,float,446,0,-0.030486995515695076,0.8154209056699103,-2.8696,3.4615,"mean -0.03, sd 0.815, range [-2.87, 3.462]"
+answer_key_documents.csv,boundary_document,Written in the other corpus's register on purpose,0/1,binary 0/1,446,0,,,,,share = 1: 0.009
+answer_key_documents.csv,resubmitted_as,For the withdrawn earlier version: the manuscript it was resubmitted as,,text,446,445,,,,,1 distinct; most common: S007 (1)
+answer_key_documents.csv,true_table1_cell,True Table 1 cell (submissions only),Win-Win / Win-Lose / Lose-Win / Lose-Lose,text,446,207,,,,,"4 distinct; most common: Win-Win (123), Lose-Win (50), Win-Lose (42)"

@@ -1,0 +1,1751 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rutz &amp; Watson (2019): Endogeneity and Marketing Strategy Research · EMS</title>
+<meta name="description" content="Rutz &amp; Watson (2019): Endogeneity and Marketing Strategy Research. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Rutz &amp; Watson (2019)</nav>
+<article class="content">
+<h1>Rutz &amp; Watson (2019): Endogeneity and Marketing Strategy Research</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/01_exploring_the_field/a_rutz_watson_2019/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/01_exploring_the_field/a_rutz_watson_2019" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Rutz, O. J., &amp; Watson, G. F., IV (2019). Endogeneity and marketing strategy research: An overview. <em>Journal of the Academy of Marketing Science, 47</em>, 479–498. <a href="https://doi.org/10.1007/s11747-019-00630-4" target="_blank" rel="noopener">https://doi.org/10.1007/s11747-019-00630-4</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Exploring the Field of Marketing Strategy (Sessions 1–2)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Conceptual (operationalisation dataset)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>None: a methods review. Its one figure counts journal articles by journal and year. Here: firm-fiscal year (panel), firm (loyalty-programme decision), geo-week (experiment), Web of Science record (Fig. 1)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>15 CSV files, 116,461 rows in total: 13 raw files plus 2 answer keys (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>This is an operationalisation dataset, not a reconstruction.</strong> The paper reviews methods and analyses no firm data; the only numbers it reports are the article counts in Fig. 1. We therefore built:</p>
+<ul>
+<li>the raw search export behind Fig. 1;</li>
+<li>a firm-year panel for the paper's own running example (does online advertising raise sales?), generated from a <strong>known</strong> data-generating process (DGP);</li>
+<li>a loyalty-programme launch decision with self-selection;</li>
+<li>a geo field experiment.</li>
+</ul>
+<p>Every source of endogeneity in the paper's Table 1 and every remedy in its Tables 2–3 has a file and a column you can try it on. The true parameters are in <code>true_parameters.csv</code>, so you can grade each estimator against the truth.</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrased, with pointers so you have to open the paper:</p>
+<ul>
+<li><strong>The only data in the paper (Fig. 1, p. 480):</strong>
+<ul>
+<li><em>Source and search.</em> Web of Science, articles in six journals (<em>Marketing Science</em>, <em>JMR</em>, <em>JM</em>, <em>JCR</em>, <em>Journal of Retailing</em>, <em>JAMS</em>), 1997–2017.</li>
+<li><em>Terms.</em> Seven keywords: endogeneity, instrumental variable, latent instrumental variable, control function, structural model, field experiment and copula. Articles that use &quot;structural equation model&quot; are excluded.</li>
+<li><em>Panels.</em> Panel a stacks the counts by journal. Panel b sets them against all articles in the journals, on a log scale.</li>
+<li><em>Claim.</em> The abstract and p. 479 say mentions rose five-fold but remain a small share of all research. The text says &quot;top four journals&quot;; the figure has six.</li>
+</ul>
+</li>
+<li><strong>The running example (pp. 482–484):</strong> a hypothetical researcher relates a firm's sales (y) to its online advertising (x). Table 1 (p. 482) lists three sources of endogeneity:
+<ul>
+<li><em>Omitted variables (Eqs. 1.1–1.3, p. 483).</em> The paper's z is competitor pricing. It also mentions price endogeneity, and targeting algorithms that select &quot;better&quot; consumers.</li>
+<li><em>Simultaneity (Eqs. 2.1–2.2, p. 483).</em> Ads raise sales, sales raise resources, and resources raise ads. Online budgets can change almost instantly. Autocorrelation can also create bias.</li>
+<li><em>Measurement error (Eqs. 3.1–3.3, p. 484).</em> Ad spend is not observed across all channels. Error in x attenuates the estimate towards zero.</li>
+</ul>
+</li>
+<li><strong>Six remedies (Table 2, pp. 485–486; Table 3, p. 494):</strong>
+<ul>
+<li><em>Instrumental variables (Eqs. 4.1–4.5, pp. 487–488).</em>
+<ul>
+<li>The example instrument is ad costs in a similar but different market: the Seattle versus Portland hotel keywords.</li>
+<li>Binary endogenous regressors are fine; the example is loyalty-programme membership and share of wallet.</li>
+<li>Lagged values are valid only if shocks do not persist.</li>
+<li>Tests: Hausman (Eq. 4.3), the Hahn–Hausman reverse regression (Eqs. 4.4–4.5), the Sanderson–Windmeijer F, and Sargan/Hansen when over-identified.</li>
+</ul>
+</li>
+<li><em>Control function (Eqs. 5.1–5.4, pp. 488–489).</em> Equivalent to 2SLS in linear models. Suited to binary or limited regressors, such as launching a loyalty programme or non-negative ad spend. Bootstrap the standard errors.</li>
+<li><em>Latent instrumental variables (Eqs. 6.1–6.2, p. 489).</em> Need a non-normal regressor and a normal error.</li>
+<li><em>Gaussian copula (Eqs. 7.1–7.3, pp. 489–490).</em> Add Φ⁻¹(H(x)) to the regression; its coefficient tests endogeneity. Needs a non-normal regressor and assumes a constant correlation. Bootstrap the standard errors.</li>
+<li><em>Field experiments (Eqs. 8.1–8.6, pp. 490–492).</em>
+<ul>
+<li>Analysed as a one-way ANOVA.</li>
+<li>Competitors may respond to the treatment, and platforms target ads, so even experiments are not clean.</li>
+<li>Footnote 13 suggests propensity-score matching for a firm's decision to start a loyalty programme and cites Heckman (1979).</li>
+</ul>
+</li>
+<li><em>Structural models (Eqs. 9.1–9.4, pp. 492–493).</em> Strong behavioural assumptions, for example that firms optimise.</li>
+</ul>
+</li>
+<li><strong>Guidelines (pp. 493–495):</strong>
+<ul>
+<li>G1: rely on theory.</li>
+<li>G2: when in doubt, gather more data, including controls and panel fixed effects.</li>
+<li>G3: latent instruments or the copula are often the most feasible.</li>
+<li>G4: balance rigour and relevance.</li>
+</ul>
+</li>
+<li><strong>Final sample:</strong> not applicable. Everything below the Fig. 1 files is our own design (Section 5).</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+<th>Paper hook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/wos_query_hits.csv</code></td>
+<td>Web of Science exports, one query per term</td>
+<td>query term × record</td>
+<td>1,397</td>
+<td>Fig. 1</td>
+</tr>
+<tr>
+<td><code>data/wos_journal_totals.csv</code></td>
+<td>WoS counts by journal and year</td>
+<td>journal-year</td>
+<td>126</td>
+<td>Fig. 1b</td>
+</tr>
+<tr>
+<td><code>data/firms.csv</code></td>
+<td>Compustat company header</td>
+<td>firm</td>
+<td>560</td>
+<td>running example</td>
+</tr>
+<tr>
+<td><code>data/financials_annual.csv</code></td>
+<td>Compustat Fundamentals Annual</td>
+<td>firm-fiscal year</td>
+<td>6,405</td>
+<td>y, x (reported ad spend), size, margin</td>
+</tr>
+<tr>
+<td><code>data/competitor_price_index.csv</code></td>
+<td>price-tracking vendor</td>
+<td>market × category × quarter</td>
+<td>6,929</td>
+<td>omitted z (Eq. 1.1)</td>
+</tr>
+<tr>
+<td><code>data/ad_tracker_quarterly.csv</code></td>
+<td>ad-intelligence tracker</td>
+<td>brand × quarter × channel</td>
+<td>84,208</td>
+<td>x measured with error (Eq. 3.2)</td>
+</tr>
+<tr>
+<td><code>data/markets.csv</code></td>
+<td>researcher's market list</td>
+<td>market</td>
+<td>24</td>
+<td>Seattle/Portland logic (p. 487)</td>
+</tr>
+<tr>
+<td><code>data/keyword_cpc_quarterly.csv</code></td>
+<td>search platform cost report</td>
+<td>market × category × quarter</td>
+<td>6,912</td>
+<td>ad-cost instruments (Eq. 4.2)</td>
+</tr>
+<tr>
+<td><code>data/auction_policy_changes.csv</code></td>
+<td>platform announcements</td>
+<td>market</td>
+<td>24</td>
+<td>a weak but valid instrument</td>
+</tr>
+<tr>
+<td><code>data/platform_vendors.csv</code></td>
+<td>vendor press releases</td>
+<td>vendor</td>
+<td>8</td>
+<td>exclusion restriction for the loyalty programme</td>
+</tr>
+<tr>
+<td><code>data/vendor_client_history.csv</code></td>
+<td>technology-usage database</td>
+<td>firm × vendor spell</td>
+<td>606</td>
+<td>〃</td>
+</tr>
+<tr>
+<td><code>data/loyalty_announcements.csv</code></td>
+<td>press releases and trade press</td>
+<td>news item</td>
+<td>278</td>
+<td>self-selection (p. 487, fn. 13)</td>
+</tr>
+<tr>
+<td><code>data/geo_experiment.csv</code></td>
+<td>a partner retailer's geo test</td>
+<td>geo-week</td>
+<td>2,520</td>
+<td>field experiment (Eqs. 8.1–8.6)</td>
+</tr>
+<tr>
+<td><code>data/true_parameters.csv</code></td>
+<td><strong>answer key</strong></td>
+<td>DGP parameter</td>
+<td>59</td>
+<td>the truth</td>
+</tr>
+<tr>
+<td><code>data/answer_key_firm_year.csv</code></td>
+<td><strong>answer key</strong></td>
+<td>firm-fiscal year</td>
+<td>6,405</td>
+<td>latent q, g, shocks, counterfactual sales</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  W[wos_query_hits + wos_journal_totals] --&gt; F1[(Fig. 1: counts and shares)]
+  FIN[financials_annual] --&gt; Y[log sales y]
+  FIN --&gt; X[log reported ad spend x]
+  TRK[ad_tracker_quarterly] --&gt; XT[log tracked ad spend]
+  CPX[competitor_price_index] --&gt; Z[log competitor price z]
+  CPC[keyword_cpc_quarterly + markets] --&gt; IV[own / adjacent / distant CPC]
+  POL[auction_policy_changes] --&gt; IV
+  X --&gt; LAG[lagged x]
+  ANN[loyalty_announcements] --&gt; LP[loyalty programme on]
+  VEN[platform_vendors + vendor_client_history] --&gt; MOD[module available in 2014]
+  Y --&gt; M1[(OLS, FE, FE-2SLS, control function, copula)]
+  X --&gt; M1
+  XT --&gt; M1
+  Z --&gt; M1
+  IV --&gt; M1
+  LAG --&gt; M1
+  LP --&gt; M1
+  LP --&gt; M2[(DiD, PSM, IV, Heckman two-step)]
+  MOD --&gt; M2
+  Y --&gt; M2
+  EXP[geo_experiment] --&gt; M3[(ANOVA, Eqs. 8.1-8.6)]
+  T[true_parameters + answer_key] -.grade.-&gt; M1
+  T -.grade.-&gt; M2
+  T -.grade.-&gt; M3
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>wos_query_hits.csv</code></h4><p class="desc">One row per record returned by one Web of Science topic query (one query per term). A record hit by several queries appears several times.</p><p class="facts">Mimics: Web of Science Core Collection exports, six marketing journals, 1997-2017 (Fig. 1, p. 480) · One row = query term x record · 1,397 rows × 5 columns · 0.11 MB · <a href="data/wos_query_hits.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>query_term</th><th>ut</th><th>source_title</th><th>publication_year</th><th>document_type</th></tr></thead><tbody><tr><td>control function</td><td>SYN-WOS-000119</td><td>MARKETING SCIENCE</td><td>2017</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000488</td><td>JOURNAL OF MARKETING</td><td>2017</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000568</td><td>JOURNAL OF CONSUMER RESEARCH</td><td>2017</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000693</td><td>JOURNAL OF RETAILING</td><td>2017</td><td>Article; Proceedings Paper</td></tr><tr><td>control function</td><td>SYN-WOS-000917</td><td>JOURNAL OF THE ACADEMY OF MARKETING SCIENCE</td><td>2017</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000286</td><td>JOURNAL OF MARKETING RESEARCH</td><td>2016</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000688</td><td>JOURNAL OF RETAILING</td><td>2016</td><td>Article</td></tr><tr><td>control function</td><td>SYN-WOS-000103</td><td>MARKETING SCIENCE</td><td>2015</td><td>Article</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>wos_journal_totals.csv</code></h4><p class="desc">Number of records per journal and year, by document type (denominator for Fig. 1, panel b).</p><p class="facts">Mimics: Web of Science 'analyse results' by source and year · One row = journal-year · 126 rows × 5 columns · 5 KB · <a href="data/wos_journal_totals.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>source_title</th><th>publication_year</th><th>n_article</th><th>n_review</th><th>n_other_doc_types</th></tr></thead><tbody><tr><td>MARKETING SCIENCE</td><td>1997</td><td>46</td><td>0</td><td>5</td></tr><tr><td>MARKETING SCIENCE</td><td>1998</td><td>59</td><td>1</td><td>6</td></tr><tr><td>MARKETING SCIENCE</td><td>1999</td><td>54</td><td>0</td><td>3</td></tr><tr><td>MARKETING SCIENCE</td><td>2000</td><td>65</td><td>0</td><td>4</td></tr><tr><td>MARKETING SCIENCE</td><td>2001</td><td>63</td><td>1</td><td>5</td></tr><tr><td>MARKETING SCIENCE</td><td>2002</td><td>74</td><td>0</td><td>3</td></tr><tr><td>MARKETING SCIENCE</td><td>2003</td><td>63</td><td>0</td><td>3</td></tr><tr><td>MARKETING SCIENCE</td><td>2004</td><td>65</td><td>1</td><td>7</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>markets.csv</code></h4><p class="desc">Synthetic local search-advertising markets, the adjacent market they are paired with and a distant market in the same census region.</p><p class="facts">Mimics: A researcher-built market list (the Seattle/Portland logic, p. 487) · One row = market · 24 rows × 5 columns · 1 KB · <a href="data/markets.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>market_id</th><th>census_region</th><th>adjacent_market_id</th><th>distant_market_id</th><th>households_m</th></tr></thead><tbody><tr><td>M01</td><td>Northeast</td><td>M02</td><td>M03</td><td>1.56</td></tr><tr><td>M02</td><td>Northeast</td><td>M01</td><td>M04</td><td>3.53</td></tr><tr><td>M03</td><td>Northeast</td><td>M04</td><td>M05</td><td>6.95</td></tr><tr><td>M04</td><td>Northeast</td><td>M03</td><td>M06</td><td>0.86</td></tr><tr><td>M05</td><td>Northeast</td><td>M06</td><td>M01</td><td>2.53</td></tr><tr><td>M06</td><td>Northeast</td><td>M05</td><td>M02</td><td>3.7</td></tr><tr><td>M07</td><td>Midwest</td><td>M08</td><td>M09</td><td>1.34</td></tr><tr><td>M08</td><td>Midwest</td><td>M07</td><td>M10</td><td>1.53</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>firms.csv</code></h4><p class="desc">Header of the synthetic online retailers in the panel.</p><p class="facts">Mimics: Compustat company header · One row = firm · 560 rows × 8 columns · 38 KB · <a href="data/firms.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>conm</th><th>vertical</th><th>sic</th><th>home_market_id</th><th>fyr</th><th>first_fyear</th><th>last_fyear</th></tr></thead><tbody><tr><td>900001</td><td>E-RETAILER 0001 INC</td><td>Apparel &amp; accessories</td><td>5961</td><td>M24</td><td>12</td><td>2008</td><td>2019</td></tr><tr><td>900002</td><td>E-RETAILER 0002 INC</td><td>Home &amp; garden</td><td>5961</td><td>M24</td><td>12</td><td>2008</td><td>2019</td></tr><tr><td>900003</td><td>E-RETAILER 0003 INC</td><td>Consumer electronics</td><td>5961</td><td>M02</td><td>12</td><td>2008</td><td>2019</td></tr><tr><td>900004</td><td>E-RETAILER 0004 INC</td><td>Apparel &amp; accessories</td><td>5961</td><td>M06</td><td>12</td><td>2008</td><td>2019</td></tr><tr><td>900005</td><td>E-RETAILER 0005 INC</td><td>Home &amp; garden</td><td>5712</td><td>M15</td><td>12</td><td>2008</td><td>2012</td></tr><tr><td>900006</td><td>E-RETAILER 0006 INC</td><td>Sporting goods</td><td>5961</td><td>M24</td><td>1</td><td>2008</td><td>2019</td></tr><tr><td>900007</td><td>E-RETAILER 0007 INC</td><td>Beauty &amp; personal care</td><td>5961</td><td>M16</td><td>12</td><td>2008</td><td>2019</td></tr><tr><td>900008</td><td>E-RETAILER 0008 INC</td><td>Travel &amp; lodging</td><td>4724</td><td>M23</td><td>12</td><td>2008</td><td>2019</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>financials_annual.csv</code></h4><p class="desc">Annual fundamentals. fyear follows the Compustat rule (a January year-end belongs to the previous fiscal year).</p><p class="facts">Mimics: Compustat Fundamentals Annual · One row = firm-fiscal year · 6,405 rows × 9 columns · 0.39 MB · <a href="data/financials_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>datadate</th><th>fyr</th><th>sale</th><th>cogs</th><th>xad</th><th>at</th><th>emp</th></tr></thead><tbody><tr><td>900001</td><td>2008</td><td>2008-12-31</td><td>12</td><td>48.244</td><td>26.2</td><td>1.803</td><td>23.414</td><td>0.125</td></tr><tr><td>900001</td><td>2009</td><td>2009-12-31</td><td>12</td><td>58.173</td><td>31.682</td><td class="na"></td><td>30.725</td><td>0.167</td></tr><tr><td>900001</td><td>2010</td><td>2010-12-31</td><td>12</td><td>74.858</td><td>39.966</td><td class="na"></td><td>45.074</td><td>0.197</td></tr><tr><td>900001</td><td>2011</td><td>2011-12-31</td><td>12</td><td>74.996</td><td>41.047</td><td>3.251</td><td>39.074</td><td>0.218</td></tr><tr><td>900001</td><td>2012</td><td>2012-12-31</td><td>12</td><td>84.081</td><td>43.877</td><td>3.527</td><td>37.298</td><td>0.221</td></tr><tr><td>900001</td><td>2013</td><td>2013-12-31</td><td>12</td><td>83.792</td><td>47.965</td><td class="na"></td><td>38.054</td><td>0.214</td></tr><tr><td>900001</td><td>2014</td><td>2014-12-31</td><td>12</td><td>97.673</td><td>52.231</td><td class="na"></td><td>44.548</td><td>0.259</td></tr><tr><td>900001</td><td>2015</td><td>2015-12-31</td><td>12</td><td>88.293</td><td>48.147</td><td>4.512</td><td>39.958</td><td>0.249</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>competitor_price_index.csv</code></h4><p class="desc">Price index of the main competitors' products, by market, category and quarter. Cells re-based in 2014 carry two rows for 2014Q1 (old and new base).</p><p class="facts">Mimics: A price-tracking vendor's competitor price index · One row = market x vertical x quarter x base · 6,929 rows × 6 columns · 0.32 MB · <a href="data/competitor_price_index.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>market_id</th><th>vertical</th><th>quarter</th><th>base_period</th><th>price_index</th><th>n_products_tracked</th></tr></thead><tbody><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q1</td><td>2008Q1</td><td>100.0</td><td>46</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q2</td><td>2008Q1</td><td>103.03</td><td>46</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q3</td><td>2008Q1</td><td>101.8</td><td>46</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q4</td><td>2008Q1</td><td>96.28</td><td>46</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q1</td><td>2008Q1</td><td>105.4</td><td>47</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q2</td><td>2008Q1</td><td>105.07</td><td>47</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q3</td><td>2008Q1</td><td>102.08</td><td>47</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q4</td><td>2008Q1</td><td>97.14</td><td>47</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>keyword_cpc_quarterly.csv</code></h4><p class="desc">Average cost per click for the category's retail keywords, by market and quarter.</p><p class="facts">Mimics: A search-advertising platform's keyword planner / auction report · One row = market x vertical x quarter · 6,912 rows × 5 columns · 0.27 MB · <a href="data/keyword_cpc_quarterly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>market_id</th><th>vertical</th><th>quarter</th><th>avg_cpc_usd</th><th>volume_flag</th></tr></thead><tbody><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q1</td><td>0.306</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q2</td><td>0.327</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q3</td><td>0.344</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2008Q4</td><td>0.388</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q1</td><td>0.502</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q2</td><td>0.542</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q3</td><td>0.53</td><td>ok</td></tr><tr><td>M01</td><td>Apparel &amp; accessories</td><td>2009Q4</td><td>0.599</td><td>ok</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>auction_policy_changes.csv</code></h4><p class="desc">Dates on which the search platform raised its minimum bid in each market.</p><p class="facts">Mimics: Platform policy announcements compiled by the researcher · One row = market · 24 rows × 4 columns · 2 KB · <a href="data/auction_policy_changes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>market_id</th><th>announce_date</th><th>effective_date</th><th>change</th></tr></thead><tbody><tr><td>M03</td><td>2013-02-16</td><td>2013-04-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M01</td><td>2013-05-28</td><td>2013-07-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M09</td><td>2013-05-01</td><td>2013-07-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M06</td><td>2013-05-02</td><td>2013-07-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M19</td><td>2013-08-19</td><td>2013-10-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M14</td><td>2013-11-02</td><td>2014-01-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M24</td><td>2013-11-27</td><td>2014-01-01</td><td>minimum bid floor raised for retail search keywords</td></tr><tr><td>M05</td><td>2013-11-14</td><td>2014-01-01</td><td>minimum bid floor raised for retail search keywords</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ad_tracker_quarterly.csv</code></h4><p class="desc">Estimated online ad spend by advertiser (brand), calendar quarter and channel. Estimates, not invoices: coverage is partial and noisy; social is tracked from 2010.</p><p class="facts">Mimics: A third-party ad-intelligence tracker · One row = advertiser x quarter x channel · 84,208 rows × 5 columns · 3.09 MB · <a href="data/ad_tracker_quarterly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>advertiser_id</th><th>parent_gvkey</th><th>quarter</th><th>channel</th><th>est_spend_usd_k</th></tr></thead><tbody><tr><td>ADV00001</td><td>900001</td><td>2008Q1</td><td>search</td><td>242.1</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q1</td><td>display</td><td>32.7</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q2</td><td>search</td><td>295.3</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q2</td><td>display</td><td>30.7</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q3</td><td>search</td><td>292.1</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q3</td><td>display</td><td>17.2</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q4</td><td>search</td><td>271.0</td></tr><tr><td>ADV00001</td><td>900001</td><td>2008Q4</td><td>display</td><td>34.3</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>platform_vendors.csv</code></h4><p class="desc">E-commerce platform vendors and the date each released a loyalty-programme module.</p><p class="facts">Mimics: Vendor press releases compiled by the researcher · One row = vendor · 8 rows × 3 columns · 0 KB · <a href="data/platform_vendors.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>vendor_id</th><th>vendor_tier</th><th>loyalty_module_release_date</th></tr></thead><tbody><tr><td>V01</td><td>enterprise</td><td>2014-02-17</td></tr><tr><td>V02</td><td>enterprise</td><td>2016-09-12</td></tr><tr><td>V03</td><td>mid-market</td><td>2014-04-07</td></tr><tr><td>V04</td><td>mid-market</td><td>2017-03-20</td></tr><tr><td>V05</td><td>mid-market</td><td class="na"></td></tr><tr><td>V06</td><td>SMB</td><td>2014-03-03</td></tr><tr><td>V07</td><td>SMB</td><td>2014-05-12</td></tr><tr><td>V08</td><td>SMB</td><td>2018-06-04</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>vendor_client_history.csv</code></h4><p class="desc">Which platform vendor each firm used, by spell.</p><p class="facts">Mimics: Vendor client lists / technology-usage database · One row = firm x vendor spell · 606 rows × 4 columns · 11 KB · <a href="data/vendor_client_history.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>vendor_id</th><th>start_year</th><th>end_year</th></tr></thead><tbody><tr><td>900001</td><td>V07</td><td>2008</td><td class="na"></td></tr><tr><td>900002</td><td>V04</td><td>2005</td><td class="na"></td></tr><tr><td>900003</td><td>V04</td><td>2004</td><td class="na"></td></tr><tr><td>900004</td><td>V06</td><td>2003</td><td class="na"></td></tr><tr><td>900005</td><td>V05</td><td>2003</td><td>2012</td></tr><tr><td>900006</td><td>V08</td><td>2005</td><td class="na"></td></tr><tr><td>900007</td><td>V01</td><td>2004</td><td class="na"></td></tr><tr><td>900008</td><td>V05</td><td>2008</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>loyalty_announcements.csv</code></h4><p class="desc">News items about firms' loyalty programmes: pre-announcements and launches, from two sources.</p><p class="facts">Mimics: Press releases and trade-press items (event data) · One row = news item · 278 rows × 5 columns · 13 KB · <a href="data/loyalty_announcements.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>announcement_id</th><th>gvkey</th><th>date</th><th>event_type</th><th>source</th></tr></thead><tbody><tr><td>LA0001</td><td>900531</td><td>2014-02-17</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0002</td><td>900487</td><td>2014-02-18</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0003</td><td>900196</td><td>2014-03-01</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0004</td><td>900016</td><td>2014-03-07</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0005</td><td>900435</td><td>2014-03-18</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0006</td><td>900084</td><td>2014-03-23</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0007</td><td>900225</td><td>2014-04-02</td><td>pre-announcement</td><td>trade press</td></tr><tr><td>LA0008</td><td>900028</td><td>2014-04-12</td><td>pre-announcement</td><td>trade press</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>geo_experiment.csv</code></h4><p class="desc">Weekly results of a geo experiment by one partner retailer (not in the panel): 4 pre-weeks, then 8 weeks in which geos got baseline, +50% or +100% online spend.</p><p class="facts">Mimics: A field experiment export (Eqs. 8.1-8.6, pp. 490-492) · One row = geo-week · 2,520 rows × 10 columns · 0.17 MB · <a href="data/geo_experiment.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>geo_id</th><th>block_id</th><th>households_k</th><th>week_start</th><th>phase</th><th>arm</th><th>planned_spend_usd</th><th>delivered_spend_usd</th><th>sales_usd</th><th>competitor_ad_index</th></tr></thead><tbody><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-03-04</td><td>pre</td><td>spend +50%</td><td>2664.0</td><td>2710.02</td><td>50542.72</td><td>88.3</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-03-11</td><td>pre</td><td>spend +50%</td><td>2664.0</td><td>2930.02</td><td>45235.37</td><td>104.7</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-03-18</td><td>pre</td><td>spend +50%</td><td>2664.0</td><td>2476.39</td><td>48619.04</td><td>104.0</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-03-25</td><td>pre</td><td>spend +50%</td><td>2664.0</td><td>2672.2</td><td>47040.3</td><td>104.0</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-04-01</td><td>test</td><td>spend +50%</td><td>3996.0</td><td>3561.26</td><td>53877.73</td><td>97.9</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-04-08</td><td>test</td><td>spend +50%</td><td>3996.0</td><td>3910.33</td><td>52298.28</td><td>103.5</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-04-15</td><td>test</td><td>spend +50%</td><td>3996.0</td><td>3937.4</td><td>51003.4</td><td>102.9</td></tr><tr><td>G001</td><td>32</td><td>133.2</td><td>2019-04-22</td><td>test</td><td>spend +50%</td><td>3996.0</td><td>3886.38</td><td>51388.44</td><td>96.0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>true_parameters.csv</code></h4><p class="desc">The parameters of the data-generating process. ANSWER KEY: use it to grade estimators, never as data.</p><p class="facts">Mimics: Nothing (simulation truth) · One row = parameter · 59 rows × 5 columns · 6 KB · <a href="data/true_parameters.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>parameter</th><th>value</th><th>block</th><th>description</th><th>paper_anchor</th></tr></thead><tbody><tr><td>beta_ad</td><td>0.1</td><td>sales</td><td>Elasticity of sales with respect to online ad spend: the target of every estimator</td><td>running example p. 482; Eqs. 1.1, 4.1, 5.1, 7.1</td></tr><tr><td>gamma_cp</td><td>0.4</td><td>sales</td><td>Elasticity of sales with respect to the competitor price index (the omitted z)</td><td>Eq. 1.1 (z = competitor pricing), p. 483</td></tr><tr><td>delta_lp</td><td>0.05</td><td>sales</td><td>Direct effect of an active loyalty programme on log sales</td><td>p. 487; fn. 13</td></tr><tr><td>lp_att_total</td><td>0.0543</td><td>sales</td><td>Average effect on log sales of adopters in 2015-2019 including the ad-budget response (from the counterfactual run)</td><td>p. 487; fn. 13</td></tr><tr><td>lambda_q</td><td>0.35</td><td>sales</td><td>Effect of unobserved firm quality q (sd 1) on the log sales level</td><td>omitted variable, p. 483</td></tr><tr><td>size_mean</td><td>5.0</td><td>sales</td><td>Mean of the log sales scale of firms (USD millions)</td><td>assumed</td></tr><tr><td>size_sd</td><td>1.2</td><td>sales</td><td>SD of the log sales scale across firms</td><td>assumed</td></tr><tr><td>corr_size_q</td><td>0.3</td><td>sales</td><td>Correlation of firm scale with quality</td><td>assumed</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>answer_key_firm_year.csv</code></h4><p class="desc">Latent components of the DGP for every firm-year in financials_annual.csv. ANSWER KEY: unobservable in real data.</p><p class="facts">Mimics: Nothing (simulation truth) · One row = firm-fiscal year · 6,405 rows × 16 columns · 0.63 MB · <a href="data/answer_key_firm_year.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>quality_q</th><th>growth_shift_g</th><th>demand_shock_market_d</th><th>demand_shock_firm_e</th><th>error_total_eps</th><th>budget_index_xi</th><th>log_adspend_true</th><th>log_sales_true</th><th>log_sales_without_lp</th><th>lp_active</th><th>module_available_2014</th><th>launched_lp_2014</th><th>cost_index_own_market</th><th>competitor_price_log</th></tr></thead><tbody><tr><td>900001</td><td>2008</td><td>-0.1084</td><td>-0.0752</td><td>-0.0483</td><td>-0.0081</td><td>-0.0564</td><td>-1.3722</td><td>0.5893</td><td>3.8763</td><td>3.8763</td><td>0</td><td>1</td><td>0</td><td>-0.1805</td><td>0.0273</td></tr><tr><td>900001</td><td>2009</td><td>-0.1084</td><td>-0.0752</td><td>0.0352</td><td>0.0689</td><td>0.1041</td><td>-0.3747</td><td>0.7259</td><td>4.0634</td><td>4.0634</td><td>0</td><td>1</td><td>0</td><td>-0.1109</td><td>0.0098</td></tr><tr><td>900001</td><td>2010</td><td>-0.1084</td><td>-0.0752</td><td>0.0158</td><td>0.1101</td><td>0.126</td><td>1.2873</td><td>1.4328</td><td>4.3156</td><td>4.3156</td><td>0</td><td>1</td><td>0</td><td>-0.0259</td><td>0.0338</td></tr><tr><td>900001</td><td>2011</td><td>-0.1084</td><td>-0.0752</td><td>-0.0321</td><td>0.0877</td><td>0.0557</td><td>0.1925</td><td>1.179</td><td>4.3174</td><td>4.3174</td><td>0</td><td>1</td><td>0</td><td>-0.0691</td><td>-0.0473</td></tr><tr><td>900001</td><td>2012</td><td>-0.1084</td><td>-0.0752</td><td>-0.029</td><td>0.0689</td><td>0.0399</td><td>0.031</td><td>1.2604</td><td>4.4318</td><td>4.4318</td><td>0</td><td>1</td><td>0</td><td>0.0289</td><td>0.0076</td></tr><tr><td>900001</td><td>2013</td><td>-0.1084</td><td>-0.0752</td><td>-0.0269</td><td>0.0575</td><td>0.0307</td><td>0.2354</td><td>1.4417</td><td>4.4283</td><td>4.4283</td><td>0</td><td>1</td><td>0</td><td>-0.147</td><td>-0.2733</td></tr><tr><td>900001</td><td>2014</td><td>-0.1084</td><td>-0.0752</td><td>-0.0091</td><td>0.0322</td><td>0.0231</td><td>0.6662</td><td>1.7147</td><td>4.5816</td><td>4.5816</td><td>0</td><td>1</td><td>0</td><td>-0.1955</td><td>-0.1893</td></tr><tr><td>900001</td><td>2015</td><td>-0.1084</td><td>-0.0752</td><td>-0.0349</td><td>-0.048</td><td>-0.1581</td><td>-0.805</td><td>1.5066</td><td>4.4807</td><td>4.4807</td><td>0</td><td>1</td><td>0</td><td>-0.0488</td><td>-0.1868</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Endogeneity articles per journal-year</td>
+<td>Take the union of the seven term queries in <code>wos_query_hits</code>. Drop every <code>ut</code> that also appears under &quot;structural equation model&quot; (a Boolean NOT). Keep Article, Review and Proceedings Paper records, de-duplicate on <code>ut</code>, and count by journal and year</td>
+<td>Fig. 1a, p. 480</td>
+</tr>
+<tr>
+<td>Share of all articles</td>
+<td>The counts above divided by <code>n_article + n_review</code> in <code>wos_journal_totals</code></td>
+<td>Fig. 1b</td>
+</tr>
+<tr>
+<td>y: firm performance</td>
+<td><code>log(sale)</code></td>
+<td>Eqs. 1.1, 3.1, 4.1</td>
+</tr>
+<tr>
+<td>x: online ad spend</td>
+<td><code>log(xad)</code>, as reported. Alternative: sum <code>est_spend_usd_k</code> over the firm's brands, channels and the four quarters of the year, then take logs</td>
+<td>Eqs. 1.1, 3.2</td>
+</tr>
+<tr>
+<td>z: competitor pricing</td>
+<td>Chain-link the cells re-based in 2014 using the two 2014Q1 rows. Average the log index over the year for the firm's <code>home_market_id</code> × <code>vertical</code></td>
+<td>Eq. 1.1, p. 483</td>
+</tr>
+<tr>
+<td>Firm and year fixed effects</td>
+<td>Two-way within transformation on the unbalanced panel</td>
+<td>Guideline 2, p. 495</td>
+</tr>
+<tr>
+<td>Candidate instruments</td>
+<td>Annual mean of log <code>avg_cpc_usd</code> in the firm's own, adjacent and distant market (same vertical), from <code>markets.csv</code>. Policy exposure is the share of the year's quarters after <code>effective_date</code>. Lagged <code>log(xad)</code> is the last candidate</td>
+<td>Eq. 4.2, p. 487</td>
+</tr>
+<tr>
+<td>First-stage residual τ̂</td>
+<td>Residual of x on the instrument(s) and controls (within-transformed). Add it to the sales equation: the control function, and the Hausman test of its coefficient</td>
+<td>Eqs. 4.3, 5.2–5.4</td>
+</tr>
+<tr>
+<td>Copula term x*</td>
+<td>Φ⁻¹ of the empirical CDF of x. Compute it once from raw <code>log(xad)</code>, once from its two-way demeaned version</td>
+<td>Eqs. 7.2–7.3</td>
+</tr>
+<tr>
+<td>Loyalty programme on (LP)</td>
+<td>Firm has a <code>launch</code> item in <code>loyalty_announcements</code> (all in 2014). LP = 1 from fiscal 2015</td>
+<td>p. 487; fn. 13</td>
+</tr>
+<tr>
+<td>Exclusion restriction</td>
+<td>Vendor active in mid-2014 (<code>vendor_client_history</code>), and its <code>loyalty_module_release_date</code> falls on or before 2014-06-30</td>
+<td>pp. 487–488</td>
+</tr>
+<tr>
+<td>Selection controls</td>
+<td>Log sales in 2013 (size) and log sales growth 2011–2013, from <code>financials_annual</code></td>
+<td>fn. 13</td>
+</tr>
+<tr>
+<td>Inverse Mills ratio</td>
+<td>From a probit of launch on module, size and pre-growth. φ/Φ for launchers and −φ/(1−Φ) for the rest</td>
+<td>Heckman (1979), cited in fn. 13</td>
+</tr>
+<tr>
+<td>Treatment effects in the experiment</td>
+<td>By geo, mean log sales in the test weeks minus the pre weeks. Compare arms; blocks are optional</td>
+<td>Eqs. 8.1–8.6</td>
+</tr>
+<tr>
+<td>&quot;Structural&quot; elasticity</td>
+<td>Dorfman–Steiner: if firms optimise, β = (xad/sale) ÷ gross margin, where margin = (sale − cogs)/sale</td>
+<td>pp. 492–493</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Web of Science.</strong>
+<ul>
+<li>There is one row per query hit, so a record found by three terms appears three times.</li>
+<li>The &quot;structural equation model&quot; query is an exclusion list. 235 of its 466 records were also found by a search term, mostly &quot;structural model&quot;. A Boolean NOT drops them even when they also mention endogeneity. Is that what the authors intended?</li>
+<li>48 records are editorials, corrections or book reviews. The paper does not say which document types it kept, so whether to count &quot;Review&quot; is your call.</li>
+</ul>
+</li>
+<li><strong>January fiscal year-ends.</strong> 126 firms (22%) end their fiscal year in January. Compustat assigns them to the previous <code>fyear</code>. The tracker reports calendar quarters, so its year is off by one month for these firms.</li>
+<li><strong>Unbalanced panel.</strong> 80 firms list after 2008 and 56 delist before 2019, 14 of them before 2014. The tracker starts up to two years before listing, so 122 tracker firm-years have no financials.</li>
+<li><strong>Advertising not always reported.</strong> <code>xad</code> is missing for 727 firm-years (11%), more often for small firms: missing, not zero. <code>emp</code> is missing for 252 firm-years.</li>
+<li><strong>The tracker is not the firm.</strong>
+<ul>
+<li>Rows are brands: 79 firms have two <code>advertiser_id</code>s.</li>
+<li>Coverage is partial. Tracked spend is a median 75% of reported spend, and the log ratio has an SD of .34.</li>
+<li>Social ads are tracked only from 2010Q1, which creates a jump in tracked spend.</li>
+<li>Units are USD thousands, while <code>xad</code> is in USD millions.</li>
+</ul>
+</li>
+<li><strong>Competitor price index.</strong>
+<ul>
+<li>It equals 100 in 2008Q1 within each market × category cell, so levels cannot be compared across cells (fixed effects take care of this).</li>
+<li>17 of 144 cells were re-based to 2014Q1 = 100. They carry two 2014Q1 rows, one on each base, which you need to chain-link.</li>
+</ul>
+</li>
+<li><strong>CPC data.</strong>
+<ul>
+<li>102 market-quarters are blank (&quot;insufficient volume&quot;): average the available quarters.</li>
+<li>CPC rises every fourth quarter and trends upward nationally. Year effects absorb the trend.</li>
+</ul>
+</li>
+<li><strong>Policy changes.</strong> They take effect on the first day of a quarter in 2013–2016, so exposure is fractional in the year of the change. The announcement precedes the effective date.</li>
+<li><strong>Loyalty news.</strong> There are 212 launch items for 201 firms: 11 launches are reported twice, by two sources a few days apart. There are 66 pre-announcements, and 6 firms pre-announced but never launched.</li>
+<li><strong>Vendor history.</strong> 46 firms switched vendor in 2016–2018. Their current vendor is not the one that mattered for the 2014 decision.</li>
+<li><strong>Experiment.</strong>
+<ul>
+<li>Delivered spend differs from planned spend (platform pacing).</li>
+<li>The competitor index is missing for 246 geo-weeks.</li>
+<li>Geos were randomised within blocks of three similar-sized geos.</li>
+<li>The partner retailer is not one of the panel firms.</li>
+</ul>
+</li>
+<li><strong>Answer keys.</strong> <code>true_parameters.csv</code> and <code>answer_key_firm_year.csv</code> are the simulation's truth. A real researcher never sees q, g or the shocks: use them only to grade.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<p><strong>Matched to the paper (what it states):</strong></p>
+<ul>
+<li><em>Fig. 1 design.</em> Six journals, 1997–2017, the seven search terms and the NOT clause (p. 480).</li>
+<li><em>The five-fold rise.</em> Rebuilt as in Section 3, the 2015–17 average is 5.1 times the 1997–99 average (2017 vs 1997: 5.6). The share of all articles rises from 3.3% to 8.6%: still small.</li>
+<li><em>The ingredients.</em> The running example's variables (sales, online ad spend, competitor pricing), each mechanism of Table 1, the instrument logic of p. 487, the loyalty-programme selection story (p. 487, fn. 13) and the competitor-response problem in field experiments (pp. 491–492).</li>
+</ul>
+<p><strong>The known DGP (all assumed; values in <code>true_parameters.csv</code>):</strong></p>
+<ul>
+<li><em>Sales.</em> log S<sub>it</sub> = α<sub>i</sub> + τ<sub>t</sub> + <strong>β</strong> log X<sub>it</sub> + γ cp<sub>it</sub> + δ LP<sub>it</sub> + ε<sub>it</sub>, with <strong>β = .10</strong>, γ = .40 and δ = .05.
+<ul>
+<li>α<sub>i</sub> includes .35 × unobserved quality q<sub>i</sub>.</li>
+<li>ε = d (market × category demand, AR(1)) + e (firm demand, AR(1), ρ = .5) + g<sub>i</sub> × 1[t ≥ 2015].</li>
+</ul>
+</li>
+<li><em>Ad spend.</em> log X<sub>it</sub> = κ<sub>i</sub> + κ<sub>t</sub> + h(ξ<sub>it</sub>), where h is convex (slope .06 below zero, .42 above).
+<ul>
+<li>The budget index ξ loads −.55 on own-market ad costs, +.25 on competitor prices, +.25 on same-year sales news (γcp + δLP + ε) and +.15 on last year's news. It also has an exogenous AR(1) shock.</li>
+<li>Ad spend therefore responds to demand shocks (simultaneity), to last year's sales (feedback) and to quality through κ<sub>i</sub>.</li>
+<li>κ<sub>i</sub> makes ad/sales ≈ 1.3 × β × gross margin: a Dorfman–Steiner rule with over-optimistic managers.</li>
+</ul>
+</li>
+<li><em>Ad costs.</em> Own-market log CPC = census-region shock + adjacent-pair shock + market noise + <strong>1.0 × d</strong> + .07 after the policy change. The own market's CPC is invalid; the adjacent market is strong and valid; the distant market (region shock only) and the policy change are weak but valid; lagged spend is invalid.</li>
+<li><em>Tracker.</em> Coverage is .85 / .65 / .45 for search / display / social. Log errors are .30 per firm-year, .20 per channel-year and .20 per brand-quarter.</li>
+<li><em>Loyalty programme.</em> The probit index is −.95 + 1.1 × module + .3 × size + .25 × pre-growth + .3q + v, with corr(v, g) = .6. 37% of firms alive in 2014 launch. The true average effect on adopters, including the ad-budget response, is <strong>.054</strong>.</li>
+<li><em>Experiment.</em> Weekly log sales = geo + week + .10 × log(delivered/baseline spend) − .08 × log(competitor index/100) + noise. Competitors raise their ads by 80% from test week 3 in 5% / 30% / 50% of control / +50% / +100% geos. The true effects without a response are .041 and .069.</li>
+</ul>
+<p><strong>Reproduced by the estimators (this seed):</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estimator</th>
+<th>Estimate (SE)</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pooled OLS, year dummies</td>
+<td>.87</td>
+<td>between-firm size and quality</td>
+</tr>
+<tr>
+<td>… + log assets, cp, LP</td>
+<td>.25</td>
+<td>controls help but cannot finish the job</td>
+</tr>
+<tr>
+<td>Firm + year FE, no cp</td>
+<td>.21</td>
+<td>omitted competitor prices</td>
+</tr>
+<tr>
+<td>Firm + year FE, with cp</td>
+<td>.18 (.007)</td>
+<td>simultaneity remains (Guideline 2 is not enough)</td>
+</tr>
+<tr>
+<td>FE, tracked spend instead of <code>xad</code></td>
+<td>.054</td>
+<td>attenuation (Eq. 3.3), far worse within firms</td>
+</tr>
+<tr>
+<td>FE-2SLS, adjacent-market CPC</td>
+<td><strong>.097</strong> (.025), F = 252</td>
+<td>valid and strong</td>
+</tr>
+<tr>
+<td>Control function, adjacent CPC</td>
+<td>.097 = 2SLS; Hausman t = 3.8</td>
+<td>Eqs. 4.3, 5.4</td>
+</tr>
+<tr>
+<td>FE-2SLS, adjacent CPC, tracked spend</td>
+<td>.103</td>
+<td>IV also cures classical measurement error</td>
+</tr>
+<tr>
+<td>FE-2SLS, own-market CPC</td>
+<td>−.011, F = 442</td>
+<td>strong but invalid: &quot;ads do not work&quot;</td>
+</tr>
+<tr>
+<td>FE-2SLS, distant-market CPC</td>
+<td>.14 (.18), F = 4.6</td>
+<td>weak</td>
+</tr>
+<tr>
+<td>FE-2SLS, policy change</td>
+<td>.01 (.18), F = 6.1</td>
+<td>weak but valid</td>
+</tr>
+<tr>
+<td>FE-2SLS, lagged <code>xad</code></td>
+<td>.18 (.03), F = 81</td>
+<td>strong but invalid (persistent shocks)</td>
+</tr>
+<tr>
+<td>Sargan: adjacent + distant / + own / + lag</td>
+<td>p = .71 / &lt; .001 / .006</td>
+<td></td>
+</tr>
+<tr>
+<td>Copula term from raw <code>log(xad)</code></td>
+<td>.22</td>
+<td>pooled x is almost normal (skew .03)</td>
+</tr>
+<tr>
+<td>Copula term from within-firm x</td>
+<td><strong>.072</strong> (bootstrap .028); copula t = 3.7</td>
+<td>within-firm x is skewed (.93)</td>
+</tr>
+<tr>
+<td>Dorfman–Steiner implied β</td>
+<td>mean .14, median .13</td>
+<td>firms do not optimise (optimism 1.3)</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the loyalty programme:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estimator</th>
+<th>Estimate</th>
+<th>Truth .054 (direct effect .05)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adopters vs non-adopters, 2017 log sales</td>
+<td>.99</td>
+<td>size and quality</td>
+</tr>
+<tr>
+<td>Change in log sales, OLS with size and pre-growth</td>
+<td>.111</td>
+<td>selection on the future shift g</td>
+</tr>
+<tr>
+<td>Panel DiD, firm + year FE</td>
+<td>.107</td>
+<td>pre-trends are flat (−.04 to .01) and still wrong</td>
+</tr>
+<tr>
+<td>Propensity-score matching (1-NN)</td>
+<td>.128</td>
+<td>matches on observables only</td>
+</tr>
+<tr>
+<td>2SLS with vendor module</td>
+<td>.062</td>
+<td>first stage .34</td>
+</tr>
+<tr>
+<td>Heckman two-step treatment model</td>
+<td><strong>.054</strong> (.030)</td>
+<td>λ t = 2.1</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the experiment:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Arm</th>
+<th>Difference-in-differences</th>
+<th>With the competitor index as a control</th>
+<th>Truth without a response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+50%</td>
+<td>.035</td>
+<td>.045</td>
+<td>.041</td>
+</tr>
+<tr>
+<td>+100%</td>
+<td>.056</td>
+<td>.070</td>
+<td>.069</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>
+<p><em>Sampling variability.</em> Across 80 seeds of the same DGP:</p>
+<ul>
+<li>FE averaged .184 (SD .008) and the adjacent-market IV .099 (SD .022);</li>
+<li>the within-firm copula averaged .076 (SD .026), so it slightly over-corrects in this DGP;</li>
+<li>the raw-marginal copula averaged .172 (SD .039);</li>
+<li>the Heckman estimate averaged .047 (SD .024), the module IV .045 (SD .027) and DiD .107 (SD .009).</li>
+</ul>
+<p>The seed (20270177) was chosen among those 80 as one whose estimates are all close to these averages, not the one where the copula looks best.</p>
+</li>
+<li>
+<p><em>Assumed:</em></p>
+<ul>
+<li>Fig. 1: journal sizes, journal shares of endogeneity articles, term frequencies, and the number of SEM and non-article records.</li>
+<li>The panel: the firm universe (560 listed online retailers, 6 categories, 24 markets), the 2008–2019 window and every parameter of the DGP.</li>
+<li>Data artefacts: vendors, policy dates, tracker coverage, re-basing and missing-data rates.</li>
+<li>The experiment entirely.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first, then rebuild Fig. 1.</strong> Read pp. 479–481 and the note to Fig. 1. Apply the Boolean search to <code>wos_query_hits</code>, pick your document types and plot both panels. Is the rise five-fold? Repeat with only the &quot;top four&quot; journals the text mentions. Then keep the SEM records that also mention endogeneity and repeat. How sensitive is the headline to these choices?</li>
+<li><strong>Diagnose before you treat (Table 1, pp. 482–484; Guideline 1).</strong> For &quot;does online advertising raise sales?&quot;, draw a causal diagram. Include x, y, q, competitor prices, demand shocks and last year's sales, and label each node with the column that measures it (if any). Predict the sign of each bias. Then estimate pooled OLS, add size, add firm and year effects, and add competitor prices (Guideline 2). Which step removes which bias, and why does FE stop at .18 when the truth is .10?</li>
+<li><strong>Measurement error (Eqs. 3.1–3.3).</strong> Build annual tracked spend: brands to firms, channels and quarters to years, January year-ends, and the 2010 social break. Compare FE with tracked and with reported spend. Why is attenuation severe within firms but mild in the pooled regression? Show that the adjacent-market instrument repairs it.</li>
+<li><strong>Instruments, good and bad (pp. 487–488; Table 3).</strong> Estimate FE-2SLS with own-market, adjacent-market and distant-market CPC, the policy change and lagged spend. For each, report the first-stage F, the Hausman test (Eq. 4.3) and, where over-identified, Sargan. Which are weak, which are invalid, and which of those verdicts could you reach <em>without</em> <code>true_parameters.csv</code>? Estimate the control function (Eqs. 5.1–5.4), check that it equals 2SLS, and bootstrap its standard error by firm.</li>
+<li><strong>Instrument-free and theory-driven fixes (pp. 489–493; Guideline 3).</strong> Add the copula term (Eq. 7.3) computed from the raw and from the within-firm log ad spend. Check the non-normality condition, bootstrap, and explain the difference. Then take the structural route: assume firms set ad/sales optimally (Dorfman–Steiner) and back out β from <code>xad</code>, <code>sale</code> and <code>cogs</code>. Which assumption fails here, and how would you have found out? (Optional: LIV with the REndo package in R, p. 489.)</li>
+<li><strong>Self-selection and experiments (p. 487, fn. 13, pp. 490–492; Guideline 4).</strong>
+<ul>
+<li>(a) Estimate the loyalty-programme effect five ways: levels, DiD with an event study, PSM, 2SLS with the vendor module, and a Heckman two-step. Why do flat pre-trends not rescue DiD? Defend the exclusion restriction.</li>
+<li>(b) Run the one-way ANOVA of Eqs. 8.1–8.6 on test-week log sales, then use the pre-weeks. Compare the arms with the true effects. Adding the competitor index moves the estimate towards .041/.069. Is that the effect management should plan with?</li>
+</ul>
+</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>wos_query_hits.csv</code></summary><div class="inner">
+<p>One row per record returned by one Web of Science topic query (one query per term). A record hit by several queries appears several times.</p>
+<ul>
+<li><strong>Mimics:</strong> Web of Science Core Collection exports, six marketing journals, 1997-2017 (Fig. 1, p. 480)</li>
+<li><strong>Unit of observation:</strong> query term x record</li>
+<li><strong>Unique key:</strong> <code>query_term</code>, <code>ut</code></li>
+<li><strong>Rows × columns:</strong> 1,397 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>query_term</code></td>
+<td>Phrase searched in the topic field (the seven search terms plus the excluded 'structural equation model')</td>
+<td>8 phrases</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>8 distinct (control function … structural model)</td>
+</tr>
+<tr>
+<td><code>ut</code></td>
+<td>Synthetic accession number (SYN-WOS-nnnnnn); identifies a record across queries</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>927 distinct (SYN-WOS-000001 … SYN-WOS-000927)</td>
+</tr>
+<tr>
+<td><code>source_title</code></td>
+<td>Journal, as WoS prints it</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: JOURNAL OF THE ACADEMY OF MARKETING SCIENCE (334), JOURNAL OF MARKETING (298), JOURNAL OF MARKETING RESEARCH (258)</td>
+</tr>
+<tr>
+<td><code>publication_year</code></td>
+<td>Publication year</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,008.9, sd 5.771, range [1,997, 2,017]</td>
+</tr>
+<tr>
+<td><code>document_type</code></td>
+<td>WoS document type (Article; Review; Article; Proceedings Paper; Editorial Material; Correction; Book Review)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: Article (1290), Review (47), Editorial Material (27)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>wos_journal_totals.csv</code></summary><div class="inner">
+<p>Number of records per journal and year, by document type (denominator for Fig. 1, panel b).</p>
+<ul>
+<li><strong>Mimics:</strong> Web of Science 'analyse results' by source and year</li>
+<li><strong>Unit of observation:</strong> journal-year</li>
+<li><strong>Unique key:</strong> <code>source_title</code>, <code>publication_year</code></li>
+<li><strong>Rows × columns:</strong> 126 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>source_title</code></td>
+<td>Journal, as WoS prints it</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (JOURNAL OF CONSUMER RESEARCH … MARKETING SCIENCE)</td>
+</tr>
+<tr>
+<td><code>publication_year</code></td>
+<td>Publication year</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,007, sd 6.079, range [1,997, 2,017]</td>
+</tr>
+<tr>
+<td><code>n_article</code></td>
+<td>Records with document type Article</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 55.429, sd 22.206, range [14, 111]</td>
+</tr>
+<tr>
+<td><code>n_review</code></td>
+<td>Records with document type Review</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.698, sd 0.949, range [0, 4]</td>
+</tr>
+<tr>
+<td><code>n_other_doc_types</code></td>
+<td>Editorials, corrections, book reviews and other items</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.143, sd 1.845, range [0, 9]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>markets.csv</code></summary><div class="inner">
+<p>Synthetic local search-advertising markets, the adjacent market they are paired with and a distant market in the same census region.</p>
+<ul>
+<li><strong>Mimics:</strong> A researcher-built market list (the Seattle/Portland logic, p. 487)</li>
+<li><strong>Unit of observation:</strong> market</li>
+<li><strong>Unique key:</strong> <code>market_id</code></li>
+<li><strong>Rows × columns:</strong> 24 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market_id</code></td>
+<td>Synthetic market code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>census_region</code></td>
+<td>US census region (real category)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: Northeast (6), Midwest (6), South (6)</td>
+</tr>
+<tr>
+<td><code>adjacent_market_id</code></td>
+<td>Neighbouring market whose ad costs share regional shocks</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>distant_market_id</code></td>
+<td>Market in the same region but a different pair</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>households_m</code></td>
+<td>Households in the market</td>
+<td>millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.274, sd 1.697, range [0.56, 6.95]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>firms.csv</code></summary><div class="inner">
+<p>Header of the synthetic online retailers in the panel.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat company header</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 560 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>560 distinct (900,001 … 900,560)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Synthetic company name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>560 distinct; most common: E-RETAILER 0001 INC (1), E-RETAILER 0377 INC (1), E-RETAILER 0371 INC (1)</td>
+</tr>
+<tr>
+<td><code>vertical</code></td>
+<td>Product category (real category)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: Apparel &amp; accessories (155), Home &amp; garden (92), Consumer electronics (91)</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>SIC code (real codes; 5961 = catalog and mail-order houses)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (4,724 … 5,999)</td>
+</tr>
+<tr>
+<td><code>home_market_id</code></td>
+<td>Market where the firm buys most of its search advertising (links to markets.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td>12 = December, 1 = January</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.525, sd 4.598, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>first_fyear</code></td>
+<td>First fiscal year in the database (listing)</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,008.2, sd 0.671, range [2,008, 2,011]</td>
+</tr>
+<tr>
+<td><code>last_fyear</code></td>
+<td>Last fiscal year in the database (delisting or 2019)</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,018.7, sd 1.158, range [2,012, 2,019]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>financials_annual.csv</code></summary><div class="inner">
+<p>Annual fundamentals. fyear follows the Compustat rule (a January year-end belongs to the previous fiscal year).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Annual</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 6,405 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>560 distinct (900,001 … 900,560)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,013.5, sd 3.389, range [2,008, 2,019]</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end date</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>2008-12-31 to 2020-01-31</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.517, sd 4.599, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,131.4, sd 2,795.0, range [5.972, 46,104.3]</td>
+</tr>
+<tr>
+<td><code>cogs</code></td>
+<td>Cost of goods sold</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 642.8, sd 1,624.3, range [2.584, 25,807.8]</td>
+</tr>
+<tr>
+<td><code>xad</code></td>
+<td>Advertising expense as reported (online only for these firms); missing when not disclosed</td>
+<td>USD millions</td>
+<td>float</td>
+<td>11.4%</td>
+<td>mean 78.175, sd 218.2, range [0.115, 4,783.8]</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Total assets</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 727.8, sd 1,742.1, range [3.534, 25,024.8]</td>
+</tr>
+<tr>
+<td><code>emp</code></td>
+<td>Employees</td>
+<td>thousands</td>
+<td>float</td>
+<td>3.9%</td>
+<td>mean 2.671, sd 6.742, range [0.01, 110.2]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>competitor_price_index.csv</code></summary><div class="inner">
+<p>Price index of the main competitors' products, by market, category and quarter. Cells re-based in 2014 carry two rows for 2014Q1 (old and new base).</p>
+<ul>
+<li><strong>Mimics:</strong> A price-tracking vendor's competitor price index</li>
+<li><strong>Unit of observation:</strong> market x vertical x quarter x base</li>
+<li><strong>Unique key:</strong> <code>market_id</code>, <code>vertical</code>, <code>quarter</code>, <code>base_period</code></li>
+<li><strong>Rows × columns:</strong> 6,929 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market_id</code></td>
+<td>Market code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>vertical</code></td>
+<td>Product category</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (Apparel &amp; accessories … Travel &amp; lodging)</td>
+</tr>
+<tr>
+<td><code>quarter</code></td>
+<td>Calendar quarter (YYYYQn)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>48 distinct; most common: 2014Q1 (161), 2008Q2 (144), 2014Q3 (144)</td>
+</tr>
+<tr>
+<td><code>base_period</code></td>
+<td>Quarter in which the index equals 100</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (2008Q1 … 2014Q1)</td>
+</tr>
+<tr>
+<td><code>price_index</code></td>
+<td>Competitor price index</td>
+<td>base period = 100</td>
+<td>float</td>
+<td>0</td>
+<td>mean 109.5, sd 13.306, range [76.88, 164.7]</td>
+</tr>
+<tr>
+<td><code>n_products_tracked</code></td>
+<td>Number of competitor products in the basket</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 51.419, sd 11.953, range [26, 81]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>keyword_cpc_quarterly.csv</code></summary><div class="inner">
+<p>Average cost per click for the category's retail keywords, by market and quarter.</p>
+<ul>
+<li><strong>Mimics:</strong> A search-advertising platform's keyword planner / auction report</li>
+<li><strong>Unit of observation:</strong> market x vertical x quarter</li>
+<li><strong>Unique key:</strong> <code>market_id</code>, <code>vertical</code>, <code>quarter</code></li>
+<li><strong>Rows × columns:</strong> 6,912 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market_id</code></td>
+<td>Market code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>vertical</code></td>
+<td>Product category</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (Apparel &amp; accessories … Travel &amp; lodging)</td>
+</tr>
+<tr>
+<td><code>quarter</code></td>
+<td>Calendar quarter (YYYYQn)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>48 distinct; most common: 2008Q1 (144), 2008Q2 (144), 2014Q3 (144)</td>
+</tr>
+<tr>
+<td><code>avg_cpc_usd</code></td>
+<td>Average cost per click; missing when search volume was too low to report</td>
+<td>USD</td>
+<td>float</td>
+<td>1.5%</td>
+<td>mean 0.967, sd 0.341, range [0.295, 2.715]</td>
+</tr>
+<tr>
+<td><code>volume_flag</code></td>
+<td>Reporting flag</td>
+<td>ok; insufficient volume</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: ok (6810), insufficient volume (102)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>auction_policy_changes.csv</code></summary><div class="inner">
+<p>Dates on which the search platform raised its minimum bid in each market.</p>
+<ul>
+<li><strong>Mimics:</strong> Platform policy announcements compiled by the researcher</li>
+<li><strong>Unit of observation:</strong> market</li>
+<li><strong>Unique key:</strong> <code>market_id</code></li>
+<li><strong>Rows × columns:</strong> 24 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market_id</code></td>
+<td>Market code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (M01 … M24)</td>
+</tr>
+<tr>
+<td><code>announce_date</code></td>
+<td>Date the change was announced</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>2013-02-16 to 2016-05-23</td>
+</tr>
+<tr>
+<td><code>effective_date</code></td>
+<td>Date the change took effect</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>2013-04-01 to 2016-07-01</td>
+</tr>
+<tr>
+<td><code>change</code></td>
+<td>Description of the change</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1 distinct; most common: minimum bid floor raised for retail search keywords (24)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ad_tracker_quarterly.csv</code></summary><div class="inner">
+<p>Estimated online ad spend by advertiser (brand), calendar quarter and channel. Estimates, not invoices: coverage is partial and noisy; social is tracked from 2010.</p>
+<ul>
+<li><strong>Mimics:</strong> A third-party ad-intelligence tracker</li>
+<li><strong>Unit of observation:</strong> advertiser x quarter x channel</li>
+<li><strong>Unique key:</strong> <code>advertiser_id</code>, <code>quarter</code>, <code>channel</code></li>
+<li><strong>Rows × columns:</strong> 84,208 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>advertiser_id</code></td>
+<td>Tracker's advertiser (brand) code; some firms have two brands</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>639 distinct (ADV00001 … ADV00639)</td>
+</tr>
+<tr>
+<td><code>parent_gvkey</code></td>
+<td>Parent firm (links to firms.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>560 distinct (900,001 … 900,560)</td>
+</tr>
+<tr>
+<td><code>quarter</code></td>
+<td>Calendar quarter (YYYYQn)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>48 distinct; most common: 2012Q4 (1917), 2010Q3 (1917), 2012Q3 (1917)</td>
+</tr>
+<tr>
+<td><code>channel</code></td>
+<td>Ad channel</td>
+<td>search; display; social</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3 distinct (display … social)</td>
+</tr>
+<tr>
+<td><code>est_spend_usd_k</code></td>
+<td>Estimated spend</td>
+<td>USD thousands</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4,395.7, sd 19,137.9, range [0.2, 1.27e+06]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>platform_vendors.csv</code></summary><div class="inner">
+<p>E-commerce platform vendors and the date each released a loyalty-programme module.</p>
+<ul>
+<li><strong>Mimics:</strong> Vendor press releases compiled by the researcher</li>
+<li><strong>Unit of observation:</strong> vendor</li>
+<li><strong>Unique key:</strong> <code>vendor_id</code></li>
+<li><strong>Rows × columns:</strong> 8 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vendor_id</code></td>
+<td>Synthetic vendor code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>8 distinct (V01 … V08)</td>
+</tr>
+<tr>
+<td><code>vendor_tier</code></td>
+<td>Market segment the vendor serves</td>
+<td>enterprise; mid-market; SMB</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: mid-market (3), SMB (3), enterprise (2)</td>
+</tr>
+<tr>
+<td><code>loyalty_module_release_date</code></td>
+<td>Release date of the loyalty module (blank = not released by 2019)</td>
+<td></td>
+<td>date</td>
+<td>12.5%</td>
+<td>2014-02-17 to 2018-06-04</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>vendor_client_history.csv</code></summary><div class="inner">
+<p>Which platform vendor each firm used, by spell.</p>
+<ul>
+<li><strong>Mimics:</strong> Vendor client lists / technology-usage database</li>
+<li><strong>Unit of observation:</strong> firm x vendor spell</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>vendor_id</code>, <code>start_year</code></li>
+<li><strong>Rows × columns:</strong> 606 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>560 distinct (900,001 … 900,560)</td>
+</tr>
+<tr>
+<td><code>vendor_id</code></td>
+<td>Vendor code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>8 distinct (V01 … V08)</td>
+</tr>
+<tr>
+<td><code>start_year</code></td>
+<td>First year on this vendor</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,005.8, sd 3.772, range [2,002, 2,018]</td>
+</tr>
+<tr>
+<td><code>end_year</code></td>
+<td>Last year on this vendor (blank = still a client at the end of 2019)</td>
+<td>year</td>
+<td>integer</td>
+<td>84.0%</td>
+<td>mean 2,015.8, sd 1.654, range [2,012, 2,018]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>loyalty_announcements.csv</code></summary><div class="inner">
+<p>News items about firms' loyalty programmes: pre-announcements and launches, from two sources.</p>
+<ul>
+<li><strong>Mimics:</strong> Press releases and trade-press items (event data)</li>
+<li><strong>Unit of observation:</strong> news item</li>
+<li><strong>Unique key:</strong> <code>announcement_id</code></li>
+<li><strong>Rows × columns:</strong> 278 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>announcement_id</code></td>
+<td>Item identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>278 distinct (LA0001 … LA0278)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>207 distinct (900,002 … 900,560)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Date of the item</td>
+<td></td>
+<td>date</td>
+<td>0</td>
+<td>2014-02-17 to 2014-12-14</td>
+</tr>
+<tr>
+<td><code>event_type</code></td>
+<td>Type of item</td>
+<td>pre-announcement; launch</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: launch (212), pre-announcement (66)</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Source</td>
+<td>press release; trade press</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: press release (201), trade press (77)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>geo_experiment.csv</code></summary><div class="inner">
+<p>Weekly results of a geo experiment by one partner retailer (not in the panel): 4 pre-weeks, then 8 weeks in which geos got baseline, +50% or +100% online spend.</p>
+<ul>
+<li><strong>Mimics:</strong> A field experiment export (Eqs. 8.1-8.6, pp. 490-492)</li>
+<li><strong>Unit of observation:</strong> geo-week</li>
+<li><strong>Unique key:</strong> <code>geo_id</code>, <code>week_start</code></li>
+<li><strong>Rows × columns:</strong> 2,520 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>geo_id</code></td>
+<td>Synthetic geographic unit</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>210 distinct (G001 … G210)</td>
+</tr>
+<tr>
+<td><code>block_id</code></td>
+<td>Randomisation block: three geos of similar size, one per arm</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>70 distinct (1 … 70)</td>
+</tr>
+<tr>
+<td><code>households_k</code></td>
+<td>Households in the geo</td>
+<td>thousands</td>
+<td>float</td>
+<td>0</td>
+<td>mean 170.0, sd 105.8, range [15.1, 543.1]</td>
+</tr>
+<tr>
+<td><code>week_start</code></td>
+<td>Monday of the week</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (2019-03-04 … 2019-05-20)</td>
+</tr>
+<tr>
+<td><code>phase</code></td>
+<td>Experiment phase</td>
+<td>pre; test</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: test (1680), pre (840)</td>
+</tr>
+<tr>
+<td><code>arm</code></td>
+<td>Randomised arm</td>
+<td>control; spend +50%; spend +100%</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: spend +50% (840), control (840), spend +100% (840)</td>
+</tr>
+<tr>
+<td><code>planned_spend_usd</code></td>
+<td>Planned online ad spend</td>
+<td>USD</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4,530.2, sd 3,247.4, range [302, 20,764]</td>
+</tr>
+<tr>
+<td><code>delivered_spend_usd</code></td>
+<td>Spend the platform actually delivered</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4,532.9, sd 3,250.5, range [291.6, 22,822.0]</td>
+</tr>
+<tr>
+<td><code>sales_usd</code></td>
+<td>Partner's online sales in the geo</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 68,792.9, sd 43,779.0, range [4,530.2, 269,466.7]</td>
+</tr>
+<tr>
+<td><code>competitor_ad_index</code></td>
+<td>Main competitor's ad activity from a monitoring service; missing when not observed</td>
+<td>pre-period mean = 100</td>
+<td>float</td>
+<td>9.8%</td>
+<td>mean 110.7, sd 27.451, range [85.2, 205.1]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>true_parameters.csv</code></summary><div class="inner">
+<p>The parameters of the data-generating process. ANSWER KEY: use it to grade estimators, never as data.</p>
+<ul>
+<li><strong>Mimics:</strong> Nothing (simulation truth)</li>
+<li><strong>Unit of observation:</strong> parameter</li>
+<li><strong>Unique key:</strong> <code>parameter</code></li>
+<li><strong>Rows × columns:</strong> 59 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>parameter</code></td>
+<td>Parameter name (see README, Section 5)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>59 distinct (beta_ad … wos_growth_factor)</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>True value</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.497, sd 0.991, range [-0.95, 5]</td>
+</tr>
+<tr>
+<td><code>block</code></td>
+<td>Part of the DGP the parameter belongs to</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>9 distinct; most common: ad budget (16), sales (8), ad costs (7)</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>What the parameter means</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>59 distinct; most common: Elasticity of sales with respect to online ad spend: the target of every estimator (1), Probit constant of the 2014 launch decision (1), AR(1) of the adjacent-pair component (1)</td>
+</tr>
+<tr>
+<td><code>paper_anchor</code></td>
+<td>Where in the paper the mechanism is discussed</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>28 distinct; most common: assumed (25), Eq. 3.2 (3), p. 487; fn. 13 (2)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>answer_key_firm_year.csv</code></summary><div class="inner">
+<p>Latent components of the DGP for every firm-year in financials_annual.csv. ANSWER KEY: unobservable in real data.</p>
+<ul>
+<li><strong>Mimics:</strong> Nothing (simulation truth)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 6,405 × 16</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>560 distinct (900,001 … 900,560)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,013.5, sd 3.389, range [2,008, 2,019]</td>
+</tr>
+<tr>
+<td><code>quality_q</code></td>
+<td>Unobserved firm quality (omitted variable)</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.027, sd 0.977, range [-2.387, 2.962]</td>
+</tr>
+<tr>
+<td><code>growth_shift_g</code></td>
+<td>Firm-specific sales shift from 2015 on (unobserved; drives self-selection)</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.003, sd 0.059, range [-0.247, 0.156]</td>
+</tr>
+<tr>
+<td><code>demand_shock_market_d</code></td>
+<td>Market x vertical demand shock in the sales equation</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.003, sd 0.043, range [-0.132, 0.151]</td>
+</tr>
+<tr>
+<td><code>demand_shock_firm_e</code></td>
+<td>Firm demand shock in the sales equation</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.000357, sd 0.081, range [-0.279, 0.294]</td>
+</tr>
+<tr>
+<td><code>error_total_eps</code></td>
+<td>Total sales-equation error d + e + g x post</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.002, sd 0.1, range [-0.347, 0.363]</td>
+</tr>
+<tr>
+<td><code>budget_index_xi</code></td>
+<td>Index that drives ad spend through the convex h()</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.069, sd 1.044, range [-4.929, 3.567]</td>
+</tr>
+<tr>
+<td><code>log_adspend_true</code></td>
+<td>True log ad spend (USD millions); equals log(xad) when xad is reported</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 2.85, sd 1.713, range [-2.178, 8.473]</td>
+</tr>
+<tr>
+<td><code>log_sales_true</code></td>
+<td>Log sales (USD millions); equals log(sale)</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 5.806, sd 1.561, range [1.787, 10.739]</td>
+</tr>
+<tr>
+<td><code>log_sales_without_lp</code></td>
+<td>Counterfactual log sales had the firm not launched a loyalty programme</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 5.797, sd 1.556, range [1.787, 10.686]</td>
+</tr>
+<tr>
+<td><code>lp_active</code></td>
+<td>1 if the firm's loyalty programme is active in this fiscal year</td>
+<td></td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.153</td>
+</tr>
+<tr>
+<td><code>module_available_2014</code></td>
+<td>1 if the firm's 2014 vendor had released its loyalty module by 30 June 2014</td>
+<td></td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.533</td>
+</tr>
+<tr>
+<td><code>launched_lp_2014</code></td>
+<td>1 if the firm launched a programme in 2014</td>
+<td></td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.363</td>
+</tr>
+<tr>
+<td><code>cost_index_own_market</code></td>
+<td>Annual own-market log CPC deviation used in the DGP</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.026, sd 0.149, range [-0.524, 0.515]</td>
+</tr>
+<tr>
+<td><code>competitor_price_log</code></td>
+<td>Annual log competitor price (DGP scale)</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.006, sd 0.087, range [-0.273, 0.302]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<span></span>
+<a href="../b_rust_lemon_zeithaml_2004/index.html" style="text-align:right"><span class="label">Next →</span>Rust, Lemon &amp; Zeithaml (2004)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>
