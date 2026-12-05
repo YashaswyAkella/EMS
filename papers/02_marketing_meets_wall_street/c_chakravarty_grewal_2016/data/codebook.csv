@@ -1,0 +1,104 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_company.csv,conm,Company name (Compustat spelling),,text,649,0,,,,,"649 distinct; most common: FIRM 0140 INC (1), FIRM 0390 CORP (1), FIRM 0037 LTD (1)"
+compustat_company.csv,sic,Header four-digit SIC code,,identifier/code,649,0,,,,,"34 distinct (3,559 … 3,845)"
+compustat_company.csv,ipodate,IPO date (blank if listed before the extract starts),,date,649,533,,,,,2000-01-01 to 2006-04-01
+compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23939,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_quarterly.csv,datadate,Fiscal quarter-end date,,date,23939,0,,,,,1999-09-30 to 2010-04-30
+compustat_quarterly.csv,fyearq,Fiscal year (fiscal years ending January-May belong to the previous calendar year),,integer,23939,0,2004.5083336814403,2.7990238519515627,2000.0,2009.0,"mean 2,004.5, sd 2.799, range [2,000, 2,009]"
+compustat_quarterly.csv,fqtr,Fiscal quarter,1-4,integer,23939,0,2.5005639333305485,1.1180011522548015,1.0,4.0,"mean 2.501, sd 1.118, range [1, 4]"
+compustat_quarterly.csv,fyr,Fiscal year-end month,1-12,integer,23939,0,9.860938217970675,3.418055097370738,1.0,12.0,"mean 9.861, sd 3.418, range [1, 12]"
+compustat_quarterly.csv,rdq,Report date of quarterly earnings,,date,23939,0,,,,,1999-10-20 to 2010-06-13
+compustat_quarterly.csv,saleq,Net sales,USD millions,float,23939,0,282.9570236851999,1624.0664731303425,0.134,28781.572,"mean 283.0, sd 1,624.1, range [0.134, 28,781.6]"
+compustat_quarterly.csv,cogsq,Cost of goods sold,USD millions,float,23939,120,168.6176732860322,951.5286052402788,0.078,15681.085,"mean 168.6, sd 951.5, range [0.078, 15,681.1]"
+compustat_quarterly.csv,xsgaq,"Selling, general and administrative expense; INCLUDES R&D and advertising, as in Compustat",USD millions,float,23939,243,79.03496995273464,420.6373809487392,0.038,6703.415,"mean 79.035, sd 420.6, range [0.038, 6,703.4]"
+compustat_quarterly.csv,xrdq,Research and development expense,USD millions,float,23939,246,27.445172033934078,130.77045609547568,0.011,2706.489,"mean 27.445, sd 130.8, range [0.011, 2,706.5]"
+compustat_quarterly.csv,niq,Net income,USD millions,float,23939,0,15.462142946656087,172.5938759008957,-2106.144,5141.435,"mean 15.462, sd 172.6, range [-2,106.1, 5,141.4]"
+compustat_quarterly.csv,epspxq,"EPS (basic) excluding extraordinary items, GAAP basis",USD per share,float,23939,0,0.09687664480554743,0.42116856831290933,-7.14,4.5,"mean 0.097, sd 0.421, range [-7.14, 4.5]"
+compustat_quarterly.csv,cshoq,Common shares outstanding,millions,float,23939,0,86.65170888508291,431.1845610544746,0.013,7159.152,"mean 86.652, sd 431.2, range [0.013, 7,159.2]"
+compustat_quarterly.csv,prccq,Share price at quarter end,USD,float,23939,258,19.53688471770618,20.999306025875768,0.012,641.282,"mean 19.537, sd 20.999, range [0.012, 641.3]"
+compustat_quarterly.csv,atq,Total assets,USD millions,float,23939,0,1303.509068883412,7548.658481007853,0.528,112656.526,"mean 1,303.5, sd 7,548.7, range [0.528, 112,656.5]"
+compustat_quarterly.csv,actq,Current assets,USD millions,float,23939,241,660.2903336568488,3886.387938250612,0.231,57204.161,"mean 660.3, sd 3,886.4, range [0.231, 57,204.2]"
+compustat_quarterly.csv,lctq,Current liabilities,USD millions,float,23939,282,284.72784520437926,1770.483006889954,0.146,33062.767,"mean 284.7, sd 1,770.5, range [0.146, 33,062.8]"
+compustat_quarterly.csv,dlttq,Long-term debt,USD millions,float,23939,0,169.5716445549104,1126.3467152092608,0.004,23537.195,"mean 169.6, sd 1,126.3, range [0.004, 23,537.2]"
+compustat_quarterly.csv,dlcq,Debt in current liabilities,USD millions,float,23939,1191,33.21792337787937,228.95325615474286,0.001,5315.007,"mean 33.218, sd 229.0, range [0.001, 5,315.0]"
+compustat_quarterly.csv,ceqq,Common equity,USD millions,float,23939,0,770.7013485107982,4482.326676853711,0.245,75058.182,"mean 770.7, sd 4,482.3, range [0.245, 75,058.2]"
+compustat_quarterly.csv,oancfy,"Net cash flow from operating activities (cash-flow statement), YEAR-TO-DATE",USD millions,float,23939,467,104.13838957055216,956.0931632258403,-1983.066,28507.035,"mean 104.1, sd 956.1, range [-1,983.1, 28,507.0]"
+compustat_segments.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23438,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_segments.csv,datadate,Fiscal year-end date,,date,23438,0,,,,,2000-06-30 to 2010-04-30
+compustat_segments.csv,stype,Segment type,"BUSSEG = business segment, GEOSEG = geographic segment",identifier/code,23438,0,,,,,2 distinct (BUSSEG … GEOSEG)
+compustat_segments.csv,sid,"Segment identifier within firm, year and type",,identifier/code,23438,0,,,,,4 distinct (1 … 4)
+compustat_segments.csv,snms,Segment name,,text,23438,0,,,,,"6 distinct; most common: Segment 1 (5988), United States (5988), Foreign (5988)"
+compustat_segments.csv,sics1,Primary SIC code of the business segment (blank for geographic segments),,integer,23438,11976,3806.42305007852,721.4843634698843,3559.0,8711.0,"mean 3,806.4, sd 721.5, range [3,559, 8,711]"
+compustat_segments.csv,sales,Segment sales (business segments can include intersegment sales),USD millions,float,23438,0,582.1400682652104,3663.546775006723,0.08,82183.88,"mean 582.1, sd 3,663.5, range [0.08, 82,183.9]"
+ibes_detail.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,187515,0,,,,,649 distinct (T0001 … T0649)
+ibes_detail.csv,estimator,Brokerage code,,text,187515,0,,,,,"211 distinct; most common: B0072 (1138), B0086 (1125), B0089 (1110)"
+ibes_detail.csv,analys,Analyst code,,identifier/code,187515,0,,,,,"4,987 distinct (A00007 … A07383)"
+ibes_detail.csv,fpi,Forecast period indicator,"6 = next quarter to be reported, 7 = the quarter after",identifier/code,187515,0,,,,,2 distinct (6 … 7)
+ibes_detail.csv,fpedats,End date of the fiscal quarter being forecast,,identifier/code,187515,0,,,,,83 distinct (1999-12-31 … 2010-04-30)
+ibes_detail.csv,anndats,Date the forecast was issued,,identifier/code,187515,0,,,,,"3,816 distinct (1999-10-21 … 2010-06-06)"
+ibes_detail.csv,value,Forecast EPS,USD per share,float,187515,0,0.11694248460123191,0.3780927249740859,-6.0,4.27,"mean 0.117, sd 0.378, range [-6, 4.27]"
+ibes_actuals.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,23939,0,,,,,649 distinct (T0001 … T0649)
+ibes_actuals.csv,pends,Fiscal period end date,,identifier/code,23939,0,,,,,85 distinct (1999-09-30 … 2010-04-30)
+ibes_actuals.csv,pdicity,Periodicity,QTR,text,23939,0,,,,,1 distinct; most common: QTR (23939)
+ibes_actuals.csv,anndats,Announcement date of the actual (can differ by a day from Compustat rdq),,date,23939,0,,,,,1999-10-20 to 2010-06-13
+ibes_actuals.csv,value,"Actual EPS on the street basis (excludes some special items, so can differ from Compustat GAAP EPS)",USD per share,float,23939,0,0.10106061238982414,0.42140259551668385,-7.14,4.5,"mean 0.101, sd 0.421, range [-7.14, 4.5]"
+ibes_crsp_link.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,649,0,,,,,649 distinct (T0001 … T0649)
+ibes_crsp_link.csv,permno,Synthetic CRSP permno,,identifier/code,649,0,,,,,"649 distinct (90,001 … 90,649)"
+ibes_crsp_link.csv,sdate,First date of the match,,date,649,0,,,,,1998-01-31 to 2006-04-30
+ibes_crsp_link.csv,edate,Last date of the match,,date,649,0,,,,,2002-10-31 to 2010-04-30
+ibes_crsp_link.csv,score,Match quality,"1 = best (identifiers and names agree), 2 = good",integer,649,0,1.0755007704160247,0.2644014386412807,1.0,2.0,"mean 1.076, sd 0.264, range [1, 2]"
+ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,"649 distinct (900,001 … 900,649)"
+ccm_link.csv,lpermno,Linked CRSP permno,,identifier/code,649,0,,,,,"649 distinct (90,001 … 90,649)"
+ccm_link.csv,linktype,Link type,"LC, LU",text,649,0,,,,,"2 distinct; most common: LC (520), LU (129)"
+ccm_link.csv,linkprim,Primary-link flag,P,text,649,0,,,,,1 distinct; most common: P (649)
+ccm_link.csv,linkdt,First date of the link,,date,649,0,,,,,1990-01-01 to 2006-04-01
+ccm_link.csv,linkenddt,Last date of the link (blank = still active at the end of the data),,date,649,542,,,,,2002-10-31 to 2009-10-31
+crsp_monthly.csv,permno,Synthetic CRSP permno,,identifier/code,84279,0,,,,,"649 distinct (90,001 … 90,649)"
+crsp_monthly.csv,date,Month-end date,,date,84279,0,,,,,1998-01-31 to 2010-04-30
+crsp_monthly.csv,ret,Monthly holding-period return,decimal,float,84279,255,0.017466473269542034,0.19716397219466938,-0.8,2.26602,"mean 0.017, sd 0.197, range [-0.8, 2.266]"
+crsp_monthly.csv,prc,Month-end price; NEGATIVE when it is a bid/ask midpoint,USD,float,84279,0,18.788769112115713,21.21016493495896,-641.282,625.606,"mean 18.789, sd 21.21, range [-641.3, 625.6]"
+crsp_monthly.csv,shrout,Shares outstanding,thousands,integer,84279,0,85018.6979911959,422166.7507471474,13.0,7159152.0,"mean 85,018.7, sd 422,166.8, range [13, 7,159,152]"
+ff_factors_monthly.csv,date,Month-end date,,date,156,0,,,,,1998-01-31 to 2010-12-31
+ff_factors_monthly.csv,mkt_rf,Market excess return,percent,float,156,0,0.4631730769230768,5.415454614894316,-15.618,14.387,"mean 0.463, sd 5.415, range [-15.618, 14.387]"
+ff_factors_monthly.csv,smb,Size factor,percent,float,156,0,0.6538717948717948,2.9570711309976945,-6.277,9.377,"mean 0.654, sd 2.957, range [-6.277, 9.377]"
+ff_factors_monthly.csv,hml,Value factor,percent,float,156,0,0.5610961538461539,3.09666419435984,-8.282,7.82,"mean 0.561, sd 3.097, range [-8.282, 7.82]"
+ff_factors_monthly.csv,rf,One-month T-bill return,percent,float,156,0,0.23623076923076922,0.15947356323142414,0.008,0.492,"mean 0.236, sd 0.159, range [0.008, 0.492]"
+ff_factors_monthly.csv,umd,Momentum factor,percent,float,156,0,0.27628846153846154,4.428609296031686,-10.794,11.666,"mean 0.276, sd 4.429, range [-10.794, 11.666]"
+execucomp_annual.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,12945,0,,,,,"275 distinct (900,002 … 900,649)"
+execucomp_annual.csv,year,Fiscal year,,integer,12945,0,2004.509076863654,2.8094234782823775,2000.0,2009.0,"mean 2,004.5, sd 2.809, range [2,000, 2,009]"
+execucomp_annual.csv,execid,Synthetic executive identifier (CEOs match ceo_bios.ceo_id),,identifier/code,12945,0,,,,,"1,639 distinct (X00002 … X0906493)"
+execucomp_annual.csv,ceoann,"'CEO' for the executive who was CEO at fiscal year end, blank otherwise",,text,12945,10356,,,,,1 distinct; most common: CEO (2589)
+execucomp_annual.csv,title,Generic job title,,text,12945,0,,,,,"6 distinct; most common: Chief Executive Officer (2589), Senior Vice President, Operations (2315), Executive Vice President (2163)"
+execucomp_annual.csv,salary,Salary,USD thousands,float,12945,0,311.85877172653534,186.68260159876715,48.0,2093.0,"mean 311.9, sd 186.7, range [48, 2,093]"
+execucomp_annual.csv,bonus,Bonus (from 2006 only the discretionary part),USD thousands,float,12945,0,140.36592506759365,199.29376326026537,0.0,2970.8,"mean 140.4, sd 199.3, range [0, 2,970.8]"
+execucomp_annual.csv,noneq_incent,Non-equity incentive plan pay (2006 onward only),USD thousands,float,12945,7835,168.31847358121328,194.6043344806276,0.0,2751.8,"mean 168.3, sd 194.6, range [0, 2,751.8]"
+execucomp_annual.csv,rstkgrnt,Restricted stock granted (up to 2005 only),USD thousands,float,12945,5110,178.59135928525845,176.02167898061472,0.0,2166.3,"mean 178.6, sd 176.0, range [0, 2,166.3]"
+execucomp_annual.csv,option_awards_blk_value,"Options granted, Black-Scholes value (up to 2005 only)",USD thousands,float,12945,5110,714.3646585832801,704.0863856179543,0.0,8665.2,"mean 714.4, sd 704.1, range [0, 8,665.2]"
+execucomp_annual.csv,stock_awards_fv,"Stock awards, grant-date fair value (2006 onward only)",USD thousands,float,12945,7835,493.84424657534237,494.695280614968,0.0,5551.2,"mean 493.8, sd 494.7, range [0, 5,551.2]"
+execucomp_annual.csv,option_awards_fv,"Option awards, grant-date fair value (2006 onward only)",USD thousands,float,12945,7835,404.0545401174168,404.7504045607688,0.0,4541.9,"mean 404.1, sd 404.8, range [0, 4,541.9]"
+execucomp_annual.csv,tdc1,Total compensation,USD thousands,float,12945,0,1470.4663731170335,1100.3008834490142,106.2,12879.4,"mean 1,470.5, sd 1,100.3, range [106.2, 12,879.4]"
+proxy_comp_handcollected.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,3482,0,,,,,"374 distinct (900,001 … 900,648)"
+proxy_comp_handcollected.csv,fiscal_year,Fiscal year,,integer,3482,0,2004.5008615738082,2.7993565054093685,2000.0,2009.0,"mean 2,004.5, sd 2.799, range [2,000, 2,009]"
+proxy_comp_handcollected.csv,ceo_id,Synthetic CEO identifier (matches ceo_bios.ceo_id),,identifier/code,3482,0,,,,,747 distinct (H00011 … H01703)
+proxy_comp_handcollected.csv,salary_usd,Salary,USD (not thousands),integer,3482,0,417236.6743251005,141942.97913890672,143500.0,1236700.0,"mean 417,236.7, sd 141,943.0, range [143,500, 1,236,700]"
+proxy_comp_handcollected.csv,bonus_usd,Cash bonus including performance-based cash pay,USD,integer,3482,0,384607.0936243538,351622.1718254901,0.0,2591400.0,"mean 384,607.1, sd 351,622.2, range [0, 2,591,400]"
+proxy_comp_handcollected.csv,stock_awards_usd,Stock awards,USD,integer,3482,0,298228.0011487651,297221.4262938869,0.0,3522200.0,"mean 298,228.0, sd 297,221.4, range [0, 3,522,200]"
+proxy_comp_handcollected.csv,option_awards_usd,Option awards,USD,integer,3482,0,582554.9684089604,485378.47627789853,0.0,5564800.0,"mean 582,555.0, sd 485,378.5, range [0, 5,564,800]"
+proxy_comp_handcollected.csv,filing_date,Proxy filing date,,date,3482,0,,,,,2000-09-01 to 2010-08-27
+ceo_bios.csv,ceo_id,"Synthetic CEO identifier (X... = firm covered by ExecuComp, H... = hand-collected)",,identifier/code,1389,0,,,,,"1,389 distinct (H00011 … X01701)"
+ceo_bios.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1389,0,,,,,"649 distinct (900,001 … 900,649)"
+ceo_bios.csv,ceo_start,Date the executive became CEO,,date,1389,0,,,,,1986-02-01 to 2009-12-01
+ceo_bios.csv,ceo_end,Last day as CEO (blank = still CEO at the end of the data),,date,1389,649,,,,,2000-01-31 to 2009-11-30
+ceo_bios.csv,bio_source,Where the biography was found,,text,1389,0,,,,,"3 distinct; most common: DEF 14A (691), 10-K (361), Capital IQ (337)"
+ceo_bios.csv,bio_text,Biography text (synthetic; no names),,text,1389,0,,,,,"1345 distinct; most common: Has served as chief executive officer since 2003. The executive holds a B.S. in mechanical engineering. Before becoming CEO, the executive ran production and supply chain. (3), Has served as chief executive officer since 1999. The executive earned a B.A. in economics. Before becoming CEO, the executive was responsible for corporate administration. (3), Has served as chief executive officer since 1999. The executive earned a B.A. in economics. Before becoming CEO, the executive was a partner at a venture capital firm. (3)"
+kantar_ad_spend.csv,parent,Parent-company name as spelled by the ad tracker,,identifier/code,20025,0,,,,,555 distinct (Firm 0002 Technologies … Firm 0674 (Parent))
+kantar_ad_spend.csv,quarter,Calendar quarter (YYYYQn),,text,20025,0,,,,,"48 distinct; most common: 2005Q3 (536), 2005Q2 (534), 2005Q4 (532)"
+kantar_ad_spend.csv,network_tv,Estimated spend in network television,USD thousands,float,20025,0,661.9285043695381,10374.827427328259,0.0,547423.8,"mean 661.9, sd 10,374.8, range [0, 547,423.8]"
+kantar_ad_spend.csv,cable_tv,Estimated spend in cable television,USD thousands,float,20025,0,1389.2891835205992,25271.406985515772,0.0,1294499.2,"mean 1,389.3, sd 25,271.4, range [0, 1.29e+06]"
+kantar_ad_spend.csv,spot_tv,Estimated spend in spot (local) television,USD thousands,float,20025,0,393.0992609238452,3165.2989054513996,0.0,93229.4,"mean 393.1, sd 3,165.3, range [0, 93,229.4]"
+kantar_ad_spend.csv,magazines,Estimated spend in magazines,USD thousands,float,20025,0,541.6289188514357,6148.287546162732,0.0,307444.1,"mean 541.6, sd 6,148.3, range [0, 307,444.1]"
+kantar_ad_spend.csv,newspapers,Estimated spend in newspapers,USD thousands,float,20025,0,397.05845193508117,4705.498009382308,0.0,177341.2,"mean 397.1, sd 4,705.5, range [0, 177,341.2]"
+kantar_ad_spend.csv,internet_display,Estimated spend in internet display,USD thousands,float,20025,0,322.7122496878901,2515.085700639638,0.0,80729.1,"mean 322.7, sd 2,515.1, range [0, 80,729.1]"
+kantar_ad_spend.csv,radio,Estimated spend in radio,USD thousands,float,20025,0,736.1149413233458,12624.901774782618,0.0,466238.6,"mean 736.1, sd 12,624.9, range [0, 466,238.6]"
+kantar_ad_spend.csv,outdoor,Estimated spend in outdoor,USD thousands,float,20025,0,372.93009238451936,3410.0124264137758,0.0,119009.5,"mean 372.9, sd 3,410.0, range [0, 119,009.5]"

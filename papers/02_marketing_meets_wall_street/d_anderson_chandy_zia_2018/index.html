@@ -1,0 +1,1813 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anderson, Chandy &amp; Zia (2018): Pathways to Profits · EMS</title>
+<meta name="description" content="Anderson, Chandy &amp; Zia (2018): Pathways to Profits. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">2. Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</a><span>›</span>Anderson, Chandy &amp; Zia (2018)</nav>
+<article class="content">
+<h1>Anderson, Chandy &amp; Zia (2018): Pathways to Profits</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/02_marketing_meets_wall_street/d_anderson_chandy_zia_2018/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/02_marketing_meets_wall_street/d_anderson_chandy_zia_2018" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Anderson, S. J., Chandy, R., &amp; Zia, B. (2018). Pathways to profits: The impact of marketing vs. finance skills on business performance. <em>Management Science, 64</em>(12), 5559–5583. <a href="https://doi.org/10.1287/mnsc.2017.2920" target="_blank" rel="noopener">https://doi.org/10.1287/mnsc.2017.2920</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Marketing Meets Wall Street / Influencer Marketing (Sessions 3–4)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Field experiment: three-arm randomised controlled trial (screening survey, paper baseline, training records, two electronic follow-up surveys)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Small business in Cape Town: 852 randomised (266 finance, 270 marketing, 316 control); outcomes for operating businesses at midline (588, six months) and end line (476, twelve months)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>10 CSV files, 27,736 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Page numbers are journal pages.</p>
+<ul>
+<li><strong>Design (p. 5563):</strong> two treatment arms (a ten-week finance course and a ten-week marketing course) and a control arm that was surveyed in the same way and promised the training after 18 months. Hypotheses: H1–H2 on p. 5562 (marketing skills raise profits through growth-focused practices, finance skills through efficiency-focused ones), H3–H4 on p. 5563 (marketing helps owners with narrow prior exposure most; finance helps more established businesses most).</li>
+<li><strong>Stage 1, recruiting (pp. 5563–5564):</strong> twelve research assistants spent ten weeks from July 2012 approaching about 10,000 businesses that operate from a physical structure (no street stands or carts) and collected 2,168 short recruiting surveys. Using the financial answers and the open-ended descriptions, the team dropped 116 businesses that were not operating and 101 records that were duplicates, incomplete or inconsistent (for example, the respondent was not the owner). Sampling frame: 1,951 businesses.</li>
+<li><strong>Stages 2–3, screening and registration (p. 5564):</strong> the frame was ranked on a composite of education, years in operation, registration, motivation and commitment plus the interviewer's impressions (aspirations, English, literacy, numeracy); the weights are not reported. From September 2012 the top 1,500 were invited by phone to a registration session; 852 came, signed for their scholarship letter and completed the baseline, which the training partner ran on paper (endnote 5, p. 5581).</li>
+<li><strong>Randomisation (p. 5564):</strong> by computer after the baseline, stratified on gender, education, firm size and formal registration; capacity was 13 classes of about 20 per course; finance and marketing classes met on different days and participants were not told about the other course.</li>
+<li><strong>Training (pp. 5564–5566):</strong> ten modules of one four-hour class per week plus homework, October–December 2012; a certificate needs at least six modules.</li>
+<li><strong>Follow-ups (p. 5564; Figure 1, p. 5565):</strong> midline in May–June 2013 (670 interviewed, 82 closed, 588 operating) and end line in October–November 2013 (611 interviewed, 135 closed, 476 operating), by an independent survey firm with an electronic tool (endnote 5).</li>
+<li><strong>Measures (pp. 5566–5567):</strong> last month's sales come from three anchors (simple recall; the average of the best and worst of the last six months; a typical day last week scaled up to a month) followed by a final estimate; costs are the sum of 12 categories, each with sub-questions that could be answered per day or per week and were converted to a month by the tool; profit is asked as a simple recall question and is also computed by the tool as sales minus costs, shown on a summary page where respondents could revise any line.</li>
+<li><strong>Model (Eq. 1, p. 5567):</strong> intention-to-treat OLS of each outcome on the two arm dummies, baseline controls (gender, age, children, race and origin, education, years in operation, hours worked, type of premises, employees, registration, 16 industry dummies) and the baseline value of the outcome, with robust standard errors. ATT estimates are in the online appendix.</li>
+<li><strong>Results used here:</strong> Table 1 (p. 5568, balance), Table 2 (p. 5569, attendance), Tables 3–4 (p. 5570, attrition and survival), Tables 5–8 (pp. 5571–5573, profits, sales, employees, costs and output–input ratio), Tables 9–10 (p. 5575, practices, midline only), Tables 11–12 (pp. 5577–5578, heterogeneity), spillover distances (p. 5578).</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/recruitment_survey.csv</code></td>
+<td>Door-to-door recruiting survey, before any cleaning</td>
+<td>survey (visit)</td>
+<td>2,168</td>
+</tr>
+<tr>
+<td><code>data/invitation_log.csv</code></td>
+<td>Invitation calls and registration sessions</td>
+<td>invited business</td>
+<td>1,500</td>
+</tr>
+<tr>
+<td><code>data/baseline_survey.csv</code></td>
+<td>Paper baseline form filled in at registration</td>
+<td>business in the experiment</td>
+<td>852</td>
+</tr>
+<tr>
+<td><code>data/randomization.csv</code></td>
+<td>Randomisation output: stratum, arm, class</td>
+<td>business</td>
+<td>852</td>
+</tr>
+<tr>
+<td><code>data/training_sessions.csv</code></td>
+<td>Class schedule of the training partner</td>
+<td>class × module</td>
+<td>260</td>
+</tr>
+<tr>
+<td><code>data/training_attendance.csv</code></td>
+<td>Class sign-in registers</td>
+<td>signature</td>
+<td>2,855</td>
+</tr>
+<tr>
+<td><code>data/training_evaluation.csv</code></td>
+<td>Tests, instructor scores, feedback forms, certificates</td>
+<td>participant who attended</td>
+<td>437</td>
+</tr>
+<tr>
+<td><code>data/followup_survey.csv</code></td>
+<td>Electronic midline and end-line surveys: visit outcome, sales anchors, profits, workers</td>
+<td>business × round</td>
+<td>1,704</td>
+</tr>
+<tr>
+<td><code>data/followup_cost_items.csv</code></td>
+<td>Cost sections of the electronic survey tool</td>
+<td>business × round × cost component</td>
+<td>16,520</td>
+</tr>
+<tr>
+<td><code>data/midline_practices.csv</code></td>
+<td>Business-practice module of the midline survey (30 yes/no items)</td>
+<td>business operating at midline</td>
+<td>588</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  RS[&quot;recruitment_survey&quot;] --&gt; FR[&quot;frame of 1,951&quot;]
+  FR --&gt; SC[&quot;screening composite: top 1,500&quot;]
+  IL[&quot;invitation_log&quot;] --&gt; SC
+  SC --&gt; BS[&quot;baseline_survey (852)&quot;]
+  BS --&gt; X[&quot;controls, baseline outcomes, exposure and establishment composites&quot;]
+  RA[&quot;randomization&quot;] --&gt; T[&quot;Finance and Marketing dummies&quot;]
+  TS[&quot;training_sessions&quot;] --&gt; AT[&quot;attendance, certificates, distance (Table 2)&quot;]
+  TA[&quot;training_attendance&quot;] --&gt; AT
+  TE[&quot;training_evaluation&quot;] --&gt; AT
+  FS[&quot;followup_survey&quot;] --&gt; SV[&quot;attrition and survival (Tables 3-4)&quot;]
+  FS --&gt; Y[&quot;sales, profits, employees&quot;]
+  CI[&quot;followup_cost_items&quot;] --&gt; C[&quot;monthly costs, output-input ratio&quot;]
+  C --&gt; Y
+  MP[&quot;midline_practices&quot;] --&gt; P[&quot;practice scores&quot;]
+  T --&gt; M[(&quot;Eq. 1 ITT OLS, robust SE: Tables 5-8&quot;)]
+  X --&gt; M
+  Y --&gt; M
+  C --&gt; M
+  T --&gt; M2[(&quot;Eq. 1 without baseline outcome: Tables 9-10&quot;)]
+  P --&gt; M2
+  X --&gt; H[(&quot;Eq. 1 plus arm x above-median composite: Tables 11-12&quot;)]
+  T --&gt; H
+  Y --&gt; H
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>recruitment_survey.csv</code></h4><p class="desc">One row per short recruiting survey taken door to door (July-Sept 2012), before any cleaning: includes non-operational businesses, repeat visits to the same business, incomplete forms and respondents who are not owners.</p><p class="facts">Mimics: Stage-1 recruiting survey by research assistants (pp. 5563-5564) · One row = recruiting survey (business visit) · 2,168 rows × 20 columns · 0.55 MB · <a href="data/recruitment_survey.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>recruit_id</th><th>survey_date</th><th>ra_id</th><th>area_code</th><th>contact_key</th><th>respondent_role</th><th>business_description</th><th>industry</th><th>years_operating</th><th>registered</th><th>education</th><th>motivation</th><th>commitment</th><th>sales_last_month</th><th>customers_per_day</th><th>n_workers</th><th>ra_aspirations</th><th>ra_english</th><th>ra_literacy</th><th>ra_numeracy</th></tr></thead><tbody><tr><td>R0001</td><td>2012-07-02</td><td>RA08</td><td>A20</td><td>C7859508</td><td>Co-owner</td><td>Started trading with a spaza shop and now offers bread, milk, airtime and household goods; customers are mostly people from the area.</td><td>Grocery and convenience retail</td><td>2.0</td><td>Yes</td><td>Some secondary</td><td>4.0</td><td>5.0</td><td>5900.0</td><td>13.0</td><td>0.0</td><td>4.0</td><td>3.0</td><td>3.0</td><td>3.0</td></tr><tr><td>R0002</td><td>2012-07-02</td><td>RA09</td><td>A16</td><td>C8114412</td><td>Owner</td><td>Transport business offering deliveries and moving goods for customers; customers are mostly people from the area.</td><td>Transport and delivery services</td><td>10.0</td><td>No</td><td>Some secondary</td><td>1.0</td><td>2.0</td><td>4300.0</td><td>3.0</td><td>0.0</td><td>1.0</td><td>2.0</td><td>3.0</td><td>2.0</td></tr><tr><td>R0003</td><td>2012-07-02</td><td>RA02</td><td>A21</td><td>C3012115</td><td>Owner</td><td>Started trading with a creche and now offers day care and pre-school for small children; customers come from the taxi rank and nearby houses.</td><td>Childcare and education services</td><td>9.0</td><td>No</td><td>Some secondary</td><td>5.0</td><td>4.0</td><td>5400.0</td><td>4.0</td><td>0.0</td><td>5.0</td><td>4.0</td><td>5.0</td><td>5.0</td></tr><tr><td>R0004</td><td>2012-07-02</td><td>RA06</td><td>A13</td><td>C2219479</td><td>Owner</td><td>Owner of a hair salon: braiding, haircuts and nail treatments; customers come from the taxi rank and nearby houses.</td><td>Hair and beauty salon</td><td>0.5</td><td>Yes</td><td>Some secondary</td><td>4.0</td><td>5.0</td><td>1910.0</td><td>2.0</td><td>0.0</td><td>4.0</td><td>5.0</td><td>4.0</td><td>4.0</td></tr><tr><td>R0005</td><td>2012-07-02</td><td>RA06</td><td>A18</td><td>C4990101</td><td>Owner</td><td>Owner of a laundry and cleaning service: washing, ironing and cleaning; regular customers pay cash.</td><td>Other personal services</td><td>5.0</td><td>Yes</td><td>Post-matric certificate or diploma</td><td>4.0</td><td>3.0</td><td>2600.0</td><td>2.0</td><td>4.0</td><td>3.0</td><td>4.0</td><td>5.0</td><td>3.0</td></tr><tr><td>R0006</td><td>2012-07-02</td><td>RA02</td><td>A21</td><td>C6494692</td><td>Owner</td><td>Owner of a takeaway: fried chicken, chips and cooked meals; some customers buy on credit and pay at month end.</td><td>Takeaway food and restaurant</td><td>1.0</td><td>No</td><td>Primary (some or completed)</td><td>4.0</td><td>5.0</td><td>160.0</td><td>3.0</td><td>0.0</td><td>3.0</td><td>3.0</td><td>1.0</td><td>1.0</td></tr><tr><td>R0007</td><td>2012-07-02</td><td>RA08</td><td>A20</td><td>C7698181</td><td>Owner</td><td>Spaza shop offering bread, milk, airtime and household goods; busiest at month end when people get paid.</td><td>Grocery and convenience retail</td><td>3.0</td><td>Yes</td><td>Matric (Grade 12)</td><td>1.0</td><td>2.0</td><td>15200.0</td><td>26.0</td><td>1.0</td><td>2.0</td><td>4.0</td><td>4.0</td><td>3.0</td></tr><tr><td>R0008</td><td>2012-07-02</td><td>RA02</td><td>A14</td><td>C1732855</td><td>Owner</td><td>Started trading with a takeaway and now offers fried chicken, chips and cooked meals; some customers buy on credit and pay at month end.</td><td>Takeaway food and restaurant</td><td>11.0</td><td>No</td><td>Matric (Grade 12)</td><td>5.0</td><td>5.0</td><td>21500.0</td><td>7.0</td><td>3.0</td><td>4.0</td><td>5.0</td><td>3.0</td><td>3.0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>invitation_log.csv</code></h4><p class="desc">One row per business invited to a registration session (the 1,500 best on the screening composite), with the outcome of the notification call and of the registration session.</p><p class="facts">Mimics: Stage-3 invitation and registration records (p. 5564; Figure 1) · One row = invited business · 1,500 rows × 8 columns · 69 KB · <a href="data/invitation_log.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>recruit_id</th><th>invite_rank</th><th>call_date</th><th>call_outcome</th><th>session_id</th><th>session_date</th><th>attended_registration</th><th>baseline_complete</th></tr></thead><tbody><tr><td>R0001</td><td>928</td><td>2012-09-11</td><td>Reached</td><td class="na"></td><td class="na"></td><td>0</td><td>0</td></tr><tr><td>R0003</td><td>287</td><td>2012-09-04</td><td>Reached</td><td>REG03</td><td>2012-09-14</td><td>1</td><td>1</td></tr><tr><td>R0004</td><td>592</td><td>2012-09-06</td><td>Reached</td><td>REG01</td><td>2012-09-10</td><td>1</td><td>1</td></tr><tr><td>R0005</td><td>560</td><td>2012-09-06</td><td>Reached</td><td class="na"></td><td class="na"></td><td>0</td><td>0</td></tr><tr><td>R0008</td><td>436</td><td>2012-09-05</td><td>Reached</td><td>REG01</td><td>2012-09-10</td><td>1</td><td>1</td></tr><tr><td>R0009</td><td>1210</td><td>2012-09-13</td><td>Reached</td><td class="na"></td><td class="na"></td><td>0</td><td>0</td></tr><tr><td>R0010</td><td>940</td><td>2012-09-11</td><td>Reached</td><td class="na"></td><td class="na"></td><td>0</td><td>0</td></tr><tr><td>R0011</td><td>1020</td><td>2012-09-11</td><td>Reached</td><td>REG04</td><td>2012-09-17</td><td>1</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>baseline_survey.csv</code></h4><p class="desc">One row per business in the experiment: the paper baseline form filled in at the registration session (owner background, prior exposure, business characteristics, last month's sales, costs and profits).</p><p class="facts">Mimics: Baseline survey run by the training partner on paper (p. 5564, endnote 5; Table 1) · One row = business (study participant) · 852 rows × 31 columns · 0.19 MB · <a href="data/baseline_survey.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>recruit_id</th><th>session_id</th><th>baseline_date</th><th>owner_gender</th><th>race</th><th>nationality</th><th>education</th><th>birth_year</th><th>n_children</th><th>n_prev_salaried_jobs</th><th>longest_job_firm_size</th><th>longest_job_n_products</th><th>years_outside_province</th><th>n_languages_fluent</th><th>industry</th><th>structure_type</th><th>registered</th><th>start_year</th><th>start_month</th><th>n_fulltime</th><th>n_parttime</th><th>hours_per_day</th><th>days_per_week</th><th>formal_credit_12m</th><th>startup_capital</th><th>sales_last_month</th><th>costs_last_month</th><th>profit_last_month</th><th>x_km</th><th>y_km</th></tr></thead><tbody><tr><td>F001</td><td>R2050</td><td>REG01</td><td>2012-09-10</td><td>Female</td><td>Black African</td><td>South Africa</td><td>Matric (Grade 12)</td><td>1982</td><td>3</td><td>3</td><td>100-249</td><td>1</td><td>0.0</td><td>4</td><td>Hair and beauty salon</td><td>Shared premises or market stall</td><td>No</td><td>1991</td><td>7</td><td>0</td><td>0</td><td>10.5</td><td>5</td><td>No</td><td>R2,500.00</td><td>4100.0</td><td>3100.0</td><td>220.0</td><td>36.59</td><td>25.2</td></tr><tr><td>F002</td><td>R0974</td><td>REG01</td><td>2012-09-10</td><td>Male</td><td>Black African</td><td>South Africa</td><td>Matric (Grade 12)</td><td>1958</td><td>1</td><td>0</td><td>Never employed</td><td>0</td><td>0.0</td><td>1</td><td>Clothing and textile retail</td><td>Shared premises or market stall</td><td>Yes</td><td>2004</td><td>5</td><td>1</td><td>0</td><td>8.5</td><td>6</td><td>No</td><td>7000</td><td>25500.0</td><td>15900.0</td><td>2700.0</td><td>18.32</td><td>39.7</td></tr><tr><td>F003</td><td>R0008</td><td>REG01</td><td>2012-09-10</td><td>Female</td><td>Black African</td><td>South Africa</td><td>Matric (Grade 12)</td><td>1980</td><td>0</td><td>1</td><td>50-99</td><td>2</td><td>0.0</td><td>2</td><td>Takeaway food and restaurant</td><td>Independent commercial store</td><td>No</td><td>1998</td><td>5</td><td>3</td><td>0</td><td>4.0</td><td>7</td><td>No</td><td>R41500</td><td>31000.0</td><td>21500.0</td><td>18200.0</td><td>37.85</td><td>25.99</td></tr><tr><td>F004</td><td>R1087</td><td>REG01</td><td>2012-09-10</td><td>Male</td><td>Black African</td><td>South Africa</td><td>Matric (Grade 12)</td><td>1971</td><td>2</td><td>5</td><td>100-249</td><td>6</td><td>0.0</td><td>3</td><td>Tavern and liquor retail</td><td>Structure at home</td><td>No</td><td>2010</td><td>8</td><td>0</td><td>0</td><td>8.0</td><td>6</td><td>No</td><td>77k</td><td class="na"></td><td>2900.0</td><td>500.0</td><td>23.32</td><td>0.14</td></tr><tr><td>F005</td><td>R2100</td><td>REG01</td><td>2012-09-10</td><td>Male</td><td>Coloured</td><td>South Africa</td><td>Some secondary</td><td>1957</td><td>2</td><td>1</td><td>1-4</td><td>3</td><td>0.0</td><td>2</td><td>Tavern and liquor retail</td><td>Shared premises or market stall</td><td>Yes</td><td>2011</td><td>12</td><td>0</td><td>3</td><td>7.5</td><td>6</td><td>No</td><td>R6000</td><td>22000.0</td><td>3900.0</td><td>3100.0</td><td>33.36</td><td>19.28</td></tr><tr><td>F006</td><td>R1856</td><td>REG01</td><td>2012-09-10</td><td>Female</td><td>Coloured</td><td>South Africa</td><td>Post-matric certificate or diploma</td><td>1981</td><td>1</td><td>2</td><td>10-19</td><td>6</td><td>0.4</td><td>3</td><td>Hair and beauty salon</td><td>Shared premises or market stall</td><td>Yes</td><td>2006</td><td>6</td><td>0</td><td>0</td><td>5.0</td><td>6</td><td>No</td><td>R 52 000</td><td>30000.0</td><td>8000.0</td><td>28500.0</td><td>19.31</td><td>17.7</td></tr><tr><td>F007</td><td>R1826</td><td>REG01</td><td>2012-09-10</td><td>Female</td><td>White</td><td>South Africa</td><td>Primary (some or completed)</td><td>1977</td><td>3</td><td>0</td><td>Never employed</td><td>0</td><td>0.0</td><td>3</td><td>Hair and beauty salon</td><td>Shipping container</td><td>Yes</td><td>2006</td><td>10</td><td>0</td><td>0</td><td>6.0</td><td>7</td><td>Yes</td><td>7000</td><td>24500.0</td><td class="na"></td><td>9100.0</td><td>5.06</td><td>12.63</td></tr><tr><td>F008</td><td>R0029</td><td>REG01</td><td>2012-09-10</td><td>Male</td><td>Coloured</td><td>South Africa</td><td>Post-matric certificate or diploma</td><td>1989</td><td>2</td><td>1</td><td>20-49</td><td>7</td><td>5.8</td><td>3</td><td>Phone and electronics sales and repair</td><td>Independent commercial store</td><td>No</td><td>1982</td><td>3</td><td>5</td><td>0</td><td>16.0</td><td>5</td><td>Yes</td><td>49500</td><td>34500.0</td><td>14400.0</td><td>21000.0</td><td>25.23</td><td>10.44</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>randomization.csv</code></h4><p class="desc">One row per business: randomisation stratum, assigned arm and assigned class.</p><p class="facts">Mimics: Computer randomisation after the baseline (pp. 5563-5564) · One row = business · 852 rows × 5 columns · 34 KB · <a href="data/randomization.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>stratum</th><th>arm</th><th>class_id</th><th>randomization_date</th></tr></thead><tbody><tr><td>F001</td><td>F-E1-S0-R0</td><td>finance</td><td>FIN13</td><td>2012-10-02</td></tr><tr><td>F002</td><td>M-E1-S0-R1</td><td>control</td><td class="na"></td><td>2012-10-02</td></tr><tr><td>F003</td><td>F-E1-S1-R0</td><td>control</td><td class="na"></td><td>2012-10-02</td></tr><tr><td>F004</td><td>M-E1-S0-R0</td><td>control</td><td class="na"></td><td>2012-10-02</td></tr><tr><td>F005</td><td>M-E0-S1-R1</td><td>finance</td><td>FIN08</td><td>2012-10-02</td></tr><tr><td>F006</td><td>F-E1-S0-R1</td><td>finance</td><td>FIN03</td><td>2012-10-02</td></tr><tr><td>F007</td><td>F-E0-S0-R1</td><td>marketing</td><td>MKT03</td><td>2012-10-02</td></tr><tr><td>F008</td><td>M-E1-S1-R0</td><td>control</td><td class="na"></td><td>2012-10-02</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>training_sessions.csv</code></h4><p class="desc">One row per class and module: when and where each of the 260 sessions took place.</p><p class="facts">Mimics: Training partner's class schedule (pp. 5564-5566) · One row = class x module · 260 rows × 9 columns · 16 KB · <a href="data/training_sessions.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>class_id</th><th>course</th><th>module</th><th>session_date</th><th>weekday</th><th>time_slot</th><th>venue_id</th><th>venue_x_km</th><th>venue_y_km</th></tr></thead><tbody><tr><td>FIN01</td><td>finance</td><td>1</td><td>2012-10-08</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>2</td><td>2012-10-15</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>3</td><td>2012-10-22</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>4</td><td>2012-10-29</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>5</td><td>2012-11-05</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>6</td><td>2012-11-12</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>7</td><td>2012-11-19</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr><tr><td>FIN01</td><td>finance</td><td>8</td><td>2012-11-26</td><td>Monday</td><td>09:00-13:00</td><td>V1</td><td>18.2</td><td>19.48</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>training_attendance.csv</code></h4><p class="desc">Sign-in register: one row per signature. Participants sometimes attended a make-up session in another class, and a few signed twice, so rows are not unique business-module pairs.</p><p class="facts">Mimics: Class attendance registers of the training partner (Table 2) · One row = signature on a class register · 2,855 rows × 4 columns · 69 KB · <a href="data/training_attendance.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>class_id</th><th>module</th><th>session_date</th></tr></thead><tbody><tr><td>F001</td><td>FIN13</td><td>1</td><td>2012-10-08</td></tr><tr><td>F027</td><td>FIN08</td><td>1</td><td>2012-10-08</td></tr><tr><td>F044</td><td>FIN07</td><td>1</td><td>2012-10-08</td></tr><tr><td>F047</td><td>FIN08</td><td>1</td><td>2012-10-08</td></tr><tr><td>F078</td><td>FIN01</td><td>1</td><td>2012-10-08</td></tr><tr><td>F081</td><td>FIN07</td><td>1</td><td>2012-10-08</td></tr><tr><td>F084</td><td>FIN13</td><td>1</td><td>2012-10-08</td></tr><tr><td>F094</td><td>FIN01</td><td>1</td><td>2012-10-08</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>training_evaluation.csv</code></h4><p class="desc">One row per participant who attended at least one module: test scores, instructor ratings, feedback form and certificate.</p><p class="facts">Mimics: Course tests, instructor assessments and feedback forms (Table 2) · One row = participant who attended · 437 rows × 14 columns · 24 KB · <a href="data/training_evaluation.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>course</th><th>pretest_finance</th><th>pretest_marketing</th><th>posttest_finance</th><th>posttest_marketing</th><th>exercise_score</th><th>engagement_score</th><th>sat_overall</th><th>sat_length_difficulty</th><th>sat_relevance</th><th>sat_value</th><th>wtp_rand</th><th>certificate_issued</th></tr></thead><tbody><tr><td>F001</td><td>finance</td><td>8</td><td>5</td><td>12.0</td><td>8.0</td><td>6.7</td><td>4.8</td><td>6.0</td><td>6.0</td><td>7.0</td><td>6.0</td><td>1200.0</td><td>1</td></tr><tr><td>F005</td><td>finance</td><td>3</td><td>1</td><td>1.0</td><td>4.0</td><td>1.9</td><td>4.0</td><td>6.0</td><td>2.0</td><td>6.0</td><td>7.0</td><td>600.0</td><td>1</td></tr><tr><td>F006</td><td>finance</td><td>11</td><td>6</td><td>11.0</td><td>11.0</td><td>4.4</td><td>4.0</td><td>6.0</td><td>1.0</td><td>7.0</td><td>5.0</td><td>350.0</td><td>0</td></tr><tr><td>F009</td><td>marketing</td><td>11</td><td>8</td><td class="na"></td><td class="na"></td><td>4.4</td><td>1.6</td><td>7.0</td><td>4.0</td><td>6.0</td><td>6.0</td><td>250.0</td><td>0</td></tr><tr><td>F011</td><td>marketing</td><td>10</td><td>4</td><td>6.0</td><td>8.0</td><td>3.8</td><td>3.6</td><td>6.0</td><td>7.0</td><td>7.0</td><td>3.0</td><td>850.0</td><td>1</td></tr><tr><td>F012</td><td>marketing</td><td>5</td><td>1</td><td>2.0</td><td>1.0</td><td>5.6</td><td>3.7</td><td>6.0</td><td>6.0</td><td>3.0</td><td>6.0</td><td>750.0</td><td>1</td></tr><tr><td>F014</td><td>finance</td><td>5</td><td>1</td><td class="na"></td><td class="na"></td><td>5.2</td><td>6.0</td><td>6.0</td><td>7.0</td><td>6.0</td><td>3.0</td><td>1200.0</td><td>1</td></tr><tr><td>F017</td><td>marketing</td><td>8</td><td>2</td><td>6.0</td><td>9.0</td><td>4.6</td><td>6.3</td><td>7.0</td><td>3.0</td><td>6.0</td><td>5.0</td><td>4200.0</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>followup_survey.csv</code></h4><p class="desc">One row per business and follow-up round (every business was sought in both rounds): visit outcome, whether the business still operates and, for operating businesses, the sales anchors, the final sales figure, the tool's profit figures and the number of workers.</p><p class="facts">Mimics: Electronic midline (May-June 2013) and end-line (Oct-Nov 2013) surveys (pp. 5566-5567; Figure 1) · One row = business x round · 1,704 rows × 18 columns · 0.15 MB · <a href="data/followup_survey.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>round</th><th>visit_date</th><th>enumerator_id</th><th>interview_status</th><th>operating</th><th>closure_reason</th><th>days_open_week</th><th>sales_recall</th><th>sales_best_month</th><th>sales_worst_month</th><th>sales_typical_day</th><th>sales_final</th><th>profit_recall</th><th>profit_first_pass</th><th>profit_final</th><th>n_fulltime</th><th>n_parttime</th></tr></thead><tbody><tr><td>F001</td><td>midline</td><td>2013-05-20</td><td>EN06</td><td>Could not be located</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>F002</td><td>midline</td><td>2013-05-31</td><td>EN04</td><td>Completed</td><td>1</td><td class="na"></td><td>6</td><td>4700.0</td><td>15300.0</td><td>7000.0</td><td>770.0</td><td>13600.0</td><td class="na"></td><td>-5707.0</td><td>-5707.0</td><td>1</td><td>4</td></tr><tr><td>F003</td><td>midline</td><td>2013-05-09</td><td>EN05</td><td>Completed</td><td>1</td><td class="na"></td><td>7</td><td>63000.0</td><td>97500.0</td><td>26000.0</td><td>1120.0</td><td>48450.0</td><td class="na"></td><td>27548.0</td><td>27548.0</td><td>3</td><td>0</td></tr><tr><td>F004</td><td>midline</td><td>2013-06-03</td><td>EN01</td><td>Moved away</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>F005</td><td>midline</td><td>2013-05-30</td><td>EN11</td><td>Completed</td><td>1</td><td class="na"></td><td>6</td><td>12600.0</td><td>13600.0</td><td>10600.0</td><td>480.0</td><td>11750.0</td><td class="na"></td><td>6518.0</td><td>6518.0</td><td>0</td><td>5</td></tr><tr><td>F006</td><td>midline</td><td>2013-05-07</td><td>EN08</td><td>Refused</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>F007</td><td>midline</td><td>2013-06-10</td><td>EN02</td><td>Could not be located</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>F008</td><td>midline</td><td>2013-06-17</td><td>EN02</td><td>Could not be located</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>followup_cost_items.csv</code></h4><p class="desc">One row per cost component reported by an operating business in a follow-up round, as entered in the survey tool (amount per day, week or month), after the respondent's adjustments. Components with no spending are not listed.</p><p class="facts">Mimics: Cost sections of the electronic survey tool: 12 categories with sub-questions (p. 5566) · One row = business x round x cost component · 16,520 rows × 7 columns · 1.12 MB · <a href="data/followup_cost_items.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>round</th><th>category_no</th><th>category</th><th>component</th><th>period</th><th>amount</th></tr></thead><tbody><tr><td>F002</td><td>midline</td><td>2</td><td>Stock and inventory</td><td>Stock bought for resale</td><td>week</td><td>3000.0</td></tr><tr><td>F002</td><td>midline</td><td>3</td><td>Supplies and materials</td><td>Raw materials and ingredients</td><td>week</td><td>115.0</td></tr><tr><td>F002</td><td>midline</td><td>3</td><td>Supplies and materials</td><td>Packaging and consumables</td><td>week</td><td>30.0</td></tr><tr><td>F002</td><td>midline</td><td>4</td><td>Employees</td><td>Wages of full-time workers</td><td>month</td><td>1690.0</td></tr><tr><td>F002</td><td>midline</td><td>4</td><td>Employees</td><td>Wages of part-time workers</td><td>week</td><td>480.0</td></tr><tr><td>F002</td><td>midline</td><td>4</td><td>Employees</td><td>Other staff costs</td><td>month</td><td>160.0</td></tr><tr><td>F002</td><td>midline</td><td>5</td><td>Location and rent</td><td>Rent for business premises</td><td>month</td><td>490.0</td></tr><tr><td>F002</td><td>midline</td><td>6</td><td>Energy and electricity</td><td>Electricity</td><td>month</td><td>165.0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>midline_practices.csv</code></h4><p class="desc">One row per business operating at midline: 30 yes/no business-practice questions (15 finance, 15 marketing; five per sub-area).</p><p class="facts">Mimics: Business-practice module of the midline survey (Tables 9-10) · One row = business operating at midline · 588 rows × 31 columns · 39 KB · <a href="data/midline_practices.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>fin_trk_records</th><th>fin_trk_assets</th><th>fin_trk_liabilities</th><th>fin_trk_money_in_out</th><th>fin_trk_separate_household</th><th>fin_ana_cash_available</th><th>fin_ana_sales_growth</th><th>fin_ana_fixed_variable</th><th>fin_ana_margin_by_product</th><th>fin_ana_compare_periods</th><th>fin_pln_budget</th><th>fin_pln_budget_vs_actual</th><th>fin_pln_income_statement</th><th>fin_pln_loan_affordability</th><th>fin_pln_financial_target</th><th>mkt_res_suppliers</th><th>mkt_res_former_customers</th><th>mkt_res_new_customer_needs</th><th>mkt_res_competitors</th><th>mkt_res_ask_current_customers</th><th>mkt_tac_quality_design</th><th>mkt_tac_prices</th><th>mkt_tac_advertising</th><th>mkt_tac_new_product</th><th>mkt_tac_special_offer</th><th>mkt_sal_own_capabilities</th><th>mkt_sal_advise_customers</th><th>mkt_sal_body_language</th><th>mkt_sal_rank_by_criteria</th><th>mkt_sal_follow_up</th></tr></thead><tbody><tr><td>F002</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>F003</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>F005</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>8</td><td>0</td><td>8</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>F009</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>F010</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>F011</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>8</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>F012</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>F013</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sampling frame (1,951)</td>
+<td>In <code>recruitment_survey</code>: drop non-operating businesses (zero sales and zero customers; the description says they are not trading), repeat visits (same <code>contact_key</code>; keep the first), forms missing a screening answer, and respondents who are not an owner or co-owner</td>
+<td>pp. 5563–5564</td>
+</tr>
+<tr>
+<td>Invited list (1,500)</td>
+<td>Standardise the nine screening answers within the frame, combine them, rank, keep the top 1,500; compare with <code>invitation_log.invite_rank</code></td>
+<td>p. 5564</td>
+</tr>
+<tr>
+<td>Treatment dummies</td>
+<td><code>randomization.arm</code>; <code>stratum</code> holds the four stratification variables</td>
+<td>p. 5564</td>
+</tr>
+<tr>
+<td>Baseline controls</td>
+<td>From <code>baseline_survey</code>: female; age = 2012 − <code>birth_year</code>; children; race; foreign = <code>nationality</code> not South Africa; education; years in operation from <code>start_year</code>/<code>start_month</code> to the September 2012 baseline; weekly hours = <code>hours_per_day</code> × <code>days_per_week</code>; <code>structure_type</code>; employees = <code>n_fulltime</code> + <code>n_parttime</code>; registered; <code>industry</code> dummies</td>
+<td>p. 5567; Table 1</td>
+</tr>
+<tr>
+<td>Attendance and certificates</td>
+<td>Unique business × module pairs in <code>training_attendance</code> (a make-up session in another class counts for its module); any module; six or more modules; compare with <code>certificate_issued</code></td>
+<td>p. 5564; Table 2</td>
+</tr>
+<tr>
+<td>Distance to training (miles)</td>
+<td>Euclidean distance from <code>x_km</code>, <code>y_km</code> to the venue of the assigned class, divided by 1.609</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>Attrition and survival</td>
+<td>Present = <code>interview_status</code> is &quot;Completed&quot;; operating among those interviewed</td>
+<td>Tables 3–4</td>
+</tr>
+<tr>
+<td>Total monthly costs</td>
+<td>Convert each <code>amount</code> to a month (per day: × days open per week × 52/12; per week: × 52/12) and sum over components; <code>profit_final</code> should equal <code>sales_final</code> minus this sum</td>
+<td>p. 5566; Table 8</td>
+</tr>
+<tr>
+<td>Sales</td>
+<td>Simple recall = <code>sales_recall</code>; anchored and adjusted = <code>sales_final</code>; composite = their average</td>
+<td>p. 5566; Table 6</td>
+</tr>
+<tr>
+<td>Profits</td>
+<td>Simple recall = <code>profit_recall</code> (end line only); anchored and adjusted = <code>profit_final</code>; composite = average of the two (midline: anchored only); IHS = asinh(<code>profit_final</code>)</td>
+<td>pp. 5566–5567; Table 5</td>
+</tr>
+<tr>
+<td>Winsorising</td>
+<td>1% and 99% within round for sales, profits, costs and the output–input ratio</td>
+<td>Notes to Tables 5–8</td>
+</tr>
+<tr>
+<td>Employees</td>
+<td>Full-time, part-time and total = full-time + ½ part-time</td>
+<td>Table 7</td>
+</tr>
+<tr>
+<td>Output–input ratio</td>
+<td>Final sales ÷ (supplies and materials + energy) per the notes to Table 8; the text on p. 5574 mentions stock, materials and capital instead</td>
+<td>p. 5574; Table 8</td>
+</tr>
+<tr>
+<td>Practice scores</td>
+<td>Share of &quot;yes&quot; among the five items of each sub-area (<code>fin_trk_*</code>, <code>fin_ana_*</code>, <code>fin_pln_*</code>, <code>mkt_res_*</code>, <code>mkt_tac_*</code>, <code>mkt_sal_*</code>) and among all 15 finance or 15 marketing items</td>
+<td>p. 5575; Tables 9–10</td>
+</tr>
+<tr>
+<td>Exposure composite</td>
+<td>Previous salaried jobs, size of the firm of the longest job, its number of products, years lived outside the province, languages; normalise each to 0–1, average, split at the median</td>
+<td>p. 5576; endnote 14; Table 11</td>
+</tr>
+<tr>
+<td>Establishment composite</td>
+<td>Employees, start-up capital, registered, independent store, baseline sales, business age; same steps</td>
+<td>p. 5576; Table 12</td>
+</tr>
+<tr>
+<td>Spillover distance</td>
+<td>For each treated business, distance to the nearest control business</td>
+<td>p. 5578</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>The recruiting file is uncleaned.</strong> It holds all 2,168 surveys: 116 non-operating businesses, 40 repeat visits by a second RA (same <code>contact_key</code>, slightly different answers), 35 forms with a missing screening answer and 26 respondents who are employees or relatives. The paper reports only &quot;116&quot; and &quot;101&quot;; the split of the 101 is ours. Missing answers to questions that are not used for screening (sales, customers, workers) do not remove a business.</li>
+<li><strong>Registration is not the baseline.</strong> 875 invited businesses came to a session, but 23 did not finish the form and are not in the experiment.</li>
+<li><strong>The baseline is a paper form.</strong> Start-up capital is free text (&quot;R 25 000&quot;, &quot;25k&quot;, &quot;R25,000.00&quot;, &quot;don't know&quot;); age, business age and weekly hours must be computed; the size of the longest-held job's firm is a bracket; baseline sales, costs and profits are single questions and are missing for about 4% of businesses.</li>
+<li><strong>Baseline and follow-up outcomes are measured differently.</strong> The baseline has one question each for sales, costs and profit; the follow-ups use the anchoring tool. Equation 1 needs a baseline outcome for every dependent variable, including the anchored ones and the output–input ratio, which the baseline cannot supply exactly. Decide (and report) what you use, and how you treat missing baseline values.</li>
+<li><strong>Registers are signatures, not attendance.</strong> Some participants signed in at a make-up session of another class of the same course, and 30 signatures are exact duplicates.</li>
+<li><strong>Follow-up file covers everyone.</strong> Each of the 852 businesses has a midline and an end-line row. Outcomes are filled only for interviewed businesses that still operate; <code>closure_reason</code> only for closed ones.</li>
+<li><strong>Costs are entered per day, week or month,</strong> and components with no spending are absent (treat as zero). The conversion factor for daily items is an assumption (days open per week × 52/12); try 30 days per month and see what happens.</li>
+<li><strong>Respondents revise at the summary page.</strong> About 23% of operating business-rounds have <code>profit_first_pass</code> different from <code>profit_final</code>, mostly when the first pass was negative. The cost items and <code>sales_final</code> are the revised values. About 9% of final profits are still negative.</li>
+<li><strong>Practice answers include &quot;don't know&quot;</strong> (code 8, about 2% of answers).</li>
+<li><strong>The paper is not internally consistent in places.</strong> The exposure item on years away is labelled &quot;outside current state/province&quot; (Table 1), &quot;in other cities&quot; (Table 11) and &quot;outside one's own hometown&quot; (p. 5576). Columns 3 and 5 of Table 11 report identical estimates. The notes to Table 10 refer to finance practices. The control-group mean of total employees in Table 7 equals neither full-time + ½ part-time nor full-time + part-time from columns 1–4. The 2.99 &quot;employees at the longest-held job&quot; in Table 1 looks like a bracket code, not a head count.</li>
+<li><strong>Coordinates are a synthetic kilometre grid,</strong> not real locations.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper (exact counts):</strong> 2,168 surveys, 116 + 101 dropped, frame of 1,951, 1,500 invited, 852 in the baseline; arms of 266, 270 and 316; 13 classes per course, 10 modules each; 77% and 86% of the finance and marketing arms attended at least once, 67% and 73% got a certificate (Table 2); 670 and 611 interviewed, 588 and 476 operating, and the presence and survival shares by arm in Tables 3–4 (control: .807, .756, .873 and .855, .778).</li>
+<li><strong>Matched approximately</strong> (our value [paper]). Table 1: female .45 [.45]; Black or Coloured .91 [.87]; foreign .10 [.12]; matric or more .67 [.67]; age 38.1 [38.0]; children 1.89 [1.94]; previous jobs 1.70 [1.67]; longest-job firm size, bracket code 2.87 [2.99]; products there 1.75 [1.92]; years outside the province 7.1 [7.5]; languages 2.68 [2.67]; registered .42 [.42]; independent store .41 [.42]; business age 4.8 [5.1]; employees 2.40 [2.40]; weekly hours 52.7 [53.2]; formal credit .05 [.06]; start-up capital mean R28,700 [R31,800], SD R193,000 [R203,000]. Table 2: modules among attendees 6.5 [6.45]; distance 4.98 miles [4.98]; feedback scores, willingness to pay (R949 [R961]) and pre/post test scores within about 0.4 points. Control-group means: anchored profits 7,660 / 8,610 [6,140 / 7,850]; anchored sales 21,130 / 21,580 [20,230 / 21,270]; costs 13,070 / 12,630 [13,930 / 13,430]; practice scores .32 finance, .50 marketing [.29, .51]. Nearest-control distance 1.19 km [1.16 km].</li>
+<li><strong>Built-in relationships (direction only):</strong> marketing training raises sales, stock purchases and part-time staff, most for owners with narrow prior exposure, so costs rise too; finance training trims supplies and energy and stock at midline, raises loan repayments and efficiency, and raises sales mainly in more established businesses; profit effects are small at midline and larger at end line; each course raises its own practices with some cross-learning. Neither course changes survival or response beyond the counts above.</li>
+<li><strong>Our check</strong> (Eq. 1 with the controls listed above, baseline outcome median-imputed with a missing dummy, HC1 standard errors; paper in brackets):</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Finance</th>
+<th>Marketing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Profit, anchored, midline (Table 5, col. 3)</td>
+<td>+2,110 [+1,647]</td>
+<td>+1,459 [+1,469]</td>
+</tr>
+<tr>
+<td>Profit, anchored, end line (col. 4)</td>
+<td>+3,100 [+2,836]</td>
+<td>+5,596 [+3,433]</td>
+</tr>
+<tr>
+<td>Profit, recall, end line (col. 2)</td>
+<td>+1,129 [+2,577]</td>
+<td>+4,842 [+4,638]</td>
+</tr>
+<tr>
+<td>Profit, composite, end line (col. 6)</td>
+<td>+2,115 [+2,707]</td>
+<td>+5,219 [+4,035]</td>
+</tr>
+<tr>
+<td>Sales, anchored, midline (Table 6, col. 3)</td>
+<td>+1,109 [+803]</td>
+<td>+1,156 [+3,714]</td>
+</tr>
+<tr>
+<td>Sales, anchored, end line (col. 4)</td>
+<td>+5,248 [+5,334]</td>
+<td>+11,414 [+13,421]</td>
+</tr>
+<tr>
+<td>Total employees, end line (Table 7, col. 6)</td>
+<td>+0.4 [+0.44]</td>
+<td>+0.5 [+1.18]</td>
+</tr>
+<tr>
+<td>Costs, midline (Table 8, col. 1)</td>
+<td>−1,512 [−1,639]</td>
+<td>+1,060 [+1,735]</td>
+</tr>
+<tr>
+<td>Costs, end line (col. 2)</td>
+<td>+624 [+2,280]</td>
+<td>+5,775 [+8,814]</td>
+</tr>
+<tr>
+<td>Output–input ratio, end line (col. 4)</td>
+<td>+1.5 [+3.46]</td>
+<td>+0.2 [+1.48]</td>
+</tr>
+<tr>
+<td>All finance practices (Table 9, col. 4)</td>
+<td>+.091 [+.118]</td>
+<td>+.020 [+.032]</td>
+</tr>
+<tr>
+<td>All marketing practices (Table 10, col. 4)</td>
+<td>+.034 [+.047]</td>
+<td>+.074 [+.084]</td>
+</tr>
+<tr>
+<td>Arm × above-median exposure (Table 11, col. 6)</td>
+<td>−1,551 [−1,141]</td>
+<td>−4,981 [−5,340]</td>
+</tr>
+<tr>
+<td>Arm × above-median establishment (Table 12, col. 7)</td>
+<td>+5,018 [+5,217]</td>
+<td>+2,630 [+3,205]</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two heterogeneity rows use percentile ranks as the 0–1 normalisation; min–max normalisation gives the same signs but is pulled around by start-up-capital outliers. Over 30 seeds of the generator, the signs of end-line profits and sales (both arms), marketing's cost increases, finance's midline cost cut, the own-course practice effects and the two key interactions held in 29–30 of 30 draws, and marketing beat finance on end-line sales and costs in all 30. Signs that the paper also reports as insignificant are fragile here: finance on midline sales and end-line employees (23/30), marketing on the output–input ratio (23/30), IHS profits at midline, full-time employees.</p>
+<ul>
+<li><strong>Not matched / simplified (assumed):</strong> effect sizes are only roughly tuned (marketing's end-line profit effect is too large, its employee and output–input effects too small); the screening weights (equal-weighted z-scores, with years in operation in logs, reproduce the invited list exactly); the split of the 101 dropped records; the stratification cells; survey wording, cost components, wage levels and conversion factors; the random baseline imbalance in business age (Table 1) and the arm difference in distance (Table 2) are not reproduced.</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read Section 3.1 and Figure 1 (pp. 5563–5565) and list every filter with the N after it. Then read Section 3.3 (pp. 5566–5567) and draw the survey tool's flow for sales, costs and profits. Which numbers in <code>followup_survey</code> are typed by the respondent and which are computed by the tool?</li>
+<li><strong>Build the sample.</strong> Rebuild the frame of 1,951 from <code>recruitment_survey</code> and the list of 1,500 from the ingredients named on p. 5564. Try two different weightings: how many invited businesses change? Then reproduce Figure 1 and Tables 3–4, and the three bounding exercises described on pp. 5569–5570 for end-line profits.</li>
+<li><strong>Construct the variables and reproduce Tables 1–2</strong> (pp. 5568–5569): parse start-up capital, compute ages and hours, code the firm-size bracket, deduplicate the registers. Which Table 1 entries can you match only after guessing a coding rule?</li>
+<li><strong>Estimate Eq. 1</strong> (p. 5567) for profits, sales, employees and costs (Tables 5–8) and compare signs. Then change one choice at a time: no baseline outcome; 30-day instead of 52/12-week months; full-time + part-time instead of full-time + ½ part-time; the output–input denominator from the text (p. 5574) instead of the table notes. Which conclusions move?</li>
+<li><strong>Pathways.</strong> Break costs into the 12 categories (the paper's Online Appendix Table 4 is summarised on p. 5574) and estimate Eq. 1 for each. Do marketing businesses spend more on stock and wages and finance businesses more on loan repayments? Add the practice scores (Tables 9–10). Does the evidence support &quot;growth&quot; vs &quot;efficiency&quot; (H1–H2, p. 5562)?</li>
+<li><strong>Push further and draw it.</strong> (a) Build the exposure and establishment composites (p. 5576, endnote 14) with min–max and with rank normalisation and re-estimate Tables 11–12; explain why the two differ. (b) Estimate the ATT by instrumenting attendance (or six or more modules) with assignment, as the online appendix does (p. 5567), and discuss the exclusion restriction (endnote 8). (c) Draw the paper's model (course → practices → sales and costs → profits, moderated by exposure and establishment) and label every box with the file and column that measures it.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>recruitment_survey.csv</code></summary><div class="inner">
+<p>One row per short recruiting survey taken door to door (July-Sept 2012), before any cleaning: includes non-operational businesses, repeat visits to the same business, incomplete forms and respondents who are not owners.</p>
+<ul>
+<li><strong>Mimics:</strong> Stage-1 recruiting survey by research assistants (pp. 5563-5564)</li>
+<li><strong>Unit of observation:</strong> recruiting survey (business visit)</li>
+<li><strong>Unique key:</strong> <code>recruit_id</code></li>
+<li><strong>Rows × columns:</strong> 2,168 × 20</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>recruit_id</code></td>
+<td>Survey ID, numbered in the order the surveys were taken</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,168 distinct (R0001 … R2168)</td>
+</tr>
+<tr>
+<td><code>survey_date</code></td>
+<td>Date of the visit</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-07-02 to 2012-09-07</td>
+</tr>
+<tr>
+<td><code>ra_id</code></td>
+<td>Research assistant who took the survey (12 RAs)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (RA01 … RA12)</td>
+</tr>
+<tr>
+<td><code>area_code</code></td>
+<td>Neighbourhood cluster visited (synthetic code)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>24 distinct (A01 … A24)</td>
+</tr>
+<tr>
+<td><code>contact_key</code></td>
+<td>Scrambled contact number of the business; the same business visited twice has the same key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2,128 distinct (C1004491 … C9997495)</td>
+</tr>
+<tr>
+<td><code>respondent_role</code></td>
+<td>Who answered</td>
+<td>Owner / Co-owner / Employee / Relative of owner</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: Owner (1812), Co-owner (330), Employee (13)</td>
+</tr>
+<tr>
+<td><code>business_description</code></td>
+<td>Open-ended description of the business, its products and customers (synthetic text)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>423 distinct; most common: Spaza shop offering bread, milk, airtime and household goods; customers are mostly people from the area. (23), Owner of a spaza shop: bread, milk, airtime and household goods; walk-in customers and a few small businesses. (23), Started trading with a spaza shop and now offers bread, milk, airtime and household goods; customers are mostly people from the area. (18)</td>
+</tr>
+<tr>
+<td><code>industry</code></td>
+<td>Industry as classified by the RA (16 categories)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>16 distinct; most common: Grocery and convenience retail (373), Hair and beauty salon (253), Takeaway food and restaurant (222)</td>
+</tr>
+<tr>
+<td><code>years_operating</code></td>
+<td>Years the business has been operating</td>
+<td>years</td>
+<td>float</td>
+<td>0.2%</td>
+<td>mean 3.982, sd 4.509, range [0, 73]</td>
+</tr>
+<tr>
+<td><code>registered</code></td>
+<td>Business formally registered</td>
+<td>Yes / No</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: No (1467), Yes (695)</td>
+</tr>
+<tr>
+<td><code>education</code></td>
+<td>Owner's highest education level (6 categories)</td>
+<td></td>
+<td>text</td>
+<td>0.4%</td>
+<td>6 distinct; most common: Some secondary (816), Matric (Grade 12) (720), Post-matric certificate or diploma (288)</td>
+</tr>
+<tr>
+<td><code>motivation</code></td>
+<td>How important growing the business is to the owner</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.2%</td>
+<td>mean 3.993, sd 1.082, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>commitment</code></td>
+<td>How sure the owner is to attend a 10-week course</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.1%</td>
+<td>mean 3.947, sd 1.005, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>sales_last_month</code></td>
+<td>Rough sales last month</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>3.6%</td>
+<td>mean 13,821.1, sd 29,982.7, range [0, 692,500]</td>
+</tr>
+<tr>
+<td><code>customers_per_day</code></td>
+<td>Customers on a typical day</td>
+<td>count</td>
+<td>integer</td>
+<td>1.4%</td>
+<td>mean 6.431, sd 5.775, range [0, 42]</td>
+</tr>
+<tr>
+<td><code>n_workers</code></td>
+<td>People working in the business apart from the owner</td>
+<td>count</td>
+<td>integer</td>
+<td>1.2%</td>
+<td>mean 2.064, sd 3.08, range [0, 40]</td>
+</tr>
+<tr>
+<td><code>ra_aspirations</code></td>
+<td>RA impression: owner's business aspirations</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.2%</td>
+<td>mean 3.395, sd 1.079, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>ra_english</code></td>
+<td>RA impression: owner's English</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.2%</td>
+<td>mean 3.507, sd 1.099, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>ra_literacy</code></td>
+<td>RA impression: owner's literacy</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.5%</td>
+<td>mean 3.711, sd 1.06, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>ra_numeracy</code></td>
+<td>RA impression: owner's numeracy</td>
+<td>1 (low) - 5 (high)</td>
+<td>integer</td>
+<td>0.1%</td>
+<td>mean 3.487, sd 1.101, range [1, 5]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>invitation_log.csv</code></summary><div class="inner">
+<p>One row per business invited to a registration session (the 1,500 best on the screening composite), with the outcome of the notification call and of the registration session.</p>
+<ul>
+<li><strong>Mimics:</strong> Stage-3 invitation and registration records (p. 5564; Figure 1)</li>
+<li><strong>Unit of observation:</strong> invited business</li>
+<li><strong>Unique key:</strong> <code>recruit_id</code></li>
+<li><strong>Rows × columns:</strong> 1,500 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>recruit_id</code></td>
+<td>Recruiting-survey ID (first visit of the business)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,500 distinct (R0001 … R2168)</td>
+</tr>
+<tr>
+<td><code>invite_rank</code></td>
+<td>Rank on the screening composite (1 = best)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 750.5, sd 433.2, range [1, 1,500]</td>
+</tr>
+<tr>
+<td><code>call_date</code></td>
+<td>Date of the notification call</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-09-03 to 2012-09-14</td>
+</tr>
+<tr>
+<td><code>call_outcome</code></td>
+<td>Result of the notification call</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Reached (1238), Number not in service (146), Message left (116)</td>
+</tr>
+<tr>
+<td><code>session_id</code></td>
+<td>Registration session attended (blank if none)</td>
+<td></td>
+<td>identifier/code</td>
+<td>41.7%</td>
+<td>5 distinct (REG01 … REG05)</td>
+</tr>
+<tr>
+<td><code>session_date</code></td>
+<td>Date of that session</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>41.7%</td>
+<td>2012-09-10 to 2012-09-18</td>
+</tr>
+<tr>
+<td><code>attended_registration</code></td>
+<td>Came to a registration session</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.583</td>
+</tr>
+<tr>
+<td><code>baseline_complete</code></td>
+<td>Completed the whole baseline form</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.568</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>baseline_survey.csv</code></summary><div class="inner">
+<p>One row per business in the experiment: the paper baseline form filled in at the registration session (owner background, prior exposure, business characteristics, last month's sales, costs and profits).</p>
+<ul>
+<li><strong>Mimics:</strong> Baseline survey run by the training partner on paper (p. 5564, endnote 5; Table 1)</li>
+<li><strong>Unit of observation:</strong> business (study participant)</li>
+<li><strong>Unique key:</strong> <code>firm_id</code></li>
+<li><strong>Rows × columns:</strong> 852 × 31</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business (links all experiment files)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>852 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>recruit_id</code></td>
+<td>Recruiting-survey ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>852 distinct (R0003 … R2168)</td>
+</tr>
+<tr>
+<td><code>session_id</code></td>
+<td>Registration session at which the form was completed</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>5 distinct (REG01 … REG05)</td>
+</tr>
+<tr>
+<td><code>baseline_date</code></td>
+<td>Date of the baseline</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-09-10 to 2012-09-18</td>
+</tr>
+<tr>
+<td><code>owner_gender</code></td>
+<td>Owner's gender</td>
+<td>Female / Male</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: Male (467), Female (385)</td>
+</tr>
+<tr>
+<td><code>race</code></td>
+<td>Owner's population group as reported</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: Black African (550), Coloured (225), White (42)</td>
+</tr>
+<tr>
+<td><code>nationality</code></td>
+<td>Owner's country of citizenship</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>8 distinct; most common: South Africa (766), Zimbabwe (32), Malawi (12)</td>
+</tr>
+<tr>
+<td><code>education</code></td>
+<td>Owner's highest education level (6 categories)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: Matric (Grade 12) (330), Some secondary (254), Post-matric certificate or diploma (185)</td>
+</tr>
+<tr>
+<td><code>birth_year</code></td>
+<td>Owner's year of birth</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,973.9, sd 9.567, range [1,944, 1,993]</td>
+</tr>
+<tr>
+<td><code>n_children</code></td>
+<td>Number of children</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.887, sd 1.576, range [0, 9]</td>
+</tr>
+<tr>
+<td><code>n_prev_salaried_jobs</code></td>
+<td>Salaried jobs held before running this business</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.697, sd 2.182, range [0, 15]</td>
+</tr>
+<tr>
+<td><code>longest_job_firm_size</code></td>
+<td>Employees at the firm of the longest-held salaried job</td>
+<td>size bracket</td>
+<td>text</td>
+<td>0</td>
+<td>9 distinct; most common: Never employed (310), 100-249 (94), 50-99 (93)</td>
+</tr>
+<tr>
+<td><code>longest_job_n_products</code></td>
+<td>Products or product lines sold by that firm (0 if never employed)</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.752, sd 2.454, range [0, 19]</td>
+</tr>
+<tr>
+<td><code>years_outside_province</code></td>
+<td>Years lived outside the current province</td>
+<td>years</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7.124, sd 9.763, range [0, 53]</td>
+</tr>
+<tr>
+<td><code>n_languages_fluent</code></td>
+<td>Languages spoken fluently</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.68, sd 1.44, range [1, 8]</td>
+</tr>
+<tr>
+<td><code>industry</code></td>
+<td>Industry of the business (16 categories)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>16 distinct; most common: Grocery and convenience retail (147), Hair and beauty salon (85), Takeaway food and restaurant (85)</td>
+</tr>
+<tr>
+<td><code>structure_type</code></td>
+<td>Type of premises</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: Independent commercial store (349), Structure at home (191), Shared premises or market stall (168)</td>
+</tr>
+<tr>
+<td><code>registered</code></td>
+<td>Business formally registered</td>
+<td>Yes / No</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: No (494), Yes (358)</td>
+</tr>
+<tr>
+<td><code>start_year</code></td>
+<td>Year the business started</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,007.5, sd 5.416, range [1,931, 2,012]</td>
+</tr>
+<tr>
+<td><code>start_month</code></td>
+<td>Month the business started</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 6.531, sd 3.549, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>n_fulltime</code></td>
+<td>Full-time workers (excluding the owner)</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.452, sd 2.832, range [0, 27]</td>
+</tr>
+<tr>
+<td><code>n_parttime</code></td>
+<td>Part-time workers</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.947, sd 2.031, range [0, 27]</td>
+</tr>
+<tr>
+<td><code>hours_per_day</code></td>
+<td>Hours the owner works in the business on a typical day</td>
+<td>hours</td>
+<td>float</td>
+<td>0</td>
+<td>mean 8.697, sd 2.83, range [3, 16]</td>
+</tr>
+<tr>
+<td><code>days_per_week</code></td>
+<td>Days per week the business is open</td>
+<td>days</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 6.049, sd 0.786, range [4, 7]</td>
+</tr>
+<tr>
+<td><code>formal_credit_12m</code></td>
+<td>Business loan from a bank or formal lender in the last 12 months</td>
+<td>Yes / No</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: No (808), Yes (44)</td>
+</tr>
+<tr>
+<td><code>startup_capital</code></td>
+<td>Money invested to start the business, as written on the form</td>
+<td>free text (Rand)</td>
+<td>text</td>
+<td>1.9%</td>
+<td>395 distinct; most common: don't know (19), unknown (14), 3000 (13)</td>
+</tr>
+<tr>
+<td><code>sales_last_month</code></td>
+<td>Sales last month, single question</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>4.1%</td>
+<td>mean 16,898.2, sd 24,776.4, range [450, 301,000]</td>
+</tr>
+<tr>
+<td><code>costs_last_month</code></td>
+<td>Total costs last month, single question</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>4.7%</td>
+<td>mean 9,870.2, sd 16,749.2, range [160, 231,000]</td>
+</tr>
+<tr>
+<td><code>profit_last_month</code></td>
+<td>Profit last month, single question</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>4.0%</td>
+<td>mean 5,831.4, sd 13,929.2, range [0, 231,000]</td>
+</tr>
+<tr>
+<td><code>x_km</code></td>
+<td>Business location, east-west (synthetic grid, not real coordinates)</td>
+<td>km</td>
+<td>float</td>
+<td>0</td>
+<td>mean 22.635, sd 11.283, range [-6.75, 50.18]</td>
+</tr>
+<tr>
+<td><code>y_km</code></td>
+<td>Business location, north-south (synthetic grid)</td>
+<td>km</td>
+<td>float</td>
+<td>0</td>
+<td>mean 20.4, sd 9.825, range [-2.67, 44.32]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>randomization.csv</code></summary><div class="inner">
+<p>One row per business: randomisation stratum, assigned arm and assigned class.</p>
+<ul>
+<li><strong>Mimics:</strong> Computer randomisation after the baseline (pp. 5563-5564)</li>
+<li><strong>Unit of observation:</strong> business</li>
+<li><strong>Unique key:</strong> <code>firm_id</code></li>
+<li><strong>Rows × columns:</strong> 852 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>852 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>stratum</code></td>
+<td>Stratum: gender (F/M) - matric or more (E1/E0) - 2+ workers (S1/S0) - registered (R1/R0)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>16 distinct; most common: M-E1-S0-R0 (101), F-E1-S0-R0 (77), M-E1-S0-R1 (72)</td>
+</tr>
+<tr>
+<td><code>arm</code></td>
+<td>Assigned group</td>
+<td>finance / marketing / control</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: control (316), marketing (270), finance (266)</td>
+</tr>
+<tr>
+<td><code>class_id</code></td>
+<td>Class the business was assigned to (blank for control)</td>
+<td></td>
+<td>identifier/code</td>
+<td>37.1%</td>
+<td>26 distinct (FIN01 … MKT13)</td>
+</tr>
+<tr>
+<td><code>randomization_date</code></td>
+<td>Date of the randomisation</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-10-02 to 2012-10-02</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>training_sessions.csv</code></summary><div class="inner">
+<p>One row per class and module: when and where each of the 260 sessions took place.</p>
+<ul>
+<li><strong>Mimics:</strong> Training partner's class schedule (pp. 5564-5566)</li>
+<li><strong>Unit of observation:</strong> class x module</li>
+<li><strong>Unique key:</strong> <code>class_id</code>, <code>module</code></li>
+<li><strong>Rows × columns:</strong> 260 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>class_id</code></td>
+<td>Class (13 finance, 13 marketing)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>26 distinct (FIN01 … MKT13)</td>
+</tr>
+<tr>
+<td><code>course</code></td>
+<td>Course</td>
+<td>finance / marketing</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: finance (130), marketing (130)</td>
+</tr>
+<tr>
+<td><code>module</code></td>
+<td>Module number</td>
+<td>1-10</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>10 distinct (1 … 10)</td>
+</tr>
+<tr>
+<td><code>session_date</code></td>
+<td>Date of the session</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-10-08 to 2012-12-15</td>
+</tr>
+<tr>
+<td><code>weekday</code></td>
+<td>Day of the week the class meets</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: Friday (50), Saturday (50), Monday (40)</td>
+</tr>
+<tr>
+<td><code>time_slot</code></td>
+<td>Time of the 4-hour class</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: 09:00-13:00 (140), 14:00-18:00 (120)</td>
+</tr>
+<tr>
+<td><code>venue_id</code></td>
+<td>Training venue</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (V1 … V6)</td>
+</tr>
+<tr>
+<td><code>venue_x_km</code></td>
+<td>Venue location, east-west (synthetic grid)</td>
+<td>km</td>
+<td>float</td>
+<td>0</td>
+<td>mean 22.305, sd 6, range [12.9, 31.99]</td>
+</tr>
+<tr>
+<td><code>venue_y_km</code></td>
+<td>Venue location, north-south (synthetic grid)</td>
+<td>km</td>
+<td>float</td>
+<td>0</td>
+<td>mean 20.328, sd 8.791, range [4.57, 33.95]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>training_attendance.csv</code></summary><div class="inner">
+<p>Sign-in register: one row per signature. Participants sometimes attended a make-up session in another class, and a few signed twice, so rows are not unique business-module pairs.</p>
+<ul>
+<li><strong>Mimics:</strong> Class attendance registers of the training partner (Table 2)</li>
+<li><strong>Unit of observation:</strong> signature on a class register</li>
+<li><strong>Unique key:</strong> (none)</li>
+<li><strong>Rows × columns:</strong> 2,855 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>437 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>class_id</code></td>
+<td>Class whose register was signed</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>26 distinct (FIN01 … MKT13)</td>
+</tr>
+<tr>
+<td><code>module</code></td>
+<td>Module number</td>
+<td>1-10</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.291, sd 2.882, range [1, 10]</td>
+</tr>
+<tr>
+<td><code>session_date</code></td>
+<td>Date of the session</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2012-10-08 to 2012-12-15</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>training_evaluation.csv</code></summary><div class="inner">
+<p>One row per participant who attended at least one module: test scores, instructor ratings, feedback form and certificate.</p>
+<ul>
+<li><strong>Mimics:</strong> Course tests, instructor assessments and feedback forms (Table 2)</li>
+<li><strong>Unit of observation:</strong> participant who attended</li>
+<li><strong>Unique key:</strong> <code>firm_id</code></li>
+<li><strong>Rows × columns:</strong> 437 × 14</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>437 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>course</code></td>
+<td>Course attended</td>
+<td>finance / marketing</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: marketing (232), finance (205)</td>
+</tr>
+<tr>
+<td><code>pretest_finance</code></td>
+<td>Finance knowledge test at the first module attended</td>
+<td>0-16</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 6.231, sd 3.334, range [0, 16]</td>
+</tr>
+<tr>
+<td><code>pretest_marketing</code></td>
+<td>Marketing knowledge test at the first module attended</td>
+<td>0-16</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.686, sd 2.61, range [0, 14]</td>
+</tr>
+<tr>
+<td><code>posttest_finance</code></td>
+<td>Finance test at module 10 (blank if absent)</td>
+<td>0-16</td>
+<td>integer</td>
+<td>38.2%</td>
+<td>mean 7.063, sd 3.543, range [0, 16]</td>
+</tr>
+<tr>
+<td><code>posttest_marketing</code></td>
+<td>Marketing test at module 10 (blank if absent)</td>
+<td>0-16</td>
+<td>integer</td>
+<td>38.2%</td>
+<td>mean 7.559, sd 3.486, range [0, 16]</td>
+</tr>
+<tr>
+<td><code>exercise_score</code></td>
+<td>Instructor's average score on exercises and applications</td>
+<td>1-7</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4.135, sd 1.166, range [1.3, 7]</td>
+</tr>
+<tr>
+<td><code>engagement_score</code></td>
+<td>Instructor's average score on engagement and participation</td>
+<td>1-7</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4.559, sd 1.417, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>sat_overall</code></td>
+<td>Feedback: overall satisfaction (blank if no form returned)</td>
+<td>1-7</td>
+<td>integer</td>
+<td>9.6%</td>
+<td>mean 6.294, sd 0.78, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>sat_length_difficulty</code></td>
+<td>Feedback: satisfaction with length and difficulty</td>
+<td>1-7</td>
+<td>integer</td>
+<td>9.6%</td>
+<td>mean 4.704, sd 1.979, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>sat_relevance</code></td>
+<td>Feedback: business relevance</td>
+<td>1-7</td>
+<td>integer</td>
+<td>9.6%</td>
+<td>mean 6.172, sd 0.855, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>sat_value</code></td>
+<td>Feedback: value for time and money</td>
+<td>1-7</td>
+<td>integer</td>
+<td>9.6%</td>
+<td>mean 5.997, sd 1.089, range [2, 7]</td>
+</tr>
+<tr>
+<td><code>wtp_rand</code></td>
+<td>Feedback: what the participant would pay for the course in future</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>9.6%</td>
+<td>mean 948.7, sd 743.2, range [100, 6,300]</td>
+</tr>
+<tr>
+<td><code>certificate_issued</code></td>
+<td>Completion certificate issued by the training partner</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.858</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>followup_survey.csv</code></summary><div class="inner">
+<p>One row per business and follow-up round (every business was sought in both rounds): visit outcome, whether the business still operates and, for operating businesses, the sales anchors, the final sales figure, the tool's profit figures and the number of workers.</p>
+<ul>
+<li><strong>Mimics:</strong> Electronic midline (May-June 2013) and end-line (Oct-Nov 2013) surveys (pp. 5566-5567; Figure 1)</li>
+<li><strong>Unit of observation:</strong> business x round</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>round</code></li>
+<li><strong>Rows × columns:</strong> 1,704 × 18</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>852 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>round</code></td>
+<td>Survey round</td>
+<td>midline / endline</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (endline … midline)</td>
+</tr>
+<tr>
+<td><code>visit_date</code></td>
+<td>Date of the last visit</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2013-05-06 to 2013-11-29</td>
+</tr>
+<tr>
+<td><code>enumerator_id</code></td>
+<td>Enumerator of the independent survey firm</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>14 distinct (EN01 … EN14)</td>
+</tr>
+<tr>
+<td><code>interview_status</code></td>
+<td>Outcome of the visit</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: Completed (1281), Could not be located (180), Moved away (118)</td>
+</tr>
+<tr>
+<td><code>operating</code></td>
+<td>Business still operating (interviewed businesses only)</td>
+<td>1 = yes, 0 = no</td>
+<td>binary 0/1</td>
+<td>24.8%</td>
+<td>share = 1: 0.831</td>
+</tr>
+<tr>
+<td><code>closure_reason</code></td>
+<td>Main reason the business closed (closed businesses only)</td>
+<td></td>
+<td>text</td>
+<td>87.3%</td>
+<td>6 distinct; most common: Not enough customers (92), Owner took a wage job (37), Lost premises (27)</td>
+</tr>
+<tr>
+<td><code>days_open_week</code></td>
+<td>Days the business was open per week last month</td>
+<td>days</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 5.956, sd 0.906, range [3, 7]</td>
+</tr>
+<tr>
+<td><code>sales_recall</code></td>
+<td>Anchor 1: money that came in last month, simple recall</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 22,948.6, sd 36,838.0, range [190, 351,000]</td>
+</tr>
+<tr>
+<td><code>sales_best_month</code></td>
+<td>Anchor 2 input: sales in the best month of the past six</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 32,995.2, sd 50,744.8, range [180, 643,000]</td>
+</tr>
+<tr>
+<td><code>sales_worst_month</code></td>
+<td>Anchor 2 input: sales in the worst month of the past six</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 16,504.9, sd 25,199.0, range [130, 277,000]</td>
+</tr>
+<tr>
+<td><code>sales_typical_day</code></td>
+<td>Anchor 3 input: sales on a typical day last week</td>
+<td>Rand per day</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 1,016.7, sd 1,618.0, range [10, 18,500]</td>
+</tr>
+<tr>
+<td><code>sales_final</code></td>
+<td>Final sales estimate for last month after seeing the three anchors</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 24,229.1, sd 36,923.4, range [200, 446,800]</td>
+</tr>
+<tr>
+<td><code>profit_recall</code></td>
+<td>Profit last month, simple recall question (end line only)</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>72.1%</td>
+<td>mean 7,762.0, sd 14,622.8, range [0, 169,000]</td>
+</tr>
+<tr>
+<td><code>profit_first_pass</code></td>
+<td>Tool's profit (final sales minus costs) before the respondent reviewed the summary page</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 9,634.2, sd 19,816.9, range [-15,407, 281,793]</td>
+</tr>
+<tr>
+<td><code>profit_final</code></td>
+<td>Tool's profit after the respondent's adjustments</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 9,835.9, sd 19,675.0, range [-13,947, 281,793]</td>
+</tr>
+<tr>
+<td><code>n_fulltime</code></td>
+<td>Full-time workers</td>
+<td>count</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 1.48, sd 2.89, range [0, 26]</td>
+</tr>
+<tr>
+<td><code>n_parttime</code></td>
+<td>Part-time workers</td>
+<td>count</td>
+<td>integer</td>
+<td>37.6%</td>
+<td>mean 1.284, sd 1.991, range [0, 22]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>followup_cost_items.csv</code></summary><div class="inner">
+<p>One row per cost component reported by an operating business in a follow-up round, as entered in the survey tool (amount per day, week or month), after the respondent's adjustments. Components with no spending are not listed.</p>
+<ul>
+<li><strong>Mimics:</strong> Cost sections of the electronic survey tool: 12 categories with sub-questions (p. 5566)</li>
+<li><strong>Unit of observation:</strong> business x round x cost component</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>round</code>, <code>component</code></li>
+<li><strong>Rows × columns:</strong> 16,520 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>636 distinct (F001 … F852)</td>
+</tr>
+<tr>
+<td><code>round</code></td>
+<td>Survey round</td>
+<td>midline / endline</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (endline … midline)</td>
+</tr>
+<tr>
+<td><code>category_no</code></td>
+<td>Cost category number in the survey tool</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 6.879, sd 3.245, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>category</code></td>
+<td>Cost category</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>12 distinct; most common: Transport and travel (2128), Supplies and materials (2127), Services (2080)</td>
+</tr>
+<tr>
+<td><code>component</code></td>
+<td>Sub-question within the category</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>23 distinct (Airtime and data … Wages of part-time workers)</td>
+</tr>
+<tr>
+<td><code>period</code></td>
+<td>Period the amount refers to</td>
+<td>day / week / month</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: month (8446), week (5044), day (3030)</td>
+</tr>
+<tr>
+<td><code>amount</code></td>
+<td>Amount spent per period</td>
+<td>Rand (ZAR)</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 491.0, sd 2,375.2, range [5, 140,000]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>midline_practices.csv</code></summary><div class="inner">
+<p>One row per business operating at midline: 30 yes/no business-practice questions (15 finance, 15 marketing; five per sub-area).</p>
+<ul>
+<li><strong>Mimics:</strong> Business-practice module of the midline survey (Tables 9-10)</li>
+<li><strong>Unit of observation:</strong> business operating at midline</li>
+<li><strong>Unique key:</strong> <code>firm_id</code></li>
+<li><strong>Rows × columns:</strong> 588 × 31</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Study ID of the business</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>588 distinct (F002 … F852)</td>
+</tr>
+<tr>
+<td><code>fin_trk_records</code></td>
+<td>Keeps written records of the business</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.616, sd 1, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_trk_assets</code></td>
+<td>Records the business's assets</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.497, sd 1.14, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_trk_liabilities</code></td>
+<td>Records what the business owes</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.398, sd 0.788, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_trk_money_in_out</code></td>
+<td>Records all money coming in and going out</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.505, sd 0.853, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_trk_separate_household</code></td>
+<td>Keeps business and household money apart (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.498, sd 0.853, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_ana_cash_available</code></td>
+<td>Uses records to see how much cash is available</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.543, sd 1.097, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_ana_sales_growth</code></td>
+<td>Uses records to check whether sales are growing</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.429, sd 0.792, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_ana_fixed_variable</code></td>
+<td>Separates fixed from variable costs</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.405, sd 1.002, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_ana_margin_by_product</code></td>
+<td>Knows the margin on each product (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.515, sd 1.221, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_ana_compare_periods</code></td>
+<td>Compares results with earlier months (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.587, sd 1.294, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_pln_budget</code></td>
+<td>Prepares a budget for the business</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.456, sd 1.052, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_pln_budget_vs_actual</code></td>
+<td>Compares actual spending with the budget</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.335, sd 0.944, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_pln_income_statement</code></td>
+<td>Prepares an income statement</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.393, sd 1.135, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_pln_loan_affordability</code></td>
+<td>Uses records to judge whether a loan or investment is affordable</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.491, sd 1.259, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>fin_pln_financial_target</code></td>
+<td>Sets a sales or profit target for the coming year (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.464, sd 1.097, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_res_suppliers</code></td>
+<td>Talks to suppliers about products</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.709, sd 1.032, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_res_former_customers</code></td>
+<td>Asks former customers for feedback</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.588, sd 1.003, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_res_new_customer_needs</code></td>
+<td>Finds out what new customers need</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.532, sd 0.794, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_res_competitors</code></td>
+<td>Checks competitors' prices and products (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.77, sd 1.268, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_res_ask_current_customers</code></td>
+<td>Asks current customers what else they would buy (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.583, sd 0.955, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_tac_quality_design</code></td>
+<td>Improved the quality or design of a product or service</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.571, sd 1.051, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_tac_prices</code></td>
+<td>Changed prices</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.658, sd 1.359, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_tac_advertising</code></td>
+<td>Advertised in any form (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.427, sd 0.792, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_tac_new_product</code></td>
+<td>Introduced a new product or service (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.537, sd 1.097, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_tac_special_offer</code></td>
+<td>Ran a special offer or discount (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.546, sd 0.906, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_sal_own_capabilities</code></td>
+<td>Analyses the business's own strengths and weaknesses</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.772, sd 1.063, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_sal_advise_customers</code></td>
+<td>Advises customers on which product suits them</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.769, sd 0.809, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_sal_body_language</code></td>
+<td>Watches customers' body language when selling</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.923, sd 1.536, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_sal_rank_by_criteria</code></td>
+<td>Ranks products by customers' buying criteria</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.673, sd 0.942, range [0, 8]</td>
+</tr>
+<tr>
+<td><code>mkt_sal_follow_up</code></td>
+<td>Follows up with customers after a sale (item assumed)</td>
+<td>1 = yes, 0 = no, 8 = don't know</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.81, sd 1.097, range [0, 8]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../c_chakravarty_grewal_2016/index.html"><span class="label">← Previous</span>Chakravarty &amp; Grewal (2016)</a>
+<a href="../e_beichert_bayerl_goldenberg_lanz_2024/index.html" style="text-align:right"><span class="label">Next →</span>Beichert, Bayerl, Goldenberg &amp; Lanz (2024)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

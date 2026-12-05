@@ -1,0 +1,148 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+recruitment_survey.csv,recruit_id,"Survey ID, numbered in the order the surveys were taken",,identifier/code,2168,0,,,,,"2,168 distinct (R0001 … R2168)"
+recruitment_survey.csv,survey_date,Date of the visit,YYYY-MM-DD,date,2168,0,,,,,2012-07-02 to 2012-09-07
+recruitment_survey.csv,ra_id,Research assistant who took the survey (12 RAs),,identifier/code,2168,0,,,,,12 distinct (RA01 … RA12)
+recruitment_survey.csv,area_code,Neighbourhood cluster visited (synthetic code),,identifier/code,2168,0,,,,,24 distinct (A01 … A24)
+recruitment_survey.csv,contact_key,Scrambled contact number of the business; the same business visited twice has the same key,,identifier/code,2168,0,,,,,"2,128 distinct (C1004491 … C9997495)"
+recruitment_survey.csv,respondent_role,Who answered,Owner / Co-owner / Employee / Relative of owner,text,2168,0,,,,,"4 distinct; most common: Owner (1812), Co-owner (330), Employee (13)"
+recruitment_survey.csv,business_description,"Open-ended description of the business, its products and customers (synthetic text)",,text,2168,0,,,,,"423 distinct; most common: Spaza shop offering bread, milk, airtime and household goods; customers are mostly people from the area. (23), Owner of a spaza shop: bread, milk, airtime and household goods; walk-in customers and a few small businesses. (23), Started trading with a spaza shop and now offers bread, milk, airtime and household goods; customers are mostly people from the area. (18)"
+recruitment_survey.csv,industry,Industry as classified by the RA (16 categories),,text,2168,0,,,,,"16 distinct; most common: Grocery and convenience retail (373), Hair and beauty salon (253), Takeaway food and restaurant (222)"
+recruitment_survey.csv,years_operating,Years the business has been operating,years,float,2168,4,3.981515711645102,4.508955522313709,0.0,73.0,"mean 3.982, sd 4.509, range [0, 73]"
+recruitment_survey.csv,registered,Business formally registered,Yes / No,text,2168,6,,,,,"2 distinct; most common: No (1467), Yes (695)"
+recruitment_survey.csv,education,Owner's highest education level (6 categories),,text,2168,8,,,,,"6 distinct; most common: Some secondary (816), Matric (Grade 12) (720), Post-matric certificate or diploma (288)"
+recruitment_survey.csv,motivation,How important growing the business is to the owner,1 (low) - 5 (high),integer,2168,4,3.9926062846580406,1.0823429878270836,1.0,5.0,"mean 3.993, sd 1.082, range [1, 5]"
+recruitment_survey.csv,commitment,How sure the owner is to attend a 10-week course,1 (low) - 5 (high),integer,2168,3,3.9473441108545035,1.0050696880955954,1.0,5.0,"mean 3.947, sd 1.005, range [1, 5]"
+recruitment_survey.csv,sales_last_month,Rough sales last month,Rand (ZAR),integer,2168,78,13821.11004784689,29982.718841702594,0.0,692500.0,"mean 13,821.1, sd 29,982.7, range [0, 692,500]"
+recruitment_survey.csv,customers_per_day,Customers on a typical day,count,integer,2168,30,6.430776426566885,5.774512557693299,0.0,42.0,"mean 6.431, sd 5.775, range [0, 42]"
+recruitment_survey.csv,n_workers,People working in the business apart from the owner,count,integer,2168,27,2.0644558617468474,3.0803192797160284,0.0,40.0,"mean 2.064, sd 3.08, range [0, 40]"
+recruitment_survey.csv,ra_aspirations,RA impression: owner's business aspirations,1 (low) - 5 (high),integer,2168,4,3.3946395563770797,1.0791552103531574,1.0,5.0,"mean 3.395, sd 1.079, range [1, 5]"
+recruitment_survey.csv,ra_english,RA impression: owner's English,1 (low) - 5 (high),integer,2168,4,3.506931608133087,1.099088856006246,1.0,5.0,"mean 3.507, sd 1.099, range [1, 5]"
+recruitment_survey.csv,ra_literacy,RA impression: owner's literacy,1 (low) - 5 (high),integer,2168,10,3.710843373493976,1.0599914855765589,1.0,5.0,"mean 3.711, sd 1.06, range [1, 5]"
+recruitment_survey.csv,ra_numeracy,RA impression: owner's numeracy,1 (low) - 5 (high),integer,2168,3,3.486836027713626,1.1013507978148604,1.0,5.0,"mean 3.487, sd 1.101, range [1, 5]"
+invitation_log.csv,recruit_id,Recruiting-survey ID (first visit of the business),,identifier/code,1500,0,,,,,"1,500 distinct (R0001 … R2168)"
+invitation_log.csv,invite_rank,Rank on the screening composite (1 = best),,integer,1500,0,750.5,433.15701541127095,1.0,1500.0,"mean 750.5, sd 433.2, range [1, 1,500]"
+invitation_log.csv,call_date,Date of the notification call,YYYY-MM-DD,date,1500,0,,,,,2012-09-03 to 2012-09-14
+invitation_log.csv,call_outcome,Result of the notification call,,text,1500,0,,,,,"3 distinct; most common: Reached (1238), Number not in service (146), Message left (116)"
+invitation_log.csv,session_id,Registration session attended (blank if none),,identifier/code,1500,625,,,,,5 distinct (REG01 … REG05)
+invitation_log.csv,session_date,Date of that session,YYYY-MM-DD,date,1500,625,,,,,2012-09-10 to 2012-09-18
+invitation_log.csv,attended_registration,Came to a registration session,"1 = yes, 0 = no",binary 0/1,1500,0,,,,,share = 1: 0.583
+invitation_log.csv,baseline_complete,Completed the whole baseline form,"1 = yes, 0 = no",binary 0/1,1500,0,,,,,share = 1: 0.568
+baseline_survey.csv,firm_id,Study ID of the business (links all experiment files),,identifier/code,852,0,,,,,852 distinct (F001 … F852)
+baseline_survey.csv,recruit_id,Recruiting-survey ID of the business,,identifier/code,852,0,,,,,852 distinct (R0003 … R2168)
+baseline_survey.csv,session_id,Registration session at which the form was completed,,identifier/code,852,0,,,,,5 distinct (REG01 … REG05)
+baseline_survey.csv,baseline_date,Date of the baseline,YYYY-MM-DD,date,852,0,,,,,2012-09-10 to 2012-09-18
+baseline_survey.csv,owner_gender,Owner's gender,Female / Male,text,852,0,,,,,"2 distinct; most common: Male (467), Female (385)"
+baseline_survey.csv,race,Owner's population group as reported,,text,852,0,,,,,"5 distinct; most common: Black African (550), Coloured (225), White (42)"
+baseline_survey.csv,nationality,Owner's country of citizenship,,text,852,0,,,,,"8 distinct; most common: South Africa (766), Zimbabwe (32), Malawi (12)"
+baseline_survey.csv,education,Owner's highest education level (6 categories),,text,852,0,,,,,"5 distinct; most common: Matric (Grade 12) (330), Some secondary (254), Post-matric certificate or diploma (185)"
+baseline_survey.csv,birth_year,Owner's year of birth,year,integer,852,0,1973.9471830985915,9.567044838002893,1944.0,1993.0,"mean 1,973.9, sd 9.567, range [1,944, 1,993]"
+baseline_survey.csv,n_children,Number of children,count,integer,852,0,1.8873239436619718,1.5758097534516962,0.0,9.0,"mean 1.887, sd 1.576, range [0, 9]"
+baseline_survey.csv,n_prev_salaried_jobs,Salaried jobs held before running this business,count,integer,852,0,1.6971830985915493,2.1820421981367906,0.0,15.0,"mean 1.697, sd 2.182, range [0, 15]"
+baseline_survey.csv,longest_job_firm_size,Employees at the firm of the longest-held salaried job,size bracket,text,852,0,,,,,"9 distinct; most common: Never employed (310), 100-249 (94), 50-99 (93)"
+baseline_survey.csv,longest_job_n_products,Products or product lines sold by that firm (0 if never employed),count,integer,852,0,1.7523474178403755,2.4535030485733547,0.0,19.0,"mean 1.752, sd 2.454, range [0, 19]"
+baseline_survey.csv,years_outside_province,Years lived outside the current province,years,float,852,0,7.124295774647887,9.763128019040552,0.0,53.0,"mean 7.124, sd 9.763, range [0, 53]"
+baseline_survey.csv,n_languages_fluent,Languages spoken fluently,count,integer,852,0,2.6795774647887325,1.439547457895655,1.0,8.0,"mean 2.68, sd 1.44, range [1, 8]"
+baseline_survey.csv,industry,Industry of the business (16 categories),,text,852,0,,,,,"16 distinct; most common: Grocery and convenience retail (147), Hair and beauty salon (85), Takeaway food and restaurant (85)"
+baseline_survey.csv,structure_type,Type of premises,,text,852,0,,,,,"4 distinct; most common: Independent commercial store (349), Structure at home (191), Shared premises or market stall (168)"
+baseline_survey.csv,registered,Business formally registered,Yes / No,text,852,0,,,,,"2 distinct; most common: No (494), Yes (358)"
+baseline_survey.csv,start_year,Year the business started,year,integer,852,0,2007.5199530516431,5.416024966456139,1931.0,2012.0,"mean 2,007.5, sd 5.416, range [1,931, 2,012]"
+baseline_survey.csv,start_month,Month the business started,1-12,integer,852,0,6.530516431924883,3.548920587418783,1.0,12.0,"mean 6.531, sd 3.549, range [1, 12]"
+baseline_survey.csv,n_fulltime,Full-time workers (excluding the owner),count,integer,852,0,1.4518779342723005,2.8315469347755333,0.0,27.0,"mean 1.452, sd 2.832, range [0, 27]"
+baseline_survey.csv,n_parttime,Part-time workers,count,integer,852,0,0.9471830985915493,2.0305027768886545,0.0,27.0,"mean 0.947, sd 2.031, range [0, 27]"
+baseline_survey.csv,hours_per_day,Hours the owner works in the business on a typical day,hours,float,852,0,8.69718309859155,2.8302697465702655,3.0,16.0,"mean 8.697, sd 2.83, range [3, 16]"
+baseline_survey.csv,days_per_week,Days per week the business is open,days,integer,852,0,6.049295774647887,0.7861384130936938,4.0,7.0,"mean 6.049, sd 0.786, range [4, 7]"
+baseline_survey.csv,formal_credit_12m,Business loan from a bank or formal lender in the last 12 months,Yes / No,text,852,0,,,,,"2 distinct; most common: No (808), Yes (44)"
+baseline_survey.csv,startup_capital,"Money invested to start the business, as written on the form",free text (Rand),text,852,16,,,,,"395 distinct; most common: don't know (19), unknown (14), 3000 (13)"
+baseline_survey.csv,sales_last_month,"Sales last month, single question",Rand (ZAR),integer,852,35,16898.200734394126,24776.38236025623,450.0,301000.0,"mean 16,898.2, sd 24,776.4, range [450, 301,000]"
+baseline_survey.csv,costs_last_month,"Total costs last month, single question",Rand (ZAR),integer,852,40,9870.209359605911,16749.238069587675,160.0,231000.0,"mean 9,870.2, sd 16,749.2, range [160, 231,000]"
+baseline_survey.csv,profit_last_month,"Profit last month, single question",Rand (ZAR),integer,852,34,5831.40586797066,13929.241442970359,0.0,231000.0,"mean 5,831.4, sd 13,929.2, range [0, 231,000]"
+baseline_survey.csv,x_km,"Business location, east-west (synthetic grid, not real coordinates)",km,float,852,0,22.634694835680754,11.283233103169804,-6.75,50.18,"mean 22.635, sd 11.283, range [-6.75, 50.18]"
+baseline_survey.csv,y_km,"Business location, north-south (synthetic grid)",km,float,852,0,20.39956572769953,9.825226443410857,-2.67,44.32,"mean 20.4, sd 9.825, range [-2.67, 44.32]"
+randomization.csv,firm_id,Study ID of the business,,identifier/code,852,0,,,,,852 distinct (F001 … F852)
+randomization.csv,stratum,Stratum: gender (F/M) - matric or more (E1/E0) - 2+ workers (S1/S0) - registered (R1/R0),,text,852,0,,,,,"16 distinct; most common: M-E1-S0-R0 (101), F-E1-S0-R0 (77), M-E1-S0-R1 (72)"
+randomization.csv,arm,Assigned group,finance / marketing / control,text,852,0,,,,,"3 distinct; most common: control (316), marketing (270), finance (266)"
+randomization.csv,class_id,Class the business was assigned to (blank for control),,identifier/code,852,316,,,,,26 distinct (FIN01 … MKT13)
+randomization.csv,randomization_date,Date of the randomisation,YYYY-MM-DD,date,852,0,,,,,2012-10-02 to 2012-10-02
+training_sessions.csv,class_id,"Class (13 finance, 13 marketing)",,identifier/code,260,0,,,,,26 distinct (FIN01 … MKT13)
+training_sessions.csv,course,Course,finance / marketing,text,260,0,,,,,"2 distinct; most common: finance (130), marketing (130)"
+training_sessions.csv,module,Module number,1-10,identifier/code,260,0,,,,,10 distinct (1 … 10)
+training_sessions.csv,session_date,Date of the session,YYYY-MM-DD,date,260,0,,,,,2012-10-08 to 2012-12-15
+training_sessions.csv,weekday,Day of the week the class meets,,text,260,0,,,,,"6 distinct; most common: Friday (50), Saturday (50), Monday (40)"
+training_sessions.csv,time_slot,Time of the 4-hour class,,text,260,0,,,,,"2 distinct; most common: 09:00-13:00 (140), 14:00-18:00 (120)"
+training_sessions.csv,venue_id,Training venue,,identifier/code,260,0,,,,,6 distinct (V1 … V6)
+training_sessions.csv,venue_x_km,"Venue location, east-west (synthetic grid)",km,float,260,0,22.30461538461538,5.999784571917136,12.9,31.99,"mean 22.305, sd 6, range [12.9, 31.99]"
+training_sessions.csv,venue_y_km,"Venue location, north-south (synthetic grid)",km,float,260,0,20.32769230769231,8.790511867980102,4.57,33.95,"mean 20.328, sd 8.791, range [4.57, 33.95]"
+training_attendance.csv,firm_id,Study ID of the business,,identifier/code,2855,0,,,,,437 distinct (F001 … F852)
+training_attendance.csv,class_id,Class whose register was signed,,identifier/code,2855,0,,,,,26 distinct (FIN01 … MKT13)
+training_attendance.csv,module,Module number,1-10,integer,2855,0,5.291418563922942,2.881783138205779,1.0,10.0,"mean 5.291, sd 2.882, range [1, 10]"
+training_attendance.csv,session_date,Date of the session,YYYY-MM-DD,date,2855,0,,,,,2012-10-08 to 2012-12-15
+training_evaluation.csv,firm_id,Study ID of the business,,identifier/code,437,0,,,,,437 distinct (F001 … F852)
+training_evaluation.csv,course,Course attended,finance / marketing,text,437,0,,,,,"2 distinct; most common: marketing (232), finance (205)"
+training_evaluation.csv,pretest_finance,Finance knowledge test at the first module attended,0-16,integer,437,0,6.231121281464531,3.333750385039719,0.0,16.0,"mean 6.231, sd 3.334, range [0, 16]"
+training_evaluation.csv,pretest_marketing,Marketing knowledge test at the first module attended,0-16,integer,437,0,3.6864988558352403,2.609988902595754,0.0,14.0,"mean 3.686, sd 2.61, range [0, 14]"
+training_evaluation.csv,posttest_finance,Finance test at module 10 (blank if absent),0-16,integer,437,167,7.062962962962963,3.5425872288083546,0.0,16.0,"mean 7.063, sd 3.543, range [0, 16]"
+training_evaluation.csv,posttest_marketing,Marketing test at module 10 (blank if absent),0-16,integer,437,167,7.559259259259259,3.4857926471078904,0.0,16.0,"mean 7.559, sd 3.486, range [0, 16]"
+training_evaluation.csv,exercise_score,Instructor's average score on exercises and applications,1-7,float,437,0,4.134553775743707,1.1658444177464358,1.3,7.0,"mean 4.135, sd 1.166, range [1.3, 7]"
+training_evaluation.csv,engagement_score,Instructor's average score on engagement and participation,1-7,float,437,0,4.559038901601831,1.417321414359657,1.0,7.0,"mean 4.559, sd 1.417, range [1, 7]"
+training_evaluation.csv,sat_overall,Feedback: overall satisfaction (blank if no form returned),1-7,integer,437,42,6.293670886075949,0.7803652945460584,3.0,7.0,"mean 6.294, sd 0.78, range [3, 7]"
+training_evaluation.csv,sat_length_difficulty,Feedback: satisfaction with length and difficulty,1-7,integer,437,42,4.703797468354431,1.978529618495158,1.0,7.0,"mean 4.704, sd 1.979, range [1, 7]"
+training_evaluation.csv,sat_relevance,Feedback: business relevance,1-7,integer,437,42,6.172151898734177,0.8554003884637602,3.0,7.0,"mean 6.172, sd 0.855, range [3, 7]"
+training_evaluation.csv,sat_value,Feedback: value for time and money,1-7,integer,437,42,5.99746835443038,1.0887023295285507,2.0,7.0,"mean 5.997, sd 1.089, range [2, 7]"
+training_evaluation.csv,wtp_rand,Feedback: what the participant would pay for the course in future,Rand (ZAR),integer,437,42,948.7341772151899,743.1828366231878,100.0,6300.0,"mean 948.7, sd 743.2, range [100, 6,300]"
+training_evaluation.csv,certificate_issued,Completion certificate issued by the training partner,"1 = yes, 0 = no",binary 0/1,437,0,,,,,share = 1: 0.858
+followup_survey.csv,firm_id,Study ID of the business,,identifier/code,1704,0,,,,,852 distinct (F001 … F852)
+followup_survey.csv,round,Survey round,midline / endline,identifier/code,1704,0,,,,,2 distinct (endline … midline)
+followup_survey.csv,visit_date,Date of the last visit,YYYY-MM-DD,date,1704,0,,,,,2013-05-06 to 2013-11-29
+followup_survey.csv,enumerator_id,Enumerator of the independent survey firm,,identifier/code,1704,0,,,,,14 distinct (EN01 … EN14)
+followup_survey.csv,interview_status,Outcome of the visit,,text,1704,0,,,,,"5 distinct; most common: Completed (1281), Could not be located (180), Moved away (118)"
+followup_survey.csv,operating,Business still operating (interviewed businesses only),"1 = yes, 0 = no",binary 0/1,1704,423,,,,,share = 1: 0.831
+followup_survey.csv,closure_reason,Main reason the business closed (closed businesses only),,text,1704,1487,,,,,"6 distinct; most common: Not enough customers (92), Owner took a wage job (37), Lost premises (27)"
+followup_survey.csv,days_open_week,Days the business was open per week last month,days,integer,1704,640,5.955827067669173,0.9061947733484632,3.0,7.0,"mean 5.956, sd 0.906, range [3, 7]"
+followup_survey.csv,sales_recall,"Anchor 1: money that came in last month, simple recall",Rand (ZAR),integer,1704,640,22948.61842105263,36837.96923929871,190.0,351000.0,"mean 22,948.6, sd 36,838.0, range [190, 351,000]"
+followup_survey.csv,sales_best_month,Anchor 2 input: sales in the best month of the past six,Rand (ZAR),integer,1704,640,32995.216165413534,50744.82815914826,180.0,643000.0,"mean 32,995.2, sd 50,744.8, range [180, 643,000]"
+followup_survey.csv,sales_worst_month,Anchor 2 input: sales in the worst month of the past six,Rand (ZAR),integer,1704,640,16504.924812030076,25198.99604896609,130.0,277000.0,"mean 16,504.9, sd 25,199.0, range [130, 277,000]"
+followup_survey.csv,sales_typical_day,Anchor 3 input: sales on a typical day last week,Rand per day,integer,1704,640,1016.6917293233083,1617.9530623108976,10.0,18500.0,"mean 1,016.7, sd 1,618.0, range [10, 18,500]"
+followup_survey.csv,sales_final,Final sales estimate for last month after seeing the three anchors,Rand (ZAR),integer,1704,640,24229.08834586466,36923.44992661509,200.0,446800.0,"mean 24,229.1, sd 36,923.4, range [200, 446,800]"
+followup_survey.csv,profit_recall,"Profit last month, simple recall question (end line only)",Rand (ZAR),integer,1704,1228,7762.048319327731,14622.8380194449,0.0,169000.0,"mean 7,762.0, sd 14,622.8, range [0, 169,000]"
+followup_survey.csv,profit_first_pass,Tool's profit (final sales minus costs) before the respondent reviewed the summary page,Rand (ZAR),integer,1704,640,9634.157894736842,19816.926021987758,-15407.0,281793.0,"mean 9,634.2, sd 19,816.9, range [-15,407, 281,793]"
+followup_survey.csv,profit_final,Tool's profit after the respondent's adjustments,Rand (ZAR),integer,1704,640,9835.896616541353,19674.987529228198,-13947.0,281793.0,"mean 9,835.9, sd 19,675.0, range [-13,947, 281,793]"
+followup_survey.csv,n_fulltime,Full-time workers,count,integer,1704,640,1.480263157894737,2.8898865931838302,0.0,26.0,"mean 1.48, sd 2.89, range [0, 26]"
+followup_survey.csv,n_parttime,Part-time workers,count,integer,1704,640,1.2838345864661653,1.9911095803937298,0.0,22.0,"mean 1.284, sd 1.991, range [0, 22]"
+followup_cost_items.csv,firm_id,Study ID of the business,,identifier/code,16520,0,,,,,636 distinct (F001 … F852)
+followup_cost_items.csv,round,Survey round,midline / endline,identifier/code,16520,0,,,,,2 distinct (endline … midline)
+followup_cost_items.csv,category_no,Cost category number in the survey tool,1-12,integer,16520,0,6.878934624697337,3.245022258220537,1.0,12.0,"mean 6.879, sd 3.245, range [1, 12]"
+followup_cost_items.csv,category,Cost category,,text,16520,0,,,,,"12 distinct; most common: Transport and travel (2128), Supplies and materials (2127), Services (2080)"
+followup_cost_items.csv,component,Sub-question within the category,,identifier/code,16520,0,,,,,23 distinct (Airtime and data … Wages of part-time workers)
+followup_cost_items.csv,period,Period the amount refers to,day / week / month,text,16520,0,,,,,"3 distinct; most common: month (8446), week (5044), day (3030)"
+followup_cost_items.csv,amount,Amount spent per period,Rand (ZAR),integer,16520,0,491.0039346246973,2375.22132396925,5.0,140000.0,"mean 491.0, sd 2,375.2, range [5, 140,000]"
+midline_practices.csv,firm_id,Study ID of the business,,identifier/code,588,0,,,,,588 distinct (F002 … F852)
+midline_practices.csv,fin_trk_records,Keeps written records of the business,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.6156462585034014,1.000115882912292,0.0,8.0,"mean 0.616, sd 1, range [0, 8]"
+midline_practices.csv,fin_trk_assets,Records the business's assets,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.4965986394557823,1.1400956333948644,0.0,8.0,"mean 0.497, sd 1.14, range [0, 8]"
+midline_practices.csv,fin_trk_liabilities,Records what the business owes,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.3979591836734694,0.7884143522510533,0.0,8.0,"mean 0.398, sd 0.788, range [0, 8]"
+midline_practices.csv,fin_trk_money_in_out,Records all money coming in and going out,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5051020408163265,0.8528783751448362,0.0,8.0,"mean 0.505, sd 0.853, range [0, 8]"
+midline_practices.csv,fin_trk_separate_household,Keeps business and household money apart (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.49829931972789115,0.8528919630967511,0.0,8.0,"mean 0.498, sd 0.853, range [0, 8]"
+midline_practices.csv,fin_ana_cash_available,Uses records to see how much cash is available,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5425170068027211,1.0966396518983463,0.0,8.0,"mean 0.543, sd 1.097, range [0, 8]"
+midline_practices.csv,fin_ana_sales_growth,Uses records to check whether sales are growing,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.42857142857142855,0.7917806038934483,0.0,8.0,"mean 0.429, sd 0.792, range [0, 8]"
+midline_practices.csv,fin_ana_fixed_variable,Separates fixed from variable costs,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.40476190476190477,1.002268862814468,0.0,8.0,"mean 0.405, sd 1.002, range [0, 8]"
+midline_practices.csv,fin_ana_margin_by_product,Knows the margin on each product (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5153061224489796,1.2208176142182865,0.0,8.0,"mean 0.515, sd 1.221, range [0, 8]"
+midline_practices.csv,fin_ana_compare_periods,Compares results with earlier months (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5867346938775511,1.2937910504147518,0.0,8.0,"mean 0.587, sd 1.294, range [0, 8]"
+midline_practices.csv,fin_pln_budget,Prepares a budget for the business,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.4557823129251701,1.0521741424907514,0.0,8.0,"mean 0.456, sd 1.052, range [0, 8]"
+midline_practices.csv,fin_pln_budget_vs_actual,Compares actual spending with the budget,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.33503401360544216,0.9439110879429402,0.0,8.0,"mean 0.335, sd 0.944, range [0, 8]"
+midline_practices.csv,fin_pln_income_statement,Prepares an income statement,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.39285714285714285,1.1350464721928657,0.0,8.0,"mean 0.393, sd 1.135, range [0, 8]"
+midline_practices.csv,fin_pln_loan_affordability,Uses records to judge whether a loan or investment is affordable,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.4914965986394558,1.2593483367911154,0.0,8.0,"mean 0.491, sd 1.259, range [0, 8]"
+midline_practices.csv,fin_pln_financial_target,Sets a sales or profit target for the coming year (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.4642857142857143,1.0968826821491071,0.0,8.0,"mean 0.464, sd 1.097, range [0, 8]"
+midline_practices.csv,mkt_res_suppliers,Talks to suppliers about products,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.7091836734693877,1.0320836239141273,0.0,8.0,"mean 0.709, sd 1.032, range [0, 8]"
+midline_practices.csv,mkt_res_former_customers,Asks former customers for feedback,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5884353741496599,1.0028930557821112,0.0,8.0,"mean 0.588, sd 1.003, range [0, 8]"
+midline_practices.csv,mkt_res_new_customer_needs,Finds out what new customers need,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.532312925170068,0.7943433472743746,0.0,8.0,"mean 0.532, sd 0.794, range [0, 8]"
+midline_practices.csv,mkt_res_competitors,Checks competitors' prices and products (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.7704081632653061,1.2681426827385591,0.0,8.0,"mean 0.77, sd 1.268, range [0, 8]"
+midline_practices.csv,mkt_res_ask_current_customers,Asks current customers what else they would buy (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5833333333333334,0.9546056801333574,0.0,8.0,"mean 0.583, sd 0.955, range [0, 8]"
+midline_practices.csv,mkt_tac_quality_design,Improved the quality or design of a product or service,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5714285714285714,1.0506751297520032,0.0,8.0,"mean 0.571, sd 1.051, range [0, 8]"
+midline_practices.csv,mkt_tac_prices,Changed prices,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.6581632653061225,1.359107593976394,0.0,8.0,"mean 0.658, sd 1.359, range [0, 8]"
+midline_practices.csv,mkt_tac_advertising,Advertised in any form (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.4268707482993197,0.7916250749218928,0.0,8.0,"mean 0.427, sd 0.792, range [0, 8]"
+midline_practices.csv,mkt_tac_new_product,Introduced a new product or service (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5374149659863946,1.0968258918579141,0.0,8.0,"mean 0.537, sd 1.097, range [0, 8]"
+midline_practices.csv,mkt_tac_special_offer,Ran a special offer or discount (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.5459183673469388,0.90593368975011,0.0,8.0,"mean 0.546, sd 0.906, range [0, 8]"
+midline_practices.csv,mkt_sal_own_capabilities,Analyses the business's own strengths and weaknesses,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.7721088435374149,1.0631368399377104,0.0,8.0,"mean 0.772, sd 1.063, range [0, 8]"
+midline_practices.csv,mkt_sal_advise_customers,Advises customers on which product suits them,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.7687074829931972,0.809383025470671,0.0,8.0,"mean 0.769, sd 0.809, range [0, 8]"
+midline_practices.csv,mkt_sal_body_language,Watches customers' body language when selling,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.923469387755102,1.5363600661610377,0.0,8.0,"mean 0.923, sd 1.536, range [0, 8]"
+midline_practices.csv,mkt_sal_rank_by_criteria,Ranks products by customers' buying criteria,"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.673469387755102,0.9423828242688675,0.0,8.0,"mean 0.673, sd 0.942, range [0, 8]"
+midline_practices.csv,mkt_sal_follow_up,Follows up with customers after a sale (item assumed),"1 = yes, 0 = no, 8 = don't know",integer,588,0,0.8095238095238095,1.0972061986528743,0.0,8.0,"mean 0.81, sd 1.097, range [0, 8]"
