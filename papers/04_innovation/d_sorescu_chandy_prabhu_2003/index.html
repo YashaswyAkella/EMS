@@ -1,0 +1,1453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorescu, Chandy &amp; Prabhu (2003): Sources and Financial Consequences of Radical Innovation · EMS</title>
+<meta name="description" content="Sorescu, Chandy &amp; Prabhu (2003): Sources and Financial Consequences of Radical Innovation. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">4. Innovation (Sessions 7–8)</a><span>›</span>Sorescu, Chandy &amp; Prabhu (2003)</nav>
+<article class="content">
+<h1>Sorescu, Chandy &amp; Prabhu (2003): Sources and Financial Consequences of Radical Innovation</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/04_innovation/d_sorescu_chandy_prabhu_2003/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/04_innovation/d_sorescu_chandy_prabhu_2003" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Sorescu, A. B., Chandy, R. K., &amp; Prabhu, J. C. (2003). Sources and financial consequences of radical innovation: Insights from pharmaceuticals. <em>Journal of Marketing, 67</em>(4), 82–102. <a href="https://doi.org/10.1509/jmkg.67.4.82.18687" target="_blank" rel="noopener">https://doi.org/10.1509/jmkg.67.4.82.18687</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Innovation (Sessions 7–8)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (firm-year counts) plus an event study of FDA approvals</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Firm-year for H1 (66 firms, 1991–2000, unbalanced); one breakthrough approval for H2–H5 (195 events; 117 and 85 in subsamples)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>15 CSV files, 140,979 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Page numbers below are the journal's printed page numbers (pp. 82–102).</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrase only, with page and table pointers so readers have to open the paper:</p>
+<ul>
+<li><strong>Data sources:</strong> the authors combine 14 databases (p. 89; listed in Table 4, p. 90). The starting point is the NDA Pipeline, a commercial tracker of drugs through FDA approval (p. 88, footnote 1). The FDA classifies each approved drug by review priority (priority vs. standard) and chemical novelty (new molecular entity or not), and the paper maps these two codes onto its innovation types (Table 2, p. 88). Accounting data come from Compustat, Datastream and Standard &amp; Poor's (Table 4). Sales-force data were bought from Verispan (p. 91). Table 4 also lists Schonfeld &amp; Associates among the marketing-support sources; direct-to-consumer advertising enters only a robustness check (p. 97). Patents and citations come from the USPTO (p. 91), product portfolios from the National Drug Code (NDC) directory (p. 92), and the inventor of each drug from the Pink Sheet, Pharmaprojects and trade-press searches (p. 92). Stock data come from CRSP and Datastream (Table 4) for firms listed in the U.S., Europe and Japan, converted with daily Datastream exchange rates (Appendix A, p. 99). Credit spreads come from Lehman Brothers fixed-income data (Table 4; Appendix B, p. 100).</li>
+<li><strong>Sample frame and period:</strong> a census of every FDA-approved breakthrough from 1991 to 2000: 380 market breakthroughs, technological breakthroughs and radical innovations (p. 88). Priority review plus a new molecular entity counts as a radical innovation. Priority review without one is a market breakthrough. Standard review of a new molecular entity is a technological breakthrough (p. 88, Table 2).</li>
+<li><strong>Sample construction / filters:</strong> 255 of the 380 could be matched to accounting data. These belong to 66 publicly traded firms headquartered in seven countries, four of which were acquired before 2000 and are kept until their acquisition (pp. 88–89). The rest came from divisions of conglomerates, private firms, joint ventures, firms that had disappeared, or public firms without data (Table 3, p. 89). Of the 255, 226 have all three components of dominance and 212 also have stock data. Seventeen more are dropped because an earnings, dividend, equity-offering or M&amp;A announcement fell in the NPV window (pp. 88–89). The 66 firms launched 3,891 new products in 1991–2000, so breakthroughs are under 7% of launches (p. 89).</li>
+<li><strong>Final sample:</strong> for H1, an unbalanced firm-year panel of the 66 firms (Table 5, p. 93; no N reported). For H2–H5: 195 breakthroughs in Model 1 and 117 in Models 2–3, which add support and scope (Table 8, p. 96; the paper does not say which data cost the other 78 events). Table 9 uses 85 breakthroughs of 16 firms with advertising data (p. 97).</li>
+<li><strong>Key measures:</strong> see Section 3 below.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/nda_pipeline_approvals.csv</code></td>
+<td>NDA Pipeline census of FDA approvals with the two FDA codes</td>
+<td>one approval, any sponsor, Oct 1990–Mar 2001</td>
+<td>5,867</td>
+</tr>
+<tr>
+<td><code>data/fda_sponsor_link.csv</code></td>
+<td>the ownership research behind Table 3</td>
+<td>one sponsor name as printed by the FDA</td>
+<td>189</td>
+</tr>
+<tr>
+<td><code>data/originator_records.csv</code></td>
+<td>Pharmaprojects / Pink Sheet / trade-press inventor search</td>
+<td>one researched drug of a sample firm</td>
+<td>1,506</td>
+</tr>
+<tr>
+<td><code>data/firm_header.csv</code></td>
+<td>Compustat / Datastream company records</td>
+<td>one sample firm</td>
+<td>66</td>
+</tr>
+<tr>
+<td><code>data/firm_financials_annual.csv</code></td>
+<td>Compustat (U.S.), Datastream and S&amp;P (others)</td>
+<td>firm × fiscal year, 1990–2000</td>
+<td>683</td>
+</tr>
+<tr>
+<td><code>data/salesforce_annual.csv</code></td>
+<td>Verispan sales-force audit</td>
+<td>firm × calendar year covered</td>
+<td>224</td>
+</tr>
+<tr>
+<td><code>data/dtc_advertising_annual.csv</code></td>
+<td>Schonfeld &amp; Associates</td>
+<td>firm × year (16 firms)</td>
+<td>120</td>
+</tr>
+<tr>
+<td><code>data/uspto_patents.csv</code></td>
+<td>USPTO grants with forward citations</td>
+<td>one granted patent</td>
+<td>35,950</td>
+</tr>
+<tr>
+<td><code>data/ndc_products.csv</code></td>
+<td>NDC directory</td>
+<td>one listed product</td>
+<td>10,652</td>
+</tr>
+<tr>
+<td><code>data/daily_stock_prices.csv</code></td>
+<td>CRSP / Datastream daily files</td>
+<td>security × trading day, event windows only</td>
+<td>49,974</td>
+</tr>
+<tr>
+<td><code>data/market_index_daily.csv</code></td>
+<td>equally weighted market and pharma indices</td>
+<td>market × trading day</td>
+<td>20,545</td>
+</tr>
+<tr>
+<td><code>data/fx_daily.csv</code></td>
+<td>Datastream exchange rates</td>
+<td>currency × day</td>
+<td>11,740</td>
+</tr>
+<tr>
+<td><code>data/corporate_events.csv</code></td>
+<td>news screens for confounding announcements</td>
+<td>one announcement</td>
+<td>3,309</td>
+</tr>
+<tr>
+<td><code>data/rates_annual.csv</code></td>
+<td>government bond yields, tax rates, equity premium</td>
+<td>country × year</td>
+<td>77</td>
+</tr>
+<tr>
+<td><code>data/credit_spreads_annual.csv</code></td>
+<td>Lehman Brothers-style credit spreads</td>
+<td>year × rating class</td>
+<td>77</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  AP[nda_pipeline_approvals] --&gt; TY[&quot;innovation type: RI / MB / TB&quot;]
+  AP --&gt; CNT[&quot;breakthrough and incremental counts per firm-year&quot;]
+  LK[fda_sponsor_link] --&gt; CNT
+  LK --&gt; LIC[&quot;Licensed dummy&quot;]
+  OG[originator_records] --&gt; LIC
+  FN[firm_financials_annual] --&gt; DOM[&quot;dominance factor score&quot;]
+  FX[fx_daily] --&gt; DOM
+  PT[uspto_patents] --&gt; PAT[&quot;patents applied for&quot;]
+  HD[firm_header] --&gt; NPV[&quot;3-day dollar NPV&quot;]
+  DP[daily_stock_prices] --&gt; NPV
+  MK[market_index_daily] --&gt; NPV
+  FX --&gt; NPV
+  CE[corporate_events] --&gt; NPV
+  SF[salesforce_annual] --&gt; MS[&quot;marketing support&quot;]
+  AD[dtc_advertising_annual] --&gt; MS
+  FN --&gt; TS[&quot;technology support&quot;]
+  PT --&gt; TS
+  ND[ndc_products] --&gt; SC[&quot;product scope&quot;]
+  FN --&gt; W[&quot;cost of capital (WACC)&quot;]
+  RT[rates_annual] --&gt; W
+  CS[credit_spreads_annual] --&gt; W
+  DOM --&gt; H1[(&quot;Table 5: random-effects Poisson&quot;)]
+  CNT --&gt; H1
+  PAT --&gt; H1
+  NPV --&gt; H2[(&quot;Table 8: random-effects NPV regression&quot;)]
+  DOM --&gt; H2
+  TY --&gt; H2
+  MS --&gt; H2
+  TS --&gt; H2
+  SC --&gt; H2
+  LIC --&gt; H2
+  W --&gt; H2
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>nda_pipeline_approvals.csv</code></h4><p class="desc">One row per FDA approval of a new drug product, all sponsors, as listed in an NDA-Pipeline-style census. Includes a few records dated just outside 1991-2000.</p><p class="facts">Mimics: NDA Pipeline (F-D-C Reports) approval records, cross-checked with The Pink Sheet · One row = drug approval · 5,867 rows × 8 columns · 0.53 MB · <a href="data/nda_pipeline_approvals.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>approval_id</th><th>appl_no</th><th>approval_date</th><th>sponsor_name</th><th>drug_label</th><th>chem_type_code</th><th>review_class</th><th>drug_class</th></tr></thead><tbody><tr><td>AP00001</td><td>NDA-941797</td><td>1990-10-01</td><td>Company 032</td><td>DRG-04357</td><td>5</td><td>S</td><td>Gastrointestinal; ulcer</td></tr><tr><td>AP00002</td><td>NDA-975031</td><td>1990-10-01</td><td>Company 015</td><td>DRG-04233</td><td>6</td><td>S</td><td>Anti-infectives; bacterial infection</td></tr><tr><td>AP00003</td><td>NDA-996877</td><td>1990-10-01</td><td>Company 063</td><td>DRG-00610</td><td>6</td><td>S</td><td>Diagnostics &amp; imaging; contrast agent</td></tr><tr><td>AP00004</td><td>NDA-935134</td><td>1990-10-03</td><td>Company 041</td><td>DRG-04470</td><td>5</td><td>S</td><td>Cardiovascular; hypertension</td></tr><tr><td>AP00005</td><td>NDA-946376</td><td>1990-10-03</td><td>Company 064</td><td>DRG-01485</td><td>5</td><td>S</td><td>Oncology; lung cancer</td></tr><tr><td>AP00006</td><td>NDA-960032</td><td>1990-10-04</td><td>Company 062</td><td>DRG-02026</td><td>5</td><td>S</td><td>Diagnostics &amp; imaging; diagnostic agent</td></tr><tr><td>AP00007</td><td>NDA-914700</td><td>1990-10-05</td><td>Company 032</td><td>DRG-02006</td><td>5</td><td>S</td><td>Gastrointestinal; ulcer</td></tr><tr><td>AP00008</td><td>NDA-979399</td><td>1990-10-05</td><td>Company 009</td><td>DRG-00191</td><td>3</td><td>S</td><td>Anti-infectives; fungal infection</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>fda_sponsor_link.csv</code></h4><p class="desc">One row per sponsor name appearing in the approvals file: who owns it and whether the owner has accounting data (firm_id).</p><p class="facts">Mimics: Ownership research on FDA sponsors (company histories, LexisNexis); Table 3 of the paper · One row = FDA sponsor name · 189 rows × 6 columns · 15 KB · <a href="data/fda_sponsor_link.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sponsor_name</th><th>parent_name</th><th>firm_id</th><th>ownership_type</th><th>parent_status</th><th>notes</th></tr></thead><tbody><tr><td>Company 033</td><td>Company 033</td><td>900001</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Company 011</td><td>Company 011</td><td>900002</td><td>independent public company</td><td>active through 2000</td><td>initial public offering in 1992</td></tr><tr><td>Company 020</td><td>Company 020</td><td>900003</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Company 029</td><td>Company 029</td><td>900004</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Company 041</td><td>Company 041</td><td>900005</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Company 041 Pharmaceuticals Inc</td><td>Company 041</td><td>900005</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Subsidiary 001</td><td>Company 041</td><td>900005</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr><tr><td>Company 031</td><td>Company 031</td><td>900006</td><td>independent public company</td><td>active through 2000</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>originator_records.csv</code></h4><p class="desc">One row per researched drug of a sample firm: who originally invented it. Covers every breakthrough and about a third of the other approvals.</p><p class="facts">Mimics: Pharmaprojects database, The Pink Sheet and trade-press searches · One row = drug (application) · 1,506 rows × 5 columns · 83 KB · <a href="data/originator_records.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>appl_no</th><th>drug_label</th><th>originator_name</th><th>originator_type</th><th>info_source</th></tr></thead><tbody><tr><td>NDA-910006</td><td>DRG-00548</td><td>Company 044</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910052</td><td>DRG-04699</td><td>Company 041</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910057</td><td>DRG-00144</td><td>Company 054</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910126</td><td>DRG-02959</td><td>Company 047</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910135</td><td>DRG-03094</td><td>Company 031</td><td>company</td><td>Pink Sheet</td></tr><tr><td>NDA-910151</td><td>DRG-00456</td><td>Subsidiary 003</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910179</td><td>DRG-00743</td><td>Company 066</td><td>company</td><td>Pharmaprojects</td></tr><tr><td>NDA-910193</td><td>DRG-00230</td><td>Company 041</td><td>company</td><td>Pink Sheet</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>firm_header.csv</code></h4><p class="desc">One row per sample firm (publicly traded owners of FDA sponsors with accounting data).</p><p class="facts">Mimics: Compustat / Datastream company header plus CRSP and Datastream security identifiers · One row = firm · 66 rows × 11 columns · 7 KB · <a href="data/firm_header.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>conm</th><th>hq_country</th><th>stock_market</th><th>firm_type</th><th>sec_source</th><th>sec_id</th><th>listing_start</th><th>delisting_date</th><th>status_2000</th><th>notes</th></tr></thead><tbody><tr><td>900001</td><td>Company 033</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90027</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900002</td><td>Company 011</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90026</td><td>1992-03-06</td><td class="na"></td><td>active through 2000</td><td>initial public offering in 1992</td></tr><tr><td>900003</td><td>Company 020</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90028</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900004</td><td>Company 029</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90013</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900005</td><td>Company 041</td><td>France</td><td>FR</td><td>pharmaceutical</td><td>Datastream</td><td>DS378550</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900006</td><td>Company 031</td><td>Japan</td><td>JP</td><td>pharmaceutical</td><td>Datastream</td><td>DS453906</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900007</td><td>Company 025</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90020</td><td>1990-01-01</td><td class="na"></td><td>active through 2000</td><td class="na"></td></tr><tr><td>900008</td><td>Company 014</td><td>United States</td><td>US</td><td>biotechnology</td><td>CRSP</td><td>90010</td><td>1991-02-08</td><td class="na"></td><td>active through 2000</td><td>initial public offering in 1991</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>firm_financials_annual.csv</code></h4><p class="desc">One row per firm and fiscal year with the accounting items behind dominance, technology support and the cost of capital. Values are in the reporting currency.</p><p class="facts">Mimics: Compustat Fundamentals Annual (U.S. firms) / Datastream and Standard &amp; Poor's (others) · One row = firm-fiscal year · 683 rows × 17 columns · 81 KB · <a href="data/firm_financials_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>fyear</th><th>datadate</th><th>curcd</th><th>sale</th><th>at</th><th>roa_pct</th><th>emp</th><th>xrd</th><th>dltt</th><th>dlc</th><th>csho</th><th>prcc_f</th><th>prc_unit</th><th>sp_rating</th><th>beta_vendor</th><th>data_source</th></tr></thead><tbody><tr><td>900001</td><td>1990</td><td>1990-12-31</td><td>USD</td><td>26.895</td><td>87.072</td><td>12.901</td><td>0.136</td><td>11.729</td><td>6.947</td><td>3.034</td><td>21.045</td><td>11.985</td><td>USD</td><td class="na"></td><td>1.718</td><td>Compustat</td></tr><tr><td>900001</td><td>1991</td><td>1991-12-31</td><td>USD</td><td>37.287</td><td>129.537</td><td>-1.801</td><td>0.17</td><td>11.312</td><td>9.326</td><td>4.073</td><td>23.215</td><td>10.798</td><td>USD</td><td class="na"></td><td>1.796</td><td>Compustat</td></tr><tr><td>900001</td><td>1992</td><td>1992-12-31</td><td>USD</td><td>32.953</td><td>97.375</td><td>-0.694</td><td>0.168</td><td>13.545</td><td>6.185</td><td>2.701</td><td>24.327</td><td>8.325</td><td>USD</td><td class="na"></td><td>1.685</td><td>Compustat</td></tr><tr><td>900001</td><td>1993</td><td>1993-12-31</td><td>USD</td><td>38.916</td><td>127.095</td><td>-6.505</td><td>0.17</td><td>12.586</td><td>6.036</td><td>2.636</td><td>25.792</td><td>5.794</td><td>USD</td><td class="na"></td><td>1.739</td><td>Compustat</td></tr><tr><td>900001</td><td>1994</td><td>1994-12-31</td><td>USD</td><td>39.896</td><td>124.306</td><td>10.67</td><td>0.172</td><td>17.251</td><td>7.637</td><td>3.335</td><td>26.645</td><td>6.009</td><td>USD</td><td class="na"></td><td>1.689</td><td>Compustat</td></tr><tr><td>900001</td><td>1995</td><td>1995-12-31</td><td>USD</td><td>41.418</td><td>129.784</td><td>-0.601</td><td>0.174</td><td>19.774</td><td>7.629</td><td>3.332</td><td>28.408</td><td>8.088</td><td>USD</td><td class="na"></td><td>1.672</td><td>Compustat</td></tr><tr><td>900001</td><td>1996</td><td>1996-12-31</td><td>USD</td><td>52.111</td><td>146.594</td><td>4.837</td><td>0.205</td><td>17.97</td><td>9.878</td><td>4.315</td><td>28.509</td><td>9.201</td><td>USD</td><td class="na"></td><td>1.734</td><td>Compustat</td></tr><tr><td>900001</td><td>1997</td><td>1997-12-31</td><td>USD</td><td>83.567</td><td>244.862</td><td>16.966</td><td>0.273</td><td>24.663</td><td>15.109</td><td>6.599</td><td>30.229</td><td>10.235</td><td>USD</td><td class="na"></td><td>1.69</td><td>Compustat</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>salesforce_annual.csv</code></h4><p class="desc">One row per firm and calendar year covered by the sales-force audit (coverage is partial: not all firms and not all years).</p><p class="facts">Mimics: Verispan (Scott-Levin) pharmaceutical sales-force and detailing audit, U.S. market · One row = firm-year · 224 rows × 5 columns · 7 KB · <a href="data/salesforce_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>year</th><th>sales_reps</th><th>calls_000</th><th>detailing_usd_m</th></tr></thead><tbody><tr><td>900005</td><td>1991</td><td>2497</td><td>2343.281</td><td>310.054</td></tr><tr><td>900005</td><td>1992</td><td>2664</td><td>2612.201</td><td>322.162</td></tr><tr><td>900005</td><td>1993</td><td>2331</td><td>2113.602</td><td>284.292</td></tr><tr><td>900005</td><td>1994</td><td>3163</td><td>2821.202</td><td>361.64</td></tr><tr><td>900005</td><td>1995</td><td>2497</td><td>2346.365</td><td>302.351</td></tr><tr><td>900005</td><td>1996</td><td>2331</td><td>2148.781</td><td>275.584</td></tr><tr><td>900005</td><td>1997</td><td>4495</td><td>4417.0</td><td>530.47</td></tr><tr><td>900005</td><td>1998</td><td>5161</td><td>4976.619</td><td>659.114</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>dtc_advertising_annual.csv</code></h4><p class="desc">One row per firm and year with direct-to-consumer advertising (16 firms only).</p><p class="facts">Mimics: Schonfeld &amp; Associates advertising data · One row = firm-year · 120 rows × 3 columns · 2 KB · <a href="data/dtc_advertising_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>year</th><th>dtc_adv_usd_m</th></tr></thead><tbody><tr><td>900005</td><td>1994</td><td>289.06</td></tr><tr><td>900005</td><td>1995</td><td>168.34</td></tr><tr><td>900005</td><td>1996</td><td>211.92</td></tr><tr><td>900005</td><td>1997</td><td>483.33</td></tr><tr><td>900005</td><td>1998</td><td>611.96</td></tr><tr><td>900005</td><td>1999</td><td>372.55</td></tr><tr><td>900005</td><td>2000</td><td>230.18</td></tr><tr><td>900009</td><td>1994</td><td>40.44</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>uspto_patents.csv</code></h4><p class="desc">One row per U.S. patent granted (by end-2002) to a sample firm, dated by application, with forward citations received by end-2002.</p><p class="facts">Mimics: U.S. Patent and Trademark Office grants with citation counts (NBER-style extract) · One row = patent · 35,950 rows × 5 columns · 1.48 MB · <a href="data/uspto_patents.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>patent_no</th><th>firm_id</th><th>app_date</th><th>grant_date</th><th>cites_received</th></tr></thead><tbody><tr><td>SP4973513</td><td>900001</td><td>1986-04-13</td><td>1988-09-19</td><td>0</td></tr><tr><td>SP5681727</td><td>900001</td><td>1986-04-18</td><td>1989-04-08</td><td>3</td></tr><tr><td>SP6681221</td><td>900001</td><td>1986-06-06</td><td>1989-05-07</td><td>3</td></tr><tr><td>SP2002803</td><td>900001</td><td>1986-09-20</td><td>1988-12-02</td><td>8</td></tr><tr><td>SP8802874</td><td>900001</td><td>1986-12-11</td><td>1989-08-29</td><td>18</td></tr><tr><td>SP4883709</td><td>900001</td><td>1987-06-18</td><td>1990-04-03</td><td>3</td></tr><tr><td>SP4083580</td><td>900001</td><td>1988-07-31</td><td>1992-03-13</td><td>9</td></tr><tr><td>SP8414618</td><td>900001</td><td>1988-08-01</td><td>1990-12-12</td><td>7</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ndc_products.csv</code></h4><p class="desc">One row per product a sample firm has listed in the National Drug Code directory, 1970-2000, with its major therapeutic category.</p><p class="facts">Mimics: FDA National Drug Code (NDC) directory, with the FOI drug database · One row = product listing · 10,652 rows × 5 columns · 0.54 MB · <a href="data/ndc_products.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>ndc_product_id</th><th>firm_id</th><th>marketing_start_date</th><th>ther_category</th><th>appl_no</th></tr></thead><tbody><tr><td>50007-0001</td><td>900001</td><td>1975-01-26</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0002</td><td>900001</td><td>1976-12-11</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0003</td><td>900001</td><td>1979-10-15</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0004</td><td>900001</td><td>1982-06-24</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0005</td><td>900001</td><td>1983-12-23</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0006</td><td>900001</td><td>1984-11-18</td><td>Metabolic &amp; endocrine</td><td class="na"></td></tr><tr><td>50007-0007</td><td>900001</td><td>1997-04-07</td><td>Metabolic &amp; endocrine</td><td>NDA-968686</td></tr><tr><td>50007-0008</td><td>900001</td><td>1998-08-07</td><td>Metabolic &amp; endocrine</td><td>NDA-967993</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>daily_stock_prices.csv</code></h4><p class="desc">One row per security and trading day, only for trading days -250 to +10 around each breakthrough approval of a sample firm. Weekdays only (no holiday calendar).</p><p class="facts">Mimics: CRSP daily stock file (U.S. firms) and Datastream daily prices (other firms) · One row = security-trading day · 49,974 rows × 6 columns · 2.02 MB · <a href="data/daily_stock_prices.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sec_id</th><th>date</th><th>prc</th><th>divamt</th><th>shrout</th><th>curcd</th></tr></thead><tbody><tr><td>90001</td><td>1992-04-23</td><td>7.0009</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-04-24</td><td>6.9401</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-04-27</td><td>7.0331</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-04-28</td><td>7.1027</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-04-29</td><td>7.288</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-04-30</td><td>7.0716</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-05-01</td><td>7.2227</td><td class="na"></td><td>244654.0</td><td>USD</td></tr><tr><td>90001</td><td>1992-05-04</td><td>7.4349</td><td class="na"></td><td>244654.0</td><td>USD</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>market_index_daily.csv</code></h4><p class="desc">One row per stock market and trading day with benchmark index returns.</p><p class="facts">Mimics: CRSP equally weighted index (U.S.) and Datastream market and sector indices · One row = market-trading day · 20,545 rows × 4 columns · 0.67 MB · <a href="data/market_index_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>market</th><th>date</th><th>ew_ret</th><th>pharma_ret</th></tr></thead><tbody><tr><td>US</td><td>1990-01-01</td><td>0.003483</td><td>0.00739</td></tr><tr><td>US</td><td>1990-01-02</td><td>-0.004103</td><td>-0.002309</td></tr><tr><td>US</td><td>1990-01-03</td><td>-0.000651</td><td>0.003562</td></tr><tr><td>US</td><td>1990-01-04</td><td>-0.005534</td><td>-0.004298</td></tr><tr><td>US</td><td>1990-01-05</td><td>0.001323</td><td>-0.000339</td></tr><tr><td>US</td><td>1990-01-08</td><td>3e-05</td><td>0.001597</td></tr><tr><td>US</td><td>1990-01-09</td><td>0.001442</td><td>0.001442</td></tr><tr><td>US</td><td>1990-01-10</td><td>0.007026</td><td>0.0028</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>fx_daily.csv</code></h4><p class="desc">One row per currency and trading day.</p><p class="facts">Mimics: Datastream daily exchange rates · One row = currency-trading day · 11,740 rows × 3 columns · 0.27 MB · <a href="data/fx_daily.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>curcd</th><th>date</th><th>lcu_per_usd</th></tr></thead><tbody><tr><td>GBP</td><td>1990-01-01</td><td>0.62409</td></tr><tr><td>GBP</td><td>1990-01-02</td><td>0.62152</td></tr><tr><td>GBP</td><td>1990-01-03</td><td>0.62263</td></tr><tr><td>GBP</td><td>1990-01-04</td><td>0.62669</td></tr><tr><td>GBP</td><td>1990-01-05</td><td>0.6284</td></tr><tr><td>GBP</td><td>1990-01-08</td><td>0.63063</td></tr><tr><td>GBP</td><td>1990-01-09</td><td>0.63067</td></tr><tr><td>GBP</td><td>1990-01-10</td><td>0.62938</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>corporate_events.csv</code></h4><p class="desc">One row per firm announcement of the kinds the paper screens for.</p><p class="facts">Mimics: News-wire and LexisNexis search for earnings, dividend, equity-offering and M&amp;A announcements · One row = firm announcement · 3,309 rows × 3 columns · 92 KB · <a href="data/corporate_events.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>firm_id</th><th>ann_date</th><th>event_type</th></tr></thead><tbody><tr><td>900001</td><td>1990-01-19</td><td>earnings</td></tr><tr><td>900001</td><td>1990-04-23</td><td>earnings</td></tr><tr><td>900001</td><td>1990-07-18</td><td>earnings</td></tr><tr><td>900001</td><td>1990-10-25</td><td>earnings</td></tr><tr><td>900001</td><td>1991-01-31</td><td>earnings</td></tr><tr><td>900001</td><td>1991-04-30</td><td>earnings</td></tr><tr><td>900001</td><td>1991-07-30</td><td>earnings</td></tr><tr><td>900001</td><td>1991-10-15</td><td>earnings</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>rates_annual.csv</code></h4><p class="desc">One row per country and year with cost-of-capital inputs (approximate levels).</p><p class="facts">Mimics: Datastream government bond yields; statutory tax tables; equity risk premium assumption · One row = country-year · 77 rows × 5 columns · 2 KB · <a href="data/rates_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>country</th><th>year</th><th>rf_pct</th><th>tax_rate_pct</th><th>mrp_pct</th></tr></thead><tbody><tr><td>US</td><td>1990</td><td>8.56</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1991</td><td>7.89</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1992</td><td>6.98</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1993</td><td>5.98</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1994</td><td>7.12</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1995</td><td>6.6</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1996</td><td>6.38</td><td>35.0</td><td>6.0</td></tr><tr><td>US</td><td>1997</td><td>6.49</td><td>35.0</td><td>6.0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>credit_spreads_annual.csv</code></h4><p class="desc">One row per year and rating class: average corporate bond spread over government bonds.</p><p class="facts">Mimics: Lehman Brothers Fixed Income Research corporate index spreads · One row = year-rating class · 77 rows × 3 columns · 1 KB · <a href="data/credit_spreads_annual.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>year</th><th>rating_class</th><th>spread_bp</th></tr></thead><tbody><tr><td>1990</td><td>AAA</td><td>60</td></tr><tr><td>1990</td><td>AA</td><td>81</td></tr><tr><td>1990</td><td>A</td><td>111</td></tr><tr><td>1990</td><td>BBB</td><td>175</td></tr><tr><td>1990</td><td>BB</td><td>354</td></tr><tr><td>1990</td><td>B</td><td>636</td></tr><tr><td>1990</td><td>CCC</td><td>1110</td></tr><tr><td>1991</td><td>AAA</td><td>57</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Innovation type (RI, MB, TB)</td>
+<td>In <code>nda_pipeline_approvals</code>, keep approvals dated 1991–2000. <code>review_class</code> P with <code>chem_type_code</code> 1 = radical innovation; P with any other code = market breakthrough; S with code 1 = technological breakthrough; S with other codes = incremental.</td>
+<td>p. 88, Table 2</td>
+</tr>
+<tr>
+<td>Sample firm and the Table 3 categories</td>
+<td>Map <code>sponsor_name</code> to its owner with <code>fda_sponsor_link</code>. Breakthroughs whose owner has a <code>firm_id</code> are the 255. Group the rest by <code>ownership_type</code> / <code>parent_status</code>.</td>
+<td>p. 89, Table 3</td>
+</tr>
+<tr>
+<td>Dominance</td>
+<td>Per firm-year: sales, assets and profits (= assets × <code>roa_pct</code> / 100), converted to USD with <code>fx_daily</code> (decide on average vs. year-end rates). Then one principal <em>factor</em> (not component) and its factor score. Employees (<code>emp</code>) give the robustness version.</td>
+<td>pp. 89–90</td>
+</tr>
+<tr>
+<td>Count of breakthroughs and controls (H1)</td>
+<td>Breakthroughs per firm and year (the dependent variable). Incremental approvals of the same firm-year. Patents by <code>app_date</code> year from <code>uspto_patents</code>. A U.S. dummy from <code>firm_header.hq_country</code>, plus year dummies.</td>
+<td>Eqs. 1–4, pp. 90–91; Table 5</td>
+</tr>
+<tr>
+<td>NPV of a breakthrough</td>
+<td>Day 0 is <code>approval_date</code>. For days 0, +1, +2: R_t = (|prc_t| + divamt_t) / |prc_{t−1}| − 1, minus <code>ew_ret</code> of the firm's <code>stock_market</code>. Multiply the summed abnormal return by market value on day −1 (|prc| × <code>shrout</code>; pence → pounds; local currency → USD on that day). This is one reading of the appendix; see Exercise 3.</td>
+<td>Appendix A, p. 99</td>
+</tr>
+<tr>
+<td>Confounded events</td>
+<td>Drop an event if <code>corporate_events</code> has an announcement of the same firm on day 0, +1 or +2.</td>
+<td>pp. 88–89</td>
+</tr>
+<tr>
+<td>Marketing support</td>
+<td>Per firm-year: <code>sales_reps</code>, <code>calls_000</code>, <code>detailing_usd_m</code>, each divided by the number of new products (all approvals) that year; take logs if you like (the paper is silent). First principal component. For Table 9, add <code>dtc_adv_usd_m</code> per new product as a fourth item.</td>
+<td>p. 91; p. 97</td>
+</tr>
+<tr>
+<td>Technology support</td>
+<td>R&amp;D (<code>xrd</code>, in USD) and a citation-weighted patent stock, each per new product; first principal component. The paper does not say how the stock is built (weights, depreciation, window): choose and justify.</td>
+<td>p. 91</td>
+</tr>
+<tr>
+<td>Product support</td>
+<td>Sum of standardized marketing and technology support.</td>
+<td>p. 91</td>
+</tr>
+<tr>
+<td>Product scope</td>
+<td>From <code>ndc_products</code>, the firm's products marketed in the last 17 years, counted by <code>ther_category</code>. Scope = entropy × number of products = Σ P_j ln(P / P_j). Use 14 and 21 years for robustness.</td>
+<td>Eqs. 5–6, pp. 91–92</td>
+</tr>
+<tr>
+<td>Licensed (source of invention)</td>
+<td>Compare <code>originator_records.originator_name</code>, mapped to its parent via <code>fda_sponsor_link</code>, with the parent of the approving sponsor. Universities are flagged in <code>originator_type</code>. Mind the definition problem flagged in Section 6.</td>
+<td>p. 92, Eq. 7</td>
+</tr>
+<tr>
+<td>Cost of capital (WACC)</td>
+<td>K_d = <code>rf_pct</code> + <code>spread_bp</code> / 100 for the firm's rating class. K_e = <code>rf_pct</code> + <code>beta_vendor</code> × <code>mrp_pct</code>. D = <code>dltt</code> + <code>dlc</code> (book). E = <code>csho</code> × <code>prcc_f</code> (pence!). WACC = K_d(1 − T)D/A + K_e E/A with A = D + E and T = <code>tax_rate_pct</code>.</td>
+<td>Appendix B, p. 100</td>
+</tr>
+<tr>
+<td>Number of breakthroughs (NRI), Diuretics, Country</td>
+<td>NRI = breakthroughs of the firm in the event year. Diuretics = major category in <code>drug_class</code> (text before &quot;;&quot;). Country = U.S. headquarters dummy.</td>
+<td>Eq. 7, p. 92; p. 96</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>The approvals file is the whole FDA census, not the sample.</strong> It covers every sponsor and every approval, including incremental ones, from October 1990 to March 2001. Trim to 1991–2000 and classify the approvals yourself.</li>
+<li><strong>Sponsor names are as printed by the FDA.</strong> One owner can appear as its own name, as &quot;… Pharmaceuticals Inc&quot;, or as a subsidiary. Divisions of conglomerates, joint ventures, private firms and firms acquired before 2000 are in the census but have no <code>firm_id</code> in <code>fda_sponsor_link</code>.</li>
+<li><strong>Originators are sometimes the introducing firm's own subsidiaries.</strong> Those drugs are in-house inventions, not licensed ones, so map names through <code>fda_sponsor_link</code> first. Outside inventors are not in the link file.</li>
+<li><strong>The panel is unbalanced.</strong> Four sample firms were acquired before 2000 (<code>firm_header.delisting_date</code>). Their financials stop with the fiscal year before the acquisition, so a breakthrough in the acquisition year has no dominance score; compare the paper's wording on p. 89. Six firms listed during the 1990s and one was formed by a merger (see <code>firm_header.notes</code>).</li>
+<li><strong>Money is in local currency</strong> (<code>curcd</code>: USD, GBP, JPY, CHF, EUR). U.K. share prices are in pence: <code>prc_unit</code> = &quot;GBp (pence)&quot; in the financials and <code>curcd</code> = &quot;GBp&quot; in the daily file. The euro series before 1999 is a vendor-style synthetic rate.</li>
+<li><strong>Fiscal years differ.</strong> Nine firms close their books in March and three in September. <code>fyear</code> follows the Compustat rule (years ending January–May belong to the previous year). Approvals carry calendar dates, so you must decide how to match an approval to a fiscal year.</li>
+<li><strong>There is no net income column.</strong> The vendor gives <code>roa_pct</code>, so profits = assets × ROA (p. 90).</li>
+<li><strong>Missing is not zero.</strong> <code>sale</code>, <code>at</code> or <code>roa_pct</code> are missing in the firm-years that cost the paper its 29 events, plus a few others. <code>xrd</code> is missing for some small firm-years. <code>sp_rating</code> is empty for unrated firms (most small ones), so you need a rule for their credit spread.</li>
+<li><strong>Sales-force data cover 25 firms and advertising 16, each for only some years.</strong> A firm-year without a row was not audited; it does not mean zero spending.</li>
+<li><strong>Patents are truncated.</strong> Rows are granted patents (by the end of 2002) dated by application, so 1999–2000 applications are under-counted. <code>cites_received</code> counts citations up to 2002, so older patents have had more time to collect them.</li>
+<li><strong>NDC listings lag approval by 0–4 months.</strong> A December approval may enter the portfolio only the next year. <code>appl_no</code> is filled only for products approved since October 1990.</li>
+<li><strong>Daily prices exist only for trading days −250 to +10 around each breakthrough of a sample firm.</strong> The calendar contains every weekday (holidays are not removed).
+<ul>
+<li>Some U.S. prices are negative (CRSP's bid–ask midpoint convention): use the absolute value.</li>
+<li><code>divamt</code> is empty on days without a dividend.</li>
+<li><code>shrout</code> is in thousands, while <code>csho</code> in the financials is in millions.</li>
+<li>For the 14 events without stock data, prices are missing on the days around the approval.</li>
+</ul>
+</li>
+<li><strong><code>corporate_events</code> lists every announcement of the four screened types, all year round.</strong> Only those falling inside an event's NPV window matter.</li>
+<li><strong>pandas tip:</strong> the assets column is called <code>at</code>, which clashes with <code>DataFrame.at</code>. Write <code>fin[&quot;at&quot;]</code>, not <code>fin.at</code>.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong>
+<ul>
+<li>The census of 380 breakthroughs and its Table 3 split (255 sample, 37 public without data, 32 private, 31 at firms acquired before 2000, 22 divisions, 3 joint ventures). The division and acquired-firm counts follow Table 3 line by line, with synthetic owners.</li>
+<li>66 firms in the seven countries of p. 89, four of them acquired before 2000; 3,891 new products (p. 89).</li>
+<li>62 of the 255 breakthroughs licensed or bought, and 4 invented at universities (p. 92).</li>
+<li>The attrition 255 → 226 → 212 → 195 (p. 88), 117 events in Models 2–3 and 85 events at 16 firms with advertising (Tables 8–9).</li>
+<li>The type mix within each dominance group is drawn from the shares in Figure 2 (p. 93).</li>
+<li>Average dollar values of 456 vs. 37.3 ($M) for dominant vs. nondominant firms (Figure 3, p. 94) are built into the event values. Measured NPVs add market noise; these files give about 560 vs. 37.</li>
+<li>Detailing dollars per rep: the paper reports $116k for dominant and $79k for nondominant firms (p. 97); these files give about $119k vs. $84k. Dollars per call are about $133 in both groups (paper: $132 vs. $129).</li>
+<li>Correlations of about .8 between advertising and detailing dollars, and between advertising and calls (p. 97). Here they are about .84 across firm-years but about .6 across the 85 events; the paper does not say at which level it computed them.</li>
+<li>A median of about 1,000 employees among U.S. firms (footnote 2, p. 93).</li>
+</ul>
+</li>
+<li><strong>Built-in relationships (direction only):</strong>
+<ul>
+<li>Breakthrough counts rise with dominance (capped at +2.5 SD) and with incremental launches, and are slightly lower for U.S. firms (Table 5). Every sample firm has at least one breakthrough, as in the paper's sample definition.</li>
+<li>Event values are linear in dollars, the form of Eq. 7, for firms worth at least $6 billion. They rise with dominance, radical innovation (vs. technological breakthroughs), marketing and technology support, scope, cost of capital, diuretics and the firm's number of breakthroughs that year. They are lower for licensed drugs and, slightly, for U.S. firms. Market breakthroughs get only a small premium.</li>
+<li>Smaller firms get the same reaction scaled down in proportion to market value. The intercepts are solved to hit Figure 3.</li>
+<li>The value is spread over days 0, +1 and +2 of the daily returns, on top of market, sector and firm-specific noise.</li>
+<li>A check run on these files reproduces the paper's signs. In Table 5, dominance and incremental products have incidence-rate ratios above 1, patents about 1, and the U.S. dummy below 1. In Table 8, dominance, radical innovation, product support and both of its parts, scope and cost of capital are positive, and Licensed is negative. Magnitudes differ: dominance is stronger than the paper's in Model 1 and weaker (and not significant) in Model 2.</li>
+</ul>
+</li>
+<li><strong>Not matched / simplified:</strong>
+<ul>
+<li>Firm sizes, valuation multiples, betas, volatilities, rates, credit spreads and tax rates are assumed: the paper reports no descriptive table to calibrate them.</li>
+<li>Idiosyncratic volatility of the largest firms is kept low, about 0.7% a day. At realistic levels, three days of noise on a $40 billion firm would swamp the value of a single approval.</li>
+<li>Because the value model is linear and dominance is very skewed, firms just above the median dominance earn little on average; some of their average reactions are negative.</li>
+<li>The paper does not say why Models 2–3 lose 78 events; here the loss comes from gaps in Verispan coverage.</li>
+<li>The paper does not say how it built the citation-weighted patent stock. The generator weights each patent by 1 + its citations and lets the stock decay by 15% a year; other choices are equally defensible.</li>
+<li>The 21 category labels are assumed; the paper names only Diuretics.</li>
+<li>Figures 1, 2 and 4 are matched only roughly: market breakthroughs average more than technological ones here, unlike Figure 4.</li>
+<li>The rankings of Tables 6 and 7 (real company names) are not reproduced.</li>
+<li>There are no long-horizon returns (p. 97).</li>
+<li>Where Table 3 and p. 88 disagree on the sample flow, the files follow p. 88.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read the Method section up to the measures (pp. 87–90) with Tables 2–4. Then compare Table 3, which reports 226 &quot;used&quot; events plus 29 lacking dominance <em>or</em> stock data, with p. 88, which reports 226 complete on dominance, 212 also on stock data and 195 after the confounding screen. Write down the sample flow you think the authors had. Which reading do these files follow?</li>
+<li><strong>Build the sample.</strong> From <code>nda_pipeline_approvals</code> and <code>fda_sponsor_link</code>, rebuild the census of 380 and the Table 3 categories. Then build the 255 → 226 → 212 → 195 flow, and the 117- and 85-event subsamples of Tables 8–9. Where did you have to make a judgement call (approval dates outside 1991–2000, subsidiaries, acquired firms, fiscal-year matching)?</li>
+<li><strong>Construct the variables</strong> in Section 3 and reproduce the descriptive evidence: Figures 1–6, the detailing comparisons and advertising correlations on p. 97, and the employee median in footnote 2. Appendix A prints the return as [(P_t + d_t)/P_t − 1] − 1: what should it be? Does &quot;market value on the day before the announcement&quot; mean day −1 for all three days, or the previous day for each day? Use days −250 to −11 to compare the market-adjusted NPV with a market-model NPV, and check days −2 and −1 for leakage.</li>
+<li><strong>Estimate the main models and compare signs.</strong>
+<ul>
+<li>Fit the random-effects Poisson of Table 5 (Eqs. 1–4, pp. 90–91), then the fixed-effects and negative binomial versions (p. 93). The text calls the first control the number of incremental products (pp. 90–91), while Table 5 labels it the number of new products: which did you use? Every firm in this panel has at least one breakthrough by construction: what does this selection do to the dominance ratio?</li>
+<li>Fit Eq. 7 with firm random effects and standardized coefficients (Table 8, Models 1–3). Compare signs with the paper.</li>
+</ul>
+</li>
+<li><strong>Push further.</strong>
+<ul>
+<li>Eq. 7 (p. 92) defines Licensed as 1 when the introducing firm <em>invented</em> the drug, the opposite of what the name says. Code it both ways and explain how the reading of Table 8's negative coefficient changes.</li>
+<li>Redo Table 8 with percentage abnormal returns instead of dollars. Which results survive? Appendix A (p. 99) argues for the dollar measure; is dominance then partly built into the dependent variable?</li>
+<li>Rebuild scope with 14- and 21-year windows (p. 92).</li>
+</ul>
+</li>
+<li><strong>Boxes and arrows.</strong> Draw the paper's two models (Eqs. 2 and 7) and label each box with the column(s) that measure it.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>nda_pipeline_approvals.csv</code></summary><div class="inner">
+<p>One row per FDA approval of a new drug product, all sponsors, as listed in an NDA-Pipeline-style census. Includes a few records dated just outside 1991-2000.</p>
+<ul>
+<li><strong>Mimics:</strong> NDA Pipeline (F-D-C Reports) approval records, cross-checked with The Pink Sheet</li>
+<li><strong>Unit of observation:</strong> drug approval</li>
+<li><strong>Unique key:</strong> <code>approval_id</code></li>
+<li><strong>Rows × columns:</strong> 5,867 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>approval_id</code></td>
+<td>Synthetic record identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>5,867 distinct (AP00001 … AP05867)</td>
+</tr>
+<tr>
+<td><code>appl_no</code></td>
+<td>Synthetic new-drug-application number (links to originator_records and ndc_products)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5867 distinct; most common: NDA-941797 (1), NDA-949563 (1), NDA-931520 (1)</td>
+</tr>
+<tr>
+<td><code>approval_date</code></td>
+<td>Date of final FDA approval (event day 0 of the NPV measure)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-10-01 to 2001-03-30</td>
+</tr>
+<tr>
+<td><code>sponsor_name</code></td>
+<td>Applicant as printed in the FDA record; map to owners with fda_sponsor_link</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>189 distinct; most common: Company 032 (252), Company 064 (252), Company 064 Pharmaceuticals Inc (237)</td>
+</tr>
+<tr>
+<td><code>drug_label</code></td>
+<td>Synthetic product label</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5867 distinct; most common: DRG-04357 (1), DRG-04558 (1), DRG-02644 (1)</td>
+</tr>
+<tr>
+<td><code>chem_type_code</code></td>
+<td>FDA chemical type: 1 = new molecular entity (NME); 2 = new active ingredient; 3 = new dosage form; 4 = new combination; 5 = new formulation or new manufacturer; 6 = new indication; 7 = drug already marketed without an approved application</td>
+<td>1-7</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (1 … 7)</td>
+</tr>
+<tr>
+<td><code>review_class</code></td>
+<td>FDA review priority: P = priority review (therapeutic advance), S = standard review</td>
+<td>P / S</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: S (5675), P (192)</td>
+</tr>
+<tr>
+<td><code>drug_class</code></td>
+<td>Therapeutic class as 'major category; indication' (21 major categories)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>63 distinct; most common: Anti-infectives; bacterial infection (192), Anti-infectives; fungal infection (176), Anti-infectives; parasitic infection (162)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>fda_sponsor_link.csv</code></summary><div class="inner">
+<p>One row per sponsor name appearing in the approvals file: who owns it and whether the owner has accounting data (firm_id).</p>
+<ul>
+<li><strong>Mimics:</strong> Ownership research on FDA sponsors (company histories, LexisNexis); Table 3 of the paper</li>
+<li><strong>Unit of observation:</strong> FDA sponsor name</li>
+<li><strong>Unique key:</strong> <code>sponsor_name</code></li>
+<li><strong>Rows × columns:</strong> 189 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sponsor_name</code></td>
+<td>Applicant name exactly as in nda_pipeline_approvals</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>189 distinct (Company 001 … Subsidiary 009)</td>
+</tr>
+<tr>
+<td><code>parent_name</code></td>
+<td>Ultimate owner (synthetic label)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>162 distinct; most common: Company 059 (3), Company 023 (3), Company 041 (3)</td>
+</tr>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key of the owner if it has accounting data; empty otherwise</td>
+<td></td>
+<td>identifier/code</td>
+<td>50.8%</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>ownership_type</code></td>
+<td>Owner type</td>
+<td>independent public company / division of diversified company / private company / joint venture</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: independent public company (136), private company (40), division of diversified company (10)</td>
+</tr>
+<tr>
+<td><code>parent_status</code></td>
+<td>Whether the owner was still independent in 2000 ('acquired YYYY' otherwise)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: active through 2000 (176), acquired 1995 (4), acquired 1999 (3)</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>Free-text notes (division owner, joint-venture partners, merger or IPO)</td>
+<td></td>
+<td>text</td>
+<td>89.4%</td>
+<td>19 distinct; most common: initial public offering in 1991 (2), initial public offering in 1992 (1), pharmaceutical division of Company 105 (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>originator_records.csv</code></summary><div class="inner">
+<p>One row per researched drug of a sample firm: who originally invented it. Covers every breakthrough and about a third of the other approvals.</p>
+<ul>
+<li><strong>Mimics:</strong> Pharmaprojects database, The Pink Sheet and trade-press searches</li>
+<li><strong>Unit of observation:</strong> drug (application)</li>
+<li><strong>Unique key:</strong> <code>appl_no</code></li>
+<li><strong>Rows × columns:</strong> 1,506 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>appl_no</code></td>
+<td>Synthetic application number (links to nda_pipeline_approvals)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,506 distinct (NDA-910006 … NDA-999848)</td>
+</tr>
+<tr>
+<td><code>drug_label</code></td>
+<td>Synthetic product label</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>1506 distinct; most common: DRG-00548 (1), DRG-03455 (1), DRG-01182 (1)</td>
+</tr>
+<tr>
+<td><code>originator_name</code></td>
+<td>Organisation that invented the compound; may be a parent, a subsidiary sponsor name, another company or a university</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>187 distinct; most common: Company 064 (157), Company 035 (117), Company 044 (83)</td>
+</tr>
+<tr>
+<td><code>originator_type</code></td>
+<td>Kind of originator</td>
+<td>company / university</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: company (1502), university (4)</td>
+</tr>
+<tr>
+<td><code>info_source</code></td>
+<td>Where the originator was found</td>
+<td>Pharmaprojects / Pink Sheet / trade press</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Pharmaprojects (935), Pink Sheet (352), trade press (219)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>firm_header.csv</code></summary><div class="inner">
+<p>One row per sample firm (publicly traded owners of FDA sponsors with accounting data).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat / Datastream company header plus CRSP and Datastream security identifiers</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>firm_id</code></li>
+<li><strong>Rows × columns:</strong> 66 × 11</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic Compustat-style firm key (links financials, Verispan, patents, NDC, events)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Synthetic company label</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>66 distinct; most common: Company 033 (1), Company 062 (1), Company 054 (1)</td>
+</tr>
+<tr>
+<td><code>hq_country</code></td>
+<td>Country of headquarters</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: United States (40), Japan (7), United Kingdom (7)</td>
+</tr>
+<tr>
+<td><code>stock_market</code></td>
+<td>Home stock market; use it to pick the market index</td>
+<td>US / UK / JP / CH / DE / FR / BE</td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: US (40), JP (7), UK (7)</td>
+</tr>
+<tr>
+<td><code>firm_type</code></td>
+<td>Industry segment</td>
+<td>pharmaceutical / biotechnology</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: pharmaceutical (41), biotechnology (25)</td>
+</tr>
+<tr>
+<td><code>sec_source</code></td>
+<td>Price database for the firm</td>
+<td>CRSP / Datastream</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: CRSP (40), Datastream (26)</td>
+</tr>
+<tr>
+<td><code>sec_id</code></td>
+<td>Security identifier in daily_stock_prices (CRSP PERMNO-style number or Datastream-style code)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (90,001 … DS921436)</td>
+</tr>
+<tr>
+<td><code>listing_start</code></td>
+<td>First trading day in the price database</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-01-01 to 1996-04-09</td>
+</tr>
+<tr>
+<td><code>delisting_date</code></td>
+<td>Last trading day for firms acquired before 2000 (empty otherwise)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>93.9%</td>
+<td>1994-06-10 to 1999-05-11</td>
+</tr>
+<tr>
+<td><code>status_2000</code></td>
+<td>Independent through 2000 or 'acquired YYYY'</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: active through 2000 (62), acquired 1995 (1), acquired 1999 (1)</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>Initial public offering or merger that created the firm, if any</td>
+<td></td>
+<td>text</td>
+<td>89.4%</td>
+<td>6 distinct; most common: initial public offering in 1991 (2), initial public offering in 1992 (1), initial public offering in 1993 (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>firm_financials_annual.csv</code></summary><div class="inner">
+<p>One row per firm and fiscal year with the accounting items behind dominance, technology support and the cost of capital. Values are in the reporting currency.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat Fundamentals Annual (U.S. firms) / Datastream and Standard &amp; Poor's (others)</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 683 × 17</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year (Compustat convention: years ending January-May belong to the previous year)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995.0, sd 3.145, range [1,990, 2,000]</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-09-30 to 2001-03-31</td>
+</tr>
+<tr>
+<td><code>curcd</code></td>
+<td>Reporting currency of the money items</td>
+<td>USD / GBP / JPY / CHF / EUR</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: USD (414), EUR (88), JPY (77)</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales (proxy for market share, p. 90)</td>
+<td>millions, reporting currency</td>
+<td>float</td>
+<td>1.2%</td>
+<td>mean 47,921.6, sd 277,402.1, range [2.562, 2.61e+06]</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Total assets</td>
+<td>millions, reporting currency</td>
+<td>float</td>
+<td>1.3%</td>
+<td>mean 65,608.0, sd 376,608.2, range [4.861, 3.62e+06]</td>
+</tr>
+<tr>
+<td><code>roa_pct</code></td>
+<td>Return on assets as supplied by the vendor</td>
+<td>percent</td>
+<td>float</td>
+<td>1.6%</td>
+<td>mean 0.789, sd 11.34, range [-32.608, 26.48]</td>
+</tr>
+<tr>
+<td><code>emp</code></td>
+<td>Employees (robustness measure of size, p. 90)</td>
+<td>thousands</td>
+<td>float</td>
+<td>0.3%</td>
+<td>mean 9.406, sd 16.17, range [0.024, 108.9]</td>
+</tr>
+<tr>
+<td><code>xrd</code></td>
+<td>Research and development expense (missing when not reported)</td>
+<td>millions, reporting currency</td>
+<td>float</td>
+<td>1.5%</td>
+<td>mean 8,550.0, sd 47,469.4, range [5.933, 479,954.2]</td>
+</tr>
+<tr>
+<td><code>dltt</code></td>
+<td>Long-term debt</td>
+<td>millions, reporting currency</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6,831.1, sd 36,575.1, range [0.071, 337,897.5]</td>
+</tr>
+<tr>
+<td><code>dlc</code></td>
+<td>Debt in current liabilities</td>
+<td>millions, reporting currency</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2,557.7, sd 12,924.9, range [0.027, 116,673.5]</td>
+</tr>
+<tr>
+<td><code>csho</code></td>
+<td>Common shares outstanding</td>
+<td>millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 93.803, sd 126.7, range [1.926, 660.5]</td>
+</tr>
+<tr>
+<td><code>prcc_f</code></td>
+<td>Share price at fiscal year-end (in prc_unit)</td>
+<td>per share</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,459.0, sd 3,886.3, range [2.989, 37,442.8]</td>
+</tr>
+<tr>
+<td><code>prc_unit</code></td>
+<td>Currency unit of prcc_f; U.K. prices are in pence ('GBp')</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: USD (414), EUR (88), JPY (77)</td>
+</tr>
+<tr>
+<td><code>sp_rating</code></td>
+<td>Standard &amp; Poor's long-term issuer rating (empty = not rated)</td>
+<td>AAA ... B-</td>
+<td>text</td>
+<td>44.4%</td>
+<td>16 distinct; most common: BB (41), B (36), BBB (33)</td>
+</tr>
+<tr>
+<td><code>beta_vendor</code></td>
+<td>Equity beta published by the data vendor</td>
+<td></td>
+<td>float</td>
+<td>0</td>
+<td>mean 1.281, sd 0.38, range [0.448, 2.17]</td>
+</tr>
+<tr>
+<td><code>data_source</code></td>
+<td>Vendor of the record</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: Compustat (414), Datastream / S&amp;P (269)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>salesforce_annual.csv</code></summary><div class="inner">
+<p>One row per firm and calendar year covered by the sales-force audit (coverage is partial: not all firms and not all years).</p>
+<ul>
+<li><strong>Mimics:</strong> Verispan (Scott-Levin) pharmaceutical sales-force and detailing audit, U.S. market</li>
+<li><strong>Unit of observation:</strong> firm-year</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 224 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>25 distinct (900,005 … 900,065)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995.9, sd 2.744, range [1,991, 2,000]</td>
+</tr>
+<tr>
+<td><code>sales_reps</code></td>
+<td>Size of the sales force</td>
+<td>representatives</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,526.5, sd 2,227.3, range [7, 9,758]</td>
+</tr>
+<tr>
+<td><code>calls_000</code></td>
+<td>Sales calls (details) made to physicians</td>
+<td>thousands</td>
+<td>float</td>
+<td>0</td>
+<td>mean 2,268.3, sd 2,011.5, range [3.991, 9,682.4]</td>
+</tr>
+<tr>
+<td><code>detailing_usd_m</code></td>
+<td>Dollars spent on the sales force (detailing)</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 301.3, sd 265.6, range [0.544, 1,212.0]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>dtc_advertising_annual.csv</code></summary><div class="inner">
+<p>One row per firm and year with direct-to-consumer advertising (16 firms only).</p>
+<ul>
+<li><strong>Mimics:</strong> Schonfeld &amp; Associates advertising data</li>
+<li><strong>Unit of observation:</strong> firm-year</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 120 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>16 distinct (900,005 … 900,065)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,996.5, sd 2.408, range [1,991, 2,000]</td>
+</tr>
+<tr>
+<td><code>dtc_adv_usd_m</code></td>
+<td>Direct-to-consumer advertising expenditure</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 177.9, sd 138.8, range [13.23, 612.0]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>uspto_patents.csv</code></summary><div class="inner">
+<p>One row per U.S. patent granted (by end-2002) to a sample firm, dated by application, with forward citations received by end-2002.</p>
+<ul>
+<li><strong>Mimics:</strong> U.S. Patent and Trademark Office grants with citation counts (NBER-style extract)</li>
+<li><strong>Unit of observation:</strong> patent</li>
+<li><strong>Unique key:</strong> <code>patent_no</code></li>
+<li><strong>Rows × columns:</strong> 35,950 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>patent_no</code></td>
+<td>Synthetic patent number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>35,950 distinct (SP1000831 … SP9999977)</td>
+</tr>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key of the assignee (already matched)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>app_date</code></td>
+<td>Application date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1986-01-01 to 2000-12-28</td>
+</tr>
+<tr>
+<td><code>grant_date</code></td>
+<td>Grant date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1987-07-28 to 2002-12-31</td>
+</tr>
+<tr>
+<td><code>cites_received</code></td>
+<td>Citations received from later patents up to 2002-12-31</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.028, sd 7.954, range [0, 209]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ndc_products.csv</code></summary><div class="inner">
+<p>One row per product a sample firm has listed in the National Drug Code directory, 1970-2000, with its major therapeutic category.</p>
+<ul>
+<li><strong>Mimics:</strong> FDA National Drug Code (NDC) directory, with the FOI drug database</li>
+<li><strong>Unit of observation:</strong> product listing</li>
+<li><strong>Unique key:</strong> <code>ndc_product_id</code></li>
+<li><strong>Rows × columns:</strong> 10,652 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ndc_product_id</code></td>
+<td>Synthetic labeler-product code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>10,652 distinct (50007-0001 … 50462-0012)</td>
+</tr>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key of the labeler (already matched)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>marketing_start_date</code></td>
+<td>Date the product was first marketed</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1970-01-01 to 2000-12-30</td>
+</tr>
+<tr>
+<td><code>ther_category</code></td>
+<td>Major therapeutic category (21 categories)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>21 distinct; most common: Cardiovascular (1066), Anti-infectives (1003), Analgesia &amp; inflammation (874)</td>
+</tr>
+<tr>
+<td><code>appl_no</code></td>
+<td>Application number for products approved since October 1990 (empty for older products)</td>
+<td></td>
+<td>text</td>
+<td>60.5%</td>
+<td>3912 distinct; most common: NDA-987113 (3), NDA-933226 (3), NDA-920297 (3)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>daily_stock_prices.csv</code></summary><div class="inner">
+<p>One row per security and trading day, only for trading days -250 to +10 around each breakthrough approval of a sample firm. Weekdays only (no holiday calendar).</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP daily stock file (U.S. firms) and Datastream daily prices (other firms)</li>
+<li><strong>Unit of observation:</strong> security-trading day</li>
+<li><strong>Unique key:</strong> <code>sec_id</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 49,974 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sec_id</code></td>
+<td>Security identifier (links to firm_header.sec_id)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (90,001 … DS921436)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Trading day</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-01-22 to 2000-12-22</td>
+</tr>
+<tr>
+<td><code>prc</code></td>
+<td>Closing price in curcd units; negative = bid/ask midpoint (CRSP convention); empty = not available</td>
+<td>per share</td>
+<td>float</td>
+<td>0.2%</td>
+<td>mean 1,625.7, sd 3,452.4, range [-76.834, 18,253.2]</td>
+</tr>
+<tr>
+<td><code>divamt</code></td>
+<td>Cash dividend per share with ex-date on this day (empty if none)</td>
+<td>per share</td>
+<td>float</td>
+<td>99.4%</td>
+<td>mean 16.676, sd 37.245, range [0.076, 160.8]</td>
+</tr>
+<tr>
+<td><code>shrout</code></td>
+<td>Shares outstanding</td>
+<td>thousands</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 151,791.8, sd 175,976.6, range [1,926, 660,459]</td>
+</tr>
+<tr>
+<td><code>curcd</code></td>
+<td>Price currency</td>
+<td>USD / GBp (pence) / JPY / CHF / EUR</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: USD (26452), EUR (6642), GBp (6229)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>market_index_daily.csv</code></summary><div class="inner">
+<p>One row per stock market and trading day with benchmark index returns.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP equally weighted index (U.S.) and Datastream market and sector indices</li>
+<li><strong>Unit of observation:</strong> market-trading day</li>
+<li><strong>Unique key:</strong> <code>market</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 20,545 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>market</code></td>
+<td>Stock market</td>
+<td>US / UK / JP / CH / DE / FR / BE</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (BE … US)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Trading day</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-01-01 to 2001-03-30</td>
+</tr>
+<tr>
+<td><code>ew_ret</code></td>
+<td>Equally weighted return of all listed stocks (dividends included)</td>
+<td>decimal</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.000447, sd 0.006, range [-0.026, 0.03]</td>
+</tr>
+<tr>
+<td><code>pharma_ret</code></td>
+<td>Pharmaceutical sector index return (for robustness checks)</td>
+<td>decimal</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.000507, sd 0.007, range [-0.028, 0.034]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>fx_daily.csv</code></summary><div class="inner">
+<p>One row per currency and trading day.</p>
+<ul>
+<li><strong>Mimics:</strong> Datastream daily exchange rates</li>
+<li><strong>Unit of observation:</strong> currency-trading day</li>
+<li><strong>Unique key:</strong> <code>curcd</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 11,740 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>curcd</code></td>
+<td>Currency</td>
+<td>GBP / JPY / CHF / EUR</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (CHF … JPY)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Trading day</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-01-01 to 2001-03-30</td>
+</tr>
+<tr>
+<td><code>lcu_per_usd</code></td>
+<td>Units of the currency per 1 U.S. dollar (EUR before 1999: vendor's synthetic euro rate)</td>
+<td>local currency per USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 35.604, sd 60.306, range [0.573, 165.2]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>corporate_events.csv</code></summary><div class="inner">
+<p>One row per firm announcement of the kinds the paper screens for.</p>
+<ul>
+<li><strong>Mimics:</strong> News-wire and LexisNexis search for earnings, dividend, equity-offering and M&amp;A announcements</li>
+<li><strong>Unit of observation:</strong> firm announcement</li>
+<li><strong>Unique key:</strong> <code>firm_id</code>, <code>ann_date</code>, <code>event_type</code></li>
+<li><strong>Rows × columns:</strong> 3,309 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>firm_id</code></td>
+<td>Synthetic firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>66 distinct (900,001 … 900,066)</td>
+</tr>
+<tr>
+<td><code>ann_date</code></td>
+<td>Announcement date (trading day)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1990-01-01 to 2000-11-20</td>
+</tr>
+<tr>
+<td><code>event_type</code></td>
+<td>Kind of announcement</td>
+<td>earnings / dividend / equity offering / merger or acquisition</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (dividend … merger or acquisition)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>rates_annual.csv</code></summary><div class="inner">
+<p>One row per country and year with cost-of-capital inputs (approximate levels).</p>
+<ul>
+<li><strong>Mimics:</strong> Datastream government bond yields; statutory tax tables; equity risk premium assumption</li>
+<li><strong>Unit of observation:</strong> country-year</li>
+<li><strong>Unique key:</strong> <code>country</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 77 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>country</code></td>
+<td>Country code (matches firm_header.stock_market)</td>
+<td>US / UK / JP / CH / DE / FR / BE</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (BE … US)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995, sd 3.183, range [1,990, 2,000]</td>
+</tr>
+<tr>
+<td><code>rf_pct</code></td>
+<td>Risk-free rate: 10-year government bond yield, annual average</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 6.167, sd 2.076, range [1.45, 10.98]</td>
+</tr>
+<tr>
+<td><code>tax_rate_pct</code></td>
+<td>Statutory corporate income tax rate</td>
+<td>percent</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 36.831, sd 7.111, range [25, 48]</td>
+</tr>
+<tr>
+<td><code>mrp_pct</code></td>
+<td>Equity market risk premium used for the cost of equity (Rm - Rf)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 5.5, sd 0.269, range [5, 6]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>credit_spreads_annual.csv</code></summary><div class="inner">
+<p>One row per year and rating class: average corporate bond spread over government bonds.</p>
+<ul>
+<li><strong>Mimics:</strong> Lehman Brothers Fixed Income Research corporate index spreads</li>
+<li><strong>Unit of observation:</strong> year-rating class</li>
+<li><strong>Unique key:</strong> <code>year</code>, <code>rating_class</code></li>
+<li><strong>Rows × columns:</strong> 77 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995, sd 3.183, range [1,990, 2,000]</td>
+</tr>
+<tr>
+<td><code>rating_class</code></td>
+<td>Broad rating class (no +/- modifiers)</td>
+<td>AAA / AA / A / BBB / BB / B / CCC</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (A … CCC)</td>
+</tr>
+<tr>
+<td><code>spread_bp</code></td>
+<td>Credit risk premium over the risk-free rate</td>
+<td>basis points</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 291.0, sd 303.5, range [40, 1,123]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../c_wies_moorman_2015/index.html"><span class="label">← Previous</span>Wies &amp; Moorman (2015)</a>
+<a href="../e_akella_kopalle_noble_nordfalt_grewal_2026/index.html" style="text-align:right"><span class="label">Next →</span>Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

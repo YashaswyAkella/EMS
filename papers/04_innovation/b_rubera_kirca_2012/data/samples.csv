@@ -1,0 +1,187 @@
+sample_id,study_id,n_reported,n_unit,country,industry_description,sector_reported,employees_mean,size_note,adv_sales_pct,data_period
+S001-1,S001,199,business units,Japan,manufacturing and service firms from several industries,manufacturing and services,,small and medium-sized enterprises,,survey fielded 2005
+S002-1,S002,187,business units,Norway,semiconductor producers,manufacturing,1308,,,survey fielded 2001
+S002-2,S002,125,business units,Turkey,food processors,manufacturing,3048,,,survey fielded 2000
+S003-1,S003,74,firms,USA,food processors,manufacturing,,,,1993-1995
+S004-1,S004,304,firm-years,USA,food processors,manufacturing,5822,,,1998-2004
+S005-1,S005,277,firms,Brazil,automotive suppliers,manufacturing,191,,,2000-2006
+S006-1,S006,287,business units,Ireland,manufacturing and service firms from several industries,manufacturing and services,1141,,,survey fielded 1997
+S007-1,S007,42,firms,Germany,industrial machinery makers,manufacturing,155,,,survey fielded 2003
+S008-1,S008,73,firms,USA,aircraft and aerospace manufacturers,manufacturing,2307,,,1997-2001
+S009-1,S009,150,firms,Malaysia,construction contractors,services,1860,,0.77,survey fielded 2005
+S010-1,S010,100,firms,UK,semiconductor producers,manufacturing,,,,1992-1996
+S011-1,S011,74,firms,USA,listed firms from many two-digit SIC industries,manufacturing and services,807,,,2004-2006
+S012-1,S012,176,firms,USA,construction contractors,services,4391,,2.42,1993-2001
+S013-1,S013,195,firms,New Zealand,commercial banks,services,,,,survey fielded 2007
+S014-1,S014,81,firms,Belgium,food processors,manufacturing,,"listed manufacturers with more than 1,000 employees",,survey fielded 2004
+S015-1,S015,321,firms,China,biotechnology firms,manufacturing,,new technology ventures,,1995-2002
+S016-1,S016,124,firms,Norway,"film, music and entertainment companies",services,,,,survey fielded 1998
+S017-1,S017,127,firms,Germany,household appliance manufacturers,manufacturing,2044,,,2001-2004
+S018-1,S018,475,firms,USA,telecommunications equipment makers,manufacturing,4112,,0.81,1983-1989
+S019-1,S019,45,firms,Austria,telecommunications equipment makers,manufacturing,,,,survey fielded 2002
+S020-1,S020,347,firms,Finland,household appliance manufacturers,manufacturing,191,,,1988-1990
+S021-1,S021,160,firms,multiple countries,pharmaceutical companies,manufacturing,,,,survey fielded 2006
+S022-1,S022,1289,firm-years,USA,semiconductor producers,manufacturing,562,,,2000-2004
+S023-1,S023,136,firms,Ireland,computer and office equipment manufacturers,manufacturing,,,,survey fielded 2008
+S024-1,S024,144,firms,USA,service firms from several industries,services,50,,,survey fielded 2004
+S025-1,S025,128,firms,Denmark,listed firms from many two-digit SIC industries,manufacturing and services,1054,,,2001-2007
+S026-1,S026,113,firms,Belgium,service firms from several industries,services,146,,,1999-2003
+S027-1,S027,461,firms,Austria,manufacturing and service firms from several industries,manufacturing and services,,,,survey fielded 2007
+S028-1,S028,149,firms,USA,hotels,services,,"listed manufacturers with more than 1,000 employees",,2000-2006
+S029-1,S029,260,firms,China,commercial banks,services,,,,survey fielded 1999
+S030-1,S030,195,firms,Thailand,telecommunications equipment makers,manufacturing,,"listed manufacturers with more than 1,000 employees",0.39,survey fielded 1984
+S031-1,S031,225,firms,multiple countries,"film, music and entertainment companies",services,4322,,,2002-2007
+S032-1,S032,77,business units,Italy,"film, music and entertainment companies",services,,small and medium-sized enterprises,1.84,survey fielded 1999
+S033-1,S033,259,firms,USA,"film, music and entertainment companies",services,,,,survey fielded 2003
+S034-1,S034,757,firms,USA,service firms from several industries,services,,,0.79,1997-2000
+S035-1,S035,134,firms,Canada,service firms from several industries,services,2210,,,survey fielded 2000
+S036-1,S036,1053,firms,UK,chemical producers,manufacturing,,"large corporations (top 1,000 by sales)",2.17,2001-2007
+S037-1,S037,144,firms,China,aircraft and aerospace manufacturers,manufacturing,,,,survey fielded 2004
+S038-1,S038,281,firms,multiple countries,industrial machinery makers,manufacturing,,"listed manufacturers with more than 1,000 employees",,2000-2004
+S039-1,S039,526,firm-years,USA,telecommunications equipment makers,manufacturing,,"listed manufacturers with more than 1,000 employees",1.94,2003-2005
+S040-1,S040,57,firms,Finland,retail chains,services,,,,1996-2002
+S041-1,S041,128,firms,Switzerland,listed firms from many two-digit SIC industries,manufacturing and services,190,,,survey fielded 2006
+S042-1,S042,809,firm-years,USA,household appliance manufacturers,manufacturing,,"listed manufacturers with more than 1,000 employees",1.4,1984-1989
+S043-1,S043,366,firms,UK,construction contractors,services,1619,,1.27,1998-2001
+S044-1,S044,170,firms,multiple countries,commercial banks,services,,,3.12,1993-1997
+S045-1,S045,38,firms,Australia,construction contractors,services,3626,,1.74,survey fielded 1997
+S046-1,S046,207,firms,Malaysia,telecommunications equipment makers,manufacturing,6593,,10.18,1996-2000
+S047-1,S047,189,firms,South Korea,industrial machinery makers,manufacturing,,,,survey fielded 2004
+S048-1,S048,195,business units,USA,"film, music and entertainment companies",services,3650,,,survey fielded 1996
+S049-1,S049,45,firms,Switzerland,semiconductor producers,manufacturing,,"large corporations (top 1,000 by sales)",1.34,1999-2006
+S050-1,S050,313,firms,USA,manufacturers from several industries,manufacturing,,,,survey fielded 2005
+S051-1,S051,238,firms,USA,household appliance manufacturers,manufacturing,,new technology ventures,,survey fielded 2007
+S052-1,S052,150,firms,China,commercial banks,services,,,,survey fielded 2004
+S053-1,S053,113,firms,New Zealand,"film, music and entertainment companies",services,151,,0.89,survey fielded 2003
+S054-1,S054,104,firms,Sweden,biotechnology firms,manufacturing,4198,,,2000-2006
+S055-1,S055,221,firm-years,USA,service firms from several industries,services,396,,,1994-2000
+S056-1,S056,127,firms,UK,telecommunications equipment makers,manufacturing,118,,1.68,survey fielded 2008
+S057-1,S057,218,firms,Taiwan,manufacturers from several industries,manufacturing,,,,survey fielded 2006
+S058-1,S058,125,firms,USA,household appliance manufacturers,manufacturing,,"listed manufacturers with more than 1,000 employees",,survey fielded 2000
+S059-1,S059,1644,firm-years,USA,aircraft and aerospace manufacturers,manufacturing,,,0.84,1981-1985
+S060-1,S060,165,firms,USA,industrial machinery makers,manufacturing,1656,,,survey fielded 2005
+S061-1,S061,182,firms,Turkey,service firms from several industries,services,,,,1992-1995
+S062-1,S062,82,firms,Denmark,computer and office equipment manufacturers,manufacturing,,"listed manufacturers with more than 1,000 employees",0.54,1999-2005
+S063-1,S063,314,firms,USA,pharmaceutical companies,manufacturing,,,0.44,1977-1984
+S064-1,S064,202,firms,USA,biotechnology firms,manufacturing,6180,,1.0,survey fielded 2008
+S064-2,S064,206,firms,Brazil,aircraft and aerospace manufacturers,manufacturing,2544,,,survey fielded 2008
+S065-1,S065,35,firms,USA,"film, music and entertainment companies",services,,"listed manufacturers with more than 1,000 employees",,2006-2008
+S066-1,S066,209,firms,USA,aircraft and aerospace manufacturers,manufacturing,,,,2001-2007
+S067-1,S067,39,firms,USA,aircraft and aerospace manufacturers,manufacturing,,,1.63,1990-1994
+S068-1,S068,42,firms,Japan,construction contractors,services,,"large corporations (top 1,000 by sales)",6.28,2002-2004
+S069-1,S069,515,firm-years,USA,telecommunications equipment makers,manufacturing,,,1.16,2002-2006
+S070-1,S070,121,firms,Italy,semiconductor producers,manufacturing,,"large corporations (top 1,000 by sales)",,2003-2006
+S071-1,S071,153,firms,Finland,industrial machinery makers,manufacturing,,small and medium-sized enterprises,,1990-1997
+S072-1,S072,92,firm-years,UK,commercial banks,services,5430,,4.29,1983-1985
+S073-1,S073,316,business units,USA,telecommunications equipment makers,manufacturing,,"large corporations (top 1,000 by sales)",,survey fielded 1995
+S074-1,S074,220,firms,Italy,telecommunications equipment makers,manufacturing,,,,survey fielded 2007
+S075-1,S075,1249,firms,Switzerland,manufacturing and service firms from several industries,manufacturing and services,520,,,2001-2007
+S076-1,S076,257,firms,USA,construction contractors,services,,,,survey fielded 2000
+S077-1,S077,129,firms,Ireland,service firms from several industries,services,2528,,,2003-2006
+S078-1,S078,200,firms,USA,construction contractors,services,4391,,2.42,1993-2001
+S079-1,S079,744,firms,USA,service firms from several industries,services,,,0.79,1997-2000
+S080-1,S080,146,business units,China,manufacturers from several industries,manufacturing,389,,1.44,survey fielded 2008
+S081-1,S081,90,firms,Thailand,automotive suppliers,manufacturing,,,,1977-1985
+S082-1,S082,315,firms,UK,listed firms from many two-digit SIC industries,manufacturing and services,520,,,survey fielded 2005
+S083-1,S083,104,firms,Italy,telecommunications equipment makers,manufacturing,,"large corporations (top 1,000 by sales)",,1989-1997
+S084-1,S084,48,firms,Switzerland,household appliance manufacturers,manufacturing,3633,,,1998-2006
+S085-1,S085,105,firms,Canada,aircraft and aerospace manufacturers,manufacturing,,,0.69,1994-1998
+S086-1,S086,164,business units,China,commercial banks,services,715,,,survey fielded 2007
+S087-1,S087,135,firms,Norway,manufacturing and service firms from several industries,manufacturing and services,1916,,,survey fielded 2003
+S088-1,S088,121,firms,Sweden,telecommunications equipment makers,manufacturing,8326,,,survey fielded 2005
+S088-2,S088,248,firms,South Korea,"film, music and entertainment companies",services,3154,,,survey fielded 2006
+S089-1,S089,323,firms,USA,telecommunications equipment makers,manufacturing,,"listed manufacturers with more than 1,000 employees",,1995-2002
+S090-1,S090,193,business units,multiple countries,pharmaceutical companies,manufacturing,2134,,1.23,survey fielded 2005
+S091-1,S091,856,firms,USA,listed firms from many two-digit SIC industries,manufacturing and services,,,1.26,2000-2008
+S092-1,S092,81,firms,Norway,computer and office equipment manufacturers,manufacturing,,,0.42,2002-2004
+S093-1,S093,73,firms,USA,semiconductor producers,manufacturing,,,3.08,2002-2006
+S094-1,S094,205,firms,USA,manufacturers from several industries,manufacturing,367,,,2006-2008
+S095-1,S095,265,firms,China,chemical producers,manufacturing,,small and medium-sized enterprises,,2002-2007
+S096-1,S096,161,firms,USA,automotive suppliers,manufacturing,,,,survey fielded 2003
+S097-1,S097,633,firm-years,USA,listed firms from many two-digit SIC industries,manufacturing and services,,"listed manufacturers with more than 1,000 employees",,1994-2002
+S098-1,S098,231,firms,Malaysia,aircraft and aerospace manufacturers,manufacturing,,,,survey fielded 2003
+S099-1,S099,249,firms,France,aircraft and aerospace manufacturers,manufacturing,,"large corporations (top 1,000 by sales)",,2001-2004
+S100-1,S100,176,business units,Spain,household appliance manufacturers,manufacturing,5857,,,survey fielded 2006
+S101-1,S101,189,business units,Turkey,listed firms from many two-digit SIC industries,manufacturing and services,136,,2.12,survey fielded 2005
+S102-1,S102,142,firms,USA,manufacturing and service firms from several industries,manufacturing and services,,"listed manufacturers with more than 1,000 employees",1.77,1998-2001
+S103-1,S103,249,firms,UK,food processors,manufacturing,8815,,2.74,1998-2003
+S104-1,S104,282,firms,Germany,telecommunications equipment makers,manufacturing,1951,,,survey fielded 2006
+S105-1,S105,258,firms,China,computer and office equipment manufacturers,manufacturing,,,,survey fielded 1990
+S106-1,S106,287,firms,Netherlands,manufacturing and service firms from several industries,manufacturing and services,,,,survey fielded 1999
+S107-1,S107,1145,firms,USA,listed firms from many two-digit SIC industries,manufacturing and services,3077,,,1993-2001
+S108-1,S108,337,firms,Brazil,service firms from several industries,services,3247,,1.68,1994-2000
+S109-1,S109,301,firms,USA,listed firms from many two-digit SIC industries,manufacturing and services,1478,,0.98,1999-2003
+S110-1,S110,720,firms,Australia,computer and office equipment manufacturers,manufacturing,2866,,2.74,2003-2006
+S111-1,S111,145,firms,USA,food processors,manufacturing,,new technology ventures,1.45,2000-2004
+S112-1,S112,237,firms,Ireland,household appliance manufacturers,manufacturing,,,,survey fielded 2008
+S113-1,S113,312,firms,China,logistics service providers,services,,,,survey fielded 2003
+S114-1,S114,101,firms,USA,food processors,manufacturing,2741,,0.84,survey fielded 1985
+S115-1,S115,64,firm-years,China,listed firms from many two-digit SIC industries,manufacturing and services,103,,1.64,1997-2001
+S116-1,S116,105,firms,Italy,listed firms from many two-digit SIC industries,manufacturing and services,,"large corporations (top 1,000 by sales)",1.2,1993-2000
+S117-1,S117,208,firms,Taiwan,food processors,manufacturing,173,,,survey fielded 1998
+S118-1,S118,234,firms,China,biotechnology firms,manufacturing,,,,survey fielded 2008
+S119-1,S119,297,firms,Ireland,household appliance manufacturers,manufacturing,,new technology ventures,0.89,2003-2008
+S120-1,S120,90,business units,China,service firms from several industries,services,,"large corporations (top 1,000 by sales)",,survey fielded 1988
+S121-1,S121,146,business units,Brazil,hotels,services,,,,survey fielded 2005
+S122-1,S122,114,firms,USA,manufacturers from several industries,manufacturing,,,,survey fielded 2007
+S123-1,S123,252,business units,USA,telecommunications equipment makers,manufacturing,54,,,survey fielded 2000
+S124-1,S124,128,firms,USA,industrial machinery makers,manufacturing,642,,,1999-2004
+S125-1,S125,84,firms,China,pharmaceutical companies,manufacturing,1482,,7.14,1998-2003
+S126-1,S126,336,firms,USA,manufacturers from several industries,manufacturing,3104,,,1995-1999
+S127-1,S127,197,firms,Australia,household appliance manufacturers,manufacturing,,"listed manufacturers with more than 1,000 employees",0.77,survey fielded 2001
+S128-1,S128,126,business units,Spain,automotive suppliers,manufacturing,,,2.05,survey fielded 2006
+S129-1,S129,251,firms,USA,service firms from several industries,services,,"large corporations (top 1,000 by sales)",0.92,2003-2006
+S130-1,S130,113,business units,South Korea,commercial banks,services,,"large corporations (top 1,000 by sales)",,survey fielded 2005
+S131-1,S131,98,firm-years,Netherlands,manufacturing and service firms from several industries,manufacturing and services,877,,2.75,1995-2003
+S132-1,S132,77,firms,USA,food processors,manufacturing,3488,,0.68,survey fielded 1985
+S132-2,S132,78,firms,Japan,hotels,services,236,,,survey fielded 1984
+S133-1,S133,232,firms,Belgium,biotechnology firms,manufacturing,,,3.77,survey fielded 2001
+S134-1,S134,115,firms,UK,biotechnology firms,manufacturing,,,,survey fielded 2005
+S135-1,S135,148,firms,Ireland,retail chains,services,,,,survey fielded 2003
+S136-1,S136,153,business units,Thailand,chemical producers,manufacturing,3230,,,survey fielded 2002
+S137-1,S137,523,firms,USA,telecommunications equipment makers,manufacturing,4112,,0.81,1983-1989
+S138-1,S138,443,firms,USA,food processors,manufacturing,,"large corporations (top 1,000 by sales)",6.75,1992-1994
+S139-1,S139,122,firms,India,manufacturers from several industries,manufacturing,,,1.51,2001-2004
+S140-1,S140,81,firm-years,UK,commercial banks,services,5430,,4.29,1983-1985
+S141-1,S141,63,firms,Sweden,household appliance manufacturers,manufacturing,,,1.7,survey fielded 1991
+S142-1,S142,129,firms,Singapore,construction contractors,services,,"large corporations (top 1,000 by sales)",1.95,1993-1999
+S143-1,S143,176,firms,USA,listed firms from many two-digit SIC industries,manufacturing and services,275,,,1995-1998
+S144-1,S144,209,firms,Denmark,biotechnology firms,manufacturing,86,,,1997-2001
+S145-1,S145,255,firms,Brazil,automotive suppliers,manufacturing,,,2.23,survey fielded 2007
+S146-1,S146,128,firms,multiple countries,semiconductor producers,manufacturing,1328,,2.03,survey fielded 2005
+S147-1,S147,223,firms,USA,biotechnology firms,manufacturing,520,,,survey fielded 1998
+S147-2,S147,279,firms,Taiwan,computer and office equipment manufacturers,manufacturing,1612,,,survey fielded 2000
+S148-1,S148,1463,firm-years,USA,manufacturers from several industries,manufacturing,6361,,1.13,2000-2007
+S149-1,S149,63,firms,USA,telecommunications equipment makers,manufacturing,,new technology ventures,,survey fielded 2004
+S150-1,S150,340,business units,South Korea,pharmaceutical companies,manufacturing,,,,survey fielded 2001
+S151-1,S151,119,firms,USA,semiconductor producers,manufacturing,,new technology ventures,3.32,survey fielded 2002
+S152-1,S152,214,firms,Finland,computer and office equipment manufacturers,manufacturing,,"listed manufacturers with more than 1,000 employees",,1998-2003
+S153-1,S153,81,firms,USA,service firms from several industries,services,12572,,,survey fielded 1998
+S154-1,S154,535,firms,Taiwan,manufacturers from several industries,manufacturing,,,,2003-2005
+S155-1,S155,440,business units,USA,automotive suppliers,manufacturing,,,,survey fielded 1993
+S156-1,S156,150,firms,Germany,manufacturers from several industries,manufacturing,520,,,2005-2008
+S157-1,S157,118,firms,multiple countries,telecommunications equipment makers,manufacturing,,"listed manufacturers with more than 1,000 employees",,survey fielded 2005
+S158-1,S158,209,business units,Norway,manufacturing and service firms from several industries,manufacturing and services,9316,,1.93,survey fielded 2005
+S159-1,S159,492,firms,New Zealand,aircraft and aerospace manufacturers,manufacturing,,,,survey fielded 2006
+S160-1,S160,872,firms,USA,logistics service providers,services,5091,,,1986-1994
+S161-1,S161,43,firms,USA,manufacturing and service firms from several industries,manufacturing and services,,small and medium-sized enterprises,0.61,1987-1990
+S162-1,S162,80,firms,USA,pharmaceutical companies,manufacturing,818,,,survey fielded 2000
+S163-1,S163,56,business units,India,manufacturing and service firms from several industries,manufacturing and services,228,,1.91,survey fielded 1999
+S164-1,S164,216,firm-years,USA,biotechnology firms,manufacturing,82,,0.85,1999-2004
+S165-1,S165,56,firms,USA,manufacturing and service firms from several industries,manufacturing and services,89,,,1992-1995
+S166-1,S166,172,firms,UK,manufacturers from several industries,manufacturing,,,,survey fielded 2005
+S167-1,S167,104,firms,USA,manufacturing and service firms from several industries,manufacturing and services,,,,1997-2003
+S168-1,S168,119,firms,Spain,computer and office equipment manufacturers,manufacturing,60,,,survey fielded 1994
+S169-1,S169,238,firms,multiple countries,aircraft and aerospace manufacturers,manufacturing,2854,,16.85,1980-1987
+S170-1,S170,221,firms,UK,food processors,manufacturing,8815,,2.74,1998-2003
+S171-1,S171,195,firm-years,USA,manufacturing and service firms from several industries,manufacturing and services,2366,,1.9,2001-2008
+S172-1,S172,100,firms,USA,computer and office equipment manufacturers,manufacturing,102,,,survey fielded 2001
+S173-1,S173,49,firms,USA,construction contractors,services,,"large corporations (top 1,000 by sales)",7.96,1999-2006
+S174-1,S174,172,business units,Belgium,manufacturers from several industries,manufacturing,,,,survey fielded 1991
+S175-1,S175,49,firms,USA,semiconductor producers,manufacturing,,"large corporations (top 1,000 by sales)",0.82,2005-2007
+S176-1,S176,351,firms,Finland,"film, music and entertainment companies",services,,,1.23,survey fielded 1996
+S177-1,S177,136,business units,Turkey,biotechnology firms,manufacturing,150,,,survey fielded 2004
+S178-1,S178,91,business units,USA,aircraft and aerospace manufacturers,manufacturing,1541,,,survey fielded 2001
+S178-2,S178,146,business units,Taiwan,semiconductor producers,manufacturing,2130,,2.16,survey fielded 2002
+S179-1,S179,233,firms,USA,semiconductor producers,manufacturing,,,1.32,2005-2007
+S180-1,S180,169,firm-years,USA,listed firms from many two-digit SIC industries,manufacturing and services,2275,,0.8,1987-1994

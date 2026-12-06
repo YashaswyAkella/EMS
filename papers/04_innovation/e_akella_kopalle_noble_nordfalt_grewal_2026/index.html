@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026): The Impact of Interdepartmental Distance on Joint Sales in Retail Stores · EMS</title>
+<meta name="description" content="Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026): The Impact of Interdepartmental Distance on Joint Sales in Retail Stores. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">4. Innovation (Sessions 7–8)</a><span>›</span>Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026)</nav>
+<article class="content">
+<h1>Akella, Kopalle, Noble, Nordfält &amp; Grewal (2026): The Impact of Interdepartmental Distance on Joint Sales in Retail Stores</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/04_innovation/e_akella_kopalle_noble_nordfalt_grewal_2026/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/04_innovation/e_akella_kopalle_noble_nordfalt_grewal_2026" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Akella, L. Y., Kopalle, P. K., Noble, S. M., Nordfält, J., &amp; Grewal, D. (2026). The impact of interdepartmental distance on joint sales in retail stores. <em>Journal of Marketing</em>, online first, 1–22. <a href="https://doi.org/10.1177/00222429261419762" target="_blank" rel="noopener">https://doi.org/10.1177/00222429261419762</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Innovation (Sessions 7–8)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (store blueprints plus weekly department sales), followed by an online experiment</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Study 1: store × department pair × week (N = 1,117,477). Study 2: participant × department pair (199 × 5)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>10 CSV files, 146,977 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Page numbers below are the printed pages of the online-first PDF (pp. 1–22).</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrased, with pointers so that you have to open the paper:</p>
+<ul>
+<li><strong>Data sources, Study 1 (p. 8):</strong> a Swedish grocery chain (not named) supplied weekly sales at the department and category levels for 64 stores. The authors also obtained each store's blueprint, which shows the entrance, the exit and where every department sits; department locations did not change during the study window. The blueprints also show each department's layout, which the authors classify as racetrack (loop), grid or free flow (definitions on p. 7, Figure 3), and how many categories each department carries. The department list is in Web Appendix A, which is not part of the article; store-manager interviews are in Web Appendix B (pp. 2, 9).</li>
+<li><strong>What the sales data are:</strong> weekly department sales, not shopping baskets or loyalty-card transactions. <em>Joint sales</em> is the sum of the two departments' weekly sales in SEK (p. 8; Table 2).</li>
+<li><strong>Coding the blueprints (p. 8):</strong> two authors trained eight research assistants, who extracted the distances from all 64 blueprints. One author checked the assistants' work and the second author checked it again; agreement between the two authors was above .9. Plan measurements were then scaled to real distances.</li>
+<li><strong>Sample frame and period (p. 8; Table 2):</strong> 52 weeks (the calendar period is not reported); 64 stores, each either a <em>larger supermarket</em> (near residential areas, ample parking, 12,000–19,000 SKUs) or a <em>smaller supermarket</em> (7,000–11,000 SKUs). Each store has between 25 and 28 departments. Page 14 mentions that 32 of the stores are larger supermarkets.</li>
+<li><strong>Unit and final sample (p. 8; Tables 5–6):</strong> every distinct pair of departments in a store in a week; more than a million observations, N = 1,117,477 in Tables 5 and 6.</li>
+<li><strong>Key measures (Table 2; pp. 8–9):</strong> joint sales (SEK); interdepartmental distance (IDD, metres between department midpoints); the instrument <em>theta</em> (the angle between the two midpoints with the entrance as the vertex, in radians; Figure 4); <em>Layout</em> (1 if the two layouts differ); <em>Variety</em> (the absolute difference in the number of categories, with categories identified from the sales data; every store has the same number of categories in a given department); <em>Size</em> (larger = 1); <em>Locations</em> (the distance from the entrance to every other department); store dummies (64) and week dummies (52).</li>
+<li><strong>Identification and model (pp. 9–10):</strong> IDD may be endogenous because managers place departments. The authors use a control function (Petrin &amp; Train 2010), instrumenting IDD with theta and IDD² with theta² (Equations 1a–1b), and add both first-stage residuals to Equation 2. The correlation between IDD and theta is .597, and between joint sales and theta −.004 (p. 9). Equation 2 is a random-effects panel model on the store-pair effect α_ijs, chosen with a Wu–Hausman test (p = .1417) and a Breusch–Pagan test (p &lt; .01), and it includes store dummies (p. 10).</li>
+<li><strong>Results reported (pp. 10–11):</strong> correlations (Table 3), descriptive statistics (Table 4), first stages (Table 5; theta 14.481, theta² 299.367, each F with 24 numerator df), the full model (Table 6), a U-test turning point at 23.76 m (p. 10, footnote 1) and elasticities (p. 11). Robustness checks (p. 12; Table 7; Web Appendices C–D) include benchmark models, VIFs, adding interactions one at a time, and a random 50% sample to deal with the fact that joint sales are fully dependent.</li>
+<li><strong>Layout optimisation (pp. 12–15):</strong> Equations 5–7, a Size × IDD interaction (Web Appendix F), the BARON solver, and mean department areas in the larger stores (p. 14: department 17 bread 146.33 m², 20 manual deli 32.6 m², 21 fish 31.44 m²).</li>
+<li><strong>Study 2 (pp. 15–18; Table 8; footnotes 2–5):</strong> 200 Prolific participants, one of whom failed an instructed-response attention check, leaving 199 (mean age 43.02, range 18–79; 48.7% women, 50.3% men, 1% preferred not to say). Each participant saw a store map with five highlighted pairs, all involving map Department 5 (the order of presentation is not reported; participants could not skip or go back), and for each pair rated the likelihood of buying from both departments (1–7) and whether the departments are substitutes (1) or unrelated (9). The analyses are repeated-measures ANOVAs with Huynh–Feldt corrections, polynomial contrasts, LSD pairwise comparisons, and within-subject mediation in MEMORE with 5,000 bootstrap samples.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/s1_dept_week_sales.csv</code></td>
+<td>Retailer's weekly sales extract by department line</td>
+<td>store × week × line × delivery</td>
+<td>98,189</td>
+</tr>
+<tr>
+<td><code>data/s1_category_week_sales_sample.csv</code></td>
+<td>Retailer's weekly category-level extract, <strong>4 of 52 weeks</strong> (weeks 10–13)</td>
+<td>store × week × category with sales</td>
+<td>43,134</td>
+</tr>
+<tr>
+<td><code>data/s1_department_master.csv</code></td>
+<td>Department list: retailer line codes ↔ study department numbers</td>
+<td>line code</td>
+<td>31</td>
+</tr>
+<tr>
+<td><code>data/s1_category_master.csv</code></td>
+<td>Category hierarchy</td>
+<td>category</td>
+<td>173</td>
+</tr>
+<tr>
+<td><code>data/s1_stores.csv</code></td>
+<td>Store list with format (Table 2)</td>
+<td>store</td>
+<td>64</td>
+</tr>
+<tr>
+<td><code>data/s1_blueprints.csv</code></td>
+<td>Blueprint coding sheet: drawing scale, outline, entrance, exit, coder</td>
+<td>store</td>
+<td>64</td>
+</tr>
+<tr>
+<td><code>data/s1_blueprint_departments.csv</code></td>
+<td>Blueprint coding sheet: department midpoints (plan mm), layout, categories, area</td>
+<td>store × department</td>
+<td>1,696</td>
+</tr>
+<tr>
+<td><code>data/s1_blueprint_checks.csv</code></td>
+<td>The two authors' re-measurements of every midpoint</td>
+<td>store × department × verifier</td>
+<td>3,392</td>
+</tr>
+<tr>
+<td><code>data/s2_store_map.csv</code></td>
+<td>The map shown to Study 2 participants (Figure 7)</td>
+<td>map department</td>
+<td>34</td>
+</tr>
+<tr>
+<td><code>data/s2_responses.csv</code></td>
+<td>Online-panel survey export</td>
+<td>participant</td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  SW[s1_dept_week_sales] --&gt;|latest delivery, departments only| DS[department-week sales]
+  DM[s1_department_master] --&gt; DS
+  DS --&gt; JS[Joint sales: S_i + S_j per store-week]
+  BP[s1_blueprints] --&gt; GEO[midpoints and entrance in metres]
+  BD[s1_blueprint_departments] --&gt; GEO
+  CK[s1_blueprint_checks] --&gt; GEO
+  GEO --&gt; IDD[IDD and IDD squared]
+  GEO --&gt; TH[theta and theta squared]
+  GEO --&gt; LOC[Locations of other departments]
+  BD --&gt; LAY[Layout: nonidentical]
+  CS[s1_category_week_sales_sample] --&gt; VAR[Variety differential]
+  CM[s1_category_master] --&gt; VAR
+  ST[s1_stores] --&gt; SIZE[Size]
+  TH --&gt; FS[(First stages: Eqs 1a-1b, Table 5)]
+  LOC --&gt; FS
+  IDD --&gt; FS
+  FS --&gt; RES[control-function residuals]
+  JS --&gt; M2[(Equation 2: Table 6)]
+  IDD --&gt; M2
+  LAY --&gt; M2
+  VAR --&gt; M2
+  SIZE --&gt; M2
+  LOC --&gt; M2
+  RES --&gt; M2
+  MAP[s2_store_map] --&gt; ORD[distance order of the five pairs]
+  RESP[s2_responses] --&gt; AN[(RM-ANOVA, contrasts, MEMORE: Table 8)]
+  ORD --&gt; AN
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>s1_dept_week_sales.csv</code></h4><p class="desc">One row per store, week and line of the retailer's weekly department sales extract. A few store-weeks were re-delivered with corrected figures and appear twice.</p><p class="facts">Mimics: Retailer's weekly sales extract at department level (Study 1, p. 8) · One row = store x week x department line x delivery · 98,189 rows × 5 columns · 2.34 MB · <a href="data/s1_dept_week_sales.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>week</th><th>dept_code</th><th>sales_sek</th><th>delivery</th></tr></thead><tbody><tr><td>1110</td><td>1</td><td>D102</td><td>61452.88</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D112</td><td>13939.38</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D117</td><td>34496.01</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D120</td><td>30129.28</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D126</td><td>31311.99</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D129</td><td>92123.77</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D130</td><td>35720.59</td><td>1</td></tr><tr><td>1110</td><td>1</td><td>D131</td><td>21358.52</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_category_week_sales_sample.csv</code></h4><p class="desc">One row per store, week and category with sales that week, for a 4-week sample (weeks 10-13) of the category-level extract. Categories without sales have no row.</p><p class="facts">Mimics: Retailer's weekly sales extract at category level (p. 8); 4 of the 52 weeks are shipped · One row = store x week x category · 43,134 rows × 4 columns · 1.00 MB · <a href="data/s1_category_week_sales_sample.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>week</th><th>category_code</th><th>sales_sek</th></tr></thead><tbody><tr><td>1110</td><td>10</td><td>C20316</td><td>8168.74</td></tr><tr><td>1110</td><td>10</td><td>C20680</td><td>7345.26</td></tr><tr><td>1110</td><td>10</td><td>C21014</td><td>13737.63</td></tr><tr><td>1110</td><td>10</td><td>C21087</td><td>33101.13</td></tr><tr><td>1110</td><td>10</td><td>C21225</td><td>6017.51</td></tr><tr><td>1110</td><td>10</td><td>C21318</td><td>5292.19</td></tr><tr><td>1110</td><td>10</td><td>C21730</td><td>1414.97</td></tr><tr><td>1110</td><td>10</td><td>C21779</td><td>4818.4</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_department_master.csv</code></h4><p class="desc">One row per line code in the sales extract: 28 departments plus 3 non-merchandise lines.</p><p class="facts">Mimics: Retailer's department list (the study's list is in the paper's Web Appendix A) · One row = department line · 31 rows × 4 columns · 1 KB · <a href="data/s1_department_master.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>dept_code</th><th>dept_no</th><th>dept_name</th><th>line_type</th></tr></thead><tbody><tr><td>D102</td><td>16</td><td>Health and beauty</td><td>department</td></tr><tr><td>D112</td><td>1</td><td>Flowers and flower accessories</td><td>department</td></tr><tr><td>D117</td><td>12</td><td>Snacks</td><td>department</td></tr><tr><td>D120</td><td>6</td><td>Other staple commodities</td><td>department</td></tr><tr><td>D126</td><td>8</td><td>Hot beverages</td><td>department</td></tr><tr><td>D129</td><td>25</td><td>Cheese and platter</td><td>department</td></tr><tr><td>D130</td><td>3</td><td>Cold drinks</td><td>department</td></tr><tr><td>D131</td><td>11</td><td>Seasoning</td><td>department</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_category_master.csv</code></h4><p class="desc">One row per product category and the department it belongs to.</p><p class="facts">Mimics: Retailer's category hierarchy · One row = category · 173 rows × 3 columns · 5 KB · <a href="data/s1_category_master.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>category_code</th><th>category_name</th><th>dept_code</th></tr></thead><tbody><tr><td>C21779</td><td>Condoms</td><td>D102</td></tr><tr><td>C22180</td><td>Conditioner</td><td>D102</td></tr><tr><td>C31120</td><td>Bar soap</td><td>D102</td></tr><tr><td>C42161</td><td>Vitamins and supplements</td><td>D102</td></tr><tr><td>C44825</td><td>Incontinence</td><td>D102</td></tr><tr><td>C45429</td><td>Facial care</td><td>D102</td></tr><tr><td>C45797</td><td>Pain relief (OTC)</td><td>D102</td></tr><tr><td>C46789</td><td>Nail care</td><td>D102</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_stores.csv</code></h4><p class="desc">One row per store with the retailer's format classification.</p><p class="facts">Mimics: Retailer's store list (Table 2 definitions of larger and smaller supermarkets) · One row = store · 64 rows × 4 columns · 2 KB · <a href="data/s1_stores.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>store_format</th><th>sku_count</th><th>selling_area_sqm</th></tr></thead><tbody><tr><td>1110</td><td>Smaller supermarket</td><td>8410</td><td>946</td></tr><tr><td>1125</td><td>Smaller supermarket</td><td>8129</td><td>731</td></tr><tr><td>1126</td><td>Larger supermarket</td><td>15962</td><td>3026</td></tr><tr><td>1144</td><td>Smaller supermarket</td><td>8421</td><td>1011</td></tr><tr><td>1146</td><td>Larger supermarket</td><td>16001</td><td>1710</td></tr><tr><td>1171</td><td>Smaller supermarket</td><td>9207</td><td>973</td></tr><tr><td>1182</td><td>Larger supermarket</td><td>15920</td><td>1463</td></tr><tr><td>1189</td><td>Larger supermarket</td><td>14851</td><td>1519</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_blueprints.csv</code></h4><p class="desc">One row per store blueprint as coded by a research assistant: drawing scale, outline, entrance and exit (origin = lower-left corner of the store outline on the drawing).</p><p class="facts">Mimics: Store blueprints (p. 8): store-level coding sheet · One row = store · 64 rows × 10 columns · 4 KB · <a href="data/s1_blueprints.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>blueprint_ref</th><th>drawing_scale</th><th>plan_width_mm</th><th>plan_depth_mm</th><th>entrance_x_mm</th><th>entrance_y_mm</th><th>exit_x_mm</th><th>exit_y_mm</th><th>coded_by</th></tr></thead><tbody><tr><td>1110</td><td>BP-1110-r1</td><td>1 : 200</td><td>220.43</td><td>130.83</td><td>202.35</td><td>7.21</td><td>163.01</td><td>7.13</td><td>RA3</td></tr><tr><td>1125</td><td>BP-1125-r3</td><td>1:200</td><td>177.23</td><td>125.68</td><td>132.6</td><td>8.26</td><td>91.57</td><td>8.41</td><td>RA3</td></tr><tr><td>1126</td><td>BP-1126-r3</td><td>1:200</td><td>410.0</td><td>225.0</td><td>120.56</td><td>8.95</td><td>140.71</td><td>8.75</td><td>RA7</td></tr><tr><td>1144</td><td>BP-1144-r2</td><td>1:200</td><td>225.71</td><td>136.55</td><td>20.15</td><td>4.09</td><td>45.4</td><td>4.29</td><td>RA5</td></tr><tr><td>1146</td><td>BP-1146-r3</td><td>1:200</td><td>274.24</td><td>190.12</td><td>256.21</td><td>5.82</td><td>210.8</td><td>5.97</td><td>RA2</td></tr><tr><td>1171</td><td>BP-1171-r1</td><td>1:200</td><td>203.91</td><td>145.43</td><td>59.14</td><td>3.21</td><td>103.77</td><td>3.19</td><td>RA1</td></tr><tr><td>1182</td><td>BP-1182-r2</td><td>1:200</td><td>283.2</td><td>157.52</td><td>9.11</td><td>5.37</td><td>30.54</td><td>5.15</td><td>RA2</td></tr><tr><td>1189</td><td>BP-1189-r3</td><td>1 : 250</td><td>208.68</td><td>142.05</td><td>7.23</td><td>6.8</td><td>28.74</td><td>6.72</td><td>RA2</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_blueprint_departments.csv</code></h4><p class="desc">One row per store and department as coded by the research assistant from the blueprint.</p><p class="facts">Mimics: Store blueprints (p. 8): department-level coding sheet · One row = store x department · 1,696 rows × 7 columns · 59 KB · <a href="data/s1_blueprint_departments.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>dept_no</th><th>mid_x_mm</th><th>mid_y_mm</th><th>layout_raw</th><th>n_categories_plan</th><th>area_sqm_plan</th></tr></thead><tbody><tr><td>1110</td><td>1</td><td>151.43</td><td>23.62</td><td>grid</td><td>2</td><td>16.34</td></tr><tr><td>1110</td><td>2</td><td>115.56</td><td>129.71</td><td>grid</td><td>10</td><td>43.71</td></tr><tr><td>1110</td><td>3</td><td>212.44</td><td>129.08</td><td>grid</td><td>6</td><td>44.62</td></tr><tr><td>1110</td><td>4</td><td>176.31</td><td>32.93</td><td>grid </td><td>7</td><td>30.97</td></tr><tr><td>1110</td><td>5</td><td>31.2</td><td>90.9</td><td>grid</td><td>1</td><td>3.91</td></tr><tr><td>1110</td><td>6</td><td>60.75</td><td>102.21</td><td>GRID</td><td>3</td><td>21.84</td></tr><tr><td>1110</td><td>7</td><td>96.81</td><td>76.74</td><td>grid</td><td>4</td><td>24.12</td></tr><tr><td>1110</td><td>8</td><td>69.67</td><td>54.29</td><td>grid</td><td>4</td><td>17.37</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_blueprint_checks.csv</code></h4><p class="desc">One row per store, department and verifying author: the author's own measurement of the department midpoint and whether it confirms or corrects the research assistant's value.</p><p class="facts">Mimics: Verification of the blueprint coding by two authors (p. 8) · One row = store x department x verifier · 3,392 rows × 6 columns · 0.13 MB · <a href="data/s1_blueprint_checks.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>store_no</th><th>dept_no</th><th>verifier</th><th>mid_x_mm</th><th>mid_y_mm</th><th>status</th></tr></thead><tbody><tr><td>1110</td><td>1</td><td>Author A</td><td>151.99</td><td>24.54</td><td>confirmed</td></tr><tr><td>1110</td><td>1</td><td>Author B</td><td>151.86</td><td>24.78</td><td>confirmed</td></tr><tr><td>1110</td><td>2</td><td>Author A</td><td>115.15</td><td>127.96</td><td>confirmed</td></tr><tr><td>1110</td><td>2</td><td>Author B</td><td>115.28</td><td>128.98</td><td>confirmed</td></tr><tr><td>1110</td><td>3</td><td>Author A</td><td>209.77</td><td>128.86</td><td>confirmed</td></tr><tr><td>1110</td><td>3</td><td>Author B</td><td>209.42</td><td>127.54</td><td>confirmed</td></tr><tr><td>1110</td><td>4</td><td>Author A</td><td>176.35</td><td>33.5</td><td>confirmed</td></tr><tr><td>1110</td><td>4</td><td>Author B</td><td>176.83</td><td>33.57</td><td>confirmed</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_store_map.csv</code></h4><p class="desc">One row per numbered department block on the store map shown to participants, plus the entrance. Map numbers are not the Study 1 department numbers.</p><p class="facts">Mimics: Study 2 stimulus map (Figure 7; layout and labels other than the six used pairs assumed) · One row = map department · 34 rows × 4 columns · 1 KB · <a href="data/s2_store_map.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>map_dept_no</th><th>label</th><th>centre_x_px</th><th>centre_y_px</th></tr></thead><tbody><tr><td>1</td><td>Dry foods</td><td>60</td><td>80</td></tr><tr><td>2</td><td>Other staple commodities</td><td>270</td><td>80</td></tr><tr><td>3</td><td>Seasoning</td><td>130</td><td>230</td></tr><tr><td>4</td><td>Baking</td><td>340</td><td>80</td></tr><tr><td>5</td><td>Foods, salads, and chilled sauce</td><td>130</td><td>80</td></tr><tr><td>6</td><td>Gluten free</td><td>200</td><td>80</td></tr><tr><td>7</td><td>Breakfast</td><td>410</td><td>80</td></tr><tr><td>8</td><td>Customer service</td><td>480</td><td>80</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_responses.csv</code></h4><p class="desc">One row per recruited participant in the online experiment (survey-platform export). Each participant rated five department pairs, all involving Department 5.</p><p class="facts">Mimics: Online panel experiment export (Study 2, pp. 15-17) · One row = participant · 200 rows × 20 columns · 21 KB · <a href="data/s2_responses.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>response_id</th><th>participant_id</th><th>duration_sec</th><th>attention_check</th><th>buy_5_3</th><th>subunrel_5_3</th><th>buy_5_6</th><th>subunrel_5_6</th><th>buy_5_15</th><th>subunrel_5_15</th><th>buy_5_24</th><th>subunrel_5_24</th><th>buy_5_33</th><th>subunrel_5_33</th><th>gender</th><th>age</th><th>hh_adults</th><th>hh_children</th><th>shop_trips_month</th><th>grocery_spend_week_gbp</th></tr></thead><tbody><tr><td>R_3Igzbb3IF5PxdDp</td><td>9c0ffa352eb5a46bcbb56c13</td><td>129</td><td>Strongly disagree</td><td>7</td><td>6</td><td>3</td><td>6</td><td>7</td><td>7</td><td>4</td><td>9</td><td>2</td><td>5</td><td>Woman</td><td>18</td><td>2</td><td>0</td><td>5</td><td>54</td></tr><tr><td>R_FufUSjQmSKPUJjX</td><td>c035f4fa9899a1ec03590d56</td><td>422</td><td>Strongly disagree</td><td>7</td><td>6</td><td>1</td><td>4</td><td>7</td><td>9</td><td>6</td><td>9</td><td>5</td><td>9</td><td>Prefer not to say</td><td>56</td><td>2</td><td>2</td><td>3</td><td>132</td></tr><tr><td>R_UDzPwJiKB3AVuyU</td><td>8c18fce8ff5541740e7a9d4f</td><td>464</td><td>Strongly disagree</td><td>2</td><td>6</td><td>3</td><td>1</td><td>3</td><td>9</td><td>6</td><td>9</td><td>1</td><td>9</td><td>Man</td><td>54</td><td>1</td><td>0</td><td>5</td><td>35</td></tr><tr><td>R_tkEe0zAsIQoIfFs</td><td>dafcc383ca20b5670f4e8f72</td><td>376</td><td>Strongly disagree</td><td>7</td><td>6</td><td>5</td><td>5</td><td>7</td><td>2</td><td>5</td><td>9</td><td>2</td><td>7</td><td>Woman</td><td>63</td><td>1</td><td>1</td><td>5</td><td>190</td></tr><tr><td>R_1yqTlmH0YzIwO74</td><td>3cfaecedb585604ff8a95e24</td><td>342</td><td>Strongly disagree</td><td>4</td><td>4</td><td>1</td><td>6</td><td>6</td><td>8</td><td>5</td><td>9</td><td>4</td><td>9</td><td>Woman</td><td>31</td><td>2</td><td>2</td><td>6</td><td>188</td></tr><tr><td>R_uQxJfNRbACoIglM</td><td>d58a612e84a84f192d73ab69</td><td>380</td><td>Strongly disagree</td><td>4</td><td>9</td><td>7</td><td>6</td><td>7</td><td>3</td><td>5</td><td>9</td><td>4</td><td>9</td><td>Man</td><td>55</td><td>1</td><td>0</td><td>7</td><td>147</td></tr><tr><td>R_Pn77HZ2B3Da4IMo</td><td>f2ee86e886ddd96cab9551b0</td><td>419</td><td>Strongly disagree</td><td>4</td><td>2</td><td>7</td><td>4</td><td>1</td><td>1</td><td>4</td><td>9</td><td>2</td><td>9</td><td>Woman</td><td>42</td><td>2</td><td>1</td><td>4</td><td>131</td></tr><tr><td>R_eJyalNiBwPriR3T</td><td>9451a8ea93278f34d6416375</td><td>270</td><td>Strongly disagree</td><td>4</td><td>7</td><td>1</td><td>6</td><td>3</td><td>1</td><td>3</td><td>9</td><td>1</td><td>9</td><td>Prefer not to say</td><td>30</td><td>2</td><td>0</td><td>6</td><td>47</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Department-week sales</td>
+<td>In <code>s1_dept_week_sales</code>, keep <code>delivery</code> 2 where a store-week was re-delivered. Merge <code>dept_code</code> with <code>s1_department_master</code> and drop the <code>non-merchandise</code> lines.</td>
+<td>p. 8</td>
+</tr>
+<tr>
+<td>Joint sales (JS)</td>
+<td>For every store-week, form all unordered pairs of departments that have sales that week and add their sales: JS = S_i + S_j (SEK). Your panel should have 1,117,477 rows.</td>
+<td>p. 8; Table 2; Tables 5–6 (N)</td>
+</tr>
+<tr>
+<td>Department midpoints (m)</td>
+<td>Parse <code>drawing_scale</code> (1:200 means 1 mm on the plan = 0.2 m). Where <code>s1_blueprint_checks</code> marks a department <code>corrected</code>, replace the assistant's coordinates with the verifiers' (average the two authors). Convert mm on the plan to metres.</td>
+<td>p. 8</td>
+</tr>
+<tr>
+<td>IDD, IDD²</td>
+<td>Euclidean distance between the two midpoints in metres, and its square.</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>theta, theta²</td>
+<td>Angle at the entrance between the vectors entrance→midpoint i and entrance→midpoint j: arccos of the normalised dot product (0 to π radians).</td>
+<td>Table 2; Figure 4; p. 9</td>
+</tr>
+<tr>
+<td>Locations</td>
+<td>Distance from the entrance to each department's midpoint. For pair (i, j), use the locations of the <em>other</em> departments (see Exercise 2 on how many there can be).</td>
+<td>pp. 8–9; Tables 5–6</td>
+</tr>
+<tr>
+<td>Layout</td>
+<td>Harmonise <code>layout_raw</code> to racetrack / grid / free flow; Layout = 1 if the two departments' layouts differ.</td>
+<td>pp. 7–8; Table 2</td>
+</tr>
+<tr>
+<td>Variety</td>
+<td>Count distinct <code>category_code</code>s per department in the category sample (via <code>s1_category_master</code>); Variety = absolute difference between the two departments. Cross-check with <code>n_categories_plan</code>.</td>
+<td>p. 8; Table 2</td>
+</tr>
+<tr>
+<td>Size</td>
+<td>1 if <code>store_format</code> is &quot;Larger supermarket&quot;.</td>
+<td>Table 2</td>
+</tr>
+<tr>
+<td>First stages</td>
+<td>IDD on theta and locations; IDD² on theta² and locations (pooled OLS on the pair-week panel); keep the residuals.</td>
+<td>Eqs. 1a–1b; Table 5</td>
+</tr>
+<tr>
+<td>Full model</td>
+<td>JS on IDD, IDD², Layout, Layout × IDD, Variety, Variety × IDD, both residuals, locations, Size, store and week dummies, with a random effect for each store-pair.</td>
+<td>Eq. 2; Table 6</td>
+</tr>
+<tr>
+<td>Turning point</td>
+<td>−β_IDD / (2 β_IDD²), and the Lind–Mehlum U-test.</td>
+<td>p. 10; footnote 1</td>
+</tr>
+<tr>
+<td>Study 2 pair order</td>
+<td>Distance from map Department 5 to Departments 3, 6, 15, 24 and 33 in <code>s2_store_map</code>.</td>
+<td>p. 16; Figure 7</td>
+</tr>
+<tr>
+<td>Study 2 outcomes</td>
+<td>Drop the failed attention check, reshape <code>buy_5_k</code> and <code>subunrel_5_k</code> to long format, order pairs by distance, then run the repeated-measures ANOVAs, contrasts, LSD tests and MEMORE mediation (focal pair 5 &amp; 6).</td>
+<td>pp. 16–18; Table 8</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Re-delivered weeks.</strong> Four stores re-sent three weeks each with corrected figures (<code>delivery</code> = 2). The first delivery for those store-weeks contains wrong values, so keep the latest delivery; 351 store-week-line keys appear twice.</li>
+<li><strong>Non-merchandise lines.</strong> Deposit refunds (negative), carrier bags, and gift cards and lottery sit in the same extract (codes D900–D920). They are not departments on the blueprints, so drop them before you form pairs.</li>
+<li><strong>Two numbering systems.</strong> The sales extract uses the retailer's line codes (<code>D1xx</code>); the blueprint files use study department numbers 1–28. <code>s1_department_master</code> links the two.</li>
+<li><strong>Unbalanced panel.</strong> Some department-weeks are missing because of refits or closed service counters (deli, fish and flowers close more often). A pair exists only in weeks when both departments have sales. Weeks around a closure can be partial, with very low sales.</li>
+<li><strong>Plan units.</strong> Coordinates are millimetres on the drawing, with an origin at the lower-left corner of the store outline. Drawing scales differ by store and are written in several ways (&quot;1:200&quot;, &quot;1 : 200&quot;, &quot;1/250&quot;).</li>
+<li><strong>Coding errors.</strong> About 3% of the assistants' midpoints are wrong (x and y swapped, or a 100 mm slip). The authors' checks flag these rows as <code>corrected</code>; the two authors agree closely with each other.</li>
+<li><strong>Layout spellings.</strong> &quot;racetrack&quot;, &quot;Race-track&quot;, &quot;RT&quot;, &quot;loop&quot;, &quot;grid&quot;, &quot;GRID&quot;, &quot;grid &quot; (with a trailing space), &quot;Free-flow&quot;, &quot;FF&quot; and so on.</li>
+<li><strong>Missing category counts.</strong> <code>n_categories_plan</code> is blank for about 8% of departments (illegible on the plan). Build Variety from the sales data, as the paper does.</li>
+<li><strong>Sparse category file.</strong> A category with no sales in a store-week has no row. Count categories over the whole file, not within one store-week. Category sales add up to the department's (corrected) sales.</li>
+<li><strong>Shared fixtures.</strong> Some departments sit back to back on one fixture, so IDD can be almost 0 m.</li>
+<li><strong>Relative weeks.</strong> Weeks are numbered 1–52 because the paper does not give the calendar period; seasonality (holiday peaks, summer drinks) is in the data, which is why the paper uses week dummies.</li>
+<li><strong>Study 2.</strong> Map numbers are not Study 1 department numbers. The export is wide, and its columns follow the order in which the text lists the pairs (5&amp;3, 5&amp;6, 5&amp;15, 5&amp;24, 5&amp;33), not distance order. One participant failed the attention check.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<p>All checks below were run on variables built from these CSV files only, following Section 3.</p>
+<ul>
+<li><strong>Matched to the paper:</strong>
+<ul>
+<li>Design: 64 stores (32 larger), 52 weeks, 25–28 departments per store, 8 coders, the SKU ranges in Table 2, and exactly <strong>1,117,477</strong> pair-weeks. The mean areas of departments 17, 20 and 21 in the larger stores equal the values on p. 14.</li>
+<li>Table 4 (synthetic vs paper):
+<ul>
+<li>JS mean 141.6k vs 142.3k; SD 126k vs 117k</li>
+<li>IDD mean 21.09 vs 21.18; SD 11.6 vs 12.1; max 82.9 vs 84.2</li>
+<li>theta mean .66 vs .635; SD .52 vs .547</li>
+<li>Layout .442 vs .434</li>
+<li>Variety mean 4.66 vs 4.78; SD 4.82 vs 4.81; max 23 vs 23</li>
+<li>Size .490 vs .490</li>
+</ul>
+</li>
+<li>Table 3, correlations with JS: IDD .155 (.172), theta −.002 (−.004), Layout .313 (.326), Variety .198 (.210), Size .386 (.375).</li>
+<li>Table 5, first stages (pooled OLS, 24 regressors): theta 12.9 (14.5), constant −7.3 (−7.8); theta² 269 (299), constant −649 (−678).</li>
+<li>Table 6, all eight signs. Equation 2 was estimated as a between regression on store-pair means with store dummies and 23 location controls (weighted by weeks), which is close to random effects when every regressor is time-invariant:
+<ul>
+<li>IDD 1,109 (1,144), IDD² −23.7 (−24.1), turning point 23.4 m (23.76 m)</li>
+<li>Layout 31,000 (49,900), Layout × IDD 491 (436)</li>
+<li>Variety 1,487 (2,936), Variety × IDD 32 (70)</li>
+<li>residual of IDD −1,662 (−872), residual of IDD² 9.9 (16.9; the weakest, t ≈ 2)</li>
+<li>The signs hold in a random 50% of pairs.</li>
+</ul>
+</li>
+<li>Study 2:
+<ul>
+<li>Every Table 8 mean is exact to two decimals; the demographics match p. 16 and footnote 2.</li>
+<li>Likelihood to buy: F(4, 792) = 124 with partial η² .38 (paper F = 116.91, η² .382).</li>
+<li>Substitute–unrelated: F = 209 with η² .51 (paper 198.40, .500).</li>
+<li>The linear and quadratic contrasts (approximately) and the LSD significance pattern on pp. 16–17 are reproduced.</li>
+<li>Indirect effects (focal pair 5&amp;6) are positive for all four comparisons. The confidence intervals exclude zero for 5&amp;3 and 5&amp;33 and include it for 5&amp;24, as in Table 8.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Built-in relationships (direction only):</strong>
+<ul>
+<li>Weekly sales of a department rise with store scale (larger stores sell more), the department's type and its store-specific popularity. Grid departments sell less the deeper they sit in the store; racetrack and free-flow departments act as destinations.</li>
+<li><strong>Cross-department shopping.</strong> A department gains from partner departments at moderate distances and loses from very close ones (substitutes) and very distant ones (unrelated): an inverted U that peaks at 20 m (H1). The gain grows with distance faster when the two layouts differ (H2) and when the category gap is larger (H3).</li>
+<li><strong>Endogeneity.</strong> Synthetic managers moved popular departments radially towards the entrance. This makes IDD correlate with unobserved popularity, while the angle theta is left untouched (a valid instrument by construction).</li>
+<li>Joint sales are sums of department sales, so every department's sales enter n − 1 pairs in the same store-week.</li>
+<li>Study 2: the likelihood of buying from both departments is an inverted U in distance, and perceived unrelatedness rises with distance. Within a person, rating a pair as more unrelated goes with a lower likelihood of buying from both, except for the 5&amp;24 pair (assumed, to mimic its null indirect effect).</li>
+</ul>
+</li>
+<li><strong>Not matched / simplified / assumed:</strong>
+<ul>
+<li><strong>Departments.</strong> Numbering is assumed except 17, 20 and 21 (p. 14); names come from the Figure 5 labels. Which departments are optional, their zones, layouts and areas (other than 17, 20 and 21), the store dimensions and the entrance positions are all assumptions. Category names are generic grocery categories.</li>
+<li><strong>Store size.</strong> Larger stores were given slightly fewer departments, so that Size has the paper's mean of .490 with 32 of 64 stores larger.</li>
+<li><strong>Locations control.</strong> It is coded as the distances of the 23 departments present in every store, set to 0 for the pair's own departments. This is our reading of the 24 numerator df in Table 5 (assumed).</li>
+<li><strong>Calendar and money.</strong> Weeks are relative, seasonality is assumed, and the store sales scale is calibrated only to the JS mean. The JS maximum (1.48M vs 1.053M SEK) and minimum (4.1k vs 735 SEK) are not matched. The IDD–theta correlation is lower (.50 vs .597).</li>
+<li><strong>Category data.</strong> Only a 4-week category sample is shipped (the paper has 52 weeks), to keep the folder small.</li>
+<li><strong>Not targeted.</strong> The Size coefficient, the p. 15 revenue figures, the optimisation and the Web Appendix B interviews are not reproduced.</li>
+<li><strong>Study 2 map and design.</strong> The layout of the map and the labels of the 27 unused map departments are assumed. The synthetic sample gives 199 complete cases for both ANOVAs. Huynh–Feldt corrections are milder here (ε ≈ .95 and .83, against .79 for both in the paper).</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read the Data and Variable Construction sections of Study 1 (p. 8), Table 2 and Figure 4. For each construct, write down the raw source and the operation that turns it into a variable. Joint sales is built from weekly department sales (S_i + S_j): discuss what this measure captures, how the authors handle the dependence among pair-weeks (p. 12, random 50% sample), and how the measure enters the layout optimisation (Equation 5c, p. 12).</li>
+<li><strong>Build the sample.</strong> Apply the steps in Section 3 and check that you get N = 1,117,477 pair-weeks. The Locations control can be coded in more than one way when stores have 25 to 28 departments. Code at least two alternatives (for example, the 23 departments common to all stores, or each store's other departments sorted by distance) and see whether Table 5 or Table 6 changes.</li>
+<li><strong>Construct the variables</strong> and reproduce Tables 3 and 4. Also compute the reliability between the two authors' measurements (p. 8 reports above .9): correlate the IDDs implied by Author A's and Author B's coordinates. Compare <code>n_categories_plan</code> with your sales-based category counts. Which of the paper's correlations do you match, and why might yours differ?</li>
+<li><strong>Estimate the main model.</strong> Run the first stages (Eqs. 1a–1b; Table 5) and Equation 2 (Table 6), and compare signs.
+<ul>
+<li>Compare random effects with a between regression on store-pair means, for example with <code>linearmodels</code> RandomEffects on a subsample against OLS on pair means. When do the two coincide?</li>
+<li>For each regressor, note whether it varies over weeks, across store-pairs or across stores, and discuss which source of variation identifies its coefficient.</li>
+<li>Compute the turning point −β_IDD / (2 β_IDD²) and run a Lind–Mehlum U-test (p. 10, footnote 1).</li>
+<li>As a robustness check, re-estimate with standard errors clustered by store (64 clusters), and relate it to the authors' random 50% sample (p. 12).</li>
+</ul>
+</li>
+<li><strong>Push further.</strong>
+<ul>
+<li>(a) <strong>Elasticities.</strong> Write down ∂JS/∂IDD and ∂JS/∂Variety for Equation 2, evaluate both elasticities at the Table 4 means with your estimates, and interpret them for a store manager.</li>
+<li>(b) <strong>Instrument.</strong> Follow the authors' argument for theta: departments lie on concentric arcs around the entrance (p. 9), and managers move <em>individual</em> departments (p. 9; Web Appendix B). Then check whether theta predicts JS once IDD and the locations are controlled for.</li>
+<li>(c) <strong>Study 2.</strong> Reproduce Table 8 and the repeated-measures F-tests on pp. 16–17, including the Huynh–Feldt corrections (footnotes 3 and 5) and the polynomial contrasts.</li>
+</ul>
+</li>
+<li><strong>Boxes and arrows.</strong> Draw the conceptual model (Figure 1, p. 3) and label each box and arrow with the column(s) that measure it: IDD, Layout, Variety, joint sales and the controls from Study 1, and the perceived substitute–unrelated mediator from Study 2. Mark which arrows Study 1 can test and which only Study 2 can.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root). It runs in a few seconds and writes about 3.5 MB.</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>s1_dept_week_sales.csv</code></summary><div class="inner">
+<p>One row per store, week and line of the retailer's weekly department sales extract. A few store-weeks were re-delivered with corrected figures and appear twice.</p>
+<ul>
+<li><strong>Mimics:</strong> Retailer's weekly sales extract at department level (Study 1, p. 8)</li>
+<li><strong>Unit of observation:</strong> store x week x department line x delivery</li>
+<li><strong>Unique key:</strong> <code>store_no</code>, <code>week</code>, <code>dept_code</code>, <code>delivery</code></li>
+<li><strong>Rows × columns:</strong> 98,189 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic); links all Study 1 files</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>week</code></td>
+<td>Week of the 52-week window (relative; the paper does not report the calendar period)</td>
+<td>1-52</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 26.48, sd 15.013, range [1, 52]</td>
+</tr>
+<tr>
+<td><code>dept_code</code></td>
+<td>Retailer's internal line code; merge with s1_department_master.csv (D900-D920 are non-merchandise lines)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>31 distinct (D102 … D920)</td>
+</tr>
+<tr>
+<td><code>sales_sek</code></td>
+<td>Weekly sales of the line (negative for deposit refunds)</td>
+<td>SEK</td>
+<td>float</td>
+<td>0</td>
+<td>mean 64,414.5, sd 84,242.5, range [-21,279.7, 951,330.4]</td>
+</tr>
+<tr>
+<td><code>delivery</code></td>
+<td>Extract delivery: 1 = original, 2 = corrected re-delivery that supersedes 1</td>
+<td>1, 2</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (1 … 2)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_category_week_sales_sample.csv</code></summary><div class="inner">
+<p>One row per store, week and category with sales that week, for a 4-week sample (weeks 10-13) of the category-level extract. Categories without sales have no row.</p>
+<ul>
+<li><strong>Mimics:</strong> Retailer's weekly sales extract at category level (p. 8); 4 of the 52 weeks are shipped</li>
+<li><strong>Unit of observation:</strong> store x week x category</li>
+<li><strong>Unique key:</strong> <code>store_no</code>, <code>week</code>, <code>category_code</code></li>
+<li><strong>Rows × columns:</strong> 43,134 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>week</code></td>
+<td>Week of the observation window</td>
+<td>10-13</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 11.501, sd 1.118, range [10, 13]</td>
+</tr>
+<tr>
+<td><code>category_code</code></td>
+<td>Retailer's category code; merge with s1_category_master.csv</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>173 distinct (C20316 … C99790)</td>
+</tr>
+<tr>
+<td><code>sales_sek</code></td>
+<td>Weekly category sales</td>
+<td>SEK</td>
+<td>float</td>
+<td>0</td>
+<td>mean 11,116.7, sd 14,193.4, range [231.0, 239,530.5]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_department_master.csv</code></summary><div class="inner">
+<p>One row per line code in the sales extract: 28 departments plus 3 non-merchandise lines.</p>
+<ul>
+<li><strong>Mimics:</strong> Retailer's department list (the study's list is in the paper's Web Appendix A)</li>
+<li><strong>Unit of observation:</strong> department line</li>
+<li><strong>Unique key:</strong> <code>dept_code</code></li>
+<li><strong>Rows × columns:</strong> 31 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dept_code</code></td>
+<td>Retailer's internal line code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>31 distinct (D102 … D920)</td>
+</tr>
+<tr>
+<td><code>dept_no</code></td>
+<td>Study department number used on the blueprint coding sheets; empty for non-merchandise lines. Only 17, 20 and 21 follow the paper (p. 14)</td>
+<td>1-28</td>
+<td>integer</td>
+<td>9.7%</td>
+<td>mean 14.5, sd 8.226, range [1, 28]</td>
+</tr>
+<tr>
+<td><code>dept_name</code></td>
+<td>Department name (Figure 5 labels) or non-merchandise line name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>31 distinct; most common: Health and beauty (1), Fresh meat and poultry (1), Carrier bags (1)</td>
+</tr>
+<tr>
+<td><code>line_type</code></td>
+<td>Kind of line</td>
+<td>department / non-merchandise</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: department (28), non-merchandise (3)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_category_master.csv</code></summary><div class="inner">
+<p>One row per product category and the department it belongs to.</p>
+<ul>
+<li><strong>Mimics:</strong> Retailer's category hierarchy</li>
+<li><strong>Unit of observation:</strong> category</li>
+<li><strong>Unique key:</strong> <code>category_code</code></li>
+<li><strong>Rows × columns:</strong> 173 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>category_code</code></td>
+<td>Retailer's category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>173 distinct (C20316 … C99790)</td>
+</tr>
+<tr>
+<td><code>category_name</code></td>
+<td>Category name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>173 distinct; most common: Condoms (1), Shellfish (1), Crispbread (1)</td>
+</tr>
+<tr>
+<td><code>dept_code</code></td>
+<td>Department line code the category rolls up to</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>28 distinct (D102 … D199)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_stores.csv</code></summary><div class="inner">
+<p>One row per store with the retailer's format classification.</p>
+<ul>
+<li><strong>Mimics:</strong> Retailer's store list (Table 2 definitions of larger and smaller supermarkets)</li>
+<li><strong>Unit of observation:</strong> store</li>
+<li><strong>Unique key:</strong> <code>store_no</code></li>
+<li><strong>Rows × columns:</strong> 64 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>store_format</code></td>
+<td>Store format</td>
+<td>Larger supermarket / Smaller supermarket</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: Smaller supermarket (32), Larger supermarket (32)</td>
+</tr>
+<tr>
+<td><code>sku_count</code></td>
+<td>Number of SKUs carried</td>
+<td>SKUs</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 12,317.7, sd 3,779.6, range [7,180, 18,961]</td>
+</tr>
+<tr>
+<td><code>selling_area_sqm</code></td>
+<td>Selling area</td>
+<td>square metres</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,236.1, sd 396.3, range [720, 3,026]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_blueprints.csv</code></summary><div class="inner">
+<p>One row per store blueprint as coded by a research assistant: drawing scale, outline, entrance and exit (origin = lower-left corner of the store outline on the drawing).</p>
+<ul>
+<li><strong>Mimics:</strong> Store blueprints (p. 8): store-level coding sheet</li>
+<li><strong>Unit of observation:</strong> store</li>
+<li><strong>Unique key:</strong> <code>store_no</code></li>
+<li><strong>Rows × columns:</strong> 64 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>blueprint_ref</code></td>
+<td>Blueprint file reference (store number and revision)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>64 distinct; most common: BP-1110-r1 (1), BP-1125-r3 (1), BP-1566-r3 (1)</td>
+</tr>
+<tr>
+<td><code>drawing_scale</code></td>
+<td>Scale printed on the drawing; spelling varies</td>
+<td>e.g. 1:200 means 1 mm = 200 mm</td>
+<td>text</td>
+<td>0</td>
+<td>8 distinct; most common: 1:200 (37), 1:100 (9), 1 : 200 (8)</td>
+</tr>
+<tr>
+<td><code>plan_width_mm</code></td>
+<td>Width of the store outline on the drawing</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 262.3, sd 77.693, range [177.2, 453.8]</td>
+</tr>
+<tr>
+<td><code>plan_depth_mm</code></td>
+<td>Depth of the store outline on the drawing</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 173.9, sd 52.39, range [120.0, 313.6]</td>
+</tr>
+<tr>
+<td><code>entrance_x_mm</code></td>
+<td>Entrance midpoint, horizontal coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 121.6, sd 115.3, range [7.11, 407.1]</td>
+</tr>
+<tr>
+<td><code>entrance_y_mm</code></td>
+<td>Entrance midpoint, vertical coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7.039, sd 2.794, range [2.59, 17.84]</td>
+</tr>
+<tr>
+<td><code>exit_x_mm</code></td>
+<td>Exit midpoint, horizontal coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 122.6, sd 82.315, range [28.74, 342.6]</td>
+</tr>
+<tr>
+<td><code>exit_y_mm</code></td>
+<td>Exit midpoint, vertical coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7.025, sd 2.751, range [2.51, 17.89]</td>
+</tr>
+<tr>
+<td><code>coded_by</code></td>
+<td>Research assistant who coded the blueprint</td>
+<td>RA1-RA8</td>
+<td>text</td>
+<td>0</td>
+<td>8 distinct; most common: RA3 (8), RA7 (8), RA5 (8)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_blueprint_departments.csv</code></summary><div class="inner">
+<p>One row per store and department as coded by the research assistant from the blueprint.</p>
+<ul>
+<li><strong>Mimics:</strong> Store blueprints (p. 8): department-level coding sheet</li>
+<li><strong>Unit of observation:</strong> store x department</li>
+<li><strong>Unique key:</strong> <code>store_no</code>, <code>dept_no</code></li>
+<li><strong>Rows × columns:</strong> 1,696 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>dept_no</code></td>
+<td>Study department number (see s1_department_master.csv)</td>
+<td>1-28</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>28 distinct (1 … 28)</td>
+</tr>
+<tr>
+<td><code>mid_x_mm</code></td>
+<td>Department midpoint, horizontal coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 128.1, sd 91.391, range [1.01, 448.8]</td>
+</tr>
+<tr>
+<td><code>mid_y_mm</code></td>
+<td>Department midpoint, vertical coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 92.571, sd 57.937, range [3.96, 327.6]</td>
+</tr>
+<tr>
+<td><code>layout_raw</code></td>
+<td>Layout of the department as typed by the coder; spellings vary</td>
+<td>racetrack / grid / free flow</td>
+<td>text</td>
+<td>0</td>
+<td>15 distinct; most common: grid (915), racetrack (199), free flow (162)</td>
+</tr>
+<tr>
+<td><code>n_categories_plan</code></td>
+<td>Number of categories printed on the plan (missing when not legible)</td>
+<td>count</td>
+<td>integer</td>
+<td>8.2%</td>
+<td>mean 6.455, sd 4.716, range [1, 24]</td>
+</tr>
+<tr>
+<td><code>area_sqm_plan</code></td>
+<td>Department floor area from the plan</td>
+<td>square metres</td>
+<td>float</td>
+<td>0</td>
+<td>mean 43.489, sd 31.769, range [3.91, 250.7]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_blueprint_checks.csv</code></summary><div class="inner">
+<p>One row per store, department and verifying author: the author's own measurement of the department midpoint and whether it confirms or corrects the research assistant's value.</p>
+<ul>
+<li><strong>Mimics:</strong> Verification of the blueprint coding by two authors (p. 8)</li>
+<li><strong>Unit of observation:</strong> store x department x verifier</li>
+<li><strong>Unique key:</strong> <code>store_no</code>, <code>dept_no</code>, <code>verifier</code></li>
+<li><strong>Rows × columns:</strong> 3,392 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>store_no</code></td>
+<td>Retailer's store number (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>64 distinct (1,110 … 1,989)</td>
+</tr>
+<tr>
+<td><code>dept_no</code></td>
+<td>Study department number</td>
+<td>1-28</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>28 distinct (1 … 28)</td>
+</tr>
+<tr>
+<td><code>verifier</code></td>
+<td>Who re-measured</td>
+<td>Author A (first check) / Author B (second check)</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (Author A … Author B)</td>
+</tr>
+<tr>
+<td><code>mid_x_mm</code></td>
+<td>Verifier's midpoint, horizontal coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 128.7, sd 91.363, range [1.24, 449.6]</td>
+</tr>
+<tr>
+<td><code>mid_y_mm</code></td>
+<td>Verifier's midpoint, vertical coordinate</td>
+<td>mm on plan</td>
+<td>float</td>
+<td>0</td>
+<td>mean 91.747, sd 56.977, range [5.21, 308.5]</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>Outcome of the check</td>
+<td>confirmed / corrected (RA value more than 5 mm off)</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: confirmed (3296), corrected (96)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_store_map.csv</code></summary><div class="inner">
+<p>One row per numbered department block on the store map shown to participants, plus the entrance. Map numbers are not the Study 1 department numbers.</p>
+<ul>
+<li><strong>Mimics:</strong> Study 2 stimulus map (Figure 7; layout and labels other than the six used pairs assumed)</li>
+<li><strong>Unit of observation:</strong> map department</li>
+<li><strong>Unique key:</strong> <code>map_dept_no</code></li>
+<li><strong>Rows × columns:</strong> 34 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>map_dept_no</code></td>
+<td>Department number on the map (0 = entrance)</td>
+<td>0-33</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>34 distinct (0 … 33)</td>
+</tr>
+<tr>
+<td><code>label</code></td>
+<td>Department label shown on the map</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>34 distinct; most common: Dry foods (1), Hot beverages (1), Cold drinks (1)</td>
+</tr>
+<tr>
+<td><code>centre_x_px</code></td>
+<td>Centre of the block, horizontal</td>
+<td>pixels</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 398.8, sd 230.8, range [30, 760]</td>
+</tr>
+<tr>
+<td><code>centre_y_px</code></td>
+<td>Centre of the block, vertical (0 = top of image)</td>
+<td>pixels</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 239.1, sd 133.5, range [80, 540]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_responses.csv</code></summary><div class="inner">
+<p>One row per recruited participant in the online experiment (survey-platform export). Each participant rated five department pairs, all involving Department 5.</p>
+<ul>
+<li><strong>Mimics:</strong> Online panel experiment export (Study 2, pp. 15-17)</li>
+<li><strong>Unit of observation:</strong> participant</li>
+<li><strong>Unique key:</strong> <code>response_id</code></li>
+<li><strong>Rows × columns:</strong> 200 × 20</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>response_id</code></td>
+<td>Survey response id (synthetic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>200 distinct (R_03jrVYm2P7RPvfE … R_zP6DM26mgysc7vO)</td>
+</tr>
+<tr>
+<td><code>participant_id</code></td>
+<td>Panel participant id (synthetic, 24 hex characters)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>200 distinct (018187990b99d8212cb4e0eb … fffb461297d95e8a68ceec9f)</td>
+</tr>
+<tr>
+<td><code>duration_sec</code></td>
+<td>Time to complete the survey</td>
+<td>seconds</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 431.1, sd 184.2, range [126, 1,222]</td>
+</tr>
+<tr>
+<td><code>attention_check</code></td>
+<td>Answer to the instructed-response item (instruction: tick strongly disagree)</td>
+<td>Likert labels</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: Strongly disagree (199), Somewhat agree (1)</td>
+</tr>
+<tr>
+<td><code>buy_5_3</code></td>
+<td>Likelihood of buying products from both Department 5 and Department 3 (seasoning) on the map</td>
+<td>1 = extremely unlikely ... 7 = extremely likely</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.63, sd 1.608, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>subunrel_5_3</code></td>
+<td>Products in Departments 5 and 3 are best described as substitutes or unrelated</td>
+<td>1 = substitutes ... 9 = unrelated</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.51, sd 2.336, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>buy_5_6</code></td>
+<td>Likelihood of buying products from both Department 5 and Department 6 (gluten free) on the map</td>
+<td>1 = extremely unlikely ... 7 = extremely likely</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.815, sd 1.967, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>subunrel_5_6</code></td>
+<td>Products in Departments 5 and 6 are best described as substitutes or unrelated</td>
+<td>1 = substitutes ... 9 = unrelated</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.845, sd 2.41, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>buy_5_15</code></td>
+<td>Likelihood of buying products from both Department 5 and Department 15 (cheese and platter) on the map</td>
+<td>1 = extremely unlikely ... 7 = extremely likely</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.525, sd 1.598, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>subunrel_5_15</code></td>
+<td>Products in Departments 5 and 15 are best described as substitutes or unrelated</td>
+<td>1 = substitutes ... 9 = unrelated</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.29, sd 2.367, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>buy_5_24</code></td>
+<td>Likelihood of buying products from both Department 5 and Department 24 (household chemicals) on the map</td>
+<td>1 = extremely unlikely ... 7 = extremely likely</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 4.86, sd 1.704, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>subunrel_5_24</code></td>
+<td>Products in Departments 5 and 24 are best described as substitutes or unrelated</td>
+<td>1 = substitutes ... 9 = unrelated</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 8.73, sd 0.855, range [2, 9]</td>
+</tr>
+<tr>
+<td><code>buy_5_33</code></td>
+<td>Likelihood of buying products from both Department 5 and Department 33 (babies and children) on the map</td>
+<td>1 = extremely unlikely ... 7 = extremely likely</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.58, sd 1.74, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>subunrel_5_33</code></td>
+<td>Products in Departments 5 and 33 are best described as substitutes or unrelated</td>
+<td>1 = substitutes ... 9 = unrelated</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 8.51, sd 0.992, range [4, 9]</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>Gender</td>
+<td>Woman / Man / Prefer not to say</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Man (100), Woman (98), Prefer not to say (2)</td>
+</tr>
+<tr>
+<td><code>age</code></td>
+<td>Age</td>
+<td>years</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 43.1, sd 13.293, range [18, 79]</td>
+</tr>
+<tr>
+<td><code>hh_adults</code></td>
+<td>Adults in the household</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.93, sd 0.705, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>hh_children</code></td>
+<td>Children in the household</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.6, sd 0.951, range [0, 3]</td>
+</tr>
+<tr>
+<td><code>shop_trips_month</code></td>
+<td>Grocery shopping trips in a typical month</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.135, sd 2.357, range [1, 13]</td>
+</tr>
+<tr>
+<td><code>grocery_spend_week_gbp</code></td>
+<td>Average weekly grocery spending</td>
+<td>GBP</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 106.9, sd 49.982, range [23, 260]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../d_sorescu_chandy_prabhu_2003/index.html"><span class="label">← Previous</span>Sorescu, Chandy &amp; Prabhu (2003)</a>
+<a href="../f_sorescu_spanjol_2008_optional/index.html" style="text-align:right"><span class="label">Next →</span>Sorescu &amp; Spanjol (2008)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

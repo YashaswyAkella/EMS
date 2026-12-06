@@ -1,0 +1,32 @@
+dept_code,dept_no,dept_name,line_type
+D102,16,Health and beauty,department
+D112,1,Flowers and flower accessories,department
+D117,12,Snacks,department
+D120,6,Other staple commodities,department
+D126,8,Hot beverages,department
+D129,25,Cheese and platter,department
+D130,3,Cold drinks,department
+D131,11,Seasoning,department
+D134,24,Dairy,department
+D137,7,Breakfast,department
+D142,9,Baking,department
+D145,19,Cold cuts,department
+D146,26,For babies and children,department
+D148,10,"Cans, soups, sauce, and world food",department
+D150,18,Processed meat,department
+D157,23,"Foods, salads, and chilled sauce",department
+D163,22,Fresh meat and poultry,department
+D166,28,Cuisine,department
+D170,5,Gluten free,department
+D179,13,Dry foods,department
+D182,21,Fish,department
+D186,2,Frozen,department
+D187,14,Pets,department
+D188,20,Manual deli,department
+D190,15,Household chemicals,department
+D192,17,Bread,department
+D196,27,Fruits and vegetables,department
+D199,4,Confectionery,department
+D900,,Bottle deposit refunds,non-merchandise
+D910,,Carrier bags,non-merchandise
+D920,,Gift cards and lottery,non-merchandise

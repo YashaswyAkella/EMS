@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubera &amp; Kirca (2012): Firm Innovativeness and Its Performance Outcomes · EMS</title>
+<meta name="description" content="Rubera &amp; Kirca (2012): Firm Innovativeness and Its Performance Outcomes. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">4. Innovation (Sessions 7–8)</a><span>›</span>Rubera &amp; Kirca (2012)</nav>
+<article class="content">
+<h1>Rubera &amp; Kirca (2012): Firm Innovativeness and Its Performance Outcomes</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/04_innovation/b_rubera_kirca_2012/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/04_innovation/b_rubera_kirca_2012" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Rubera, G., &amp; Kirca, A. H. (2012). Firm innovativeness and its performance outcomes: A meta-analytic review and theoretical integration. <em>Journal of Marketing, 76</em>(3), 130–147. <a href="https://doi.org/10.1509/jm.10.0494" target="_blank" rel="noopener">https://doi.org/10.1509/jm.10.0494</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Innovation (Sessions 7–8)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Meta-analysis</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Effect size: the reliability-corrected, Fisher-z-transformed correlation between one innovativeness measure and one performance measure; 376 effects from 159 independent samples in 153 studies</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>4 CSV files, 2,541 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<ul>
+<li><strong>Data sources:</strong> empirical studies, published or not, that relate a firm-level innovativeness measure to firm performance. The authors found them in four ways: a keyword search of ABI/INFORM restricted to 15 marketing and management journals (listed in footnote 2), an issue-by-issue scan of those journals' abstracts, requests for unpublished work on two academic mailing lists, and the reference lists of earlier reviews (p. 136).</li>
+<li><strong>Sample frame and period:</strong> no start year is given; the issue-by-issue scan covers studies published before 2010 (p. 136).</li>
+<li><strong>Sample construction / filters:</strong> a study qualifies if (1) it treats both innovativeness and performance as firm-level (organisational) constructs, (2) it reports a Pearson correlation, or a statistic that Hunter and Schmidt's (1990, p. 272) formulas turn into one (univariate F, t, χ²), and (3) its samples are independent. Studies are dropped if they link innovation to customer outcomes, reuse data from a study already included, or report only multivariate results (p. 136).</li>
+<li><strong>Coding:</strong> the authors used a coding form and Table 1's definitions (p. 137). The first author coded every study. The second author separately coded 35 randomly drawn studies (about 90% agreement; disagreements were settled by discussion), and an outside investigator later recoded all studies (93% agreement) (p. 136).</li>
+<li><strong>Final sample:</strong> 159 independent samples from 153 studies (p. 136); 376 innovativeness–performance effects. Of these, 159 involve market position, 140 financial position and 77 firm value, coming from 86, 77 and 36 studies (Table 6, p. 142). Total N is 36,814, 33,544 and 35,368 (Table 2, p. 139).</li>
+<li><strong>Analysis steps:</strong> correct each r for unreliability, transform it to Fisher z, weight by n − 3, average and back-transform, then compute Rosenthal's fail-safe N (pp. 136–137; Table 2). The meta-analytic correlation matrix of innovativeness, the three outcomes and five controls feeds a path model estimated with a harmonic-mean N of 5,441 (p. 137; Tables 3–4). Q tests and hierarchical linear models (HLM) regress z on dummy-coded moderators, with missing values replaced by series means (pp. 137–138 and footnote 3; Table 6). Robustness checks cover reverse causality (p. 139; Table 5) and omitted variables (p. 141; Table 7).</li>
+<li><strong>Key measures:</strong> see Section 3 below.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<p>The three coding sheets are what a meta-analyst holds after the literature search and <em>before</em> any screening, conversion or correction. So they still include the 27 candidate studies that the inclusion rules have to remove.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/studies.csv</code></td>
+<td>Study sheet of the coding form: synthetic citation, publication type and year, outlet and its field, how the study was found, level of analysis, dataset label</td>
+<td>candidate study (153 to keep, 27 to remove)</td>
+<td>180</td>
+</tr>
+<tr>
+<td><code>data/samples.csv</code></td>
+<td>Sample sheet: what the coder copies about each sample (n and its unit, country, industry in the study's words, mean employees or a verbal size description, advertising-to-sales ratio, period)</td>
+<td>independent sample</td>
+<td>186</td>
+</tr>
+<tr>
+<td><code>data/effect_sizes.csv</code></td>
+<td>Effect-size sheet: every bivariate statistic between two constructs of the model, as printed (r, t, F, χ² or a standardized beta), with its n, both measure labels, measure types, reported alphas and the timing of the two measures</td>
+<td>printed statistic</td>
+<td>1,707</td>
+</tr>
+<tr>
+<td><code>data/double_coding.csv</code></td>
+<td>Intercoder check: the codes two coders gave independently in the 35 double-coded studies, plus the consensus code</td>
+<td>one coded field of one sample or one effect</td>
+<td>468</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  ST[&quot;studies.csv&lt;br/&gt;180 candidate studies&quot;] --&gt; INC[&quot;inclusion rules, p. 136&lt;br/&gt;153 studies, 159 samples&quot;]
+  ES[&quot;effect_sizes.csv&lt;br/&gt;1,707 printed statistics&quot;] --&gt; INC
+  INC --&gt; R[&quot;r from t, F, chi-square&lt;br/&gt;Hunter and Schmidt&quot;]
+  R --&gt; RC[&quot;corrected r, Fisher z&lt;br/&gt;weight n - 3&quot;]
+  RC --&gt; T2[(&quot;Table 2&lt;br/&gt;pooled r, CI, Q, fail-safe N&quot;)]
+  SA[&quot;samples.csv&lt;br/&gt;186 samples&quot;] --&gt; MOD[&quot;moderator dummies&lt;br/&gt;Table 1 criteria&quot;]
+  ST --&gt; MOD
+  INC --&gt; MOD
+  RC --&gt; HLM[(&quot;Table 6&lt;br/&gt;HLM of z on moderators&quot;)]
+  MOD --&gt; HLM
+  R --&gt; MX[&quot;N-weighted r for every&lt;br/&gt;pair of constructs&quot;]
+  MX --&gt; PATH[(&quot;Tables 3 to 5&lt;br/&gt;matrix and path model&quot;)]
+  MX --&gt; T7[(&quot;Table 7&lt;br/&gt;omitted variables&quot;)]
+  DC[&quot;double_coding.csv&lt;br/&gt;35 studies&quot;] --&gt; AG[(&quot;intercoder agreement&lt;br/&gt;p. 136&quot;)]
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>studies.csv</code></h4><p class="desc">One row per candidate study retrieved by the literature search: the 153 studies the meta-analysis keeps plus candidates that the inclusion rules on p. 136 remove.</p><p class="facts">Mimics: Study-level sheet of a meta-analytic coding form (bibliographic and screening information) · One row = study (journal article, working paper, dissertation or conference paper) · 180 rows × 10 columns · 21 KB · <a href="data/studies.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>study_id</th><th>citation_label</th><th>pub_year</th><th>pub_type</th><th>outlet_label</th><th>outlet_field</th><th>search_route</th><th>analysis_level</th><th>dataset_label</th><th>n_samples_reported</th></tr></thead><tbody><tr><td>S001</td><td>Author_011 &amp; Author_181 (2007)</td><td>2007</td><td>journal article</td><td>Journal_12</td><td>management</td><td>electronic database search</td><td>business unit</td><td>DS_593</td><td>1</td></tr><tr><td>S002</td><td>Author_145 (2003)</td><td>2003</td><td>journal article</td><td>Journal_03</td><td>marketing</td><td>issue-by-issue search</td><td>business unit</td><td>DS_459</td><td>2</td></tr><tr><td>S003</td><td>Author_208 &amp; Author_069 (1996)</td><td>1996</td><td>journal article</td><td>Journal_04</td><td>marketing</td><td>electronic database search</td><td>firm</td><td>DS_371</td><td>1</td></tr><tr><td>S004</td><td>Author_154 &amp; Author_171 (2007)</td><td>2007</td><td>journal article</td><td>Journal_11</td><td>management</td><td>electronic database search</td><td>firm</td><td>DS_564</td><td>1</td></tr><tr><td>S005</td><td>Author_024 &amp; Author_024 (2008)</td><td>2008</td><td>conference paper</td><td>Proceedings_01</td><td>marketing</td><td>listserv request</td><td>firm</td><td>DS_164</td><td>1</td></tr><tr><td>S006</td><td>Author_135 &amp; Author_216 (1998)</td><td>1998</td><td>journal article</td><td>Journal_11</td><td>management</td><td>issue-by-issue search</td><td>business unit</td><td>DS_929</td><td>1</td></tr><tr><td>S007</td><td>Author_173 (2006)</td><td>2006</td><td>working paper</td><td>WorkingPaper_03</td><td>management</td><td>listserv request</td><td>firm</td><td>DS_315</td><td>1</td></tr><tr><td>S008</td><td>Author_106 &amp; Author_161 (2004)</td><td>2004</td><td>journal article</td><td>Journal_09</td><td>management</td><td>electronic database search</td><td>firm</td><td>DS_186</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>samples.csv</code></h4><p class="desc">One row per independent sample within a study, with the context information a coder copies from the study (Table 1 criteria, p. 137). Moderator codes are NOT given: derive them from these fields.</p><p class="facts">Mimics: Sample-level sheet of a meta-analytic coding form · One row = independent sample · 186 rows × 11 columns · 20 KB · <a href="data/samples.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sample_id</th><th>study_id</th><th>n_reported</th><th>n_unit</th><th>country</th><th>industry_description</th><th>sector_reported</th><th>employees_mean</th><th>size_note</th><th>adv_sales_pct</th><th>data_period</th></tr></thead><tbody><tr><td>S001-1</td><td>S001</td><td>199</td><td>business units</td><td>Japan</td><td>manufacturing and service firms from several industries</td><td>manufacturing and services</td><td class="na"></td><td>small and medium-sized enterprises</td><td class="na"></td><td>survey fielded 2005</td></tr><tr><td>S002-1</td><td>S002</td><td>187</td><td>business units</td><td>Norway</td><td>semiconductor producers</td><td>manufacturing</td><td>1308</td><td class="na"></td><td class="na"></td><td>survey fielded 2001</td></tr><tr><td>S002-2</td><td>S002</td><td>125</td><td>business units</td><td>Turkey</td><td>food processors</td><td>manufacturing</td><td>3048</td><td class="na"></td><td class="na"></td><td>survey fielded 2000</td></tr><tr><td>S003-1</td><td>S003</td><td>74</td><td>firms</td><td>USA</td><td>food processors</td><td>manufacturing</td><td class="na"></td><td class="na"></td><td class="na"></td><td>1993-1995</td></tr><tr><td>S004-1</td><td>S004</td><td>304</td><td>firm-years</td><td>USA</td><td>food processors</td><td>manufacturing</td><td>5822</td><td class="na"></td><td class="na"></td><td>1998-2004</td></tr><tr><td>S005-1</td><td>S005</td><td>277</td><td>firms</td><td>Brazil</td><td>automotive suppliers</td><td>manufacturing</td><td>191</td><td class="na"></td><td class="na"></td><td>2000-2006</td></tr><tr><td>S006-1</td><td>S006</td><td>287</td><td>business units</td><td>Ireland</td><td>manufacturing and service firms from several industries</td><td>manufacturing and services</td><td>1141</td><td class="na"></td><td class="na"></td><td>survey fielded 1997</td></tr><tr><td>S007-1</td><td>S007</td><td>42</td><td>firms</td><td>Germany</td><td>industrial machinery makers</td><td>manufacturing</td><td>155</td><td class="na"></td><td class="na"></td><td>survey fielded 2003</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>effect_sizes.csv</code></h4><p class="desc">One row per bivariate statistic extracted from a primary study: every pair of measures the study relates (innovativeness, performance, control and omitted variables), as printed, before conversion to r and before any correction.</p><p class="facts">Mimics: Effect-size sheet of a meta-analytic coding form · One row = extracted bivariate statistic (effect size) within a sample · 1,707 rows × 17 columns · 0.23 MB · <a href="data/effect_sizes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>es_id</th><th>study_id</th><th>sample_id</th><th>var1_label</th><th>var1_source</th><th>var1_alpha</th><th>var2_label</th><th>var2_source</th><th>var2_alpha</th><th>measurement_order</th><th>stat_type</th><th>stat_value</th><th>stat_df1</th><th>stat_df2</th><th>direction</th><th>n</th><th>source_location</th></tr></thead><tbody><tr><td>E0001</td><td>S001</td><td>S001-1</td><td>relative market share</td><td>survey scale</td><td>0.66</td><td>competitor orientation</td><td>survey scale</td><td>0.77</td><td>same period</td><td>r</td><td>0.11</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 2</td></tr><tr><td>E0002</td><td>S001</td><td>S001-1</td><td>R&amp;D spending relative to competitors</td><td>survey item</td><td class="na"></td><td>competitive intensity</td><td>survey scale</td><td>0.86</td><td>same period</td><td>r</td><td>0.15</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 4</td></tr><tr><td>E0003</td><td>S001</td><td>S001-1</td><td>competitive intensity</td><td>survey scale</td><td>0.86</td><td>environmental uncertainty</td><td>survey scale</td><td>0.86</td><td>same period</td><td>r</td><td>0.24</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 4</td></tr><tr><td>E0004</td><td>S001</td><td>S001-1</td><td>competitor orientation</td><td>survey scale</td><td>0.77</td><td>interfunctional coordination</td><td>survey scale</td><td>0.81</td><td>same period</td><td>r</td><td>0.69</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 4</td></tr><tr><td>E0005</td><td>S001</td><td>S001-1</td><td>relative market share</td><td>survey scale</td><td>0.66</td><td>customer orientation</td><td>survey scale</td><td>0.89</td><td>same period</td><td>r</td><td>0.19</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 3</td></tr><tr><td>E0006</td><td>S001</td><td>S001-1</td><td>customer orientation</td><td>survey scale</td><td>0.89</td><td>environmental uncertainty</td><td>survey scale</td><td>0.86</td><td>same period</td><td>r</td><td>0.39</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 3</td></tr><tr><td>E0007</td><td>S001</td><td>S001-1</td><td>R&amp;D spending relative to competitors</td><td>survey item</td><td class="na"></td><td>competitor orientation</td><td>survey scale</td><td>0.77</td><td>same period</td><td>r</td><td>0.23</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 3</td></tr><tr><td>E0008</td><td>S001</td><td>S001-1</td><td>competitor orientation</td><td>survey scale</td><td>0.77</td><td>environmental uncertainty</td><td>survey scale</td><td>0.86</td><td>same period</td><td>r</td><td>0.29</td><td class="na"></td><td class="na"></td><td class="na"></td><td>199</td><td>Table 3</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>double_coding.csv</code></h4><p class="desc">Independent codes of two coders for the 35 randomly selected studies used to assess intercoder reliability (p. 136), with the code agreed after discussion.</p><p class="facts">Mimics: Intercoder reliability log of a meta-analysis · One row = coded field of a sample or of an innovativeness-performance effect in a double-coded study · 468 rows × 7 columns · 31 KB · <a href="data/double_coding.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>study_id</th><th>unit</th><th>unit_ref</th><th>field</th><th>coder_1</th><th>coder_2</th><th>consensus</th></tr></thead><tbody><tr><td>S002</td><td>effect</td><td>E0027</td><td>innovativeness_type</td><td>output</td><td>output</td><td>output</td></tr><tr><td>S002</td><td>effect</td><td>E0027</td><td>novelty</td><td>not specified</td><td>not specified</td><td>not specified</td></tr><tr><td>S002</td><td>effect</td><td>E0027</td><td>performance_construct</td><td>financial position</td><td>financial position</td><td>financial position</td></tr><tr><td>S002</td><td>effect</td><td>E0044</td><td>innovativeness_type</td><td>input</td><td>input</td><td>input</td></tr><tr><td>S002</td><td>effect</td><td>E0044</td><td>novelty</td><td>not specified</td><td>not specified</td><td>not specified</td></tr><tr><td>S002</td><td>effect</td><td>E0044</td><td>performance_construct</td><td>financial position</td><td>financial position</td><td>financial position</td></tr><tr><td>S002</td><td>sample</td><td>S002-1</td><td>firm_size_class</td><td>large</td><td>large</td><td>large</td></tr><tr><td>S002</td><td>sample</td><td>S002-1</td><td>region</td><td>Western</td><td>Western</td><td>Western</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Analysis sample</td>
+<td>Keep studies whose <code>analysis_level</code> is firm or business unit. When two studies share a <code>dataset_label</code>, keep one (the earlier one, assumed). Drop effect rows whose <code>stat_type</code> is a standardized regression coefficient and rows whose outcome is a customer metric. Check: 153 studies and 159 samples; 159 / 140 / 77 innovativeness–performance effects from 86 / 77 / 36 studies</td>
+<td>p. 136; Table 6, last two rows (p. 142)</td>
+</tr>
+<tr>
+<td>Construct of each measure</td>
+<td>Classify <code>var1_label</code> and <code>var2_label</code>. Innovativeness: inputs, outputs or culture; radical or incremental. Market position: sales, market share, sales growth. Financial position: overall profitability, ROA, ROI, ROE, ROS. Firm value: stock returns, Tobin's q, market capitalization, market-to-book. Also the five controls and the six omitted variables</td>
+<td>Table 1 (p. 137); Table 2 (p. 139); Figure 1 (p. 132); p. 141</td>
+</tr>
+<tr>
+<td>Correlation r</td>
+<td>Use <code>r</code> as printed. t → t / √(t² + df2). F(1, df2) → √(F / (F + df2)) and χ²(1) → √(χ² / n), both signed by <code>direction</code>. Reverse the sign of correlations that involve the four-firm concentration ratio</td>
+<td>p. 136 (citing Hunter &amp; Schmidt 1990, p. 272)</td>
+</tr>
+<tr>
+<td>Reliability-corrected r, Fisher z, weight</td>
+<td>r / √(α₁α₂) with <code>var1_alpha</code> and <code>var2_alpha</code>. You choose the reliability for archival measures, single items and scales with no reported alpha. Then z = atanh(r) and w = n − 3</td>
+<td>pp. 136–137</td>
+</tr>
+<tr>
+<td>Pooled effects</td>
+<td>Weighted mean of z, back-transformed; SE = 1 / √Σw; 95% CI; Q = Σw(z − z̄)²; Rosenthal's fail-safe N. Compute them for each relationship and for each sub-measure with at least 10 effects</td>
+<td>Table 2 (p. 139); Q tests on p. 138</td>
+</tr>
+<tr>
+<td>Meta-analytic correlation matrix</td>
+<td>For every pair of INN, MP, FP, FV, ADV, PD, AGE, INT and CI: the N-weighted mean of the uncorrected r, its number of effects and its total N. Then the harmonic mean of the cell Ns</td>
+<td>p. 137; Table 3 (p. 140)</td>
+</tr>
+<tr>
+<td>Path coefficients</td>
+<td>Regressions on the matrix. MP on INN and the 5 controls; FP on MP, INN and the 5 controls; FV on FP and INN (the revised model adds ADV). Fit χ² uses the harmonic-mean N. For Table 5, repeat after dropping innovativeness–performance rows in which performance was measured first</td>
+<td>pp. 137–139; Table 4 (p. 141); Table 5 (p. 142)</td>
+</tr>
+<tr>
+<td>Moderator dummies</td>
+<td>Firm size: <code>employees_mean</code> &gt; 500, otherwise <code>size_note</code>. Advertising: high vs. low <code>adv_sales_pct</code> (the paper gives no cut-off; the data were generated with 2% of sales, and a median split works too; both assumed). High- vs. low-tech: <code>industry_description</code> checked against Table 1's lists. Western: <code>country</code>. Manufacturing vs. services: <code>sector_reported</code>. Inputs, outputs or culture and radical vs. incremental: <code>var1_label</code>. Objective vs. subjective: <code>var1_source</code> and <code>var2_source</code>. Outlet: <code>outlet_field</code>. Year: <code>pub_year</code>. Cases you cannot classify get the series mean</td>
+<td>Table 1 (p. 137); pp. 137–138 and footnote 3; Table 6 (p. 142)</td>
+</tr>
+<tr>
+<td>Moderator models</td>
+<td>HLM of z on the dummies, with a random intercept for each study, estimated by ML. The overall model adds outcome dummies (15 regressors); the MP and FP models have 13; the FV model has 11 (no Western dummy and no objective-performance dummy)</td>
+<td>Equations 1–4 (pp. 137–138); Table 6 (p. 142)</td>
+</tr>
+<tr>
+<td>Omitted-variable check</td>
+<td>Add customer orientation, competitor orientation, interfunctional coordination, learning orientation, environmental uncertainty and competitive intensity to the matrix. Compute the partial correlation of INN with each outcome, then regress each outcome on the omitted variables</td>
+<td>p. 141; Table 7 (p. 143)</td>
+</tr>
+<tr>
+<td>Intercoder reliability</td>
+<td>Share of <code>double_coding.csv</code> rows where <code>coder_1</code> equals <code>coder_2</code>, overall and by <code>field</code></td>
+<td>p. 136</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Five statistic formats.</strong> 1,583 rows are correlations, 63 are t, 24 are F, 19 are χ² and 18 are standardized betas. F and χ² carry no sign, so take it from <code>direction</code>. t and F rows give the error df (<code>stat_df2</code>); χ² needs <code>n</code>. Betas cannot be converted under the paper's rule 2. Drop them: six candidate studies report nothing else.</li>
+<li><strong>A reverse-keyed measure.</strong> Some studies measure competitive intensity inversely, through the four-firm concentration ratio. Flip the sign of its correlations before pooling (this coding is assumed; the paper does not discuss measure direction).</li>
+<li><strong>Several effects per sample.</strong> A sample that uses two innovativeness measures or two performance measures contributes one row per pair. That is why 159 market-position effects come from 86 studies. The paper counts such rows as separate effects (Tables 2, 3 and 6), and the HLM's study random effect absorbs the dependence.</li>
+<li><strong>Missing reliabilities.</strong> <code>var1_alpha</code> and <code>var2_alpha</code> are empty for archival measures and single survey items, which have no alpha. They are also empty for roughly one multi-item scale in nine, because the study does not print the alpha. The paper does not say how it handled any of these cases.</li>
+<li><strong>Labels, not codes.</strong> Measures carry the study's own wording, and you must classify them with Table 1. Examples: &quot;market turbulence&quot; counts as environmental uncertainty (assumed); &quot;ROA relative to competitors&quot; counts as ROA; &quot;exploratory innovation&quot; counts as a radical output (assumed: Table 1 lists it as radical but does not say whether it is an output or culture). Some performance measures fit no Table 2 sub-row (earnings per share, price–earnings ratio, revenue per employee, …). They count only in the relationship totals.</li>
+<li><strong>Moderators must be derived.</strong> <code>employees_mean</code> is missing for about half the samples; some of these have a verbal <code>size_note</code> and the rest have nothing. <code>adv_sales_pct</code> is missing for about 60% of samples. Industries appear in the study's words, which do not match Table 1's list literally (e.g. telecommunications equipment makers vs. communication equipment). Cross-industry samples and unlisted industries cannot be classified, and &quot;multiple countries&quot; is neither Western nor non-Western. Cases you cannot classify become missing and get the series mean (footnote 3, p. 138).</li>
+<li><strong>Judgement call on countries.</strong> The paper gives no list of Western countries. When generating the data, East Asian countries (including Japan), India, South-East Asia, Turkey and Brazil were treated as non-Western (assumed).</li>
+<li><strong>Out-of-scope candidates.</strong> The files contain 10 product- or project-level studies (<code>analysis_level</code>) and 6 firm-level studies whose only outcome is a customer metric (satisfaction, loyalty, retention). They also contain 6 studies that report only betas and 5 studies that reuse a dataset an earlier study already analysed (same <code>dataset_label</code>).</li>
+<li><strong>Levels and units.</strong> 24 studies measure at the business-unit level; they were treated as organisational level (assumed). 16 panel samples report <code>n</code> in firm-years, which inflates their weight. The paper's N totals were reproduced using <code>n</code> as printed (assumed).</li>
+<li><strong><code>n</code> varies within a sample.</strong> Because of missing data, a statistic's <code>n</code> can be smaller than the sample's <code>n_reported</code> (about 4% of rows). Weight by the statistic's own <code>n</code>.</li>
+<li><strong>Timing.</strong> <code>measurement_order</code> says whether var1 was measured before var2, at the same time, or after it. Whenever innovativeness is involved, it is var1. Rows where performance was measured first are the raw material for the reverse-causality check (p. 139; Table 5).</li>
+<li><strong>Not every sample reports a full matrix.</strong> Some samples report correlations among the outcomes and controls; others report only the innovativeness–performance pairs. Each cell of the meta-analytic matrix therefore rests on a different subset of samples (the k and N of each cell in Table 3).</li>
+<li><strong>Extreme correlations.</strong> A few small samples report |r| above .6. The paper does not mention trimming, so check how much these samples matter.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong>
+<ul>
+<li>Counts: 153 studies and 159 samples (p. 136); 376 effects (159 / 140 / 77) from 86 / 77 / 36 studies (Table 6); total N per relationship matches exactly; N per sub-measure is within 2% (Table 2).</li>
+<li>Search design: 35 double-coded studies with roughly 90% raw agreement (p. 136); 15 searched journals split into 8 marketing, 6 management and 1 international business journal, as in footnote 2 (relabelled Journal_01 to Journal_15).</li>
+<li>Pooled reliability-corrected correlations for market position (.176) and financial position (.146), and the ranking of the sub-measures within each relationship (Table 2).</li>
+<li>Every cell of the meta-analytic matrix (Table 3): the N-weighted r to within about .01, the number of effects approximately, and the total N only roughly. The path models in Tables 4 and 5 therefore come out with the paper's signs and similar sizes.</li>
+<li>The omitted-variable correlations in Table 7, except those with competitive intensity (see below).</li>
+</ul>
+</li>
+<li><strong>Built-in relationships (direction only):</strong>
+<ul>
+<li>The Table 6 moderator effects (H2–H8, plus the measurement, outlet and year controls) enter the data-generating process for the corrected z. Estimated with the paper's HLM on correctly built variables, all 29 hypothesised coefficients have the paper's sign. Five of the 23 control coefficients, all close to zero in the paper, come out with the opposite sign.</li>
+<li>Innovativeness–market position and innovativeness–firm value correlations are larger when performance was measured before innovativeness, so dropping those rows lowers both paths, as in Table 5.</li>
+<li>Each correlation also includes a study effect shared across that study's outcomes, attenuation by the measures' reliabilities, and sampling error that depends on n.</li>
+</ul>
+</li>
+<li><strong>Not matched / simplified:</strong>
+<ul>
+<li>Firm value: Table 2 prints a mean of .162 with a 95% CI of .166 to .187, and its sub-rows average about .18. The data target .170, a compromise.</li>
+<li>The paper's sub-rows do not average to its totals. The sub-measure targets were shifted together so that each relationship total comes out right.</li>
+<li>Heterogeneity: Q is close to the paper's for market position, somewhat larger for financial position and about 1.7 times larger for firm value. Table 6's large firm-value coefficients cannot coexist with the paper's small firm-value Q.</li>
+<li>The fail-safe Ns were not targeted: the paper's values cannot be reproduced from its own k and r with Rosenthal's formula.</li>
+<li>The moderators are much more correlated with each other than the paper's reported maximum of .16 (p. 138). For example, culture measures are always survey scales, and firm-value effects come from archival data.</li>
+<li>Table 7 prints competitive-intensity correlations that differ from Table 3's. The data follow Table 3, so the partial innovativeness–market position correlation is about .15 instead of .12. Table 7 does not print the k of each cell; those k's are assumed.</li>
+<li>The N-weighted uncorrected innovativeness–market position correlation is about .15, against .14 in Table 3.</li>
+<li>The advertising effect on the innovativeness–financial position link is .10 in the data-generating process, larger than the paper's .04, so that its sign survives sampling noise.</li>
+<li>The authors' reverse-causality regression (innovativeness on lagged outcomes and firm size, p. 139) cannot be rebuilt, because firm size is a sample descriptor here rather than a correlated variable.</li>
+<li>Everything else the paper does not report is assumed: publication years, outlets, countries, industries, firm sizes, advertising levels, alphas, the mix of statistic formats, missing-data rates, which samples report full matrices, the timing of measures and the coders' disagreements.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read <em>Database Development</em> and <em>Data Analysis</em> (pp. 136–137), Table 1 (p. 137), Figure 2 (p. 133) and the HLM paragraph with footnote 3 (pp. 137–138). Write down three things: the inclusion rules and the three reasons for exclusion; which statistics can become an r and what each one needs besides its value; and which Table 1 criterion defines each moderator. Then find the column(s) each item needs in <a href="#data-dictionary">DATA_DICTIONARY.md</a>. List what the paper leaves unsaid, such as the reliability of archival measures, the cut-off for &quot;high&quot; advertising, the treatment of firm-years and the list of Western countries.</li>
+<li><strong>Build the sample.</strong> Apply the rules to the three coding sheets until you reach 153 studies and 159 samples (p. 136), and 159 / 140 / 77 innovativeness–performance effects from 86 / 77 / 36 studies (Table 6, p. 142). Which rule removes the most candidates? Why do 159 market-position effects come from only 86 studies? What does that imply for the &quot;independent samples&quot; rule, and for the note to Table 3 (p. 140), which calls its counts samples?</li>
+<li><strong>Construct the variables</strong> in Section 3 and reproduce Table 2 (p. 139): convert, correct, pool. Then audit the table. (a) Show that the SE column equals 1 / √Σ(n − 3). (b) The firm-value row's confidence interval (.166 to .187) does not contain its own mean (.162). Judging from the sub-rows, which printed number is more likely wrong? (c) All three market-position sub-rows lie below the .176 total. What would the remaining four effects have to look like? (d) Try to reproduce the fail-safe Ns (2,560; 1,766; 1,220) with Rosenthal's formula. (e) Compute Q and compare it with p. 138, looking closely at the degrees of freedom printed there.</li>
+<li><strong>Estimate the main models</strong> and compare signs. (a) Build the matrix (Table 3, p. 140) and estimate the path model of Figure 1 (p. 132) by regressions on the correlation matrix. Compare with Table 4 (p. 141), including the change in χ² when ADV → FV is added. What harmonic mean of cell Ns do you get, and what do Table 3's own Ns give, compared with the 5,441 on p. 137? (b) Estimate the HLMs of Table 6 (Equations 1–4) with series-mean imputation and a random study intercept, and compare the signs for H2–H8 (results on pp. 139–141). (c) Check the multicollinearity claims on p. 138 (largest moderator correlation .16, largest VIF 1.95) on your own dummies. Which pairs are related by construction, and why does the firm-value model lose two moderators?</li>
+<li><strong>Push further</strong> (pick two). (a) <em>Reverse causality</em> (p. 139; Table 5): compare mean correlations when performance was measured first and when it was not, then re-estimate the path model without the reverse-timed rows. What extra data would you need to rebuild the authors' regression of innovativeness on lagged performance and firm size? (b) <em>Omitted variables</em> (p. 141; Table 7, p. 143): compute the partial correlations. Table 7's competitive-intensity correlations differ from Table 3's: what changes if you use one or the other? The F tests have (6, 152), (5, 134) and (4, 72) degrees of freedom. Which N do they use, and is it the right one? (c) <em>Sensitivity</em>: try random-effects weights instead of n − 3, drop or winsorize the few |r| &gt; .6, set archival reliabilities to .90 instead of 1, and convert firm-years to firms. Which conclusions survive? (d) <em>Coding reliability</em>: compute percent agreement and Cohen's κ by field from <code>double_coding.csv</code>. Which fields are least reliable, and how would you redesign the coding form?</li>
+<li><strong>Boxes and arrows.</strong> Draw Figure 1 (p. 132) with the moderators of Figure 2 (p. 133) and hypotheses H2–H8. Label each construct with the <code>var1_label</code> / <code>var2_label</code> values that measure it, and each moderator with the column it is derived from (in <code>samples.csv</code>, <code>studies.csv</code> or <code>effect_sizes.csv</code>). Mark the arrows these files cannot test and explain why (see the note on H5c, p. 141).</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>studies.csv</code></summary><div class="inner">
+<p>One row per candidate study retrieved by the literature search: the 153 studies the meta-analysis keeps plus candidates that the inclusion rules on p. 136 remove.</p>
+<ul>
+<li><strong>Mimics:</strong> Study-level sheet of a meta-analytic coding form (bibliographic and screening information)</li>
+<li><strong>Unit of observation:</strong> study (journal article, working paper, dissertation or conference paper)</li>
+<li><strong>Unique key:</strong> <code>study_id</code></li>
+<li><strong>Rows × columns:</strong> 180 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>study_id</code></td>
+<td>Synthetic study identifier (links samples.csv and effect_sizes.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>180 distinct (S001 … S180)</td>
+</tr>
+<tr>
+<td><code>citation_label</code></td>
+<td>Synthetic author-year label (no real authors)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>180 distinct; most common: Author_011 &amp; Author_181 (2007) (1), Author_366 (1988) (1), Author_016 (2001) (1)</td>
+</tr>
+<tr>
+<td><code>pub_year</code></td>
+<td>Year of publication (or year the working paper/dissertation is dated)</td>
+<td>year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,003.3, sd 5.851, range [1,986, 2,010]</td>
+</tr>
+<tr>
+<td><code>pub_type</code></td>
+<td>Publication type</td>
+<td>journal article / working paper / doctoral dissertation / conference paper</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: journal article (172), conference paper (5), working paper (3)</td>
+</tr>
+<tr>
+<td><code>outlet_label</code></td>
+<td>Synthetic outlet label. Journal_01 to Journal_15 are the 15 journals searched electronically and issue by issue (p. 136, footnote 2); other labels are outlets found through reference lists, or unpublished series</td>
+<td>label</td>
+<td>text</td>
+<td>0</td>
+<td>32 distinct; most common: Journal_04 (14), Journal_15 (12), Journal_12 (11)</td>
+</tr>
+<tr>
+<td><code>outlet_field</code></td>
+<td>Discipline of the outlet</td>
+<td>marketing / management / international business</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: marketing (84), management (70), international business (26)</td>
+</tr>
+<tr>
+<td><code>search_route</code></td>
+<td>How the study was found</td>
+<td>electronic database search / issue-by-issue search / listserv request / reference lists of earlier reviews</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: electronic database search (98), reference lists of earlier reviews (52), issue-by-issue search (22)</td>
+</tr>
+<tr>
+<td><code>analysis_level</code></td>
+<td>Level at which innovativeness and performance are measured in the study</td>
+<td>firm / business unit / product / project</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: firm (146), business unit (24), product (6)</td>
+</tr>
+<tr>
+<td><code>dataset_label</code></td>
+<td>Synthetic label of the underlying dataset; two studies with the same label analyse the same data</td>
+<td>label</td>
+<td>text</td>
+<td>0</td>
+<td>175 distinct; most common: DS_250 (2), DS_178 (2), DS_963 (2)</td>
+</tr>
+<tr>
+<td><code>n_samples_reported</code></td>
+<td>Number of independent samples the study reports</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.033, sd 0.18, range [1, 2]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>samples.csv</code></summary><div class="inner">
+<p>One row per independent sample within a study, with the context information a coder copies from the study (Table 1 criteria, p. 137). Moderator codes are NOT given: derive them from these fields.</p>
+<ul>
+<li><strong>Mimics:</strong> Sample-level sheet of a meta-analytic coding form</li>
+<li><strong>Unit of observation:</strong> independent sample</li>
+<li><strong>Unique key:</strong> <code>sample_id</code></li>
+<li><strong>Rows × columns:</strong> 186 × 11</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sample_id</code></td>
+<td>Synthetic sample identifier: study_id plus a running number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>186 distinct (S001-1 … S180-1)</td>
+</tr>
+<tr>
+<td><code>study_id</code></td>
+<td>Study the sample belongs to (links studies.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>180 distinct (S001 … S180)</td>
+</tr>
+<tr>
+<td><code>n_reported</code></td>
+<td>Sample size reported by the study</td>
+<td>count of n_unit</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 243.0, sd 250.5, range [35, 1,644]</td>
+</tr>
+<tr>
+<td><code>n_unit</code></td>
+<td>Unit of the reported sample size</td>
+<td>firms / business units / firm-years</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: firms (144), business units (26), firm-years (16)</td>
+</tr>
+<tr>
+<td><code>country</code></td>
+<td>Country (or countries) where the sample was drawn</td>
+<td>country name or 'multiple countries'</td>
+<td>text</td>
+<td>0</td>
+<td>29 distinct; most common: USA (69), China (13), UK (11)</td>
+</tr>
+<tr>
+<td><code>industry_description</code></td>
+<td>Industry of the sample as described in the study</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>21 distinct; most common: telecommunications equipment makers (17), manufacturing and service firms from several industries (14), listed firms from many two-digit SIC industries (13)</td>
+</tr>
+<tr>
+<td><code>sector_reported</code></td>
+<td>Sector as described in the study</td>
+<td>manufacturing / services / manufacturing and services</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: manufacturing (114), services (45), manufacturing and services (27)</td>
+</tr>
+<tr>
+<td><code>employees_mean</code></td>
+<td>Mean number of employees of the sample firms; missing when not reported</td>
+<td>employees</td>
+<td>integer</td>
+<td>52.7%</td>
+<td>mean 2,419.9, sd 2,530.6, range [50, 12,572]</td>
+</tr>
+<tr>
+<td><code>size_note</code></td>
+<td>Verbal description of firm size when no employee figure is given; empty if none</td>
+<td>text</td>
+<td>text</td>
+<td>78.0%</td>
+<td>4 distinct; most common: listed manufacturers with more than 1,000 employees (15), large corporations (top 1,000 by sales) (15), new technology ventures (6)</td>
+</tr>
+<tr>
+<td><code>adv_sales_pct</code></td>
+<td>Mean advertising expenditure as a percentage of sales; missing when not reported</td>
+<td>percent of sales</td>
+<td>float</td>
+<td>60.8%</td>
+<td>mean 2.235, sd 2.501, range [0.39, 16.85]</td>
+</tr>
+<tr>
+<td><code>data_period</code></td>
+<td>Years covered by archival data, or year the survey was fielded</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>80 distinct; most common: survey fielded 2005 (15), survey fielded 2003 (8), survey fielded 2006 (8)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>effect_sizes.csv</code></summary><div class="inner">
+<p>One row per bivariate statistic extracted from a primary study: every pair of measures the study relates (innovativeness, performance, control and omitted variables), as printed, before conversion to r and before any correction.</p>
+<ul>
+<li><strong>Mimics:</strong> Effect-size sheet of a meta-analytic coding form</li>
+<li><strong>Unit of observation:</strong> extracted bivariate statistic (effect size) within a sample</li>
+<li><strong>Unique key:</strong> <code>es_id</code></li>
+<li><strong>Rows × columns:</strong> 1,707 × 17</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>es_id</code></td>
+<td>Synthetic effect-size identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,707 distinct (E0001 … E1707)</td>
+</tr>
+<tr>
+<td><code>study_id</code></td>
+<td>Study (links studies.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>180 distinct (S001 … S180)</td>
+</tr>
+<tr>
+<td><code>sample_id</code></td>
+<td>Independent sample (links samples.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>186 distinct (S001-1 … S180-1)</td>
+</tr>
+<tr>
+<td><code>var1_label</code></td>
+<td>First measure, labelled as in the study; when innovativeness is involved it is always var1</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>66 distinct; most common: patent applications (76), R&amp;D spending relative to competitors (72), patent count (71)</td>
+</tr>
+<tr>
+<td><code>var1_source</code></td>
+<td>How var1 was measured</td>
+<td>archival / survey scale (multi-item) / survey item (single item)</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: archival (923), survey scale (548), survey item (236)</td>
+</tr>
+<tr>
+<td><code>var1_alpha</code></td>
+<td>Reliability (Cronbach's alpha) of var1 as reported; missing for archival measures, single items and scales whose alpha the study does not report</td>
+<td>0-1</td>
+<td>float</td>
+<td>72.1%</td>
+<td>mean 0.787, sd 0.077, range [0.55, 0.93]</td>
+</tr>
+<tr>
+<td><code>var2_label</code></td>
+<td>Second measure, labelled as in the study</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>53 distinct; most common: firm age (years since founding) (129), product diversification (entropy index) (110), industry concentration (four-firm ratio) (105)</td>
+</tr>
+<tr>
+<td><code>var2_source</code></td>
+<td>How var2 was measured</td>
+<td>archival / survey scale / survey item</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: archival (892), survey scale (672), survey item (143)</td>
+</tr>
+<tr>
+<td><code>var2_alpha</code></td>
+<td>Reliability (Cronbach's alpha) of var2 as reported; missing as for var1_alpha</td>
+<td>0-1</td>
+<td>float</td>
+<td>64.7%</td>
+<td>mean 0.797, sd 0.069, range [0.55, 0.92]</td>
+</tr>
+<tr>
+<td><code>measurement_order</code></td>
+<td>Timing of the two measures in the study's design</td>
+<td>same period / var1 measured first / var2 measured first</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: same period (1427), var1 measured first (232), var2 measured first (48)</td>
+</tr>
+<tr>
+<td><code>stat_type</code></td>
+<td>Type of statistic reported</td>
+<td>r / t / F / chi-square / standardized regression coefficient</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: r (1583), t (63), F (24)</td>
+</tr>
+<tr>
+<td><code>stat_value</code></td>
+<td>Value of the statistic as printed (r, t, F, chi-square or beta)</td>
+<td>statistic</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.76, sd 5.893, range [-3.17, 162.6]</td>
+</tr>
+<tr>
+<td><code>stat_df1</code></td>
+<td>Numerator degrees of freedom (F and chi-square); missing otherwise</td>
+<td>df</td>
+<td>constant</td>
+<td>97.5%</td>
+<td>always 1</td>
+</tr>
+<tr>
+<td><code>stat_df2</code></td>
+<td>Denominator / error degrees of freedom (t and F); missing otherwise</td>
+<td>df</td>
+<td>integer</td>
+<td>94.9%</td>
+<td>mean 277.8, sd 336.3, range [33, 1,642]</td>
+</tr>
+<tr>
+<td><code>direction</code></td>
+<td>Direction of the association stated in the text for F and chi-square (which carry no sign); empty otherwise</td>
+<td>positive / negative</td>
+<td>text</td>
+<td>97.5%</td>
+<td>2 distinct; most common: positive (33), negative (10)</td>
+</tr>
+<tr>
+<td><code>n</code></td>
+<td>Sample size behind this statistic (can be below the sample's n_reported because of missing data)</td>
+<td>count of the sample's n_unit</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 269.8, sd 315.4, range [32, 1,644]</td>
+</tr>
+<tr>
+<td><code>source_location</code></td>
+<td>Where in the primary study the statistic was found</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: Table 3 (580), Table 2 (543), Table 4 (315)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>double_coding.csv</code></summary><div class="inner">
+<p>Independent codes of two coders for the 35 randomly selected studies used to assess intercoder reliability (p. 136), with the code agreed after discussion.</p>
+<ul>
+<li><strong>Mimics:</strong> Intercoder reliability log of a meta-analysis</li>
+<li><strong>Unit of observation:</strong> coded field of a sample or of an innovativeness-performance effect in a double-coded study</li>
+<li><strong>Unique key:</strong> <code>unit_ref</code>, <code>field</code></li>
+<li><strong>Rows × columns:</strong> 468 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>study_id</code></td>
+<td>Study (links studies.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>35 distinct (S002 … S174)</td>
+</tr>
+<tr>
+<td><code>unit</code></td>
+<td>Whether the code describes a sample or an effect size</td>
+<td>sample / effect</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: effect (324), sample (144)</td>
+</tr>
+<tr>
+<td><code>unit_ref</code></td>
+<td>sample_id (unit = sample) or es_id (unit = effect)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>144 distinct (E0027 … S174-1)</td>
+</tr>
+<tr>
+<td><code>field</code></td>
+<td>Coded field</td>
+<td>region / tech_level / firm_size_class / sector / performance_construct / innovativeness_type / novelty</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7 distinct (firm_size_class … tech_level)</td>
+</tr>
+<tr>
+<td><code>coder_1</code></td>
+<td>Code assigned by the first coder</td>
+<td>category</td>
+<td>text</td>
+<td>0</td>
+<td>20 distinct; most common: not specified (86), input (60), market position (39)</td>
+</tr>
+<tr>
+<td><code>coder_2</code></td>
+<td>Code assigned by the second coder</td>
+<td>category</td>
+<td>text</td>
+<td>0</td>
+<td>20 distinct; most common: not specified (88), input (59), financial position (38)</td>
+</tr>
+<tr>
+<td><code>consensus</code></td>
+<td>Code agreed after discussion</td>
+<td>category</td>
+<td>text</td>
+<td>0</td>
+<td>20 distinct; most common: not specified (93), input (60), financial position (39)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../a_chandy_tellis_1998/index.html"><span class="label">← Previous</span>Chandy &amp; Tellis (1998)</a>
+<a href="../c_wies_moorman_2015/index.html" style="text-align:right"><span class="label">Next →</span>Wies &amp; Moorman (2015)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

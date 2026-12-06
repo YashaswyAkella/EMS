@@ -1,0 +1,77 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+productlaunch_records.csv,record_id,Synthetic launch record identifier (chronological),,identifier/code,53028,0,,,,,"53,028 distinct (R0000001 … R0053028)"
+productlaunch_records.csv,launch_date,Date the introduction was recorded,YYYY-MM-DD,date,53028,0,,,,,1980-01-01 to 2011-12-31
+productlaunch_records.csv,marketer_code,Code of the marketing company as recorded at launch; blank = company not identified. Several codes can belong to one firm (see link_marketer_company.csv),,identifier/code,53028,150,,,,,"2,583 distinct (MK10000 … MK99962)"
+productlaunch_records.csv,pla_category,Launch-database product category label; blank = category not recorded. Some labels span two IRI categories,,text,53028,99,,,,,"117 distinct; most common: Infant cereal (1784), Strained baby food (1744), Cold remedies (1288)"
+productlaunch_records.csv,n_skus,"Number of SKUs (sizes, flavors, formulations) introduced with the launch","count, 1-99",integer,53028,0,2.362242588821,3.522466096870697,1.0,99.0,"mean 2.362, sd 3.522, range [1, 99]"
+productlaunch_records.csv,new_market,Launch targets a market new to the product type; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (51762), Y (1085)"
+productlaunch_records.csv,new_positioning,Substantially new consumer benefit through positioning; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (52181), Y (666)"
+productlaunch_records.csv,new_merchandising,Substantially new consumer benefit through merchandising; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (52548), Y (299)"
+productlaunch_records.csv,new_packaging,Substantially new consumer benefit through packaging; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (52218), Y (629)"
+productlaunch_records.csv,new_formulation,Substantially new consumer benefit through formulation; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (51747), Y (1100)"
+productlaunch_records.csv,new_technology,Substantially new consumer benefit through technology; blank = launch not rated,Y / N / blank,text,53028,181,,,,,"2 distinct; most common: N (52130), Y (717)"
+ra_category_coding.csv,record_id,Launch record identifier (productlaunch_records.csv),,identifier/code,50779,0,,,,,"50,779 distinct (R0000001 … R0053028)"
+ra_category_coding.csv,ra1_iri_code,IRI category code assigned by coder 1 (see iri_factbook_category_year.csv),,identifier/code,50779,0,,,,,47 distinct (101 … 323)
+ra_category_coding.csv,ra2_iri_code,IRI category code assigned by coder 2,,identifier/code,50779,0,,,,,47 distinct (101 … 323)
+link_marketer_company.csv,marketer_code,Launch-database marketer code,,identifier/code,611,0,,,,,611 distinct (MK10088 … MK99962)
+link_marketer_company.csv,company_id,Synthetic directory company identifier,,identifier/code,611,0,,,,,513 distinct (C10035 … C99578)
+referenceusa_directory.csv,company_id,Synthetic company identifier,,identifier/code,513,0,,,,,513 distinct (C10035 … C99578)
+referenceusa_directory.csv,hq_state,U.S. state of headquarters (blank if headquartered abroad),,text,513,6,,,,,"30 distinct; most common: CA (61), NY (41), NJ (40)"
+referenceusa_directory.csv,incorporation_country,Country of incorporation,,text,513,0,,,,,"4 distinct; most common: USA (507), United Kingdom (2), Canada (2)"
+referenceusa_directory.csv,founding_year,Founding year; blank when the directory has no entry,year,integer,513,8,1949.7920792079208,38.52810683775739,1806.0,2002.0,"mean 1,949.8, sd 38.528, range [1,806, 2,002]"
+referenceusa_directory.csv,primary_sic,Primary four-digit SIC code in the directory,,identifier/code,513,0,,,,,"25 distinct (2,022 … 3,842)"
+referenceusa_directory.csv,status_at_lookup,"Ownership status when looked up (a snapshot, not a history)",,text,513,0,,,,,"3 distinct; most common: Private company (294), Public company (143), Subsidiary of another company (76)"
+identifier_links.csv,company_id,Synthetic company identifier,,identifier/code,513,0,,,,,513 distinct (C10035 … C99578)
+identifier_links.csv,cusip6,Synthetic six-character issuer code used by SDC (blank if the company never filed),,text,513,125,,,,,"388 distinct; most common: Z82368 (1), Z73853 (1), Z38538 (1)"
+identifier_links.csv,gvkey,Synthetic Compustat company key (blank if never listed or no unambiguous match),,identifier/code,513,165,,,,,"348 distinct (900,002 … 900,412)"
+identifier_links.csv,compustat_match,Outcome of the Compustat look-up,,text,513,0,,,,,"3 distinct; most common: unique match (348), never listed (161), multiple candidate gvkeys (4)"
+crsp_listing_spells.csv,permno,Synthetic CRSP-style security key,,identifier/code,352,0,,,,,"352 distinct (90,001 … 90,352)"
+crsp_listing_spells.csv,gvkey,Synthetic Compustat company key (CRSP-Compustat link),,identifier/code,352,0,,,,,"352 distinct (900,002 … 900,412)"
+crsp_listing_spells.csv,listing_start,First trading date,YYYY-MM-DD,date,352,0,,,,,1950-10-29 to 2010-09-30
+crsp_listing_spells.csv,listing_end,Last trading date; blank if still trading at the end of 2011,YYYY-MM-DD,date,352,143,,,,,1985-03-14 to 2010-12-05
+crsp_listing_spells.csv,delist_reason,"Why trading ended (acquired, went private, dropped by exchange, still listed)",,text,352,0,,,,,"4 distinct; most common: still listed (143), went private (119), acquired (76)"
+crsp_listing_spells.csv,exchange,Listing exchange,,text,352,0,,,,,"3 distinct; most common: NASDAQ (192), NYSE (127), AMEX (33)"
+compustat_funda.csv,gvkey,Synthetic Compustat company key,,identifier/code,6780,0,,,,,"412 distinct (900,001 … 900,412)"
+compustat_funda.csv,fyear,Fiscal year (Compustat convention: fiscal years ending January-May belong to the prior year),,integer,6780,0,1996.3309734513275,8.663781769874776,1980.0,2011.0,"mean 1,996.3, sd 8.664, range [1,980, 2,011]"
+compustat_funda.csv,datadate,Fiscal year-end date,YYYY-MM-DD,date,6780,0,,,,,1980-06-30 to 2012-04-30
+compustat_funda.csv,sale,Net sales,USD millions,float,6780,0,576.7368146017699,1578.7632555581874,1.665,49268.906,"mean 576.7, sd 1,578.8, range [1.665, 49,268.9]"
+compustat_funda.csv,at,Total assets,USD millions,float,6780,0,569.0082085545723,1803.168686928135,1.663,58844.147,"mean 569.0, sd 1,803.2, range [1.663, 58,844.1]"
+compustat_funda.csv,emp,Employees,thousands,float,6780,0,4.089805752212389,14.081527758805334,0.003,432.56,"mean 4.09, sd 14.082, range [0.003, 432.6]"
+compustat_funda.csv,xad,Advertising expense; blank = not reported,USD millions,float,6780,2319,26.43371463797355,47.66828530379008,0.077,978.865,"mean 26.434, sd 47.668, range [0.077, 978.9]"
+compustat_funda.csv,xrd,R&D expense; blank = not reported,USD millions,float,6780,3574,6.094783218964442,12.187700368058438,0.008,151.847,"mean 6.095, sd 12.188, range [0.008, 151.8]"
+compustat_funda.csv,sich,Historical four-digit SIC code; blank = not reported,SIC code,integer,6780,333,2382.435706530169,476.4491728600436,2022.0,3842.0,"mean 2,382.4, sd 476.4, range [2,022, 3,842]"
+sdc_new_issues.csv,issue_id,Synthetic issue identifier,,identifier/code,407,0,,,,,407 distinct (NI00001 … NI00407)
+sdc_new_issues.csv,cusip6,Synthetic six-character issuer code (see identifier_links.csv),,text,407,0,,,,,"258 distinct; most common: Z64012 (10), Z61403 (7), Z37327 (7)"
+sdc_new_issues.csv,issue_type,IPO or follow-on offering,,text,407,0,,,,,"2 distinct; most common: IPO (258), Follow-on offering (149)"
+sdc_new_issues.csv,filing_date,Registration filing date,YYYY-MM-DD,date,407,0,,,,,1985-09-04 to 2011-10-27
+sdc_new_issues.csv,issue_date,Date the issue was completed; blank if withdrawn,YYYY-MM-DD,date,407,36,,,,,1986-01-29 to 2011-12-23
+sdc_new_issues.csv,withdrawn_date,Date the filing was withdrawn; blank if completed,YYYY-MM-DD,date,407,371,,,,,1987-08-09 to 2010-08-20
+sdc_new_issues.csv,offer_amount_musd,Proceeds of the offer; blank = not available,USD millions,float,407,172,69.49617021276596,79.0877465346985,3.5,608.1,"mean 69.496, sd 79.088, range [3.5, 608.1]"
+sdc_mergers.csv,deal_id,Synthetic deal identifier,,identifier/code,208,0,,,,,208 distinct (MA00001 … MA00208)
+sdc_mergers.csv,date_announced,Announcement date,YYYY-MM-DD,date,208,0,,,,,1984-07-19 to 2010-08-24
+sdc_mergers.csv,date_effective,Completion date; blank if not completed,YYYY-MM-DD,date,208,5,,,,,1985-03-14 to 2010-12-05
+sdc_mergers.csv,target_cusip6,Issuer code of the target,,text,208,0,,,,,"204 distinct; most common: Z18357 (2), Z89338 (2), Z20853 (2)"
+sdc_mergers.csv,acquirer_cusip6,Issuer code of the acquirer (blank for management or investor groups),,text,208,119,,,,,"36 distinct; most common: Z89720 (7), Z67652 (5), Z62979 (4)"
+sdc_mergers.csv,deal_type,"Acquisition, leveraged buyout or minority stake purchase",,text,208,0,,,,,"3 distinct; most common: Leveraged buyout (119), Acquisition (81), Stake purchase (8)"
+sdc_mergers.csv,pct_acquired,Share of the target acquired in the deal,percent,float,208,0,96.9110576923077,15.527660307485952,10.0,100.0,"mean 96.911, sd 15.528, range [10, 100]"
+sdc_mergers.csv,deal_status,Completed or withdrawn,,text,208,0,,,,,"2 distinct; most common: Completed (203), Withdrawn (5)"
+factiva_article_counts.csv,company_id,Synthetic company identifier,,identifier/code,11883,0,,,,,513 distinct (C10035 … C99578)
+factiva_article_counts.csv,year,Calendar year,,integer,11883,0,1997.8083817217873,8.353083349633692,1980.0,2011.0,"mean 1,997.8, sd 8.353, range [1,980, 2,011]"
+factiva_article_counts.csv,n_articles,Articles about the company in the year,count,integer,11883,0,62.9348649330977,236.4662419615048,0.0,8011.0,"mean 62.935, sd 236.5, range [0, 8,011]"
+factiva_yearly_volume.csv,year,Calendar year,,integer,32,0,1995.5,9.38083151964686,1980.0,2011.0,"mean 1,995.5, sd 9.381, range [1,980, 2,011]"
+factiva_yearly_volume.csv,universe_articles,Articles retrieved for all companies searched,count,integer,32,0,25721.5,24752.764786597985,896.0,91379.0,"mean 25,721.5, sd 24,752.8, range [896, 91,379]"
+iri_factbook_category_year.csv,iri_code,IRI category code (synthetic numbering),,identifier/code,1504,0,,,,,47 distinct (101 … 323)
+iri_factbook_category_year.csv,iri_category,IRI category name,,text,1504,0,,,,,"47 distinct; most common: Carbonated soft drinks (32), Cold and allergy remedies (32), Dog food (32)"
+iri_factbook_category_year.csv,department,Store department of the category,,text,1504,0,,,,,"7 distinct; most common: Food (448), Health and beauty (352), Household (256)"
+iri_factbook_category_year.csv,year,Calendar year,,integer,1504,0,1995.5,9.236163700018869,1980.0,2011.0,"mean 1,995.5, sd 9.236, range [1,980, 2,011]"
+iri_factbook_category_year.csv,dollar_sales_musd,Category dollar sales,USD millions,float,1504,0,3504.3751662234044,4158.010073324819,312.01,48777.86,"mean 3,504.4, sd 4,158.0, range [312.0, 48,777.9]"
+iri_factbook_category_year.csv,hh_penetration_pct,Share of households buying the category in the year,percent,float,1504,0,67.76714760638298,22.335242258562083,10.7,99.0,"mean 67.767, sd 22.335, range [10.7, 99]"
+iri_factbook_category_year.csv,purchase_frequency,Purchase occasions per buying household per year,trips per year,float,1504,0,4.088876329787234,2.2453979254564818,0.93,15.9,"mean 4.089, sd 2.245, range [0.93, 15.9]"
+iri_factbook_manufacturer_shares.csv,iri_code,IRI category code,,identifier/code,12864,0,,,,,47 distinct (101 … 323)
+iri_factbook_manufacturer_shares.csv,year,Calendar year,,integer,12864,0,1995.5,9.233451550549477,1980.0,2011.0,"mean 1,995.5, sd 9.233, range [1,980, 2,011]"
+iri_factbook_manufacturer_shares.csv,manufacturer,Synthetic manufacturer label ('All other' = remaining manufacturers),,identifier/code,12864,0,,,,,154 distinct (All other … Mfr 221)
+iri_factbook_manufacturer_shares.csv,share_rank,Rank among listed manufacturers (blank for 'All other'),1 = largest,integer,12864,1504,4.546478873239437,2.560913153997267,1.0,10.0,"mean 4.546, sd 2.561, range [1, 10]"
+iri_factbook_manufacturer_shares.csv,dollar_share_pct,Share of category dollar sales (rounded to 0.1),percent,float,12864,0,11.691542288557214,16.859855085495937,0.0,97.0,"mean 11.692, sd 16.86, range [0, 97]"
+crosswalk_iri_sic.csv,iri_code,IRI category code,,identifier/code,47,0,,,,,47 distinct (101 … 323)
+crosswalk_iri_sic.csv,sic,Four-digit SIC code of the industry,,identifier/code,47,0,,,,,"25 distinct (2,022 … 3,842)"
+crosswalk_iri_sic.csv,sic_description,Short description of the SIC industry,,text,47,0,,,,,"25 distinct; most common: Perfumes, cosmetics and toilet preparations (7), Soft drinks and carbonated waters (3), Soap and detergents (3)"

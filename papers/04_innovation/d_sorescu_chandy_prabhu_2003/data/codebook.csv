@@ -1,0 +1,90 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+nda_pipeline_approvals.csv,approval_id,Synthetic record identifier,,identifier/code,5867,0,,,,,"5,867 distinct (AP00001 … AP05867)"
+nda_pipeline_approvals.csv,appl_no,Synthetic new-drug-application number (links to originator_records and ndc_products),,text,5867,0,,,,,"5867 distinct; most common: NDA-941797 (1), NDA-949563 (1), NDA-931520 (1)"
+nda_pipeline_approvals.csv,approval_date,Date of final FDA approval (event day 0 of the NPV measure),YYYY-MM-DD,date,5867,0,,,,,1990-10-01 to 2001-03-30
+nda_pipeline_approvals.csv,sponsor_name,Applicant as printed in the FDA record; map to owners with fda_sponsor_link,,text,5867,0,,,,,"189 distinct; most common: Company 032 (252), Company 064 (252), Company 064 Pharmaceuticals Inc (237)"
+nda_pipeline_approvals.csv,drug_label,Synthetic product label,,text,5867,0,,,,,"5867 distinct; most common: DRG-04357 (1), DRG-04558 (1), DRG-02644 (1)"
+nda_pipeline_approvals.csv,chem_type_code,FDA chemical type: 1 = new molecular entity (NME); 2 = new active ingredient; 3 = new dosage form; 4 = new combination; 5 = new formulation or new manufacturer; 6 = new indication; 7 = drug already marketed without an approved application,1-7,identifier/code,5867,0,,,,,7 distinct (1 … 7)
+nda_pipeline_approvals.csv,review_class,"FDA review priority: P = priority review (therapeutic advance), S = standard review",P / S,text,5867,0,,,,,"2 distinct; most common: S (5675), P (192)"
+nda_pipeline_approvals.csv,drug_class,Therapeutic class as 'major category; indication' (21 major categories),,text,5867,0,,,,,"63 distinct; most common: Anti-infectives; bacterial infection (192), Anti-infectives; fungal infection (176), Anti-infectives; parasitic infection (162)"
+fda_sponsor_link.csv,sponsor_name,Applicant name exactly as in nda_pipeline_approvals,,identifier/code,189,0,,,,,189 distinct (Company 001 … Subsidiary 009)
+fda_sponsor_link.csv,parent_name,Ultimate owner (synthetic label),,text,189,0,,,,,"162 distinct; most common: Company 059 (3), Company 023 (3), Company 041 (3)"
+fda_sponsor_link.csv,firm_id,Synthetic firm key of the owner if it has accounting data; empty otherwise,,identifier/code,189,96,,,,,"66 distinct (900,001 … 900,066)"
+fda_sponsor_link.csv,ownership_type,Owner type,independent public company / division of diversified company / private company / joint venture,text,189,0,,,,,"4 distinct; most common: independent public company (136), private company (40), division of diversified company (10)"
+fda_sponsor_link.csv,parent_status,Whether the owner was still independent in 2000 ('acquired YYYY' otherwise),,text,189,0,,,,,"5 distinct; most common: active through 2000 (176), acquired 1995 (4), acquired 1999 (3)"
+fda_sponsor_link.csv,notes,"Free-text notes (division owner, joint-venture partners, merger or IPO)",,text,189,169,,,,,"19 distinct; most common: initial public offering in 1991 (2), initial public offering in 1992 (1), pharmaceutical division of Company 105 (1)"
+originator_records.csv,appl_no,Synthetic application number (links to nda_pipeline_approvals),,identifier/code,1506,0,,,,,"1,506 distinct (NDA-910006 … NDA-999848)"
+originator_records.csv,drug_label,Synthetic product label,,text,1506,0,,,,,"1506 distinct; most common: DRG-00548 (1), DRG-03455 (1), DRG-01182 (1)"
+originator_records.csv,originator_name,"Organisation that invented the compound; may be a parent, a subsidiary sponsor name, another company or a university",,text,1506,0,,,,,"187 distinct; most common: Company 064 (157), Company 035 (117), Company 044 (83)"
+originator_records.csv,originator_type,Kind of originator,company / university,text,1506,0,,,,,"2 distinct; most common: company (1502), university (4)"
+originator_records.csv,info_source,Where the originator was found,Pharmaprojects / Pink Sheet / trade press,text,1506,0,,,,,"3 distinct; most common: Pharmaprojects (935), Pink Sheet (352), trade press (219)"
+firm_header.csv,firm_id,"Synthetic Compustat-style firm key (links financials, Verispan, patents, NDC, events)",,identifier/code,66,0,,,,,"66 distinct (900,001 … 900,066)"
+firm_header.csv,conm,Synthetic company label,,text,66,0,,,,,"66 distinct; most common: Company 033 (1), Company 062 (1), Company 054 (1)"
+firm_header.csv,hq_country,Country of headquarters,,text,66,0,,,,,"7 distinct; most common: United States (40), Japan (7), United Kingdom (7)"
+firm_header.csv,stock_market,Home stock market; use it to pick the market index,US / UK / JP / CH / DE / FR / BE,text,66,0,,,,,"7 distinct; most common: US (40), JP (7), UK (7)"
+firm_header.csv,firm_type,Industry segment,pharmaceutical / biotechnology,text,66,0,,,,,"2 distinct; most common: pharmaceutical (41), biotechnology (25)"
+firm_header.csv,sec_source,Price database for the firm,CRSP / Datastream,text,66,0,,,,,"2 distinct; most common: CRSP (40), Datastream (26)"
+firm_header.csv,sec_id,Security identifier in daily_stock_prices (CRSP PERMNO-style number or Datastream-style code),,identifier/code,66,0,,,,,"66 distinct (90,001 … DS921436)"
+firm_header.csv,listing_start,First trading day in the price database,YYYY-MM-DD,date,66,0,,,,,1990-01-01 to 1996-04-09
+firm_header.csv,delisting_date,Last trading day for firms acquired before 2000 (empty otherwise),YYYY-MM-DD,date,66,62,,,,,1994-06-10 to 1999-05-11
+firm_header.csv,status_2000,Independent through 2000 or 'acquired YYYY',,text,66,0,,,,,"5 distinct; most common: active through 2000 (62), acquired 1995 (1), acquired 1999 (1)"
+firm_header.csv,notes,"Initial public offering or merger that created the firm, if any",,text,66,59,,,,,"6 distinct; most common: initial public offering in 1991 (2), initial public offering in 1992 (1), initial public offering in 1993 (1)"
+firm_financials_annual.csv,firm_id,Synthetic firm key,,identifier/code,683,0,,,,,"66 distinct (900,001 … 900,066)"
+firm_financials_annual.csv,fyear,Fiscal year (Compustat convention: years ending January-May belong to the previous year),,integer,683,0,1995.0322108345536,3.1453758270377463,1990.0,2000.0,"mean 1,995.0, sd 3.145, range [1,990, 2,000]"
+firm_financials_annual.csv,datadate,Fiscal year-end date,YYYY-MM-DD,date,683,0,,,,,1990-09-30 to 2001-03-31
+firm_financials_annual.csv,curcd,Reporting currency of the money items,USD / GBP / JPY / CHF / EUR,text,683,0,,,,,"5 distinct; most common: USD (414), EUR (88), JPY (77)"
+firm_financials_annual.csv,sale,"Net sales (proxy for market share, p. 90)","millions, reporting currency",float,683,8,47921.553183703705,277402.08585631265,2.562,2613920.627,"mean 47,921.6, sd 277,402.1, range [2.562, 2.61e+06]"
+firm_financials_annual.csv,at,Total assets,"millions, reporting currency",float,683,9,65608.02756379821,376608.1825566245,4.861,3621598.894,"mean 65,608.0, sd 376,608.2, range [4.861, 3.62e+06]"
+firm_financials_annual.csv,roa_pct,Return on assets as supplied by the vendor,percent,float,683,11,0.7891473214285716,11.33984318424385,-32.608,26.48,"mean 0.789, sd 11.34, range [-32.608, 26.48]"
+firm_financials_annual.csv,emp,"Employees (robustness measure of size, p. 90)",thousands,float,683,2,9.405958883994128,16.17018106590614,0.024,108.883,"mean 9.406, sd 16.17, range [0.024, 108.9]"
+firm_financials_annual.csv,xrd,Research and development expense (missing when not reported),"millions, reporting currency",float,683,10,8549.957774145618,47469.36757471054,5.933,479954.185,"mean 8,550.0, sd 47,469.4, range [5.933, 479,954.2]"
+firm_financials_annual.csv,dltt,Long-term debt,"millions, reporting currency",float,683,0,6831.138585651537,36575.1450599905,0.071,337897.498,"mean 6,831.1, sd 36,575.1, range [0.071, 337,897.5]"
+firm_financials_annual.csv,dlc,Debt in current liabilities,"millions, reporting currency",float,683,0,2557.7076500732064,12924.941616066328,0.027,116673.543,"mean 2,557.7, sd 12,924.9, range [0.027, 116,673.5]"
+firm_financials_annual.csv,csho,Common shares outstanding,millions,float,683,0,93.80287554904832,126.74168984127418,1.926,660.459,"mean 93.803, sd 126.7, range [1.926, 660.5]"
+firm_financials_annual.csv,prcc_f,Share price at fiscal year-end (in prc_unit),per share,float,683,0,1459.005970717423,3886.302218794978,2.989,37442.804,"mean 1,459.0, sd 3,886.3, range [2.989, 37,442.8]"
+firm_financials_annual.csv,prc_unit,Currency unit of prcc_f; U.K. prices are in pence ('GBp'),,text,683,0,,,,,"5 distinct; most common: USD (414), EUR (88), JPY (77)"
+firm_financials_annual.csv,sp_rating,Standard & Poor's long-term issuer rating (empty = not rated),AAA ... B-,text,683,303,,,,,"16 distinct; most common: BB (41), B (36), BBB (33)"
+firm_financials_annual.csv,beta_vendor,Equity beta published by the data vendor,,float,683,0,1.2809194729136164,0.3795445730723803,0.448,2.17,"mean 1.281, sd 0.38, range [0.448, 2.17]"
+firm_financials_annual.csv,data_source,Vendor of the record,,text,683,0,,,,,"2 distinct; most common: Compustat (414), Datastream / S&P (269)"
+salesforce_annual.csv,firm_id,Synthetic firm key,,identifier/code,224,0,,,,,"25 distinct (900,005 … 900,065)"
+salesforce_annual.csv,year,Calendar year,,integer,224,0,1995.861607142857,2.743692171666414,1991.0,2000.0,"mean 1,995.9, sd 2.744, range [1,991, 2,000]"
+salesforce_annual.csv,sales_reps,Size of the sales force,representatives,integer,224,0,2526.464285714286,2227.308590935905,7.0,9758.0,"mean 2,526.5, sd 2,227.3, range [7, 9,758]"
+salesforce_annual.csv,calls_000,Sales calls (details) made to physicians,thousands,float,224,0,2268.3115937499997,2011.4943006899593,3.991,9682.39,"mean 2,268.3, sd 2,011.5, range [3.991, 9,682.4]"
+salesforce_annual.csv,detailing_usd_m,Dollars spent on the sales force (detailing),USD millions,float,224,0,301.2896651785714,265.6216330847327,0.544,1212.041,"mean 301.3, sd 265.6, range [0.544, 1,212.0]"
+dtc_advertising_annual.csv,firm_id,Synthetic firm key,,identifier/code,120,0,,,,,"16 distinct (900,005 … 900,065)"
+dtc_advertising_annual.csv,year,Calendar year,,integer,120,0,1996.5333333333333,2.4077372945468567,1991.0,2000.0,"mean 1,996.5, sd 2.408, range [1,991, 2,000]"
+dtc_advertising_annual.csv,dtc_adv_usd_m,Direct-to-consumer advertising expenditure,USD millions,float,120,0,177.89008333333334,138.81959252231013,13.23,611.96,"mean 177.9, sd 138.8, range [13.23, 612.0]"
+uspto_patents.csv,patent_no,Synthetic patent number,,identifier/code,35950,0,,,,,"35,950 distinct (SP1000831 … SP9999977)"
+uspto_patents.csv,firm_id,Synthetic firm key of the assignee (already matched),,identifier/code,35950,0,,,,,"66 distinct (900,001 … 900,066)"
+uspto_patents.csv,app_date,Application date,YYYY-MM-DD,date,35950,0,,,,,1986-01-01 to 2000-12-28
+uspto_patents.csv,grant_date,Grant date,YYYY-MM-DD,date,35950,0,,,,,1987-07-28 to 2002-12-31
+uspto_patents.csv,cites_received,Citations received from later patents up to 2002-12-31,count,integer,35950,0,5.027705146036161,7.953637678661706,0.0,209.0,"mean 5.028, sd 7.954, range [0, 209]"
+ndc_products.csv,ndc_product_id,Synthetic labeler-product code,,identifier/code,10652,0,,,,,"10,652 distinct (50007-0001 … 50462-0012)"
+ndc_products.csv,firm_id,Synthetic firm key of the labeler (already matched),,identifier/code,10652,0,,,,,"66 distinct (900,001 … 900,066)"
+ndc_products.csv,marketing_start_date,Date the product was first marketed,YYYY-MM-DD,date,10652,0,,,,,1970-01-01 to 2000-12-30
+ndc_products.csv,ther_category,Major therapeutic category (21 categories),,text,10652,0,,,,,"21 distinct; most common: Cardiovascular (1066), Anti-infectives (1003), Analgesia & inflammation (874)"
+ndc_products.csv,appl_no,Application number for products approved since October 1990 (empty for older products),,text,10652,6440,,,,,"3912 distinct; most common: NDA-987113 (3), NDA-933226 (3), NDA-920297 (3)"
+daily_stock_prices.csv,sec_id,Security identifier (links to firm_header.sec_id),,identifier/code,49974,0,,,,,"66 distinct (90,001 … DS921436)"
+daily_stock_prices.csv,date,Trading day,YYYY-MM-DD,date,49974,0,,,,,1990-01-22 to 2000-12-22
+daily_stock_prices.csv,prc,Closing price in curcd units; negative = bid/ask midpoint (CRSP convention); empty = not available,per share,float,49974,98,1625.7007779031999,3452.4119694274027,-76.8337,18253.249,"mean 1,625.7, sd 3,452.4, range [-76.834, 18,253.2]"
+daily_stock_prices.csv,divamt,Cash dividend per share with ex-date on this day (empty if none),per share,float,49974,49681,16.675730034129693,37.24540082014888,0.076,160.7971,"mean 16.676, sd 37.245, range [0.076, 160.8]"
+daily_stock_prices.csv,shrout,Shares outstanding,thousands,integer,49974,0,151791.8232280786,175976.56456819127,1926.0,660459.0,"mean 151,791.8, sd 175,976.6, range [1,926, 660,459]"
+daily_stock_prices.csv,curcd,Price currency,USD / GBp (pence) / JPY / CHF / EUR,text,49974,0,,,,,"5 distinct; most common: USD (26452), EUR (6642), GBp (6229)"
+market_index_daily.csv,market,Stock market,US / UK / JP / CH / DE / FR / BE,identifier/code,20545,0,,,,,7 distinct (BE … US)
+market_index_daily.csv,date,Trading day,YYYY-MM-DD,date,20545,0,,,,,1990-01-01 to 2001-03-30
+market_index_daily.csv,ew_ret,Equally weighted return of all listed stocks (dividends included),decimal,float,20545,0,0.0004469821854465807,0.006140653831147113,-0.025584,0.030129,"mean 0.000447, sd 0.006, range [-0.026, 0.03]"
+market_index_daily.csv,pharma_ret,Pharmaceutical sector index return (for robustness checks),decimal,float,20545,0,0.0005069387198831833,0.007369728796361778,-0.028232,0.033726,"mean 0.000507, sd 0.007, range [-0.028, 0.034]"
+fx_daily.csv,curcd,Currency,GBP / JPY / CHF / EUR,identifier/code,11740,0,,,,,4 distinct (CHF … JPY)
+fx_daily.csv,date,Trading day,YYYY-MM-DD,date,11740,0,,,,,1990-01-01 to 2001-03-30
+fx_daily.csv,lcu_per_usd,Units of the currency per 1 U.S. dollar (EUR before 1999: vendor's synthetic euro rate),local currency per USD,float,11740,0,35.6037340911414,60.30556888759553,0.57323,165.20591,"mean 35.604, sd 60.306, range [0.573, 165.2]"
+corporate_events.csv,firm_id,Synthetic firm key,,identifier/code,3309,0,,,,,"66 distinct (900,001 … 900,066)"
+corporate_events.csv,ann_date,Announcement date (trading day),YYYY-MM-DD,date,3309,0,,,,,1990-01-01 to 2000-11-20
+corporate_events.csv,event_type,Kind of announcement,earnings / dividend / equity offering / merger or acquisition,identifier/code,3309,0,,,,,4 distinct (dividend … merger or acquisition)
+rates_annual.csv,country,Country code (matches firm_header.stock_market),US / UK / JP / CH / DE / FR / BE,identifier/code,77,0,,,,,7 distinct (BE … US)
+rates_annual.csv,year,Calendar year,,integer,77,0,1995.0,3.1830141293070664,1990.0,2000.0,"mean 1,995, sd 3.183, range [1,990, 2,000]"
+rates_annual.csv,rf_pct,"Risk-free rate: 10-year government bond yield, annual average",percent,float,77,0,6.1666233766233765,2.0757855902801627,1.45,10.98,"mean 6.167, sd 2.076, range [1.45, 10.98]"
+rates_annual.csv,tax_rate_pct,Statutory corporate income tax rate,percent,integer,77,0,36.83116883116883,7.110782393480819,25.0,48.0,"mean 36.831, sd 7.111, range [25, 48]"
+rates_annual.csv,mrp_pct,Equity market risk premium used for the cost of equity (Rm - Rf),percent,float,77,0,5.5,0.26901379342448517,5.0,6.0,"mean 5.5, sd 0.269, range [5, 6]"
+credit_spreads_annual.csv,year,Calendar year,,integer,77,0,1995.0,3.1830141293070664,1990.0,2000.0,"mean 1,995, sd 3.183, range [1,990, 2,000]"
+credit_spreads_annual.csv,rating_class,Broad rating class (no +/- modifiers),AAA / AA / A / BBB / BB / B / CCC,identifier/code,77,0,,,,,7 distinct (A … CCC)
+credit_spreads_annual.csv,spread_bp,Credit risk premium over the risk-free rate,basis points,integer,77,0,290.97402597402595,303.455232717845,40.0,1123.0,"mean 291.0, sd 303.5, range [40, 1,123]"

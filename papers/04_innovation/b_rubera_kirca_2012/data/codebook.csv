@@ -1,0 +1,46 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+studies.csv,study_id,Synthetic study identifier (links samples.csv and effect_sizes.csv),,identifier/code,180,0,,,,,180 distinct (S001 … S180)
+studies.csv,citation_label,Synthetic author-year label (no real authors),,text,180,0,,,,,"180 distinct; most common: Author_011 & Author_181 (2007) (1), Author_366 (1988) (1), Author_016 (2001) (1)"
+studies.csv,pub_year,Year of publication (or year the working paper/dissertation is dated),year,integer,180,0,2003.3166666666666,5.850535954057593,1986.0,2010.0,"mean 2,003.3, sd 5.851, range [1,986, 2,010]"
+studies.csv,pub_type,Publication type,journal article / working paper / doctoral dissertation / conference paper,text,180,0,,,,,"3 distinct; most common: journal article (172), conference paper (5), working paper (3)"
+studies.csv,outlet_label,"Synthetic outlet label. Journal_01 to Journal_15 are the 15 journals searched electronically and issue by issue (p. 136, footnote 2); other labels are outlets found through reference lists, or unpublished series",label,text,180,0,,,,,"32 distinct; most common: Journal_04 (14), Journal_15 (12), Journal_12 (11)"
+studies.csv,outlet_field,Discipline of the outlet,marketing / management / international business,text,180,0,,,,,"3 distinct; most common: marketing (84), management (70), international business (26)"
+studies.csv,search_route,How the study was found,electronic database search / issue-by-issue search / listserv request / reference lists of earlier reviews,text,180,0,,,,,"4 distinct; most common: electronic database search (98), reference lists of earlier reviews (52), issue-by-issue search (22)"
+studies.csv,analysis_level,Level at which innovativeness and performance are measured in the study,firm / business unit / product / project,text,180,0,,,,,"4 distinct; most common: firm (146), business unit (24), product (6)"
+studies.csv,dataset_label,Synthetic label of the underlying dataset; two studies with the same label analyse the same data,label,text,180,0,,,,,"175 distinct; most common: DS_250 (2), DS_178 (2), DS_963 (2)"
+studies.csv,n_samples_reported,Number of independent samples the study reports,count,integer,180,0,1.0333333333333334,0.1800062072176167,1.0,2.0,"mean 1.033, sd 0.18, range [1, 2]"
+samples.csv,sample_id,Synthetic sample identifier: study_id plus a running number,,identifier/code,186,0,,,,,186 distinct (S001-1 … S180-1)
+samples.csv,study_id,Study the sample belongs to (links studies.csv),,identifier/code,186,0,,,,,180 distinct (S001 … S180)
+samples.csv,n_reported,Sample size reported by the study,count of n_unit,integer,186,0,243.00537634408602,250.45529346570555,35.0,1644.0,"mean 243.0, sd 250.5, range [35, 1,644]"
+samples.csv,n_unit,Unit of the reported sample size,firms / business units / firm-years,text,186,0,,,,,"3 distinct; most common: firms (144), business units (26), firm-years (16)"
+samples.csv,country,Country (or countries) where the sample was drawn,country name or 'multiple countries',text,186,0,,,,,"29 distinct; most common: USA (69), China (13), UK (11)"
+samples.csv,industry_description,Industry of the sample as described in the study,text,text,186,0,,,,,"21 distinct; most common: telecommunications equipment makers (17), manufacturing and service firms from several industries (14), listed firms from many two-digit SIC industries (13)"
+samples.csv,sector_reported,Sector as described in the study,manufacturing / services / manufacturing and services,text,186,0,,,,,"3 distinct; most common: manufacturing (114), services (45), manufacturing and services (27)"
+samples.csv,employees_mean,Mean number of employees of the sample firms; missing when not reported,employees,integer,186,98,2419.943181818182,2530.628895340047,50.0,12572.0,"mean 2,419.9, sd 2,530.6, range [50, 12,572]"
+samples.csv,size_note,Verbal description of firm size when no employee figure is given; empty if none,text,text,186,145,,,,,"4 distinct; most common: listed manufacturers with more than 1,000 employees (15), large corporations (top 1,000 by sales) (15), new technology ventures (6)"
+samples.csv,adv_sales_pct,Mean advertising expenditure as a percentage of sales; missing when not reported,percent of sales,float,186,113,2.2354794520547947,2.5006771533459413,0.39,16.85,"mean 2.235, sd 2.501, range [0.39, 16.85]"
+samples.csv,data_period,"Years covered by archival data, or year the survey was fielded",text,text,186,0,,,,,"80 distinct; most common: survey fielded 2005 (15), survey fielded 2003 (8), survey fielded 2006 (8)"
+effect_sizes.csv,es_id,Synthetic effect-size identifier,,identifier/code,1707,0,,,,,"1,707 distinct (E0001 … E1707)"
+effect_sizes.csv,study_id,Study (links studies.csv),,identifier/code,1707,0,,,,,180 distinct (S001 … S180)
+effect_sizes.csv,sample_id,Independent sample (links samples.csv),,identifier/code,1707,0,,,,,186 distinct (S001-1 … S180-1)
+effect_sizes.csv,var1_label,"First measure, labelled as in the study; when innovativeness is involved it is always var1",text,text,1707,0,,,,,"66 distinct; most common: patent applications (76), R&D spending relative to competitors (72), patent count (71)"
+effect_sizes.csv,var1_source,How var1 was measured,archival / survey scale (multi-item) / survey item (single item),text,1707,0,,,,,"3 distinct; most common: archival (923), survey scale (548), survey item (236)"
+effect_sizes.csv,var1_alpha,"Reliability (Cronbach's alpha) of var1 as reported; missing for archival measures, single items and scales whose alpha the study does not report",0-1,float,1707,1230,0.7869601677148846,0.07683733012548104,0.55,0.93,"mean 0.787, sd 0.077, range [0.55, 0.93]"
+effect_sizes.csv,var2_label,"Second measure, labelled as in the study",text,text,1707,0,,,,,"53 distinct; most common: firm age (years since founding) (129), product diversification (entropy index) (110), industry concentration (four-firm ratio) (105)"
+effect_sizes.csv,var2_source,How var2 was measured,archival / survey scale / survey item,text,1707,0,,,,,"3 distinct; most common: archival (892), survey scale (672), survey item (143)"
+effect_sizes.csv,var2_alpha,Reliability (Cronbach's alpha) of var2 as reported; missing as for var1_alpha,0-1,float,1707,1104,0.7969817578772803,0.06945094111305794,0.55,0.92,"mean 0.797, sd 0.069, range [0.55, 0.92]"
+effect_sizes.csv,measurement_order,Timing of the two measures in the study's design,same period / var1 measured first / var2 measured first,text,1707,0,,,,,"3 distinct; most common: same period (1427), var1 measured first (232), var2 measured first (48)"
+effect_sizes.csv,stat_type,Type of statistic reported,r / t / F / chi-square / standardized regression coefficient,text,1707,0,,,,,"5 distinct; most common: r (1583), t (63), F (24)"
+effect_sizes.csv,stat_value,"Value of the statistic as printed (r, t, F, chi-square or beta)",statistic,float,1707,0,0.7598330404217927,5.893098489637516,-3.17,162.59,"mean 0.76, sd 5.893, range [-3.17, 162.6]"
+effect_sizes.csv,stat_df1,Numerator degrees of freedom (F and chi-square); missing otherwise,df,constant,1707,1664,,,,,always 1
+effect_sizes.csv,stat_df2,Denominator / error degrees of freedom (t and F); missing otherwise,df,integer,1707,1620,277.81609195402297,336.31237309408857,33.0,1642.0,"mean 277.8, sd 336.3, range [33, 1,642]"
+effect_sizes.csv,direction,Direction of the association stated in the text for F and chi-square (which carry no sign); empty otherwise,positive / negative,text,1707,1664,,,,,"2 distinct; most common: positive (33), negative (10)"
+effect_sizes.csv,n,Sample size behind this statistic (can be below the sample's n_reported because of missing data),count of the sample's n_unit,integer,1707,0,269.8283538371412,315.4331831452063,32.0,1644.0,"mean 269.8, sd 315.4, range [32, 1,644]"
+effect_sizes.csv,source_location,Where in the primary study the statistic was found,text,text,1707,0,,,,,"5 distinct; most common: Table 3 (580), Table 2 (543), Table 4 (315)"
+double_coding.csv,study_id,Study (links studies.csv),,identifier/code,468,0,,,,,35 distinct (S002 … S174)
+double_coding.csv,unit,Whether the code describes a sample or an effect size,sample / effect,text,468,0,,,,,"2 distinct; most common: effect (324), sample (144)"
+double_coding.csv,unit_ref,sample_id (unit = sample) or es_id (unit = effect),,identifier/code,468,0,,,,,144 distinct (E0027 … S174-1)
+double_coding.csv,field,Coded field,region / tech_level / firm_size_class / sector / performance_construct / innovativeness_type / novelty,identifier/code,468,0,,,,,7 distinct (firm_size_class … tech_level)
+double_coding.csv,coder_1,Code assigned by the first coder,category,text,468,0,,,,,"20 distinct; most common: not specified (86), input (60), market position (39)"
+double_coding.csv,coder_2,Code assigned by the second coder,category,text,468,0,,,,,"20 distinct; most common: not specified (88), input (59), financial position (38)"
+double_coding.csv,consensus,Code agreed after discussion,category,text,468,0,,,,,"20 distinct; most common: not specified (93), input (60), financial position (39)"

@@ -1,0 +1,469 @@
+study_id,unit,unit_ref,field,coder_1,coder_2,consensus
+S002,effect,E0027,innovativeness_type,output,output,output
+S002,effect,E0027,novelty,not specified,not specified,not specified
+S002,effect,E0027,performance_construct,financial position,financial position,financial position
+S002,effect,E0044,innovativeness_type,input,input,input
+S002,effect,E0044,novelty,not specified,not specified,not specified
+S002,effect,E0044,performance_construct,financial position,financial position,financial position
+S002,sample,S002-1,firm_size_class,large,large,large
+S002,sample,S002-1,region,Western,Western,Western
+S002,sample,S002-1,sector,manufacturing,manufacturing,manufacturing
+S002,sample,S002-1,tech_level,high-tech,low-tech,high-tech
+S002,sample,S002-2,firm_size_class,large,large,large
+S002,sample,S002-2,region,non-Western,non-Western,non-Western
+S002,sample,S002-2,sector,manufacturing,manufacturing,manufacturing
+S002,sample,S002-2,tech_level,low-tech,low-tech,low-tech
+S004,effect,E0076,innovativeness_type,input,input,input
+S004,effect,E0076,novelty,not specified,not specified,not specified
+S004,effect,E0076,performance_construct,market position,market position,market position
+S004,effect,E0077,innovativeness_type,input,culture,input
+S004,effect,E0077,novelty,not specified,not specified,not specified
+S004,effect,E0077,performance_construct,firm value,firm value,firm value
+S004,sample,S004-1,firm_size_class,small,large,large
+S004,sample,S004-1,region,Western,Western,Western
+S004,sample,S004-1,sector,manufacturing,manufacturing,manufacturing
+S004,sample,S004-1,tech_level,low-tech,low-tech,low-tech
+S005,effect,E0078,innovativeness_type,output,output,output
+S005,effect,E0078,novelty,incremental,incremental,incremental
+S005,effect,E0078,performance_construct,financial position,financial position,financial position
+S005,effect,E0079,innovativeness_type,output,input,input
+S005,effect,E0079,novelty,not specified,not specified,not specified
+S005,effect,E0079,performance_construct,financial position,financial position,financial position
+S005,sample,S005-1,firm_size_class,small,small,small
+S005,sample,S005-1,region,non-Western,non-Western,non-Western
+S005,sample,S005-1,sector,manufacturing,manufacturing,manufacturing
+S005,sample,S005-1,tech_level,not codable,not codable,not codable
+S007,effect,E0106,innovativeness_type,output,output,output
+S007,effect,E0106,novelty,not specified,not specified,not specified
+S007,effect,E0106,performance_construct,financial position,financial position,financial position
+S007,sample,S007-1,firm_size_class,small,small,small
+S007,sample,S007-1,region,Western,Western,Western
+S007,sample,S007-1,sector,manufacturing,manufacturing,manufacturing
+S007,sample,S007-1,tech_level,not codable,not codable,not codable
+S018,effect,E0206,innovativeness_type,input,input,input
+S018,effect,E0206,novelty,incremental,not specified,not specified
+S018,effect,E0206,performance_construct,market position,market position,market position
+S018,effect,E0208,innovativeness_type,input,input,input
+S018,effect,E0208,novelty,not specified,not specified,not specified
+S018,effect,E0208,performance_construct,financial position,financial position,financial position
+S018,effect,E0210,innovativeness_type,input,input,input
+S018,effect,E0210,novelty,incremental,not specified,not specified
+S018,effect,E0210,performance_construct,market position,market position,market position
+S018,effect,E0213,innovativeness_type,input,input,input
+S018,effect,E0213,novelty,not specified,not specified,not specified
+S018,effect,E0213,performance_construct,firm value,firm value,firm value
+S018,effect,E0216,innovativeness_type,input,input,input
+S018,effect,E0216,novelty,not specified,not specified,not specified
+S018,effect,E0216,performance_construct,firm value,firm value,firm value
+S018,effect,E0228,innovativeness_type,input,input,input
+S018,effect,E0228,novelty,not specified,incremental,not specified
+S018,effect,E0228,performance_construct,firm value,firm value,firm value
+S018,effect,E0229,innovativeness_type,input,input,input
+S018,effect,E0229,novelty,not specified,not specified,not specified
+S018,effect,E0229,performance_construct,market position,financial position,financial position
+S018,effect,E0230,innovativeness_type,input,input,input
+S018,effect,E0230,novelty,not specified,not specified,not specified
+S018,effect,E0230,performance_construct,firm value,firm value,firm value
+S018,sample,S018-1,firm_size_class,large,large,large
+S018,sample,S018-1,region,Western,Western,Western
+S018,sample,S018-1,sector,manufacturing,manufacturing,manufacturing
+S018,sample,S018-1,tech_level,high-tech,high-tech,high-tech
+S021,effect,E0280,innovativeness_type,input,input,input
+S021,effect,E0280,novelty,not specified,not specified,not specified
+S021,effect,E0280,performance_construct,market position,market position,market position
+S021,sample,S021-1,firm_size_class,not reported,not reported,not reported
+S021,sample,S021-1,region,not codable,not codable,not codable
+S021,sample,S021-1,sector,manufacturing,manufacturing,manufacturing
+S021,sample,S021-1,tech_level,high-tech,high-tech,high-tech
+S022,effect,E0283,innovativeness_type,input,input,input
+S022,effect,E0283,novelty,not specified,not specified,not specified
+S022,effect,E0283,performance_construct,firm value,firm value,firm value
+S022,effect,E0284,innovativeness_type,input,input,input
+S022,effect,E0284,novelty,not specified,not specified,not specified
+S022,effect,E0284,performance_construct,market position,market position,market position
+S022,effect,E0287,innovativeness_type,input,input,input
+S022,effect,E0287,novelty,not specified,not specified,not specified
+S022,effect,E0287,performance_construct,firm value,firm value,firm value
+S022,effect,E0291,innovativeness_type,input,output,input
+S022,effect,E0291,novelty,not specified,not specified,not specified
+S022,effect,E0291,performance_construct,firm value,firm value,firm value
+S022,effect,E0293,innovativeness_type,input,input,input
+S022,effect,E0293,novelty,not specified,not specified,not specified
+S022,effect,E0293,performance_construct,financial position,financial position,financial position
+S022,effect,E0294,innovativeness_type,input,culture,input
+S022,effect,E0294,novelty,not specified,not specified,not specified
+S022,effect,E0294,performance_construct,market position,market position,market position
+S022,effect,E0300,innovativeness_type,input,input,input
+S022,effect,E0300,novelty,not specified,not specified,not specified
+S022,effect,E0300,performance_construct,firm value,firm value,firm value
+S022,effect,E0301,innovativeness_type,input,input,input
+S022,effect,E0301,novelty,radical,not specified,not specified
+S022,effect,E0301,performance_construct,financial position,financial position,financial position
+S022,effect,E0311,innovativeness_type,input,input,input
+S022,effect,E0311,novelty,not specified,not specified,not specified
+S022,effect,E0311,performance_construct,firm value,firm value,firm value
+S022,effect,E0312,innovativeness_type,input,input,input
+S022,effect,E0312,novelty,not specified,not specified,not specified
+S022,effect,E0312,performance_construct,market position,market position,market position
+S022,effect,E0314,innovativeness_type,input,input,input
+S022,effect,E0314,novelty,not specified,not specified,not specified
+S022,effect,E0314,performance_construct,financial position,financial position,financial position
+S022,effect,E0315,innovativeness_type,input,input,input
+S022,effect,E0315,novelty,not specified,incremental,not specified
+S022,effect,E0315,performance_construct,firm value,firm value,firm value
+S022,effect,E0318,innovativeness_type,input,output,input
+S022,effect,E0318,novelty,not specified,not specified,not specified
+S022,effect,E0318,performance_construct,market position,market position,market position
+S022,effect,E0328,innovativeness_type,input,input,input
+S022,effect,E0328,novelty,not specified,radical,not specified
+S022,effect,E0328,performance_construct,firm value,firm value,firm value
+S022,effect,E0342,innovativeness_type,input,input,input
+S022,effect,E0342,novelty,not specified,radical,not specified
+S022,effect,E0342,performance_construct,firm value,firm value,firm value
+S022,effect,E0343,innovativeness_type,input,input,input
+S022,effect,E0343,novelty,not specified,not specified,not specified
+S022,effect,E0343,performance_construct,market position,market position,market position
+S022,effect,E0345,innovativeness_type,input,input,input
+S022,effect,E0345,novelty,not specified,not specified,not specified
+S022,effect,E0345,performance_construct,firm value,firm value,firm value
+S022,effect,E0347,innovativeness_type,input,input,input
+S022,effect,E0347,novelty,not specified,not specified,not specified
+S022,effect,E0347,performance_construct,market position,market position,market position
+S022,sample,S022-1,firm_size_class,large,large,large
+S022,sample,S022-1,region,Western,Western,Western
+S022,sample,S022-1,sector,manufacturing,manufacturing,manufacturing
+S022,sample,S022-1,tech_level,high-tech,low-tech,high-tech
+S025,effect,E0367,innovativeness_type,culture,output,output
+S025,effect,E0367,novelty,not specified,not specified,not specified
+S025,effect,E0367,performance_construct,market position,market position,market position
+S025,effect,E0380,innovativeness_type,output,output,output
+S025,effect,E0380,novelty,radical,not specified,not specified
+S025,effect,E0380,performance_construct,market position,market position,market position
+S025,sample,S025-1,firm_size_class,large,small,large
+S025,sample,S025-1,region,Western,Western,Western
+S025,sample,S025-1,sector,mixed,mixed,mixed
+S025,sample,S025-1,tech_level,not codable,not codable,not codable
+S028,effect,E0386,innovativeness_type,output,output,output
+S028,effect,E0386,novelty,not specified,not specified,not specified
+S028,effect,E0386,performance_construct,firm value,firm value,firm value
+S028,sample,S028-1,firm_size_class,large,large,large
+S028,sample,S028-1,region,Western,Western,Western
+S028,sample,S028-1,sector,services,services,services
+S028,sample,S028-1,tech_level,not codable,high-tech,not codable
+S030,effect,E0389,innovativeness_type,culture,culture,culture
+S030,effect,E0389,novelty,radical,not specified,not specified
+S030,effect,E0389,performance_construct,market position,market position,market position
+S030,effect,E0390,innovativeness_type,culture,output,output
+S030,effect,E0390,novelty,not specified,not specified,not specified
+S030,effect,E0390,performance_construct,market position,market position,market position
+S030,effect,E0392,innovativeness_type,culture,culture,culture
+S030,effect,E0392,novelty,not specified,not specified,not specified
+S030,effect,E0392,performance_construct,financial position,financial position,financial position
+S030,effect,E0394,innovativeness_type,output,output,output
+S030,effect,E0394,novelty,not specified,incremental,not specified
+S030,effect,E0394,performance_construct,financial position,financial position,financial position
+S030,effect,E0395,innovativeness_type,culture,culture,culture
+S030,effect,E0395,novelty,not specified,not specified,not specified
+S030,effect,E0395,performance_construct,market position,market position,market position
+S030,effect,E0397,innovativeness_type,culture,culture,culture
+S030,effect,E0397,novelty,not specified,not specified,not specified
+S030,effect,E0397,performance_construct,financial position,financial position,financial position
+S030,sample,S030-1,firm_size_class,large,large,large
+S030,sample,S030-1,region,non-Western,non-Western,non-Western
+S030,sample,S030-1,sector,manufacturing,manufacturing,manufacturing
+S030,sample,S030-1,tech_level,high-tech,high-tech,high-tech
+S032,effect,E0407,innovativeness_type,output,output,output
+S032,effect,E0407,novelty,not specified,not specified,not specified
+S032,effect,E0407,performance_construct,market position,market position,market position
+S032,effect,E0408,innovativeness_type,culture,culture,culture
+S032,effect,E0408,novelty,not specified,not specified,not specified
+S032,effect,E0408,performance_construct,market position,market position,market position
+S032,sample,S032-1,firm_size_class,small,small,small
+S032,sample,S032-1,region,Western,Western,Western
+S032,sample,S032-1,sector,services,services,services
+S032,sample,S032-1,tech_level,high-tech,high-tech,low-tech
+S033,effect,E0415,innovativeness_type,culture,culture,culture
+S033,effect,E0415,novelty,not specified,not specified,not specified
+S033,effect,E0415,performance_construct,market position,market position,market position
+S033,effect,E0416,innovativeness_type,culture,culture,culture
+S033,effect,E0416,novelty,not specified,not specified,not specified
+S033,effect,E0416,performance_construct,market position,market position,market position
+S033,sample,S033-1,firm_size_class,not reported,not reported,not reported
+S033,sample,S033-1,region,Western,Western,Western
+S033,sample,S033-1,sector,services,services,services
+S033,sample,S033-1,tech_level,low-tech,low-tech,low-tech
+S042,effect,E0487,innovativeness_type,output,output,output
+S042,effect,E0487,novelty,incremental,not specified,incremental
+S042,effect,E0487,performance_construct,firm value,firm value,firm value
+S042,effect,E0491,innovativeness_type,output,output,output
+S042,effect,E0491,novelty,incremental,incremental,incremental
+S042,effect,E0491,performance_construct,market position,market position,market position
+S042,effect,E0505,innovativeness_type,output,output,output
+S042,effect,E0505,novelty,incremental,incremental,incremental
+S042,effect,E0505,performance_construct,financial position,financial position,financial position
+S042,effect,E0508,innovativeness_type,output,input,output
+S042,effect,E0508,novelty,incremental,not specified,incremental
+S042,effect,E0508,performance_construct,market position,market position,market position
+S042,sample,S042-1,firm_size_class,large,not reported,large
+S042,sample,S042-1,region,Western,Western,Western
+S042,sample,S042-1,sector,mixed,manufacturing,manufacturing
+S042,sample,S042-1,tech_level,low-tech,high-tech,low-tech
+S043,effect,E0517,innovativeness_type,output,output,output
+S043,effect,E0517,novelty,not specified,not specified,not specified
+S043,effect,E0517,performance_construct,market position,market position,market position
+S043,effect,E0518,innovativeness_type,output,output,output
+S043,effect,E0518,novelty,not specified,not specified,not specified
+S043,effect,E0518,performance_construct,financial position,financial position,financial position
+S043,effect,E0523,innovativeness_type,input,input,input
+S043,effect,E0523,novelty,not specified,not specified,not specified
+S043,effect,E0523,performance_construct,financial position,financial position,financial position
+S043,effect,E0529,innovativeness_type,input,input,input
+S043,effect,E0529,novelty,not specified,not specified,not specified
+S043,effect,E0529,performance_construct,market position,firm value,market position
+S043,sample,S043-1,firm_size_class,large,small,large
+S043,sample,S043-1,region,Western,Western,Western
+S043,sample,S043-1,sector,services,services,services
+S043,sample,S043-1,tech_level,low-tech,low-tech,low-tech
+S049,effect,E0577,innovativeness_type,input,input,input
+S049,effect,E0577,novelty,not specified,not specified,not specified
+S049,effect,E0577,performance_construct,market position,market position,market position
+S049,sample,S049-1,firm_size_class,large,small,large
+S049,sample,S049-1,region,not codable,Western,Western
+S049,sample,S049-1,sector,manufacturing,manufacturing,manufacturing
+S049,sample,S049-1,tech_level,high-tech,high-tech,high-tech
+S053,effect,E0585,innovativeness_type,culture,output,culture
+S053,effect,E0585,novelty,incremental,not specified,not specified
+S053,effect,E0585,performance_construct,financial position,financial position,financial position
+S053,sample,S053-1,firm_size_class,small,small,small
+S053,sample,S053-1,region,Western,Western,Western
+S053,sample,S053-1,sector,services,services,services
+S053,sample,S053-1,tech_level,low-tech,not codable,low-tech
+S054,effect,E0589,innovativeness_type,input,input,input
+S054,effect,E0589,novelty,not specified,incremental,not specified
+S054,effect,E0589,performance_construct,firm value,firm value,firm value
+S054,effect,E0594,innovativeness_type,output,output,output
+S054,effect,E0594,novelty,not specified,radical,not specified
+S054,effect,E0594,performance_construct,firm value,firm value,firm value
+S054,effect,E0600,innovativeness_type,output,output,output
+S054,effect,E0600,novelty,not specified,not specified,not specified
+S054,effect,E0600,performance_construct,market position,market position,market position
+S054,effect,E0604,innovativeness_type,input,input,input
+S054,effect,E0604,novelty,not specified,not specified,not specified
+S054,effect,E0604,performance_construct,market position,market position,market position
+S054,sample,S054-1,firm_size_class,large,large,large
+S054,sample,S054-1,region,Western,Western,Western
+S054,sample,S054-1,sector,manufacturing,manufacturing,manufacturing
+S054,sample,S054-1,tech_level,high-tech,high-tech,high-tech
+S055,effect,E0606,innovativeness_type,input,input,input
+S055,effect,E0606,novelty,not specified,not specified,not specified
+S055,effect,E0606,performance_construct,firm value,firm value,firm value
+S055,sample,S055-1,firm_size_class,small,small,small
+S055,sample,S055-1,region,Western,Western,Western
+S055,sample,S055-1,sector,services,services,services
+S055,sample,S055-1,tech_level,not codable,high-tech,not codable
+S059,effect,E0624,innovativeness_type,input,input,input
+S059,effect,E0624,novelty,not specified,not specified,not specified
+S059,effect,E0624,performance_construct,firm value,firm value,firm value
+S059,effect,E0625,innovativeness_type,input,input,input
+S059,effect,E0625,novelty,not specified,not specified,not specified
+S059,effect,E0625,performance_construct,firm value,firm value,firm value
+S059,sample,S059-1,firm_size_class,not reported,not reported,not reported
+S059,sample,S059-1,region,Western,Western,Western
+S059,sample,S059-1,sector,manufacturing,manufacturing,manufacturing
+S059,sample,S059-1,tech_level,high-tech,high-tech,high-tech
+S060,effect,E0627,innovativeness_type,culture,culture,culture
+S060,effect,E0627,novelty,not specified,not specified,not specified
+S060,effect,E0627,performance_construct,financial position,financial position,financial position
+S060,effect,E0634,innovativeness_type,output,output,output
+S060,effect,E0634,novelty,radical,radical,radical
+S060,effect,E0634,performance_construct,financial position,financial position,financial position
+S060,sample,S060-1,firm_size_class,large,large,large
+S060,sample,S060-1,region,Western,Western,Western
+S060,sample,S060-1,sector,manufacturing,manufacturing,manufacturing
+S060,sample,S060-1,tech_level,not codable,not codable,not codable
+S062,effect,E0642,innovativeness_type,culture,culture,culture
+S062,effect,E0642,novelty,not specified,not specified,not specified
+S062,effect,E0642,performance_construct,financial position,financial position,financial position
+S062,effect,E0652,innovativeness_type,culture,culture,culture
+S062,effect,E0652,novelty,not specified,not specified,not specified
+S062,effect,E0652,performance_construct,financial position,financial position,financial position
+S062,effect,E0659,innovativeness_type,culture,culture,culture
+S062,effect,E0659,novelty,not specified,not specified,not specified
+S062,effect,E0659,performance_construct,financial position,financial position,financial position
+S062,effect,E0666,innovativeness_type,culture,culture,culture
+S062,effect,E0666,novelty,not specified,not specified,not specified
+S062,effect,E0666,performance_construct,firm value,firm value,firm value
+S062,effect,E0668,innovativeness_type,culture,culture,culture
+S062,effect,E0668,novelty,not specified,not specified,not specified
+S062,effect,E0668,performance_construct,market position,market position,market position
+S062,sample,S062-1,firm_size_class,not reported,large,large
+S062,sample,S062-1,region,Western,Western,Western
+S062,sample,S062-1,sector,manufacturing,manufacturing,manufacturing
+S062,sample,S062-1,tech_level,high-tech,high-tech,high-tech
+S065,effect,E0685,innovativeness_type,input,input,input
+S065,effect,E0685,novelty,not specified,not specified,not specified
+S065,effect,E0685,performance_construct,firm value,firm value,firm value
+S065,effect,E0688,innovativeness_type,input,input,input
+S065,effect,E0688,novelty,not specified,not specified,not specified
+S065,effect,E0688,performance_construct,financial position,financial position,financial position
+S065,effect,E0689,innovativeness_type,input,input,input
+S065,effect,E0689,novelty,not specified,not specified,not specified
+S065,effect,E0689,performance_construct,firm value,firm value,firm value
+S065,effect,E0693,innovativeness_type,input,input,input
+S065,effect,E0693,novelty,incremental,not specified,not specified
+S065,effect,E0693,performance_construct,market position,market position,market position
+S065,effect,E0694,innovativeness_type,input,input,input
+S065,effect,E0694,novelty,not specified,not specified,not specified
+S065,effect,E0694,performance_construct,market position,market position,market position
+S065,effect,E0695,innovativeness_type,input,input,input
+S065,effect,E0695,novelty,not specified,not specified,not specified
+S065,effect,E0695,performance_construct,financial position,financial position,financial position
+S065,effect,E0696,innovativeness_type,input,input,input
+S065,effect,E0696,novelty,not specified,not specified,not specified
+S065,effect,E0696,performance_construct,firm value,firm value,firm value
+S065,effect,E0703,innovativeness_type,input,input,input
+S065,effect,E0703,novelty,not specified,not specified,not specified
+S065,effect,E0703,performance_construct,market position,market position,market position
+S065,effect,E0704,innovativeness_type,input,input,input
+S065,effect,E0704,novelty,not specified,not specified,not specified
+S065,effect,E0704,performance_construct,financial position,financial position,financial position
+S065,effect,E0705,innovativeness_type,input,output,input
+S065,effect,E0705,novelty,not specified,not specified,not specified
+S065,effect,E0705,performance_construct,firm value,firm value,firm value
+S065,effect,E0710,innovativeness_type,input,input,input
+S065,effect,E0710,novelty,not specified,not specified,not specified
+S065,effect,E0710,performance_construct,financial position,financial position,financial position
+S065,effect,E0713,innovativeness_type,input,input,input
+S065,effect,E0713,novelty,not specified,not specified,not specified
+S065,effect,E0713,performance_construct,market position,market position,market position
+S065,sample,S065-1,firm_size_class,large,large,large
+S065,sample,S065-1,region,Western,Western,Western
+S065,sample,S065-1,sector,services,services,services
+S065,sample,S065-1,tech_level,low-tech,low-tech,low-tech
+S067,effect,E0739,innovativeness_type,output,output,output
+S067,effect,E0739,novelty,incremental,incremental,incremental
+S067,effect,E0739,performance_construct,financial position,financial position,financial position
+S067,effect,E0743,innovativeness_type,output,output,output
+S067,effect,E0743,novelty,not specified,not specified,not specified
+S067,effect,E0743,performance_construct,financial position,financial position,financial position
+S067,sample,S067-1,firm_size_class,not reported,not reported,not reported
+S067,sample,S067-1,region,Western,Western,Western
+S067,sample,S067-1,sector,manufacturing,manufacturing,manufacturing
+S067,sample,S067-1,tech_level,high-tech,high-tech,high-tech
+S089,effect,E0826,innovativeness_type,input,input,input
+S089,effect,E0826,novelty,not specified,not specified,not specified
+S089,effect,E0826,performance_construct,firm value,firm value,firm value
+S089,effect,E0831,innovativeness_type,output,output,output
+S089,effect,E0831,novelty,radical,radical,radical
+S089,effect,E0831,performance_construct,firm value,firm value,firm value
+S089,effect,E0837,innovativeness_type,input,input,input
+S089,effect,E0837,novelty,not specified,not specified,not specified
+S089,effect,E0837,performance_construct,firm value,firm value,firm value
+S089,sample,S089-1,firm_size_class,large,large,large
+S089,sample,S089-1,region,Western,Western,Western
+S089,sample,S089-1,sector,mixed,manufacturing,manufacturing
+S089,sample,S089-1,tech_level,high-tech,high-tech,high-tech
+S091,effect,E0848,innovativeness_type,input,input,input
+S091,effect,E0848,novelty,not specified,not specified,not specified
+S091,effect,E0848,performance_construct,firm value,firm value,firm value
+S091,sample,S091-1,firm_size_class,not reported,not reported,not reported
+S091,sample,S091-1,region,Western,Western,Western
+S091,sample,S091-1,sector,mixed,mixed,mixed
+S091,sample,S091-1,tech_level,not codable,not codable,not codable
+S104,effect,E0962,innovativeness_type,input,input,input
+S104,effect,E0962,novelty,not specified,not specified,not specified
+S104,effect,E0962,performance_construct,market position,market position,market position
+S104,effect,E0963,innovativeness_type,output,output,output
+S104,effect,E0963,novelty,radical,radical,radical
+S104,effect,E0963,performance_construct,market position,market position,market position
+S104,sample,S104-1,firm_size_class,large,large,large
+S104,sample,S104-1,region,Western,Western,Western
+S104,sample,S104-1,sector,manufacturing,manufacturing,manufacturing
+S104,sample,S104-1,tech_level,high-tech,high-tech,high-tech
+S116,effect,E1056,innovativeness_type,output,output,output
+S116,effect,E1056,novelty,radical,radical,radical
+S116,effect,E1056,performance_construct,financial position,financial position,financial position
+S116,effect,E1057,innovativeness_type,output,output,output
+S116,effect,E1057,novelty,not specified,not specified,not specified
+S116,effect,E1057,performance_construct,financial position,firm value,financial position
+S116,sample,S116-1,firm_size_class,large,large,large
+S116,sample,S116-1,region,Western,Western,Western
+S116,sample,S116-1,sector,mixed,mixed,mixed
+S116,sample,S116-1,tech_level,not codable,not codable,not codable
+S120,effect,E1090,innovativeness_type,output,input,output
+S120,effect,E1090,novelty,radical,radical,radical
+S120,effect,E1090,performance_construct,financial position,financial position,financial position
+S120,sample,S120-1,firm_size_class,large,large,large
+S120,sample,S120-1,region,non-Western,non-Western,non-Western
+S120,sample,S120-1,sector,services,mixed,services
+S120,sample,S120-1,tech_level,not codable,low-tech,not codable
+S127,effect,E1173,innovativeness_type,output,output,output
+S127,effect,E1173,novelty,not specified,not specified,not specified
+S127,effect,E1173,performance_construct,financial position,financial position,financial position
+S127,sample,S127-1,firm_size_class,large,large,large
+S127,sample,S127-1,region,Western,Western,Western
+S127,sample,S127-1,sector,services,manufacturing,manufacturing
+S127,sample,S127-1,tech_level,low-tech,not codable,low-tech
+S148,effect,E1364,innovativeness_type,input,input,input
+S148,effect,E1364,novelty,not specified,not specified,not specified
+S148,effect,E1364,performance_construct,firm value,firm value,firm value
+S148,effect,E1372,innovativeness_type,input,input,input
+S148,effect,E1372,novelty,not specified,not specified,not specified
+S148,effect,E1372,performance_construct,financial position,financial position,financial position
+S148,effect,E1377,innovativeness_type,input,input,input
+S148,effect,E1377,novelty,not specified,not specified,not specified
+S148,effect,E1377,performance_construct,financial position,financial position,financial position
+S148,sample,S148-1,firm_size_class,large,large,large
+S148,sample,S148-1,region,Western,Western,Western
+S148,sample,S148-1,sector,manufacturing,manufacturing,manufacturing
+S148,sample,S148-1,tech_level,not codable,not codable,not codable
+S168,effect,E1556,innovativeness_type,input,output,output
+S168,effect,E1556,novelty,radical,radical,radical
+S168,effect,E1556,performance_construct,market position,market position,market position
+S168,effect,E1557,innovativeness_type,output,output,output
+S168,effect,E1557,novelty,radical,radical,radical
+S168,effect,E1557,performance_construct,market position,market position,market position
+S168,effect,E1558,innovativeness_type,culture,input,culture
+S168,effect,E1558,novelty,not specified,not specified,not specified
+S168,effect,E1558,performance_construct,market position,market position,market position
+S168,effect,E1559,innovativeness_type,culture,culture,culture
+S168,effect,E1559,novelty,not specified,not specified,not specified
+S168,effect,E1559,performance_construct,market position,market position,market position
+S168,sample,S168-1,firm_size_class,small,small,small
+S168,sample,S168-1,region,Western,Western,Western
+S168,sample,S168-1,sector,manufacturing,manufacturing,manufacturing
+S168,sample,S168-1,tech_level,high-tech,high-tech,high-tech
+S169,effect,E1560,innovativeness_type,input,input,input
+S169,effect,E1560,novelty,not specified,not specified,not specified
+S169,effect,E1560,performance_construct,financial position,financial position,financial position
+S169,sample,S169-1,firm_size_class,large,large,large
+S169,sample,S169-1,region,not codable,not codable,not codable
+S169,sample,S169-1,sector,manufacturing,manufacturing,manufacturing
+S169,sample,S169-1,tech_level,high-tech,high-tech,high-tech
+S171,effect,E1572,innovativeness_type,output,output,output
+S171,effect,E1572,novelty,radical,radical,radical
+S171,effect,E1572,performance_construct,financial position,financial position,financial position
+S171,effect,E1581,innovativeness_type,input,input,input
+S171,effect,E1581,novelty,not specified,not specified,not specified
+S171,effect,E1581,performance_construct,financial position,financial position,financial position
+S171,sample,S171-1,firm_size_class,large,large,large
+S171,sample,S171-1,region,Western,Western,Western
+S171,sample,S171-1,sector,mixed,mixed,mixed
+S171,sample,S171-1,tech_level,not codable,not codable,not codable
+S172,effect,E1585,innovativeness_type,culture,output,culture
+S172,effect,E1585,novelty,not specified,not specified,not specified
+S172,effect,E1585,performance_construct,financial position,financial position,financial position
+S172,effect,E1586,innovativeness_type,culture,culture,culture
+S172,effect,E1586,novelty,not specified,not specified,not specified
+S172,effect,E1586,performance_construct,financial position,financial position,financial position
+S172,sample,S172-1,firm_size_class,small,small,small
+S172,sample,S172-1,region,Western,Western,Western
+S172,sample,S172-1,sector,manufacturing,manufacturing,manufacturing
+S172,sample,S172-1,tech_level,high-tech,high-tech,high-tech
+S174,effect,E1613,innovativeness_type,output,input,output
+S174,effect,E1613,novelty,radical,radical,radical
+S174,effect,E1613,performance_construct,market position,market position,market position
+S174,sample,S174-1,firm_size_class,not reported,not reported,not reported
+S174,sample,S174-1,region,Western,Western,Western
+S174,sample,S174-1,sector,manufacturing,manufacturing,manufacturing
+S174,sample,S174-1,tech_level,not codable,not codable,not codable

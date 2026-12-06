@@ -1,0 +1,201 @@
+form_id,sbu_id,date_received,form_version,entry_note,resp_position,rpi_1,rpi_2,rpi_3_count,rpi_4_salescat,no_radical_in_industry,radical_innovation_named,preceding_technology_named,sbu_in_preceding_tech,wtc_1,wtc_2,wtc_3,wtc_4,wtc_5,wtc_6,wtc_7,wtc_8,si_1,si_2,si_3,si_4,si_5,si_6,si_7,si_8,si_9,si_10,si_11,ia_1,ia_2,ia_3,ia_4,ic_1,ic_2,pci_1,pci_2,pci_3,pci_4,pci_5,fmf_1,fmf_2,fmf_3,fmf_4,corp_employees_cat,sbu_employees,sbu_sales_musd
+F0001,SBU0136,1997-02-13,original,,Vice president,6,3,2,3,0,RAID storage,SLED disk drives,1,5,6,1,7,3,3,4,5,1,1,5,3,1,1,3,2,4,2,1,5,4,6,7,3,4,4,,2,2,2,2,4,4,5,1,73,13.9
+F0002,SBU0139,1997-02-13,original,pages 2-6 left blank,Director,1,1,2,2,0,ATM switching,TDM circuit switching,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F0003,SBU0297,1997-02-13,original,,Other,3,6,1,4,0,LCD flat-panel displays,CRT monitors,1,3,4,2,3,3,4,4,4,4,6,4,4,2,3,1,6,4,5,7,2,2,5,5,5,5,3,4,1,1,3,5,1,4,5,1,23,4.5
+F0004,SBU0366,1997-02-13,original,,Director,4,3,0,2,0,digital image sensors,film-based imaging,1,3,4,3,4,5,5,5,2,6,6,5,4,4,6,2,3,7,7,7,4,4,3,3,3,7,3,3,3,2,2,4,3,2,6,4,220,
+F0005,SBU0399,1997-02-13,original,,Vice president,2,3,0,5,0,flat panel LCD monitor,cathode ray tube display,1,2,7,3,4,4,6,6,2,6,7,7,7,6,2,4,7,7,7,7,2,1,1,2,5,2,5,4,4,3,4,7,6,2,7,4,630,179.3
+F0006,SBU0486,1997-02-13,original,,Director,4,5,0,4,0,RAID storage,single large disk drives,1,5,4,4,4,4,4,4,3,7,6,7,7,7,5,7,7,7,7,7,5,5,6,7,6,3,5,5,3,3,2,7,5,4,5,2,340,72.6
+F0007,SBU0009,1997-02-14,original,,Other,5,5,0,5,0,USB peripherals,serial and parallel ports,1,4,5,3,5,4,3,3,6,3,1,5,4,2,3,2,3,7,3,5,3,4,5,4,6,3,4,5,6,4,3,4,5,2,5,3,390,54.6
+F0008,SBU0010,1997-02-14,original,,Vice president,3,3,1,6,0,wavelength division multiplexing,single-wavelength transmission,1,3,5,3,5,6,6,4,4,6,7,2,7,7,7,7,6,6,7,5,6,6,7,6,2,5,4,4,3,5,5,5,3,4,7,3,100,34.9
+F0009,SBU0051,1997-02-14,original,,Vice president,5,4,1,6,0,wavelength division multiplexing,single-wavelength transmission,1,3,4,6,1,4,2,2,6,5,7,6,5,5,4,5,5,3,7,5,5,7,6,5,3,4,3,4,4,4,2,5,5,4,5,3,310,32.7
+F0010,SBU0073,1997-02-14,original,,Director,3,4,0,3,0,flat panel LCD monitor,CRT monitors,1,5,4,4,5,2,4,6,5,4,1,4,6,4,5,1,3,1,2,7,6,6,4,5,3,5,5,7,6,5,6,4,4,1,3,4,660,
+F0011,SBU0098,1997-02-14,original,,President / CEO / general manager,2,4,2,1,0,SONET/SDH transport,asynchronous (DS3) multiplexing,1,4,6,3,4,3,4,3,4,4,3,3,6,3,1,1,5,1,3,3,5,3,4,5,5,1,5,6,5,6,5,5,4,1,7,4,110,27.2
+F0012,SBU0126,1997-02-14,original,,Vice president,5,3,5,4,0,RAID disk arrays,single large disk drives,2,3,5,4,4,2,5,5,3,7,7,,6,6,7,7,6,7,7,7,1,4,1,1,5,4,6,3,2,4,2,5,3,6,3,2,240,71.1
+F0013,SBU0258,1997-02-14,original,,Vice president,3,4,3,2,0,LCD flat-panel displays,cathode ray tube display,1,2,1,6,3,7,3,2,4,7,7,7,7,7,7,7,6,7,6,7,4,4,1,4,3,6,3,4,5,4,5,4,4,2,6,3,670,398.5
+F0014,SBU0286,1997-02-14,original,,Vice president,5,5,2,1,0,fiber Bragg gratings,dielectric thin film filters,2,5,4,5,4,4,4,7,3,7,7,7,6,7,7,7,7,7,7,6,3,2,3,3,6,4,1,2,1,3,1,3,4,5,5,1,16,2.9
+F0015,SBU0299,1997-02-14,original,,Vice president,3,3,2,2,0,EDFA,opto-electronic repeaters,2,4,7,1,4,,5,6,2,7,7,7,7,7,7,7,6,7,7,7,7,7,7,7,1,7,3,3,2,2,4,5,2,4,4,4,170,32.6
+F0016,SBU0012,1997-02-15,original,,Vice president,3,3,2,3,0,flash card storage,floppy diskettes,1,3,1,3,4,5,3,4,3,7,7,6,7,7,7,7,7,5,7,7,6,6,3,2,4,5,3,3,1,4,4,3,6,5,4,4,2300,268.6
+F0017,SBU0039,1997-02-15,original,,Vice president,5,5,2,3,0,flash card storage,floppy disk,2,2,3,4,3,3,4,4,4,7,6,7,6,6,7,6,6,7,5,6,7,6,7,6,3,5,2,5,4,2,6,3,3,5,,2,84,20.7
+F0018,SBU0118,1997-02-15,original,,Manager,5,5,1,3,0,wavelength division multiplexing,single channel systems,2,6,4,3,4,2,5,5,3,5,6,6,7,6,7,6,6,6,5,7,7,5,6,5,3,6,3,2,4,3,5,3,1,6,3,3,930,106.2
+F0019,SBU0148,1997-02-15,original,,Vice president,7,6,2,3,0,flat panel LCD monitor,CRT monitors,2,3,5,4,5,3,4,4,5,7,7,7,7,7,7,7,7,7,7,7,5,6,7,6,4,5,4,4,2,4,1,4,4,4,1,3,380,45.4
+F0020,SBU0161,1997-02-15,original,,Director,5,5,2,6,0,erbium-doped fiber amplifier,electronic regenerators,1,3,4,4,3,3,5,3,4,5,5,7,3,3,3,6,7,2,6,6,4,6,4,6,4,6,4,5,4,4,4,2,3,3,4,1,19,3.7
+F0021,SBU0271,1997-02-15,original,,Vice president,6,6,1,5,0,digital image sensors,photographic film,2,1,2,6,3,6,2,3,5,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,3,1,2,2,2,3,1,1,7,2,1,45,7.6
+F0022,SBU0278,1997-02-15,original,,Manager,2,6,3,2,0,LCD flat-panel displays,cathode ray tube display,2,4,4,5,5,3,4,6,4,7,7,7,7,7,7,7,,7,6,7,1,1,3,1,5,5,5,5,7,4,6,4,5,4,5,1,17,
+F0023,SBU0292,1997-02-15,original,,Director,5,4,0,4,0,FBG filters,thin-film filters,1,5,3,4,4,3,2,3,5,6,2,7,7,3,3,7,5,5,5,3,4,4,6,6,2,6,3,4,4,3,1,3,4,7,2,3,540,59.2
+F0024,SBU0296,1997-02-15,original,,Vice president,2,4,1,4,0,EDFA,opto-electronic repeaters,1,4,4,3,5,1,6,3,1,3,2,5,5,7,7,4,4,6,4,5,2,4,6,3,5,2,5,6,7,2,4,4,3,3,4,3,240,71.8
+F0025,SBU0350,1997-02-15,original,,Vice president,5,6,1,2,0,universal serial bus devices,RS-232 ports,2,3,2,2,5,4,6,2,4,7,7,7,7,7,7,6,7,7,7,7,5,7,4,5,6,4,3,2,1,4,4,6,5,3,7,3,160,39.0
+F0026,SBU0383,1997-02-15,original,,Director,7,7,5,6,0,vertical cavity surface emitting lasers,edge-emitting lasers,1,1,3,5,4,7,1,4,4,7,7,6,7,6,7,7,6,7,7,7,6,1,4,3,5,2,1,2,4,2,2,2,3,7,1,4,3200,982.4
+F0027,SBU0421,1997-02-15,original,,Director,5,3,3,6,0,vertical cavity surface emitting lasers,edge emitting laser diodes,1,5,5,4,4,4,6,3,3,1,1,1,2,1,1,1,2,1,1,5,3,4,3,1,4,2,1,1,1,2,2,4,4,3,5,4,1700,243.8
+F0028,SBU0461,1997-02-15,original,,Manager,7,7,2,1,1,wavelength division multiplexing,single-wavelength transmission,2,6,4,6,4,5,1,3,5,7,6,6,7,7,7,6,6,7,7,7,5,5,4,5,3,6,2,3,3,2,1,3,3,4,3,1,15,2.1
+F0029,SBU0017,1997-02-16,original,,President / CEO / general manager,7,7,3,6,0,LCD flat-panel displays,cathode ray tube display,1,4,3,4,2,4,3,2,7,6,7,3,1,1,2,2,5,3,4,1,7,6,7,4,5,6,1,2,1,2,1,3,4,4,2,4,3450,749.7
+F0030,SBU0020,1997-02-16,original,,Director,3,1,0,5,0,DSL,analog voiceband modems,2,4,5,5,5,4,5,2,2,6,6,6,7,6,6,7,7,6,5,7,5,4,4,4,4,4,2,3,2,3,2,5,4,5,5,1,21,
+F0031,SBU0028,1997-02-16,original,,Director,5,6,3,6,0,RAID storage,single large disk drives,1,3,5,7,3,3,2,2,3,7,7,6,6,7,7,7,7,6,7,7,6,7,5,4,4,5,2,1,1,1,1,2,3,7,4,1,8,1.3
+F0032,SBU0037,1997-02-16,original,,Director,6,5,2,3,0,digital image sensors,photographic film,2,4,4,3,2,5,4,2,5,5,7,7,6,7,6,7,7,6,7,7,5,4,3,5,2,7,5,4,2,4,3,2,3,3,4,1,87,13.7
+F0033,SBU0042,1997-02-16,original,,Vice president,3,3,0,3,0,voice over IP gateways,PBX,1,5,6,4,4,4,3,5,2,1,1,1,1,1,1,1,1,1,1,1,5,7,3,4,3,7,1,3,4,4,3,3,7,2,4,1,42,3.9
+F0034,SBU0135,1997-02-16,original,,President / CEO / general manager,2,3,2,3,0,SONET/SDH transport,asynchronous multiplexers,1,5,5,4,6,2,5,5,1,2,4,5,3,4,1,5,7,7,3,6,4,4,4,4,4,2,5,2,2,3,3,5,5,3,4,2,180,36.5
+F0035,SBU0164,1997-02-16,original,,Vice president,4,4,0,3,0,digital cellular handsets,analog cellular handsets,2,3,4,3,4,3,6,4,2,7,7,7,7,7,7,7,7,7,7,7,3,6,5,5,5,3,1,2,3,4,6,5,7,2,6,1,41,5.1
+F0036,SBU0189,1997-02-16,original,,Manager,5,7,3,6,0,fiber Bragg gratings,thin-film filters,1,3,3,7,2,6,1,1,5,4,7,7,7,6,5,7,7,5,7,7,7,6,7,7,4,4,2,2,1,1,2,5,3,4,4,2,74,29.8
+F0037,SBU0226,1997-02-16,original,,Director,7,6,2,6,0,RAID disk arrays,SLED disk drives,1,1,1,5,3,5,4,3,7,1,2,4,6,4,3,6,5,2,4,6,5,7,4,4,3,5,1,1,1,1,1,4,1,4,5,3,260,39.4
+F0038,SBU0404,1997-02-16,original,,Director,2,3,1,1,0,universal serial bus devices,serial and parallel ports,2,4,4,2,5,5,3,4,6,6,7,7,5,6,6,6,7,5,7,7,3,2,4,6,3,5,5,3,6,4,2,3,5,5,4,1,10,2.5
+F0039,SBU0485,1997-02-16,original,,Director,6,6,3,6,0,USB peripherals,serial and parallel ports,2,4,3,5,3,5,4,4,5,7,7,6,7,6,7,6,6,7,7,7,3,3,4,4,,4,3,1,3,4,3,2,3,4,2,1,11,1.8
+F0040,SBU0036,1997-02-17,original,,Other,4,3,1,2,0,ATM switches,TDM circuit switching,1,4,5,5,4,3,3,5,1,4,4,5,5,3,1,1,7,3,4,5,4,3,3,7,6,4,4,2,4,5,5,3,3,4,5,4,1400,244.1
+F0041,SBU0062,1997-02-17,original,,Director,7,4,1,6,0,ATM switching,TDM circuit switching,2,4,4,4,4,5,4,6,3,7,7,7,6,7,7,7,7,7,7,7,1,3,4,2,3,4,6,5,4,4,5,6,3,5,6,3,260,
+F0042,SBU0077,1997-02-17,original,,Vice president,5,6,35,6,0,wavelength division multiplexing,single channel systems,1,3,6,4,2,4,5,3,2,3,6,6,7,6,7,7,7,7,7,4,,1,3,4,5,5,4,5,5,4,5,6,5,4,4,3,270,45.5
+F0043,SBU0112,1997-02-17,original,,Director,2,1,0,1,0,VoIP,PBX systems,2,7,6,1,4,2,6,7,4,6,7,6,7,7,7,7,6,7,6,7,1,1,2,1,4,3,5,5,4,6,6,5,6,1,6,4,290,61.8
+F0044,SBU0121,1997-02-17,original,,Vice president,1,3,1,3,0,ADSL modems,analog voiceband modems,2,6,7,3,4,3,6,7,3,7,7,7,7,7,7,7,7,7,6,7,4,3,4,2,5,4,,4,2,4,4,5,7,2,6,3,730,166.9
+F0045,SBU0166,1997-02-17,original,,Other,4,3,0,1,0,FBG filters,thin-film filters,1,6,4,4,6,3,3,6,3,3,4,6,4,3,7,1,3,1,3,1,7,7,7,7,5,5,4,5,2,5,6,3,5,5,3,2,240,41.5
+F0046,SBU0182,1997-02-17,original,,Director,5,7,5,5,0,USB peripherals,RS-232 ports,1,3,3,4,1,5,3,1,4,7,7,7,7,7,7,7,7,7,7,7,6,7,6,4,3,5,5,6,4,4,3,4,3,5,3,1,58,
+F0047,SBU0185,1997-02-17,original,,President / CEO / general manager,3,4,2,2,0,VoIP,PBX systems,1,2,2,6,5,4,3,3,4,7,6,7,7,7,7,7,6,5,7,7,2,2,2,4,5,3,3,3,1,2,4,5,1,4,6,2,54,11.9
+F0048,SBU0246,1997-02-17,original,,Vice president,5,1,1,1,0,RAID storage,single large disk drives,2,4,4,7,4,4,2,2,5,5,7,7,7,7,7,7,7,7,7,7,3,7,7,6,4,4,1,2,2,4,2,2,3,6,2,2,82,12.0
+F0049,SBU0303,1997-02-17,original,,Vice president,4,5,4,2,0,RAID disk arrays,SLED disk drives,2,5,5,6,3,4,5,4,5,7,7,6,7,7,6,7,6,7,6,5,1,2,2,3,5,4,4,4,2,3,2,5,3,3,5,1,38,7.3
+F0050,SBU0309,1997-02-17,original,returned blank: company policy on surveys,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F0051,SBU0437,1997-02-17,original,,Director,1,2,1,2,1,LCD flat-panel displays,cathode ray tube display,1,6,5,4,5,2,5,5,3,3,1,2,3,1,3,5,2,1,1,1,1,1,4,1,6,3,7,2,7,4,6,7,6,4,7,2,190,15.6
+F0052,SBU0438,1997-02-17,original,,Director,5,6,4,4,0,EDFA,opto-electronic repeaters,1,5,4,5,4,6,3,2,4,5,5,6,7,6,2,6,5,7,5,5,5,5,5,4,4,5,1,2,1,1,1,6,2,3,3,4,250,52.4
+F0053,SBU0462,1997-02-17,original,,Manager,7,7,9,6,0,VoIP,PBX,1,3,3,7,2,6,3,3,5,7,7,7,7,4,7,5,7,4,6,7,7,7,6,6,3,5,1,1,1,2,1,4,2,5,1,1,33,11.1
+F0054,SBU0008,1997-02-18,original,,President / CEO / general manager,7,4,1,2,0,flat panel LCD monitor,cathode ray tube display,2,2,3,4,1,6,4,3,5,6,7,6,6,7,7,6,6,6,6,6,6,7,7,4,3,4,1,3,1,1,2,4,3,6,3,2,240,79.3
+F0055,SBU0055,1997-02-18,original,,Manager,3,3,1,4,0,DVD-ROM drive,CD-ROM,2,3,5,2,5,3,5,5,4,7,7,7,7,6,7,7,7,7,7,7,1,1,1,1,5,2,4,4,3,2,5,7,7,4,4,1,28,9.6
+F0056,SBU0109,1997-02-18,original,,Vice president,2,5,1,4,0,DSL,analog voiceband modems,1,5,4,3,5,4,5,3,3,1,2,2,4,4,1,7,7,2,5,5,4,3,5,4,3,4,1,1,2,1,1,4,7,4,5,2,240,48.8
+F0057,SBU0193,1997-02-18,original,,Vice president,3,5,3,2,0,LCD flat-panel displays,cathode ray tube display,1,5,5,5,5,4,3,5,4,7,5,7,7,5,7,6,4,7,7,4,7,3,2,5,3,3,5,3,5,3,3,3,3,5,3,3,2750,439.3
+F0058,SBU0241,1997-02-18,original,,President / CEO / general manager,1,1,0,1,0,flash memory cards,floppy disk,1,5,4,2,5,4,5,5,4,2,6,6,5,6,3,5,4,5,7,4,5,1,3,2,1,4,3,6,4,5,6,3,6,6,,3,95,7.1
+F0059,SBU0333,1997-02-18,original,,Vice president,5,,8,5,0,SONET/SDH transport,asynchronous multiplexers,1,3,2,4,1,5,3,3,4,3,6,6,1,6,1,7,3,3,5,4,5,3,2,3,5,3,4,4,2,1,2,3,2,4,1,4,1650,457.8
+F0060,SBU0417,1997-02-18,original,,Director,7,7,7,6,0,ATM switching,circuit switches,1,5,4,6,4,4,3,5,5,2,5,7,4,7,6,5,6,7,3,7,5,7,6,4,4,3,2,1,1,1,2,3,3,6,1,4,2500,272.8
+F0061,SBU0046,1997-02-19,original,,President / CEO / general manager,5,6,4,4,0,digital cellular handsets,analog cellular,1,2,4,4,3,4,3,6,4,5,1,5,1,1,3,5,7,6,3,4,3,4,6,6,1,7,1,1,1,1,2,4,3,3,3,2,260,65.9
+F0062,SBU0082,1997-02-19,original,,Manager,4,3,2,1,0,universal serial bus devices,RS-232 ports,1,6,5,4,3,4,3,4,3,6,6,7,7,7,6,7,7,6,6,6,3,5,1,2,4,3,2,5,1,2,2,1,4,4,3,2,220,25.7
+F0063,SBU0115,1997-02-19,original,,Other,3,6,4,6,0,FBG filters,thin-film filters,1,5,2,6,3,5,1,3,7,6,7,7,7,7,6,1,7,4,7,3,6,6,6,3,2,2,2,3,2,3,5,4,3,4,5,3,460,95.4
+F0064,SBU0122,1997-02-19,original,,Director,7,5,4,2,0,USB peripherals,RS-232 ports,1,3,4,4,3,5,3,3,2,5,4,5,6,4,6,5,3,6,1,5,7,3,4,4,3,5,2,2,3,3,3,3,4,5,7,1,35,7.3
+F0065,SBU0162,1997-02-19,original,,Director,4,5,2,4,0,digital cellular (CDMA/TDMA),analog cellular,2,4,3,5,4,6,5,3,5,7,6,7,7,7,6,6,7,6,6,7,7,6,6,4,3,6,5,4,3,3,3,4,4,4,6,1,20,5.3
+F0066,SBU0174,1997-02-19,original,,Vice president,4,3,0,1,0,erbium-doped fiber amplifier,opto-electronic repeaters,1,2,4,4,3,5,7,4,4,7,7,5,5,7,6,4,7,7,7,7,6,7,6,,1,5,4,6,4,5,4,7,6,3,3,4,4700,953.6
+F0067,SBU0194,1997-02-19,original,,President / CEO / general manager,4,4,2,3,0,DVD-ROM drive,CD-ROM drive,1,2,1,7,1,7,2,3,5,6,5,7,7,7,7,7,6,5,7,7,7,5,7,7,4,4,2,3,2,2,3,3,5,3,4,3,250,35.6
+F0068,SBU0206,1997-02-19,original,,Director,3,4,0,3,0,USB peripherals,RS-232 ports,1,4,3,5,4,6,4,5,4,6,1,1,1,1,2,1,1,2,7,2,7,7,4,7,4,3,5,6,3,4,3,3,4,4,5,2,180,32.1
+F0069,SBU0213,1997-02-19,original,,Director,7,7,2,6,0,DSL,analog voiceband modems,1,3,5,5,2,7,3,2,6,2,6,4,5,6,2,4,2,5,2,4,4,4,5,2,5,2,1,1,2,1,2,2,1,7,4,2,170,36.5
+F0070,SBU0249,1997-02-19,original,,Manager,6,5,2,5,0,digital cellular (CDMA/TDMA),analog cellular,1,4,3,5,2,6,5,4,5,4,5,5,4,5,5,3,2,3,1,1,1,1,1,1,6,1,1,1,1,2,2,,5,5,5,1,10,3.1
+F0071,SBU0273,1997-02-19,original,,Manager,3,5,2,1,0,RAID disk arrays,SLED disk drives,2,6,4,2,6,3,7,7,2,7,7,7,7,6,6,6,6,7,5,6,4,5,6,7,4,5,2,4,2,1,2,2,2,6,2,2,310,30.1
+F0072,SBU0373,1997-02-19,original,,Director,2,4,2,5,0,SONET rings,asynchronous multiplexers,2,4,3,5,2,4,4,4,5,7,5,5,7,7,7,7,7,7,6,7,5,7,7,7,4,4,2,3,2,5,3,4,4,7,3,4,190,
+F0073,SBU0412,1997-02-19,original,,Vice president,5,7,4,4,0,digital cellular handsets,analog cellular,1,2,1,6,2,5,4,3,7,5,4,2,3,7,1,4,6,3,2,5,7,7,6,5,3,4,1,1,2,2,1,1,1,7,1,4,8900,3379.3
+F0074,SBU0450,1997-02-19,original,,Vice president,4,5,3,6,0,RAID storage,SLED disk drives,2,3,2,4,4,7,2,2,7,7,7,7,7,7,7,6,6,7,6,6,1,1,2,1,6,2,1,2,3,3,2,2,1,7,3,2,200,29.3
+F0075,SBU0480,1997-02-19,original,,Director,7,7,6,6,0,voice over IP gateways,PBX systems,2,2,3,4,1,5,3,2,7,7,7,7,7,7,7,7,7,7,7,7,6,6,7,7,3,6,1,1,3,2,1,4,3,4,5,1,7,5.2
+F0076,SBU0165,1997-02-20,original,,Director,4,4,1,4,0,flash card storage,floppy disk,2,3,3,5,1,3,7,5,3,7,6,7,7,7,7,6,7,7,7,7,5,5,7,6,4,6,4,5,2,3,5,4,3,3,5,3,370,63.5
+F0077,SBU0239,1997-02-20,original,,Director,1,5,3,3,0,voice over IP gateways,PBX,2,5,4,4,4,3,5,6,3,7,7,6,7,7,6,7,7,7,7,7,7,3,5,5,4,4,5,3,3,4,6,6,3,4,5,2,570,91.3
+F0078,SBU0315,1997-02-20,original,,Vice president,6,3,0,2,0,ATM switching,circuit switches,1,2,3,5,2,6,1,3,6,7,7,4,5,5,5,6,7,7,7,6,6,5,6,4,2,,1,1,1,2,1,5,4,4,4,4,250,64.5
+F0079,SBU0323,1997-02-20,original,,Vice president,3,3,1,3,0,RAID storage,single large disk drives,1,4,2,5,5,5,3,3,5,7,7,7,7,5,7,7,7,7,7,7,4,4,7,5,3,6,2,2,1,,2,4,3,4,3,4,2850,396.4
+F0080,SBU0325,1997-02-20,original,,Vice president,7,7,3,6,0,digital cellular (CDMA/TDMA),analog cellular,2,4,4,6,3,5,2,4,6,7,7,7,7,7,7,7,7,7,6,7,6,6,7,7,4,6,2,2,1,4,1,2,3,7,3,4,120,15.1
+F0081,SBU0331,1997-02-20,original,,Manager,6,7,2,6,0,digital cellular handsets,analog cellular handsets,1,4,3,5,4,5,3,2,6,1,2,3,6,4,5,6,2,3,1,2,3,3,2,4,3,5,1,4,4,3,4,1,4,5,2,4,740,234.4
+F0082,SBU0362,1997-02-20,original,,Director,5,4,0,1,0,universal serial bus devices,RS-232 ports,2,4,5,4,3,1,6,6,2,7,7,7,7,7,7,7,7,7,7,7,4,2,5,4,4,5,5,3,7,5,6,6,5,2,7,4,120,20.6
+F0083,SBU0410,1997-02-20,original,,President / CEO / general manager,4,2,2,1,0,digital image sensors,photographic film,1,4,4,4,5,4,4,3,5,3,7,6,3,7,4,5,5,7,3,1,3,2,4,6,6,4,3,2,4,3,1,4,4,3,6,4,2450,316.6
+F0084,SBU0469,1997-02-20,original,,Manager,1,1,1,1,0,DSL,analog voiceband modems,1,4,4,4,3,2,3,4,3,5,7,5,4,4,3,7,5,6,7,2,5,6,6,6,3,5,3,3,2,5,3,5,4,3,5,3,2200,
+F0085,SBU0484,1997-02-20,original,,Vice president,3,3,3,3,0,digital image sensors,photographic film,1,5,3,3,5,6,4,4,3,7,7,5,7,7,5,7,7,7,7,3,4,3,4,5,4,3,3,2,2,4,2,2,3,4,3,1,12,3.4
+F0086,SBU0094,1997-02-21,original,,Director,6,7,5,6,0,universal serial bus devices,RS-232 ports,1,3,2,6,1,6,3,2,3,6,3,7,7,7,6,7,6,5,6,7,7,6,6,7,4,5,2,2,3,3,2,2,4,4,3,4,170,42.4
+F0087,SBU0113,1997-02-21,original,,Manager,3,1,0,1,0,VCSEL,edge-emitting lasers,1,6,3,5,4,4,5,5,3,1,3,5,5,1,2,4,1,7,1,2,4,5,6,4,5,3,4,3,4,5,5,3,5,4,3,3,1100,169.6
+F0088,SBU0153,1997-02-21,original,,Director,7,5,2,6,0,LCD flat-panel displays,cathode ray tube display,2,1,2,4,2,5,5,2,4,7,7,6,7,7,7,6,7,7,7,7,4,6,3,1,1,6,3,1,3,2,2,3,3,5,4,1,70,15.4
+F0089,SBU0304,1997-02-21,original,,Vice president,4,2,0,1,0,RAID storage,SLED disk drives,1,4,2,4,3,4,3,1,5,4,5,7,4,7,6,7,7,6,6,4,7,6,5,6,1,7,3,2,4,3,3,5,5,5,4,1,14,2.2
+F0090,SBU0334,1997-02-21,original,,President / CEO / general manager,2,2,0,1,0,DSL,analog voiceband modems,1,2,5,5,2,5,4,4,3,5,7,4,7,3,3,4,7,5,7,4,7,6,4,6,5,3,4,5,3,3,2,4,2,5,4,4,510,59.5
+F0091,SBU0359,1997-02-21,original,,Director,3,4,,6,0,dvd rom,cd rom drives,1,1,5,5,3,5,2,4,5,7,7,5,7,7,7,7,7,7,6,7,6,7,7,7,2,5,4,2,1,4,2,6,2,3,3,2,78,
+F0092,SBU0044,1997-02-22,original,,Vice president,3,2,0,3,0,RAID storage,SLED disk drives,2,5,,5,6,4,7,5,3,7,7,7,7,7,7,6,6,7,7,7,2,1,3,4,5,,5,5,6,4,3,6,5,1,3,4,1450,
+F0093,SBU0080,1997-02-22,original,,Director,3,2,3,3,0,DWDM,single-wavelength transmission,1,5,2,1,3,2,5,4,3,5,5,5,3,5,7,5,3,2,6,5,3,4,7,5,3,6,1,4,2,2,3,2,6,5,5,3,97,20.2
+F0094,SBU0083,1997-02-22,original,,Director,5,5,2,2,0,ATM switches,circuit switches,1,4,5,5,4,4,2,5,4,6,6,7,5,7,7,7,7,5,7,6,6,5,6,4,3,7,5,4,3,4,2,6,7,4,7,2,130,41.7
+F0095,SBU0140,1997-02-22,original,,Manager,3,4,1,4,0,LCD flat-panel displays,CRT monitors,1,6,2,5,4,4,3,4,6,7,7,5,6,3,7,2,5,5,7,6,2,1,4,5,5,5,4,2,3,2,4,5,2,6,3,1,16,6.6
+F0096,SBU0168,1997-02-22,original,,President / CEO / general manager,4,3,1,3,0,dvd rom,cd rom drives,2,4,3,1,7,3,4,3,6,6,7,6,7,7,7,6,7,7,7,7,3,3,5,1,4,2,5,1,3,4,3,4,3,5,3,1,14,3.2
+F0097,SBU0259,1997-02-22,original,,Manager,6,4,4,2,1,flash memory cards,floppy diskettes,1,3,3,5,4,5,2,2,6,4,7,7,7,7,4,3,7,7,6,7,4,6,6,5,4,3,2,1,2,2,3,1,3,7,6,3,450,76.0
+F0098,SBU0268,1997-02-22,original,,Vice president,3,2,1,2,0,ATM switching,circuit switches,2,4,7,2,5,4,5,4,6,6,6,6,7,7,6,6,7,7,7,7,5,5,4,6,3,3,4,7,4,3,4,4,,4,5,4,380,74.1
+F0099,SBU0312,1997-02-22,original,,Vice president,3,4,4,1,0,DSL,analog voiceband modems,1,4,5,4,4,5,5,3,4,7,7,3,6,2,7,7,6,6,7,4,7,7,7,7,2,5,5,2,4,4,5,4,5,6,6,4,500,80.1
+F0100,SBU0358,1997-02-22,original,,Director,4,2,2,2,0,digital cellular handsets,analog cellular,1,5,4,4,3,5,3,5,4,7,7,3,6,6,6,7,5,6,5,7,5,5,6,6,3,4,1,3,4,2,2,3,5,2,6,2,300,72.3
+F0101,SBU0424,1997-02-22,original,,President / CEO / general manager,1,4,1,1,0,ATM switches,circuit switches,1,5,6,2,5,4,4,4,5,4,7,5,1,1,7,4,6,4,1,7,7,6,7,6,1,6,5,6,3,4,5,4,7,3,4,1,36,5.8
+F0102,SBU0440,1997-02-22,original,,Vice president,4,4,1,3,0,flash memory cards,floppy disk,2,4,3,3,2,5,5,2,6,7,6,6,6,7,7,7,7,5,6,6,5,5,5,5,2,5,3,3,4,3,3,4,4,5,4,1,7,
+F0103,SBU0448,1997-02-22,original,,Other,5,5,2,5,0,digital cellular handsets,analog cellular handsets,1,5,5,4,3,4,6,6,4,6,6,6,6,5,2,1,5,4,6,1,3,3,2,2,4,4,3,4,5,3,4,3,3,6,4,3,1450,201.3
+F0104,SBU0019,1997-02-23,original,,Director,2,3,3,5,0,voice over IP gateways,PBX,2,2,2,6,3,6,2,1,7,6,6,6,6,6,6,7,6,7,7,7,4,6,7,5,3,4,1,1,1,1,1,4,4,5,2,1,78,
+F0105,SBU0026,1997-02-23,original,,President / CEO / general manager,3,4,5,1,0,digital cellular (CDMA/TDMA),analog cellular handsets,1,3,4,3,5,2,5,5,3,5,4,5,5,5,3,3,4,5,6,2,5,6,4,3,5,4,6,3,3,5,5,5,5,4,4,4,970,483.7
+F0106,SBU0071,1997-02-23,original,,President / CEO / general manager,3,2,1,2,0,DWDM,single channel systems,1,4,,5,5,5,6,5,6,4,1,3,1,2,7,1,6,5,3,2,1,4,3,4,4,3,2,1,3,2,3,3,3,3,6,2,250,44.0
+F0107,SBU0075,1997-02-23,original,,Director,5,5,0,4,0,RAID disk arrays,single large disk drives,1,3,3,4,1,5,4,2,4,4,1,5,7,6,3,6,1,7,5,1,4,6,4,6,3,5,1,2,1,1,3,1,4,3,3,2,400,92.9
+F0108,SBU0167,1997-02-23,original,,Director,7,7,3,5,0,CCD digital imaging sensors,film-based imaging,1,3,1,3,3,3,3,3,4,7,3,7,2,3,6,4,7,3,7,7,3,3,3,1,5,2,3,5,1,2,5,3,4,4,2,3,330,53.9
+F0109,SBU0177,1997-02-23,original,,Manager,7,5,1,3,0,universal serial bus devices,serial and parallel ports,1,3,3,6,3,4,5,1,5,5,3,3,5,5,4,5,7,4,4,3,5,4,5,7,5,5,3,3,4,4,4,4,4,2,4,3,590,136.5
+F0110,SBU0201,1997-02-23,original,,President / CEO / general manager,1,2,0,1,0,dvd rom,cd rom drives,1,4,4,1,5,3,7,5,3,5,5,1,3,5,2,2,5,4,4,3,1,4,3,5,5,2,4,5,6,2,4,4,5,2,5,3,1450,286.3
+F0111,SBU0272,1997-02-23,original,,Vice president,5,3,0,3,0,SONET/SDH transport,asynchronous multiplexers,2,3,4,4,3,2,5,4,3,6,6,7,7,6,7,6,5,7,7,6,3,3,4,1,6,5,2,2,5,2,3,6,5,4,4,2,260,51.5
+F0112,SBU0320,1997-02-23,original,,Director,4,4,1,1,0,VCSEL,edge emitting laser diodes,1,2,2,5,3,4,4,3,3,7,7,7,7,7,7,7,7,7,7,7,7,4,6,6,3,4,4,4,4,6,2,4,6,2,7,2,280,87.1
+F0113,SBU0346,1997-02-23,original,,Vice president,7,4,5,5,0,FBG filters,thin-film filters,1,3,4,5,4,6,3,4,4,3,7,6,4,4,5,7,3,6,7,5,4,7,5,6,5,1,4,4,4,5,2,4,6,6,2,3,1150,172.7
+F0114,SBU0365,1997-02-23,original,,Manager,5,3,0,4,0,USB peripherals,RS-232 ports,1,4,4,5,4,4,4,3,4,3,7,5,4,3,5,7,7,5,1,2,3,5,5,6,2,3,2,3,5,4,4,4,6,3,7,4,1100,
+F0115,SBU0371,1997-02-23,original,,Vice president,4,3,2,4,0,CCD digital imaging sensors,photographic film,2,6,5,5,5,3,4,4,3,7,7,7,7,7,7,6,7,7,7,7,3,3,4,4,4,3,2,2,1,3,2,3,5,4,4,1,37,10.0
+F0116,SBU0379,1997-02-23,original,,Other,5,4,1,4,0,DSL,dial-up modems,1,5,3,7,3,6,3,5,4,7,7,7,6,7,7,7,7,7,7,5,5,5,5,4,4,5,1,2,1,1,1,1,3,6,3,1,15,3.1
+F0117,SBU0381,1997-02-23,original,,Director,3,4,1,2,0,voice over IP gateways,PBX systems,1,3,4,6,5,2,5,3,3,7,7,3,6,1,6,5,7,7,6,5,7,7,7,7,4,5,6,6,4,4,4,3,4,5,3,4,5350,952.7
+F0118,SBU0386,1997-02-23,original,,Director,1,3,0,1,0,DVD-ROM drive,CD-ROM drive,1,7,5,3,4,3,4,5,4,7,6,7,2,2,5,4,6,6,7,3,3,1,4,5,2,2,2,3,3,2,4,7,2,2,6,4,350,44.8
+F0119,SBU0392,1997-02-23,original,,President / CEO / general manager,4,4,1,3,0,DSL,analog voiceband modems,1,4,2,6,4,5,3,3,5,7,4,4,6,3,4,6,7,5,4,6,6,2,5,3,3,4,2,1,2,4,2,5,7,2,4,2,340,88.4
+F0120,SBU0413,1997-02-23,original,,Vice president,7,5,4,5,0,vertical cavity surface emitting lasers,edge-emitting lasers,2,5,5,4,4,3,6,4,2,7,7,6,7,7,6,6,7,7,7,7,3,1,1,1,5,3,5,4,6,3,3,3,4,5,4,1,55,5.0
+F0121,SBU0432,1997-02-23,original,,Director,6,7,3,3,0,RAID disk arrays,single large disk drives,2,4,1,7,2,5,1,3,6,7,7,7,7,7,6,6,7,7,7,7,5,6,7,5,2,2,1,1,1,1,1,5,4,5,3,1,94,
+F0122,SBU0454,1997-02-23,original,,Director,4,3,0,5,1,voice over IP gateways,PBX systems,1,4,3,7,1,5,2,2,4,7,2,4,5,4,7,4,4,3,4,6,5,5,5,5,4,2,3,2,4,5,4,4,2,5,4,2,84,
+F0123,SBU0467,1997-02-23,original,,President / CEO / general manager,4,7,1,5,1,flash card storage,floppy disk,1,1,3,5,1,6,3,2,5,7,7,7,7,7,7,7,7,7,7,7,3,4,5,3,4,4,1,1,1,1,1,1,1,4,3,3,2700,496.2
+F0124,SBU0200,1997-02-24,original,,Director,7,6,2,6,0,digital image sensors,photographic film,1,2,3,4,1,4,4,3,3,6,6,6,6,7,7,6,6,7,4,7,3,4,3,4,3,5,3,3,2,4,3,2,4,6,3,2,80,10.2
+F0125,SBU0324,1997-02-24,original,,Director,3,5,1,3,0,VCSEL,edge-emitting lasers,2,2,4,6,1,5,3,4,5,5,6,6,6,6,6,6,6,6,7,5,6,3,4,6,4,5,1,1,1,1,3,4,3,3,4,1,67,10.3
+F0126,SBU0338,1997-02-24,original,,Vice president,1,4,0,2,0,LCD flat-panel displays,cathode ray tube display,2,6,4,2,6,4,6,4,4,7,7,6,7,7,5,7,7,6,7,6,3,4,2,4,4,4,5,4,4,6,4,5,5,3,6,3,2100,287.6
+F0127,SBU0384,1997-02-24,original,,Vice president,7,7,4,6,0,ATM switches,TDM circuit switching,1,1,2,7,3,6,2,1,3,7,7,7,7,5,7,7,7,7,7,6,7,7,7,7,1,7,1,2,2,1,1,2,2,6,4,3,920,174.7
+F0128,SBU0145,1997-02-25,original,,Director,6,6,1,6,0,CCD digital imaging sensors,film-based imaging,1,1,2,6,3,7,3,1,6,3,4,3,7,6,5,4,4,1,3,4,6,7,5,7,3,5,1,1,1,1,1,1,3,4,3,1,5,1.1
+F0129,SBU0314,1997-02-25,original,,Director,6,6,3,6,0,digital cellular (CDMA/TDMA),analog cellular,1,4,2,6,4,5,3,3,6,7,7,7,7,5,7,7,7,7,7,7,1,2,1,3,4,6,4,1,3,4,6,4,4,4,3,2,150,25.9
+F0130,SBU0330,1997-02-25,original,,President / CEO / general manager,6,7,1,6,0,flat panel LCD monitor,CRT monitors,1,1,3,5,1,7,2,2,6,7,4,7,7,6,4,7,6,7,7,7,2,2,2,2,4,5,1,4,1,1,1,3,3,7,4,1,65,9.8
+F0131,SBU0337,1997-02-25,original,,President / CEO / general manager,3,2,1,2,0,EDFA,opto-electronic repeaters,1,7,5,4,5,3,6,6,4,7,3,4,2,2,1,1,2,3,7,3,2,7,4,5,4,3,7,7,7,6,7,5,4,2,5,2,62,16.7
+F0132,SBU0353,1997-02-25,original,,Director,3,6,2,2,0,digital cellular (CDMA/TDMA),analog cellular,1,4,4,6,3,5,2,4,4,5,7,2,6,3,7,3,6,4,3,2,2,4,4,4,3,5,3,4,3,2,2,3,2,4,4,3,320,
+F0133,SBU0033,1997-02-26,original,,Director,5,7,0,6,1,ATM switches,circuit switches,1,4,,2,5,2,5,5,2,7,7,7,3,6,3,1,5,7,5,7,5,3,5,4,2,5,2,4,3,2,1,4,5,2,4,2,65,9.8
+F0134,SBU0099,1997-02-26,original,,Vice president,7,7,2,5,0,RAID storage,SLED disk drives,1,1,3,7,1,7,2,2,5,4,3,4,2,4,3,2,1,1,1,7,3,6,2,3,2,3,1,1,1,1,2,6,1,4,5,3,390,75.4
+F0135,SBU0159,1997-02-26,original,,Vice president,6,5,3,6,0,fiber Bragg gratings,dielectric thin film filters,1,2,3,7,1,7,1,1,7,7,7,7,7,7,3,7,7,7,7,7,4,7,5,6,1,6,1,4,2,2,2,5,1,6,3,3,790,90.7
+F0136,SBU0188,1997-02-26,original,,Vice president,4,2,1,1,0,digital cellular handsets,analog cellular,1,5,5,1,5,4,5,5,3,3,5,2,1,2,3,2,1,2,1,3,4,3,4,4,4,6,3,4,5,4,3,3,4,4,6,3,550,121.6
+F0137,SBU0216,1997-02-26,original,,Manager,4,3,1,1,0,fiber Bragg gratings,thin-film filters,2,4,4,5,5,4,3,2,5,6,7,7,6,7,7,7,7,6,7,7,2,1,3,1,6,5,5,4,4,3,4,4,5,4,5,1,11,1.6
+F0138,SBU0319,1997-02-26,original,,Vice president,7,7,0,6,0,erbium-doped fiber amplifier,opto-electronic repeaters,1,3,4,5,2,6,3,3,6,3,4,7,5,6,5,7,4,7,4,6,4,6,7,4,4,4,1,4,2,4,4,2,1,6,5,2,78,23.0
+F0139,SBU0401,1997-02-26,original,,Vice president,4,3,2,1,0,LCD flat-panel displays,CRT monitors,2,4,7,2,4,4,4,4,1,6,6,6,7,6,6,6,6,7,7,6,1,1,2,2,6,3,2,4,3,3,4,4,4,4,6,1,30,
+F0140,SBU0420,1997-02-26,original,,Vice president,4,6,1,1,0,dense WDM systems,single-wavelength transmission,1,2,3,5,5,6,2,2,5,5,2,5,7,6,5,4,5,5,2,2,7,7,4,4,4,6,4,1,2,2,2,3,2,6,2,4,560,74.0
+F0141,SBU0435,1997-02-26,original,,Director,6,5,1,5,0,FBG filters,dielectric thin film filters,1,5,5,,4,3,2,4,5,5,6,5,7,6,5,3,4,2,6,5,5,5,2,3,4,4,2,2,1,1,1,2,5,7,3,3,400,76.0
+F0142,SBU0436,1997-02-26,original,,Director,6,5,3,4,0,ADSL modems,analog voiceband modems,1,4,4,4,4,4,5,2,4,6,2,5,2,7,3,6,4,7,3,7,2,5,3,2,4,3,2,3,4,4,4,4,4,4,6,2,87,7.8
+F0143,SBU0479,1997-02-26,original,,Vice president,5,4,0,5,0,VoIP,PBX,2,2,4,6,2,5,3,3,,7,6,7,6,7,7,7,7,5,6,7,6,4,6,6,6,2,1,3,1,3,1,1,1,7,1,3,160,17.1
+F0144,SBU0025,1997-02-27,original,,Director,3,2,2,1,1,RAID storage,single large disk drives,1,3,5,4,5,6,5,4,4,6,2,7,6,5,4,3,2,6,2,7,4,5,5,3,4,3,3,3,2,2,3,4,4,5,4,3,340,62.0
+F0145,SBU0347,1997-02-27,original,,Vice president,6,6,3,6,0,ADSL modems,analog voiceband modems,1,4,4,5,3,5,3,5,4,6,7,7,4,5,5,5,6,6,4,5,2,1,2,1,6,3,2,3,1,4,2,3,3,2,2,2,290,67.9
+F0146,SBU0354,1997-02-27,original,,Vice president,4,5,3,1,1,SONET/SDH transport,asynchronous (DS3) multiplexing,1,3,3,3,3,5,3,3,5,7,7,5,4,6,3,4,4,5,7,4,5,4,5,4,3,2,3,3,4,2,5,4,6,4,3,1,19,8.1
+F0147,SBU0356,1997-02-27,original,,Director,5,2,0,2,0,VoIP,PBX,2,6,7,1,5,1,5,4,3,7,7,7,7,7,7,6,7,6,7,6,2,3,2,1,4,5,3,3,3,4,6,1,3,3,5,3,1400,362.6
+F0148,SBU0415,1997-02-27,original,,Vice president,3,2,3,1,0,CCD digital imaging sensors,photographic film,2,3,4,4,4,3,3,3,4,7,7,7,7,7,7,6,7,7,7,7,2,3,2,2,5,6,5,4,3,6,4,3,2,3,4,2,99,23.7
+F0149,SBU0501,1997-02-27,original,,Vice president,4,3,0,2,0,VCSEL,edge-emitting lasers,2,3,3,5,4,4,3,3,5,7,7,7,7,7,7,7,7,6,7,7,3,3,5,2,4,4,5,5,4,4,4,5,4,4,6,4,470,
+F0150,SBU0133,1997-02-28,original,,Vice president,2,4,0,2,0,universal serial bus devices,serial and parallel ports,1,3,2,5,3,4,3,3,6,5,6,7,4,7,6,5,3,6,4,4,4,5,6,4,5,5,4,5,4,4,2,4,3,2,3,4,210,83.1
+F0151,SBU0190,1997-02-28,replacement (2nd reminder),,Vice president,3,3,1,6,0,USB peripherals,serial and parallel ports,1,3,3,5,4,5,4,2,4,3,5,7,7,7,5,7,7,7,7,7,5,7,7,7,2,7,2,2,2,2,1,3,2,6,4,4,820,356.5
+F0152,SBU0022,1997-03-01,original,,President / CEO / general manager,4,5,5,4,0,FBG filters,dielectric thin film filters,1,3,3,4,4,3,4,5,5,7,6,7,7,1,3,6,4,7,3,2,6,6,6,5,3,6,2,3,2,2,1,3,4,3,4,1,10,1.5
+F0153,SBU0041,1997-03-01,replacement (2nd reminder),pages 2-6 left blank,Manager,4,5,5,4,0,vertical cavity surface emitting lasers,edge emitting laser diodes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F0154,SBU0069,1997-03-01,replacement (2nd reminder),,Manager,7,5,0,3,0,SONET rings,asynchronous multiplexers,1,4,4,4,3,5,5,3,1,6,6,3,5,7,7,7,3,7,7,7,5,5,4,5,4,5,3,3,2,1,2,1,3,6,4,3,560,64.2
+F0155,SBU0260,1997-03-01,replacement (2nd reminder),,Manager,4,6,0,3,0,flat panel LCD monitor,CRT monitors,1,5,2,3,4,2,5,4,2,4,3,3,1,3,2,3,3,7,7,3,3,3,5,4,4,3,4,2,2,2,3,4,7,3,6,4,1600,354.2
+F0156,SBU0106,1997-03-02,replacement (2nd reminder),,Vice president,6,6,0,5,0,DWDM,single channel systems,1,3,4,5,1,5,2,2,5,3,7,7,7,5,6,7,4,7,7,7,4,7,3,4,5,6,1,1,2,2,4,7,5,4,5,2,270,41.0
+F0157,SBU0225,1997-03-02,replacement (2nd reminder),,Manager,7,7,1,6,0,universal serial bus devices,RS-232 ports,1,5,5,5,3,2,4,3,5,1,6,1,2,4,6,4,2,5,7,1,2,3,2,3,5,2,3,1,3,1,1,2,3,6,3,3,360,72.3
+F0158,SBU0288,1997-03-02,replacement (2nd reminder),,Director,5,4,1,5,0,USB peripherals,serial and parallel ports,1,3,3,4,4,4,5,5,4,6,7,6,6,5,7,7,6,7,7,7,6,4,4,7,4,5,1,4,3,5,2,4,3,3,4,2,55,13.3
+F0159,SBU0295,1997-03-02,replacement (2nd reminder),,Other,1,4,2,6,1,fiber Bragg gratings,thin-film filters,1,3,3,5,1,5,1,5,4,6,,7,7,7,7,3,7,7,3,5,7,7,7,6,3,5,2,3,6,4,2,2,2,3,5,4,940,205.7
+F0160,SBU0302,1997-03-02,replacement (2nd reminder),,Director,3,6,3,5,0,RAID disk arrays,SLED disk drives,2,3,5,4,3,3,3,4,5,7,7,7,7,7,7,7,7,7,7,7,5,4,4,6,7,3,3,3,3,3,2,3,4,6,4,3,210,33.1
+F0161,SBU0408,1997-03-02,original,,Manager,1,1,0,1,0,voice over IP gateways,PBX systems,1,4,5,3,5,1,4,2,3,7,7,5,3,7,7,7,7,5,7,4,1,3,2,1,7,3,6,4,4,7,4,5,4,3,3,2,120,39.5
+F0162,SBU0045,1997-03-04,replacement (2nd reminder),,Director,5,6,1,4,0,digital cellular (CDMA/TDMA),analog cellular handsets,1,3,3,7,2,5,3,3,4,7,7,5,7,7,7,7,7,7,7,7,5,5,7,4,1,7,5,4,4,3,2,4,4,4,4,1,75,13.4
+F0163,SBU0125,1997-03-04,original,,Director,4,7,1,3,0,flash card storage,floppy disk,2,2,3,5,1,6,3,4,5,6,6,6,7,6,7,7,7,7,7,5,4,4,3,5,4,5,3,5,3,4,4,2,2,6,2,1,11,2.9
+F0164,SBU0244,1997-03-04,replacement (2nd reminder),,Director,2,3,1,3,0,digital cellular handsets,analog cellular handsets,1,3,6,2,6,6,4,5,4,7,7,7,5,6,3,5,4,4,3,5,1,4,4,2,4,1,2,5,3,5,4,4,5,5,2,1,22,2.3
+F0165,SBU0280,1997-03-04,replacement (2nd reminder),,Director,1,2,2,2,0,DSL,analog voiceband modems,2,5,5,6,4,4,5,3,3,7,7,6,6,7,7,6,7,7,6,6,7,7,7,7,3,5,3,4,2,3,4,3,4,3,7,3,250,67.8
+F0166,SBU0285,1997-03-04,original,,Director,6,6,4,6,0,flash memory cards,floppy diskettes,1,3,2,5,2,5,2,2,6,7,7,7,7,7,7,7,7,7,5,7,1,2,1,1,5,3,3,4,6,6,6,6,4,6,3,2,320,36.9
+F0167,SBU0427,1997-03-04,replacement (2nd reminder),,Vice president,7,6,4,6,0,digital cellular (CDMA/TDMA),analog cellular handsets,1,4,3,4,5,4,3,3,4,5,5,4,7,7,5,2,1,2,6,5,2,1,1,1,6,2,4,3,4,3,1,5,4,5,4,4,41,9.2
+F0168,SBU0015,1997-03-05,original,,President / CEO / general manager,3,4,1,1,1,SONET rings,asynchronous multiplexers,1,5,5,4,6,3,5,4,3,1,3,5,1,3,1,1,6,1,4,3,3,5,2,6,4,6,2,2,2,3,1,5,4,5,5,2,120,15.6
+F0169,SBU0144,1997-03-05,original,,Vice president,3,4,3,6,0,digital cellular handsets,analog cellular,1,1,,3,3,7,1,3,7,7,7,7,7,7,7,7,7,7,7,7,7,5,5,6,3,5,2,1,1,1,1,2,2,5,4,3,1750,283.0
+F0170,SBU0173,1997-03-05,original,,Director,4,5,5,1,0,universal serial bus devices,RS-232 ports,1,3,3,4,5,3,4,3,4,7,7,5,7,7,5,5,3,7,6,6,7,6,7,7,5,6,3,3,3,3,4,5,4,4,4,4,510,106.4
+F0171,SBU0275,1997-03-05,replacement (2nd reminder),"returned blank, no reason given",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F0172,SBU0393,1997-03-05,replacement (2nd reminder),,Director,3,6,1,2,0,VCSEL,edge-emitting lasers,1,3,2,4,5,5,2,3,5,7,7,7,7,7,7,7,7,7,3,7,2,6,3,3,5,2,7,5,4,6,6,5,2,3,3,1,29,6.9
+F0173,SBU0482,1997-03-05,replacement (2nd reminder),,Director,7,5,1,6,0,flash memory cards,floppy disk,2,2,1,5,3,5,4,1,7,6,6,7,6,6,6,7,7,6,7,7,6,3,4,5,4,2,4,5,4,5,2,4,2,7,1,3,150,26.3
+F0174,SBU0497,1997-03-05,original,,Director,2,1,1,1,1,flash memory cards,floppy diskettes,2,4,6,2,,4,4,4,4,7,6,7,7,6,7,6,7,7,6,6,5,1,3,4,2,5,4,5,5,3,4,5,5,4,5,4,170,28.7
+F0175,SBU0143,1997-03-06,original,,Vice president,5,6,4,4,0,DSL,dial-up modems,1,4,3,6,4,7,3,3,5,6,2,6,6,4,7,7,7,3,7,7,4,2,5,4,3,3,3,4,1,4,5,5,6,2,4,2,1050,
+F0176,SBU0310,1997-03-06,replacement (2nd reminder),,Vice president,6,5,1,4,0,vertical cavity surface emitting lasers,edge-emitting lasers,2,4,2,3,3,5,4,3,5,7,7,7,7,7,7,7,7,7,7,6,2,2,2,2,4,3,2,2,1,2,1,2,2,5,4,3,550,133.8
+F0177,SBU0344,1997-03-06,replacement (2nd reminder),,President / CEO / general manager,6,6,0,6,0,SONET/SDH transport,asynchronous (DS3) multiplexing,2,1,3,7,2,4,1,2,5,6,7,7,5,7,6,7,7,6,7,7,7,7,5,6,3,4,1,2,5,1,4,2,4,6,1,1,17,6.3
+F0178,SBU0398,1997-03-06,original,,Director,7,6,6,6,0,FBG filters,dielectric thin film filters,1,1,1,7,1,7,1,2,7,1,4,7,3,6,6,7,2,4,7,3,7,7,7,7,1,5,3,2,2,4,2,3,3,7,2,2,250,26.5
+F0179,SBU0441,1997-03-06,replacement (2nd reminder),,Vice president,4,4,0,4,1,ATM switches,circuit switches,1,4,4,4,3,6,3,4,5,5,7,3,6,7,5,6,7,3,5,7,6,4,5,5,4,4,3,3,5,5,4,2,3,2,6,1,10,1.2
+F0180,SBU0180,1997-03-07,replacement (2nd reminder),,Manager,2,2,1,3,0,CCD digital imaging sensors,film-based imaging,1,4,4,5,3,4,4,4,5,3,7,1,6,7,5,3,7,5,7,6,1,1,2,1,4,,3,3,3,2,3,4,4,5,4,4,960,91.4
+F0181,SBU0221,1997-03-07,original,,Director,4,5,2,2,0,ATM switching,circuit switches,2,2,2,6,4,6,2,4,5,7,6,5,7,6,7,7,7,7,7,7,5,5,7,7,5,5,4,1,2,3,4,6,5,5,2,2,280,117.0
+F0182,SBU0223,1997-03-07,replacement (2nd reminder),,Vice president,4,3,1,1,0,voice over IP gateways,PBX systems,1,4,1,,3,7,3,3,6,5,7,5,7,7,7,7,5,5,4,7,2,4,4,2,4,3,2,3,3,3,1,2,3,5,6,4,260,
+F0183,SBU0254,1997-03-07,original,,Vice president,2,4,1,1,0,DVD-ROM drive,CD-ROM,1,4,4,6,4,4,5,3,3,4,4,2,7,3,7,7,2,2,1,1,2,4,4,4,4,4,1,2,2,5,3,3,4,6,5,4,160,37.3
+F0184,SBU0285,1997-03-07,replacement (2nd reminder),,Director,6,6,4,6,0,flash memory cards,floppy diskettes,1,2,2,5,1,5,2,2,6,7,7,7,6,7,7,7,7,7,6,7,1,2,1,1,5,3,3,4,6,6,5,6,4,6,3,2,320,36.9
+F0185,SBU0078,1997-03-08,replacement (2nd reminder),,President / CEO / general manager,7,7,3,6,0,VoIP,PBX systems,2,1,3,5,1,7,1,1,7,6,5,6,5,7,6,5,6,5,5,6,7,5,4,4,4,3,2,1,1,3,2,3,4,5,2,3,320,136.7
+F0186,SBU0128,1997-03-08,replacement (2nd reminder),,Manager,,7,3,2,0,digital cellular handsets,analog cellular,1,3,2,5,3,7,3,3,5,7,1,6,6,3,7,3,7,7,6,5,6,6,5,6,4,4,4,2,3,3,3,3,2,5,4,1,57,6.0
+F0187,SBU0130,1997-03-08,replacement (2nd reminder),,Director,4,6,2,4,0,RAID storage,single large disk drives,2,4,4,6,3,5,4,2,4,7,7,6,6,7,7,6,7,7,7,7,2,1,3,4,4,5,1,2,2,4,1,3,2,6,1,4,3250,279.8
+F0188,SBU0196,1997-03-08,replacement (2nd reminder),,Director,3,7,1,3,0,universal serial bus devices,serial and parallel ports,1,1,2,6,3,5,2,3,3,7,6,7,4,6,7,6,7,7,7,7,7,7,7,7,1,7,1,4,3,2,2,2,3,6,3,3,270,48.8
+F0189,SBU0261,1997-03-08,replacement (2nd reminder),,Vice president,5,5,0,5,0,ATM switching,TDM circuit switching,1,4,3,4,5,4,4,5,5,3,2,1,6,7,7,5,7,5,5,7,5,6,3,5,2,6,4,5,3,6,1,5,5,3,6,4,1500,
+F0190,SBU0406,1997-03-08,original,,Director,7,7,4,6,0,dvd rom,cd rom drives,1,1,1,7,2,7,3,3,7,6,6,7,7,7,6,6,7,7,7,7,3,1,2,4,4,4,2,2,1,1,2,2,2,5,2,1,22,4.2
+F0191,SBU0125,1997-03-09,replacement (2nd reminder),,Director,4,7,1,3,0,flash card storage,floppy disk,2,2,3,5,1,5,3,4,5,6,7,7,7,6,7,7,7,7,7,5,4,4,3,4,5,5,3,5,3,3,4,1,2,6,2,1,11,2.9
+F0192,SBU0179,1997-03-09,original,,Director,5,4,3,1,0,DSL,dial-up modems,1,3,3,4,3,5,2,2,5,4,3,3,2,3,2,1,6,6,5,4,5,4,4,2,3,3,1,4,2,4,1,4,7,4,4,4,10050,1949.5
+F0193,SBU0240,1997-03-09,replacement (2nd reminder),,Director,1,3,0,3,0,RAID storage,SLED disk drives,1,7,5,1,7,2,4,6,3,7,3,6,2,4,1,7,2,4,6,7,1,1,2,1,3,4,2,3,4,2,3,5,6,2,5,4,470,76.9
+F0194,SBU0341,1997-03-09,replacement (2nd reminder),,Director,1,1,2,4,0,vertical cavity surface emitting lasers,edge-emitting lasers,1,5,6,3,4,4,5,5,2,1,6,4,7,5,5,6,1,5,4,5,2,3,3,4,5,4,2,3,3,2,4,6,4,4,4,2,62,20.5
+F0195,SBU0368,1997-03-09,original,,Vice president,3,2,2,2,1,fiber Bragg gratings,dielectric thin film filters,2,4,3,3,4,3,3,3,2,7,7,6,7,7,7,7,7,7,7,6,5,7,3,4,3,6,3,3,3,3,4,3,4,3,5,1,34,2.8
+F0196,SBU0496,1997-03-09,replacement (2nd reminder),,Manager,7,6,1,2,0,DWDM,single channel systems,2,3,4,5,1,4,3,2,5,6,6,7,7,7,6,6,7,7,7,6,3,7,3,3,3,4,1,1,1,2,3,5,3,5,3,4,460,174.5
+F0197,SBU0093,1997-03-10,replacement (2nd reminder),,Director,4,5,2,6,0,VCSEL,edge-emitting lasers,1,3,2,7,3,7,2,2,7,7,4,6,7,7,7,5,7,6,6,6,7,7,5,6,4,5,1,2,3,5,2,2,3,6,3,1,60,18.6
+F0198,SBU0187,1997-03-10,replacement (2nd reminder),,Vice president,2,3,1,2,1,flash card storage,floppy disk,1,4,3,4,2,5,4,4,4,6,7,5,7,7,6,5,7,7,7,7,2,5,4,1,4,3,5,5,6,4,4,4,5,6,6,4,540,225.5
+F0199,SBU0255,1997-03-10,replacement (2nd reminder),,Director,5,5,2,4,0,LCD flat-panel displays,CRT monitors,2,4,5,2,4,5,3,3,5,7,7,7,7,7,7,7,7,7,7,7,5,7,5,6,5,2,1,3,3,3,3,5,5,5,4,2,74,10.6
+F0200,SBU0407,1997-03-10,original,,Manager,4,4,60,6,0,digital image sensors,film-based imaging,2,5,3,4,5,6,5,3,3,7,7,7,7,7,5,5,7,6,7,6,7,7,6,7,5,4,1,2,1,1,1,2,3,6,4,2,140,23.5

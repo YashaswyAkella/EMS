@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandy &amp; Tellis (1998): Organizing for Radical Product Innovation · EMS</title>
+<meta name="description" content="Chandy &amp; Tellis (1998): Organizing for Radical Product Innovation. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">4. Innovation (Sessions 7–8)</a><span>›</span>Chandy &amp; Tellis (1998)</nav>
+<article class="content">
+<h1>Chandy &amp; Tellis (1998): Organizing for Radical Product Innovation</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/04_innovation/a_chandy_tellis_1998/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/04_innovation/a_chandy_tellis_1998" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Chandy, R. K., &amp; Tellis, G. J. (1998). Organizing for radical product innovation: The overlooked role of willingness to cannibalize. <em>Journal of Marketing Research, 35</em>(4), 474–487. <a href="https://doi.org/10.1177/002224379803500406" target="_blank" rel="noopener">https://doi.org/10.1177/002224379803500406</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Innovation (Sessions 7–8)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Survey (mail survey, one key informant per strategic business unit)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Strategic business unit (SBU); 192 SBUs, 130 of them incumbents</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>2 CSV files, 704 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Page numbers below are the journal's printed page numbers (pp. 474–487).</p>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrase only, with page and table pointers so readers have to open the paper:</p>
+<ul>
+<li><strong>Data sources:</strong> a mail questionnaire answered by one senior manager responsible for innovation in each SBU; most informants were directors or vice presidents (Method, <em>Sample</em>, p. 479). The items were developed from the literature and from face-to-face interviews with 24 managers in 14 high-tech firms, then purified with alpha, exploratory and confirmatory factor analysis (<em>Measures</em>, p. 480). All variables are measured at the SBU level; size is also measured for the whole company (p. 480 and footnote 1). The items are listed in the Appendix (pp. 485–486).</li>
+<li><strong>Sample frame and period:</strong> SBUs in three competitive, turbulent high-tech industries (computer hardware, photonics, telecommunications), chosen to hold the industry environment roughly constant. Firms were drawn by stratified random sampling across four company-size bands by number of employees, each band making up about a quarter of the frame (p. 479). The paper gives no fieldwork dates. The innovation items refer to the last three years (Appendix).</li>
+<li><strong>Sample construction / filters:</strong> pre-survey phone calls, a $1 incentive, a personalised cover letter and two reminder letters, the second sent by priority mail with a fresh questionnaire (p. 479). 504 SBUs were mailed and 21 questionnaires came back undeliverable. Four weeks after the first mailing 194 completed surveys had arrived, which the paper reports as a 40.3% response rate (<em>Response Rate</em>, p. 481). Two outliers were then deleted (footnote 4, p. 481). The paper does not say what made them outliers.</li>
+<li><strong>Final sample:</strong> 192 SBUs (Tables 3, 5 and 6). An extended analysis keeps only the 130 SBUs that took part in the technology generation preceding the radical innovation (<em>Additional Analysis</em>, p. 482; Table 4).</li>
+<li><strong>Model:</strong> a two-equation recursive path model (Equations 1–2, p. 480) estimated equation by equation and reported as standardised coefficients. Models with and without restrictions are compared using Specht's goodness-of-fit statistic Q and test statistic W (Equations 3–4, pp. 480–481). Mediation is tested with the Baron–Kenny steps (p. 482; Table 5) and direct effects are added in Table 6 (p. 483). Industry differences were tested with ANOVA and dropped (p. 481).</li>
+<li><strong>Key measures:</strong> see Section 3 below.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/mailing_log.csv</code></td>
+<td>The researchers' sampling frame and mail-survey tracking log</td>
+<td>SBU mailed (stratum, industry, undeliverable reason, reminder dates)</td>
+<td>504</td>
+</tr>
+<tr>
+<td><code>data/survey_responses.csv</code></td>
+<td>Keyed-in questionnaires, answers as circled on the form</td>
+<td>returned questionnaire (completed, incomplete, or a second copy)</td>
+<td>200</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  ML[&quot;mailing_log.csv&lt;br/&gt;504 SBUs mailed&quot;] --&gt; FLOW[&quot;sample flow&lt;br/&gt;504 → 483 → 194 → 192&quot;]
+  SR[&quot;survey_responses.csv&lt;br/&gt;200 returned forms&quot;] --&gt; FLOW
+  FLOW --&gt; RPI[&quot;Radical product innovation&lt;br/&gt;3 standardised parts&quot;]
+  FLOW --&gt; WTC[&quot;Willingness to cannibalize&lt;br/&gt;8 items&quot;]
+  FLOW --&gt; SI[&quot;Specialized investments&lt;br/&gt;11 items&quot;]
+  FLOW --&gt; IM[&quot;Internal markets&lt;br/&gt;autonomy 4 + competition 2 items&quot;]
+  FLOW --&gt; PCI[&quot;Product champion influence&lt;br/&gt;5 items&quot;]
+  FLOW --&gt; FMF[&quot;Future-market focus&lt;br/&gt;4 items&quot;]
+  FLOW --&gt; SZ[&quot;Firm size&lt;br/&gt;employees, band, sales&quot;]
+  FLOW --&gt; INC[&quot;Incumbent flag&quot;]
+  SI --&gt; E2[(&quot;Eq. 2: willingness to cannibalize&quot;)]
+  IM --&gt; E2
+  PCI --&gt; E2
+  FMF --&gt; E2
+  WTC --&gt; E1[(&quot;Eq. 1: radical product innovation&quot;)]
+  SZ --&gt; E1
+  RPI --&gt; E1
+  INC --&gt; T4[(&quot;Table 4: incumbents only&quot;)]
+  E1 --&gt; T4
+  E2 --&gt; T4
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>mailing_log.csv</code></h4><p class="desc">One row per SBU in the mailed sample: sampling information and mailing outcomes.</p><p class="facts">Mimics: Researchers' sampling frame and mail-survey tracking log · One row = SBU mailed · 504 rows × 7 columns · 28 KB · <a href="data/mailing_log.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sbu_id</th><th>industry</th><th>size_stratum</th><th>date_mailed</th><th>undeliverable_reason</th><th>reminder1_date</th><th>reminder2_priority_date</th></tr></thead><tbody><tr><td>SBU0001</td><td>Telecommunications</td><td>4</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0002</td><td>Computer hardware</td><td>1</td><td>1997-02-10</td><td>company out of business</td><td class="na"></td><td class="na"></td></tr><tr><td>SBU0003</td><td>Computer hardware</td><td>2</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0004</td><td>Photonics</td><td>3</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0005</td><td>Photonics</td><td>1</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0006</td><td>Telecommunications</td><td>2</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0007</td><td>Computer hardware</td><td>1</td><td>1997-02-10</td><td class="na"></td><td>1997-02-20</td><td>1997-02-27</td></tr><tr><td>SBU0008</td><td>Computer hardware</td><td>2</td><td>1997-02-10</td><td class="na"></td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>survey_responses.csv</code></h4><p class="desc">One row per questionnaire received (completed, incomplete, or a second copy from the same SBU), with answers as circled on the form.</p><p class="facts">Mimics: Keyed-in mail questionnaire answered by one senior manager per SBU · One row = returned questionnaire · 200 rows × 51 columns · 36 KB · <a href="data/survey_responses.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>form_id</th><th>sbu_id</th><th>date_received</th><th>form_version</th><th>entry_note</th><th>resp_position</th><th>rpi_1</th><th>rpi_2</th><th>rpi_3_count</th><th>rpi_4_salescat</th><th>no_radical_in_industry</th><th>radical_innovation_named</th><th>preceding_technology_named</th><th>sbu_in_preceding_tech</th><th>wtc_1</th><th>wtc_2</th><th>wtc_3</th><th>wtc_4</th><th>wtc_5</th><th>wtc_6</th><th>wtc_7</th><th>wtc_8</th><th>si_1</th><th>si_2</th><th>si_3</th><th>si_4</th><th>si_5</th><th>si_6</th><th>si_7</th><th>si_8</th><th>si_9</th><th>si_10</th><th>si_11</th><th>ia_1</th><th>ia_2</th><th>ia_3</th><th>ia_4</th><th>ic_1</th><th>ic_2</th><th>pci_1</th><th>pci_2</th><th>pci_3</th><th>pci_4</th><th>pci_5</th><th>fmf_1</th><th>fmf_2</th><th>fmf_3</th><th>fmf_4</th><th>corp_employees_cat</th><th>sbu_employees</th><th>sbu_sales_musd</th></tr></thead><tbody><tr><td>F0001</td><td>SBU0136</td><td>1997-02-13</td><td>original</td><td class="na"></td><td>Vice president</td><td>6</td><td>3</td><td>2</td><td>3</td><td>0</td><td>RAID storage</td><td>SLED disk drives</td><td>1</td><td>5</td><td>6</td><td>1</td><td>7</td><td>3</td><td>3</td><td>4</td><td>5</td><td>1</td><td>1</td><td>5</td><td>3</td><td>1</td><td>1</td><td>3</td><td>2</td><td>4</td><td>2</td><td>1</td><td>5</td><td>4</td><td>6</td><td>7</td><td>3</td><td>4</td><td>4</td><td class="na"></td><td>2</td><td>2</td><td>2</td><td>2</td><td>4</td><td>4</td><td>5</td><td>1</td><td>73</td><td>13.9</td></tr><tr><td>F0002</td><td>SBU0139</td><td>1997-02-13</td><td>original</td><td>pages 2-6 left blank</td><td>Director</td><td>1</td><td>1</td><td>2</td><td>2</td><td>0</td><td>ATM switching</td><td>TDM circuit switching</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>F0003</td><td>SBU0297</td><td>1997-02-13</td><td>original</td><td class="na"></td><td>Other</td><td>3</td><td>6</td><td>1</td><td>4</td><td>0</td><td>LCD flat-panel displays</td><td>CRT monitors</td><td>1</td><td>3</td><td>4</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td><td>4</td><td>4</td><td>6</td><td>4</td><td>4</td><td>2</td><td>3</td><td>1</td><td>6</td><td>4</td><td>5</td><td>7</td><td>2</td><td>2</td><td>5</td><td>5</td><td>5</td><td>5</td><td>3</td><td>4</td><td>1</td><td>1</td><td>3</td><td>5</td><td>1</td><td>4</td><td>5</td><td>1</td><td>23</td><td>4.5</td></tr><tr><td>F0004</td><td>SBU0366</td><td>1997-02-13</td><td>original</td><td class="na"></td><td>Director</td><td>4</td><td>3</td><td>0</td><td>2</td><td>0</td><td>digital image sensors</td><td>film-based imaging</td><td>1</td><td>3</td><td>4</td><td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>2</td><td>6</td><td>6</td><td>5</td><td>4</td><td>4</td><td>6</td><td>2</td><td>3</td><td>7</td><td>7</td><td>7</td><td>4</td><td>4</td><td>3</td><td>3</td><td>3</td><td>7</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>4</td><td>3</td><td>2</td><td>6</td><td>4</td><td>220</td><td class="na"></td></tr><tr><td>F0005</td><td>SBU0399</td><td>1997-02-13</td><td>original</td><td class="na"></td><td>Vice president</td><td>2</td><td>3</td><td>0</td><td>5</td><td>0</td><td>flat panel LCD monitor</td><td>cathode ray tube display</td><td>1</td><td>2</td><td>7</td><td>3</td><td>4</td><td>4</td><td>6</td><td>6</td><td>2</td><td>6</td><td>7</td><td>7</td><td>7</td><td>6</td><td>2</td><td>4</td><td>7</td><td>7</td><td>7</td><td>7</td><td>2</td><td>1</td><td>1</td><td>2</td><td>5</td><td>2</td><td>5</td><td>4</td><td>4</td><td>3</td><td>4</td><td>7</td><td>6</td><td>2</td><td>7</td><td>4</td><td>630</td><td>179.3</td></tr><tr><td>F0006</td><td>SBU0486</td><td>1997-02-13</td><td>original</td><td class="na"></td><td>Director</td><td>4</td><td>5</td><td>0</td><td>4</td><td>0</td><td>RAID storage</td><td>single large disk drives</td><td>1</td><td>5</td><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td><td>3</td><td>7</td><td>6</td><td>7</td><td>7</td><td>7</td><td>5</td><td>7</td><td>7</td><td>7</td><td>7</td><td>7</td><td>5</td><td>5</td><td>6</td><td>7</td><td>6</td><td>3</td><td>5</td><td>5</td><td>3</td><td>3</td><td>2</td><td>7</td><td>5</td><td>4</td><td>5</td><td>2</td><td>340</td><td>72.6</td></tr><tr><td>F0007</td><td>SBU0009</td><td>1997-02-14</td><td>original</td><td class="na"></td><td>Other</td><td>5</td><td>5</td><td>0</td><td>5</td><td>0</td><td>USB peripherals</td><td>serial and parallel ports</td><td>1</td><td>4</td><td>5</td><td>3</td><td>5</td><td>4</td><td>3</td><td>3</td><td>6</td><td>3</td><td>1</td><td>5</td><td>4</td><td>2</td><td>3</td><td>2</td><td>3</td><td>7</td><td>3</td><td>5</td><td>3</td><td>4</td><td>5</td><td>4</td><td>6</td><td>3</td><td>4</td><td>5</td><td>6</td><td>4</td><td>3</td><td>4</td><td>5</td><td>2</td><td>5</td><td>3</td><td>390</td><td>54.6</td></tr><tr><td>F0008</td><td>SBU0010</td><td>1997-02-14</td><td>original</td><td class="na"></td><td>Vice president</td><td>3</td><td>3</td><td>1</td><td>6</td><td>0</td><td>wavelength division multiplexing</td><td>single-wavelength transmission</td><td>1</td><td>3</td><td>5</td><td>3</td><td>5</td><td>6</td><td>6</td><td>4</td><td>4</td><td>6</td><td>7</td><td>2</td><td>7</td><td>7</td><td>7</td><td>7</td><td>6</td><td>6</td><td>7</td><td>5</td><td>6</td><td>6</td><td>7</td><td>6</td><td>2</td><td>5</td><td>4</td><td>4</td><td>3</td><td>5</td><td>5</td><td>5</td><td>3</td><td>4</td><td>7</td><td>3</td><td>100</td><td>34.9</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Response rate and analysis sample</td>
+<td>Undeliverable = non-blank <code>undeliverable_reason</code>. Count <em>completed</em> questionnaires: decide what to do with blank or half-filled forms (<code>entry_note</code>) and with SBUs that sent two forms. Response rate = completed / (mailed − undeliverable). Then find and drop the two outliers.</td>
+<td>p. 481, footnote 4</td>
+</tr>
+<tr>
+<td>Item direction</td>
+<td>Convert circled codes to agreement (<code>8 − code</code>). Then reverse the items whose wording runs against the construct. Start from the asterisks in the Appendix, then check the wording of every item.</td>
+<td>Appendix, pp. 485–486</td>
+</tr>
+<tr>
+<td>Radical product innovation</td>
+<td>Sum the two Likert items (both reverse-worded), then standardise that sum, the count <code>rpi_3_count</code> and the band <code>rpi_4_salescat</code>. The index is the sum of the three z-scores.</td>
+<td><em>Measures</em>, p. 480; Appendix</td>
+</tr>
+<tr>
+<td>Willingness to cannibalize</td>
+<td>Additive, equally weighted index of <code>wtc_1</code>–<code>wtc_8</code> after recoding</td>
+<td>p. 480; Appendix</td>
+</tr>
+<tr>
+<td>Specialized investments</td>
+<td>Additive index of <code>si_1</code>–<code>si_11</code>. The items refer to the established technology the informant wrote in (<code>preceding_technology_named</code>)</td>
+<td>p. 480; Appendix</td>
+</tr>
+<tr>
+<td>Internal markets</td>
+<td>Second-order construct built from internal autonomy (<code>ia_1</code>–<code>ia_4</code>, all reverse-worded) and internal competition (<code>ic_1</code>–<code>ic_2</code>). The paper does not say how the two parts were combined: try the six-item sum and the sum of standardised subscales</td>
+<td>p. 480; Appendix; limitations, p. 485</td>
+</tr>
+<tr>
+<td>Product champion influence</td>
+<td>Additive index of <code>pci_1</code>–<code>pci_5</code></td>
+<td>Appendix</td>
+</tr>
+<tr>
+<td>Future-market focus</td>
+<td>Additive index of <code>fmf_1</code>–<code>fmf_4</code> after recoding</td>
+<td>Appendix</td>
+</tr>
+<tr>
+<td>Firm size</td>
+<td>The main size measure is not spelled out. Footnote 5 lists alternatives: the company's size band (<code>corp_employees_cat</code>, the sampling bands), SBU sales (<code>sbu_sales_musd</code>) and logs. <code>sbu_employees</code> is the SBU-level candidate</td>
+<td>p. 480; footnote 5, p. 481</td>
+</tr>
+<tr>
+<td>Incumbent SBUs</td>
+<td><code>sbu_in_preceding_tech == 1</code> (the SBU sold products based on the established technology)</td>
+<td>p. 482; Table 4</td>
+</tr>
+<tr>
+<td>Path model</td>
+<td>OLS of Eq. 2 (willingness on SI, IM, PCI, FMF) and Eq. 1 (radical innovation on willingness and size) on standardised variables. Compare restricted and unrestricted models with Q and W</td>
+<td>Eqs. 1–4, pp. 480–481; Tables 3–6</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Answers are stored as circled: 1 = strongly agree … 7 = strongly disagree.</strong> The Appendix lists the anchors in that order (p. 485). That the forms were keyed this way is our assumption. A higher code therefore means <em>less</em> agreement.</li>
+<li><strong>Reverse-worded items.</strong> The Appendix marks some items with an asterisk. Two willingness-to-cannibalize items (<code>wtc_3</code>, <code>wtc_5</code>) are worded against the construct but carry no asterisk in the printed Appendix. Look at item-total correlations and alpha before deciding how to code them.</li>
+<li><strong>Three response formats in one index.</strong> Radical product innovation combines Likert items, a write-in count and a six-band ordinal item. The bands are coded as printed, and their edges overlap (5%, 10% and 20% each appear in two bands).</li>
+<li><strong>Returned is not the same as completed.</strong> Four forms came back blank or stopped after the first page (see <code>entry_note</code>). They are returns but not completed surveys.</li>
+<li><strong>One SBU, two forms.</strong> Two late respondents mailed back the original questionnaire and then the replacement copy sent with the second reminder. Their answers differ slightly. <code>sbu_id</code> is therefore not unique in <code>survey_responses.csv</code>, and <code>form_id</code> is the key.</li>
+<li><strong>Outliers.</strong> Among the 194 completed surveys, two contain implausible answers. You have to find them and justify your rule (footnote 4 does not say what made the paper's two outliers outlying).</li>
+<li><strong>Item nonresponse.</strong> 26 Likert answers are blank, spread over 25 of the 192 analysis SBUs. One SBU left the count item blank, and <code>sbu_sales_musd</code> is blank for 21 SBUs. The paper reports n = 192 for every model, so decide how you handle missing items (for example, person-mean scoring of the additive indices) and say so.</li>
+<li><strong>Size, measured several ways.</strong> The tick-box company band disagrees with the list-based sampling stratum (<code>size_stratum</code> in the mailing log) for 6 of the 192 SBUs. Write-in employee counts are rounded by informants (heaping at tens and fifties). The paper's bands also leave a company with exactly 5,000 employees unassigned (p. 479); here that band is coded &quot;5,000 or more&quot;.</li>
+<li><strong>Messy free text.</strong> <code>radical_innovation_named</code> and <code>preceding_technology_named</code> are as written, with abbreviations, different spellings and inconsistent capitalisation. Fourteen informants ticked the &quot;no radical innovation in my industry&quot; box and described the closest product instead (footnote 2, p. 480).</li>
+<li><strong>Two files to link.</strong> Industry and sampling stratum live only in the mailing log. Join on <code>sbu_id</code> for the industry ANOVA (p. 481) and for any comparison with the sampling frame.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong> sample flow 504 mailed, 21 undeliverable, 194 completed, 2 outliers, 192 analysed, 130 incumbents (pp. 481–482). Three industries and four company-size strata, a quarter of the frame each (p. 479). One informant per SBU, mostly directors or vice presidents. Item counts and asterisks as in the Appendix. Scale means and SDs from the Appendix, reproduced within about 3% (the largest gap is the SD of specialized investments, 14.9 vs. 15.2). Alphas within .02 of the Appendix values (the three-part radical-innovation index: .70 vs. .72). Numeric radical-innovation item 1.83 / 1.64 (paper 1.83 / 1.68); ordinal item 3.48 / 1.82 (paper 3.48 / 1.81). Every pairwise correlation in Table 2 is reproduced within ±.04 when the indices are built as in Section 3.</li>
+<li><strong>Built-in relationships (direction only):</strong> willingness to cannibalize raises radical product innovation (H1). Specialized investments lower willingness, but only among incumbent SBUs, so the pooled coefficient is much weaker than the incumbent-only one, as in Table 3 versus Table 4 (H2). Internal markets, product champion influence and future-market focus raise willingness (H3–H5). Champion influence and future-market focus also have direct effects on radical innovation (Tables 5–6). Size has no effect on radical innovation but is positively related to specialized investments, through incumbency. Estimated on correctly built variables, every coefficient that Tables 3, 4 and 6 report as clearly non-zero has the paper's sign. Those reported as about zero (size; specialized investments and internal markets once willingness is controlled) are about zero here too. The specialized-investments coefficient is two to three times larger among incumbents than in the pooled sample. The size results on p. 481 also hold (W below the critical value; squared size not significant). There are no industry effects (ANOVA p &gt; .10 for every construct). There is also no non-response bias: response timing is unrelated to every construct, so any early-versus-late difference you find is chance.</li>
+<li><strong>Not matched / simplified (assumed):</strong> fieldwork calendar (first mailing on 10 February 1997, reminders on days 10 and 17, cut-off on day 28); industry shares; response and undeliverable rates by stratum and the split of undeliverable reasons; the four incomplete and two duplicate returns; item-nonresponse rates; what made the two outliers (here, implausible write-in counts of radical innovations); the within-band distribution of company and SBU employees and SBU sales; the proportions of informant job levels; the wording of the incumbency question; and the technology names in the free-text fields (generic technology categories, no firms or brands). To reproduce the gap between Tables 3 and 4, incumbents are given slightly higher willingness to cannibalize than non-incumbents with the same organisational profile. Some significance levels differ. The Baron–Kenny first step for specialized investments and internal markets has the paper's sign but p ≈ .12–.15 (p &lt; .10 in Table 5). Among incumbents, champion influence has a significant direct effect on radical innovation (not significant in Table 4). The latent parameters in <code>generate.py</code> were tuned so that both this seeded sample and a large simulated population approximately reproduce Tables 2–6.</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read <em>Method</em> and <em>Measures</em> (pp. 479–480), footnotes 2, 4 and 5, and the Appendix (pp. 485–486). For each construct write down the number of items, which items are reverse coded, how the index is formed, and what the specialized-investment items refer to. Which wording does the Appendix give for the scale anchors?</li>
+<li><strong>Build the sample.</strong> From the two files, reproduce the sample flow on p. 481: mailed, undeliverable, completed, analysed. Compute the response rate and compare it with the 40.3% the paper reports. State your rules for incomplete forms, duplicate returns and the two outliers. How would different but defensible rules change N?</li>
+<li><strong>Construct the variables</strong> in Section 3 and reproduce the Appendix means, SDs and alphas and Table 2. Then code willingness to cannibalize strictly by the printed asterisks: what happens to alpha and the item-total correlations, and what does that tell you about reading appendices? Compare the two ways of forming internal markets.</li>
+<li><strong>Estimate the main model.</strong> Estimate Equations 1–2 as standardised OLS (Table 3), then re-estimate on the incumbent SBUs only (Table 4). Compare the specialized-investments coefficient across the two samples and explain the difference using the group means of specialized investments and willingness. Compute Specht's W for the model with and without firm size (Equations 3–4) and try the alternative size measures in footnote 5.</li>
+<li><strong>Push further.</strong> (a) Redo the mediation analysis of Table 5 with a bootstrapped indirect effect instead of the Baron–Kenny steps. (b) Fit a measurement model to the items (CFA, then a latent-variable path model): how do the paths change once measurement error is modelled? (c) The paper reports no non-response test and uses a single informant for every variable. Use the receipt and reminder dates to compare early and late respondents, and discuss what common-method variance could do to Table 2.</li>
+<li><strong>Boxes and arrows.</strong> Draw Figure 1 (p. 476) and label each box with the column(s) that measure it. Add the direct paths that Table 6 supports.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>mailing_log.csv</code></summary><div class="inner">
+<p>One row per SBU in the mailed sample: sampling information and mailing outcomes.</p>
+<ul>
+<li><strong>Mimics:</strong> Researchers' sampling frame and mail-survey tracking log</li>
+<li><strong>Unit of observation:</strong> SBU mailed</li>
+<li><strong>Unique key:</strong> <code>sbu_id</code></li>
+<li><strong>Rows × columns:</strong> 504 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sbu_id</code></td>
+<td>Synthetic SBU identifier (links to survey_responses.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>504 distinct (SBU0001 … SBU0504)</td>
+</tr>
+<tr>
+<td><code>industry</code></td>
+<td>Industry list the SBU was drawn from</td>
+<td>Computer hardware / Photonics / Telecommunications</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Computer hardware (195), Telecommunications (163), Photonics (146)</td>
+</tr>
+<tr>
+<td><code>size_stratum</code></td>
+<td>Corporate-size sampling stratum taken from the list (employees of the whole company)</td>
+<td>1 = fewer than 100; 2 = 100-499; 3 = 500-4,999; 4 = 5,000 or more</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.5, sd 1.119, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>date_mailed</code></td>
+<td>Date of the first mailing (calendar assumed)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1997-02-10 to 1997-02-10</td>
+</tr>
+<tr>
+<td><code>undeliverable_reason</code></td>
+<td>Why the questionnaire came back undelivered; blank if delivered</td>
+<td>wrong address / addressee left company / company out of business</td>
+<td>text</td>
+<td>95.8%</td>
+<td>3 distinct; most common: wrong address (9), addressee left company (8), company out of business (4)</td>
+</tr>
+<tr>
+<td><code>reminder1_date</code></td>
+<td>First reminder letter sent; blank if a form had already arrived or the address was undeliverable</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>21.0%</td>
+<td>1997-02-20 to 1997-02-20</td>
+</tr>
+<tr>
+<td><code>reminder2_priority_date</code></td>
+<td>Second reminder, by priority mail with a fresh questionnaire; blank if a form had already arrived or the address was undeliverable</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>33.7%</td>
+<td>1997-02-27 to 1997-02-27</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>survey_responses.csv</code></summary><div class="inner">
+<p>One row per questionnaire received (completed, incomplete, or a second copy from the same SBU), with answers as circled on the form.</p>
+<ul>
+<li><strong>Mimics:</strong> Keyed-in mail questionnaire answered by one senior manager per SBU</li>
+<li><strong>Unit of observation:</strong> returned questionnaire</li>
+<li><strong>Unique key:</strong> <code>form_id</code></li>
+<li><strong>Rows × columns:</strong> 200 × 51</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>form_id</code></td>
+<td>Questionnaire serial number assigned at data entry, in order of receipt (unique key)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>200 distinct (F0001 … F0200)</td>
+</tr>
+<tr>
+<td><code>sbu_id</code></td>
+<td>Synthetic SBU identifier; links to mailing_log.csv (not unique here: see README section 4)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>198 distinct (SBU0008 … SBU0501)</td>
+</tr>
+<tr>
+<td><code>date_received</code></td>
+<td>Date the returned questionnaire was logged</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1997-02-13 to 1997-03-10</td>
+</tr>
+<tr>
+<td><code>form_version</code></td>
+<td>Copy of the questionnaire that came back</td>
+<td>original / replacement (2nd reminder)</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: original (166), replacement (2nd reminder) (34)</td>
+</tr>
+<tr>
+<td><code>entry_note</code></td>
+<td>Data-entry clerk's remark about the returned form (blank if none)</td>
+<td></td>
+<td>text</td>
+<td>98.0%</td>
+<td>3 distinct; most common: pages 2-6 left blank (2), returned blank: company policy on surveys (1), returned blank, no reason given (1)</td>
+</tr>
+<tr>
+<td><code>resp_position</code></td>
+<td>Informant's job level as written on the form (blank if not given)</td>
+<td></td>
+<td>text</td>
+<td>1.0%</td>
+<td>5 distinct; most common: Director (76), Vice president (65), Manager (26)</td>
+</tr>
+<tr>
+<td><code>rpi_1</code></td>
+<td>Radical innovation, Likert item 1: the SBU seldom launches products that are radically different from existing ones. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>1.5%</td>
+<td>mean 4.264, sd 1.779, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>rpi_2</code></td>
+<td>Radical innovation, Likert item 2: the SBU trails others in launching radical products. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>1.5%</td>
+<td>mean 4.416, sd 1.714, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>rpi_3_count</code></td>
+<td>Radical innovation, numeric item: write-in number of radical product innovations the SBU introduced in the last three years</td>
+<td>count</td>
+<td>integer</td>
+<td>1.5%</td>
+<td>mean 2.315, sd 5.033, range [0, 60]</td>
+</tr>
+<tr>
+<td><code>rpi_4_salescat</code></td>
+<td>Radical innovation, ordinal item: share of SBU sales coming from radical innovations introduced in the last three years</td>
+<td>1 = under 1%; 2 = 1-5%; 3 = 5-10%; 4 = 10-20%; 5 = 20-30%; 6 = over 30% (edges as printed)</td>
+<td>integer</td>
+<td>1.0%</td>
+<td>mean 3.515, sd 1.827, range [1, 6]</td>
+</tr>
+<tr>
+<td><code>no_radical_in_industry</code></td>
+<td>Box ticked when the informant saw no radical innovation in the industry in the last three years and described the closest product instead (footnote 2)</td>
+<td>1 = ticked, 0 = not ticked</td>
+<td>binary 0/1</td>
+<td>1.0%</td>
+<td>share = 1: 0.071</td>
+</tr>
+<tr>
+<td><code>radical_innovation_named</code></td>
+<td>Write-in: most radical product innovation introduced in the industry in the last three years (free text as written)</td>
+<td></td>
+<td>text</td>
+<td>1.0%</td>
+<td>31 distinct; most common: RAID storage (12), LCD flat-panel displays (11), DSL (11)</td>
+</tr>
+<tr>
+<td><code>preceding_technology_named</code></td>
+<td>Write-in: established technology that this innovation followed; the si_* items refer to it (free text as written)</td>
+<td></td>
+<td>text</td>
+<td>1.0%</td>
+<td>31 distinct; most common: analog cellular (11), analog voiceband modems (11), SLED disk drives (10)</td>
+</tr>
+<tr>
+<td><code>sbu_in_preceding_tech</code></td>
+<td>Did the SBU sell products based on that established technology? (wording assumed; identifies incumbent SBUs)</td>
+<td>1 = yes, 2 = no</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 1.327, sd 0.47, range [1, 2]</td>
+</tr>
+<tr>
+<td><code>wtc_1</code></td>
+<td>Willingness to cannibalize 1: the SBU can readily reorganise around what a new product needs.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 3.597, sd 1.387, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_2</code></td>
+<td>Willingness to cannibalize 2: the SBU backs projects even if they may eat into sales of current products.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>4.0%</td>
+<td>mean 3.641, sd 1.377, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_3</code></td>
+<td>Willingness to cannibalize 3: hard for us to alter set procedures to suit a new product. Worded against the construct, but carries no asterisk in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>3.0%</td>
+<td>mean 4.371, sd 1.498, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_4</code></td>
+<td>Willingness to cannibalize 4: the SBU readily trades one set of capabilities for another to adopt a new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.482, sd 1.415, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_5</code></td>
+<td>Willingness to cannibalize 5: we tend to resist new technologies that would make our plants obsolete. Worded against the construct, but carries no asterisk in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 4.41, sd 1.434, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_6</code></td>
+<td>Willingness to cannibalize 6: we readily give up sales of existing products to grow new-product sales.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 3.668, sd 1.417, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_7</code></td>
+<td>Willingness to cannibalize 7: we can readily change how we carry out tasks to suit a new product.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 3.531, sd 1.364, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>wtc_8</code></td>
+<td>Willingness to cannibalize 8: the SBU would not push hard on a new technology that devalues existing investments. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 4.272, sd 1.426, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_1</code></td>
+<td>Specialized investments 1: moving to the new technology means writing off much of our investment in the established one.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.577, sd 1.783, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_2</code></td>
+<td>Specialized investments 2: investments made in the established technology are hard to redeploy to the new one.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 5.61, sd 1.875, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_3</code></td>
+<td>Specialized investments 3: many of our manufacturing skills do not carry over to the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 5.621, sd 1.668, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_4</code></td>
+<td>Specialized investments 4: our present marketing capabilities are of little use for products based on the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.638, sd 1.813, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_5</code></td>
+<td>Specialized investments 5: we have large investments in facilities dedicated to the established technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.566, sd 1.845, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_6</code></td>
+<td>Specialized investments 6: much of our asset base would be worth little outside the established technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.454, sd 1.925, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_7</code></td>
+<td>Specialized investments 7: much of our technical know-how does not transfer to the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.454, sd 1.906, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_8</code></td>
+<td>Specialized investments 8: many current operating procedures do not apply in the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 5.651, sd 1.82, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_9</code></td>
+<td>Specialized investments 9: succeeding in the new technology requires big changes in how we do many tasks.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.638, sd 1.788, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_10</code></td>
+<td>Specialized investments 10: we would have to substantially reinvent the SBU to succeed in the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.607, sd 1.863, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>si_11</code></td>
+<td>Specialized investments 11: we would have to retrain or let go of staff to succeed in the new technology.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 5.536, sd 1.86, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ia_1</code></td>
+<td>Internal autonomy 1: the corporate office has far more say than SBU managers over the SBU's product strategy. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 4.282, sd 1.918, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ia_2</code></td>
+<td>Internal autonomy 2: few strategic moves can be made in the SBU without corporate sign-off. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 4.403, sd 1.965, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ia_3</code></td>
+<td>Internal autonomy 3: even minor product-strategy questions go up to corporate for a final answer. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 4.398, sd 1.784, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ia_4</code></td>
+<td>Internal autonomy 4: every new-product decision needs corporate approval. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 4.292, sd 1.873, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ic_1</code></td>
+<td>Internal competition 1: the SBU may enter markets that other SBUs of the company already serve.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.815, sd 1.311, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>ic_2</code></td>
+<td>Internal competition 2: in strategic decisions the SBU must avoid taking customers from sister SBUs. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>3.5%</td>
+<td>mean 4.212, sd 1.451, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>pci_1</code></td>
+<td>Product champion influence 1: product champions play a big role in this SBU.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 2.903, sd 1.542, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>pci_2</code></td>
+<td>Product champion influence 2: senior managers here strongly back people who champion radical product ideas.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.097, sd 1.487, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>pci_3</code></td>
+<td>Product champion influence 3: what product champions do visibly shapes product development here.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 2.913, sd 1.542, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>pci_4</code></td>
+<td>Product champion influence 4: top managers here are often the keenest champions of radical ideas.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.097, sd 1.42, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>pci_5</code></td>
+<td>Product champion influence 5: product champions carry a lot of weight in this SBU.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 2.99, sd 1.522, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>fmf_1</code></td>
+<td>Future-market focus 1: the SBU puts more weight on future customers than on current ones.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.718, sd 1.477, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>fmf_2</code></td>
+<td>Future-market focus 2: our market research targets customers' future needs more than their current needs.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.5%</td>
+<td>mean 3.738, sd 1.485, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>fmf_3</code></td>
+<td>Future-market focus 3: we are slow to notice fundamental shifts in our industry. Marked with an asterisk (reverse coded) in the Appendix.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 4.311, sd 1.492, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>fmf_4</code></td>
+<td>Future-market focus 4: the SBU looks to the future more than to the present.</td>
+<td>1 = strongly agree ... 7 = strongly disagree (code circled on the form)</td>
+<td>integer</td>
+<td>3.0%</td>
+<td>mean 4.026, sd 1.508, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>corp_employees_cat</code></td>
+<td>Employees of the whole company, tick-box band (footnote 5; same bands as the sampling strata)</td>
+<td>1 = fewer than 100; 2 = 100-499; 3 = 500-4,999; 4 = 5,000 or more</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 2.485, sd 1.139, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>sbu_employees</code></td>
+<td>Write-in: number of employees in the SBU, as written (large numbers are rounded by the informant)</td>
+<td>persons</td>
+<td>integer</td>
+<td>2.0%</td>
+<td>mean 595.4, sd 1,219.1, range [5, 10,050]</td>
+</tr>
+<tr>
+<td><code>sbu_sales_musd</code></td>
+<td>Write-in: SBU dollar sales in the last year (footnote 5); often left blank</td>
+<td>USD millions</td>
+<td>float</td>
+<td>12.5%</td>
+<td>mean 127.3, sd 328.0, range [1.1, 3,379.3]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../../03_marketing_upper_echelons/e_kumar_borah_sharma_akella_2021/index.html"><span class="label">← Previous</span>Kumar, Borah, Sharma &amp; Akella (2021)</a>
+<a href="../b_rubera_kirca_2012/index.html" style="text-align:right"><span class="label">Next →</span>Rubera &amp; Kirca (2012)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

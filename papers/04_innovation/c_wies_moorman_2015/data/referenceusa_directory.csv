@@ -1,0 +1,514 @@
+company_id,hq_state,incorporation_country,founding_year,primary_sic,status_at_lookup
+C10035,MI,USA,1967.0,2096,Private company
+C10144,MD,USA,1976.0,2844,Private company
+C10234,MN,USA,1858.0,2035,Public company
+C10358,GA,USA,1978.0,2095,Private company
+C10402,MO,USA,1952.0,2032,Private company
+C10930,MN,USA,1984.0,2067,Subsidiary of another company
+C11297,SC,USA,1971.0,2032,Public company
+C11612,CA,USA,1986.0,2842,Private company
+C11963,IA,USA,1983.0,2844,Public company
+C12118,MN,USA,1974.0,2052,Private company
+C12275,LA,USA,1977.0,2037,Private company
+C12282,MN,USA,1920.0,2032,Private company
+C12451,MO,USA,1978.0,2033,Subsidiary of another company
+C13197,WI,USA,1850.0,2095,Private company
+C13277,NJ,USA,1957.0,2844,Public company
+C13281,MN,USA,1983.0,2033,Public company
+C13363,OH,USA,1971.0,2035,Subsidiary of another company
+C13509,MD,USA,1995.0,2842,Public company
+C13595,IL,USA,1957.0,2047,Private company
+C13639,PA,USA,1973.0,2032,Subsidiary of another company
+C13671,CA,USA,1947.0,2096,Private company
+C13888,UT,USA,1954.0,2096,Private company
+C13928,MI,USA,1967.0,2043,Private company
+C14289,IL,USA,1953.0,2834,Private company
+C14414,LA,USA,1964.0,2064,Private company
+C14534,GA,USA,1976.0,2095,Private company
+C14562,IL,USA,1929.0,2067,Public company
+C14563,PA,USA,1886.0,2067,Private company
+C14597,PA,USA,1893.0,2095,Private company
+C14691,VA,USA,1954.0,2834,Private company
+C14931,CO,USA,1954.0,2096,Private company
+C14956,TX,USA,1955.0,2096,Private company
+C15107,OH,USA,1982.0,2024,Private company
+C16190,WI,USA,1850.0,2834,Public company
+C16464,NC,USA,1978.0,2834,Subsidiary of another company
+C16491,UT,USA,1974.0,2022,Subsidiary of another company
+C17226,VA,USA,1979.0,2032,Private company
+C17231,CA,USA,1962.0,2841,Private company
+C17711,GA,USA,1891.0,2067,Subsidiary of another company
+C18117,TX,USA,1931.0,2064,Public company
+C18254,NC,USA,1970.0,2834,Private company
+C18292,TN,USA,1979.0,2024,Private company
+C18520,MO,USA,1950.0,2066,Subsidiary of another company
+C18602,IL,USA,1986.0,3842,Public company
+C18678,CO,USA,1978.0,2841,Subsidiary of another company
+C18928,NJ,USA,1911.0,2032,Public company
+C19046,OH,USA,1950.0,2844,Private company
+C19124,CT,USA,1954.0,2086,Private company
+C19213,NJ,USA,1990.0,2834,Subsidiary of another company
+C19339,SC,USA,1977.0,2033,Private company
+C19990,PA,USA,1952.0,2086,Private company
+C20049,NJ,USA,1906.0,2032,Public company
+C20159,GA,USA,1965.0,2038,Private company
+C20541,MN,USA,1986.0,2052,Public company
+C20740,GA,USA,1873.0,2842,Public company
+C20792,NY,USA,1869.0,2841,Private company
+C20841,AZ,USA,1977.0,2844,Public company
+C20880,PA,USA,1943.0,2096,Private company
+C20992,OH,USA,1968.0,2067,Private company
+C21180,KY,USA,1882.0,2834,Private company
+C21251,IL,USA,1923.0,2086,Public company
+C21700,IA,USA,1988.0,2844,Public company
+C21767,CA,USA,1977.0,2024,Subsidiary of another company
+C21835,CA,USA,1937.0,2066,Private company
+C21839,MN,USA,1997.0,2844,Public company
+C21970,OH,USA,1853.0,2844,Private company
+C22020,CA,USA,1927.0,2844,Private company
+C22064,PA,USA,1887.0,2067,Private company
+C22090,NJ,USA,1982.0,2834,Private company
+C22104,MA,USA,1959.0,2834,Subsidiary of another company
+C22283,OH,USA,1978.0,2024,Subsidiary of another company
+C22421,GA,USA,1976.0,2841,Private company
+C22684,NJ,USA,1979.0,2841,Subsidiary of another company
+C22881,IL,USA,1964.0,2842,Subsidiary of another company
+C22967,TX,USA,1901.0,2844,Private company
+C23050,OR,USA,1982.0,2033,Public company
+C23102,NJ,USA,1936.0,2032,Private company
+C23251,FL,USA,1908.0,2035,Private company
+C23354,NJ,USA,1982.0,2844,Subsidiary of another company
+C23451,CA,USA,1974.0,2032,Private company
+C23807,GA,USA,1896.0,2099,Private company
+C23885,NJ,USA,1978.0,2834,Private company
+C24099,TX,USA,1954.0,2064,Private company
+C24221,KY,USA,1847.0,2834,Private company
+C24462,MN,USA,1899.0,2064,Private company
+C25092,CA,USA,1991.0,2047,Public company
+C25114,TN,USA,1971.0,3842,Private company
+C25255,TX,USA,1984.0,2086,Private company
+C25313,LA,USA,1981.0,2844,Private company
+C25645,FL,USA,1889.0,2032,Private company
+C25752,MI,USA,1962.0,2844,Private company
+C25771,MI,USA,1954.0,2844,Public company
+C25792,NJ,USA,1973.0,2842,Public company
+C26393,MD,USA,1962.0,2026,Subsidiary of another company
+C26652,NY,USA,1980.0,2032,Private company
+C26752,GA,USA,1860.0,2844,Private company
+C27049,MA,USA,1964.0,2844,Private company
+C27347,VA,USA,1984.0,2022,Subsidiary of another company
+C27515,NY,USA,1984.0,2676,Subsidiary of another company
+C27562,GA,USA,1957.0,2844,Private company
+C27707,IL,USA,1936.0,2032,Private company
+C27735,MA,USA,1985.0,2032,Private company
+C27827,NY,USA,1866.0,3842,Public company
+C28026,FL,USA,1974.0,2834,Public company
+C28368,TN,USA,1942.0,2067,Private company
+C28540,OH,USA,,3842,Public company
+C28749,TX,USA,,2676,Subsidiary of another company
+C28995,IL,USA,1945.0,2844,Public company
+C29079,TX,USA,1933.0,2064,Private company
+C29131,WA,USA,1899.0,2842,Private company
+C29330,CA,USA,1911.0,2067,Private company
+C29894,TX,USA,1904.0,2844,Public company
+C30200,CA,USA,1888.0,2844,Private company
+C30224,CA,USA,1954.0,2051,Subsidiary of another company
+C30293,NY,USA,1981.0,2038,Public company
+C30342,MN,USA,1980.0,2842,Public company
+C30502,CT,USA,1967.0,2052,Private company
+C30660,PA,USA,1976.0,2064,Subsidiary of another company
+C30803,CT,USA,1865.0,2032,Public company
+C31062,WI,USA,1977.0,2067,Subsidiary of another company
+C31186,NY,USA,1909.0,2067,Private company
+C31346,SC,USA,1920.0,2035,Private company
+C31385,GA,USA,1977.0,2834,Private company
+C31411,NJ,USA,1925.0,2676,Private company
+C31764,NJ,USA,1962.0,2099,Private company
+C31773,NY,USA,1955.0,2844,Private company
+C32010,FL,USA,1959.0,2067,Private company
+C32242,CA,USA,1953.0,2095,Private company
+C32285,CO,USA,1970.0,2842,Private company
+C32385,TX,USA,1972.0,2099,Private company
+C32470,CO,USA,1984.0,2051,Public company
+C32547,MA,USA,1976.0,2047,Private company
+C32688,CO,USA,1992.0,2099,Public company
+C33052,NY,USA,1986.0,2047,Subsidiary of another company
+C33130,MN,USA,1976.0,2841,Public company
+C33991,CA,USA,1974.0,2086,Private company
+C34160,CT,USA,1989.0,2052,Subsidiary of another company
+C34234,IL,USA,1972.0,2844,Public company
+C34377,TN,USA,1958.0,2038,Private company
+C34415,TN,USA,1880.0,2047,Private company
+C34755,NY,USA,,2844,Private company
+C34770,NJ,USA,1957.0,2844,Private company
+C34883,IL,USA,1852.0,2067,Public company
+C34979,CA,USA,1934.0,2032,Private company
+C35138,NY,USA,1956.0,2834,Public company
+C35492,NJ,USA,1964.0,2024,Public company
+C35539,CA,USA,,2096,Public company
+C35780,NC,USA,1982.0,2064,Public company
+C36023,IL,USA,1955.0,2095,Private company
+C36519,NJ,USA,1949.0,2035,Public company
+C36547,IL,USA,1959.0,2038,Public company
+C36563,WI,USA,1983.0,2844,Private company
+C37000,CO,USA,1918.0,2844,Public company
+C37127,CT,USA,1976.0,2086,Private company
+C37551,IL,USA,1950.0,3842,Private company
+C37653,NY,USA,1943.0,2841,Public company
+C37739,IL,USA,1934.0,2026,Private company
+C37740,IL,USA,1953.0,2834,Private company
+C37907,PA,USA,1986.0,3842,Private company
+C37953,PA,USA,1970.0,2096,Subsidiary of another company
+C38360,CT,USA,1956.0,2844,Public company
+C38485,CT,USA,1975.0,2844,Public company
+C38590,NY,USA,1894.0,2844,Private company
+C38611,MO,USA,1919.0,2022,Private company
+C38873,OR,USA,1906.0,2834,Private company
+C38914,CA,USA,1860.0,2033,Public company
+C38983,NY,USA,1918.0,2099,Private company
+C39089,AZ,USA,1950.0,2051,Private company
+C39227,IL,USA,1881.0,2024,Private company
+C39236,IL,USA,1984.0,2844,Subsidiary of another company
+C39437,NC,USA,1983.0,2834,Private company
+C39468,TX,USA,1962.0,2033,Private company
+C39927,NY,USA,1991.0,2066,Public company
+C40008,NC,USA,1950.0,2037,Private company
+C40066,NY,USA,1974.0,2032,Private company
+C40891,IL,USA,1920.0,2026,Private company
+C40985,TN,USA,1969.0,3842,Subsidiary of another company
+C41036,FL,USA,1888.0,2099,Private company
+C41116,OH,USA,1916.0,2051,Subsidiary of another company
+C41174,CA,USA,1982.0,2033,Private company
+C41608,OR,USA,1955.0,2842,Private company
+C41845,OH,USA,1973.0,2047,Private company
+C41947,OH,USA,1983.0,2038,Public company
+C41999,NJ,USA,1969.0,2096,Subsidiary of another company
+C42113,CA,USA,1871.0,2834,Private company
+C42339,NJ,USA,1957.0,2844,Subsidiary of another company
+C42603,SC,USA,,2033,Subsidiary of another company
+C42619,IL,USA,1997.0,2844,Private company
+C42736,MA,USA,1917.0,2067,Public company
+C42900,IL,USA,1991.0,2834,Public company
+C42930,IN,USA,1970.0,2047,Subsidiary of another company
+C43340,WA,USA,1968.0,2099,Public company
+C43693,NC,USA,1972.0,2841,Private company
+C43822,CT,USA,1985.0,2096,Private company
+C44198,CA,USA,1874.0,3842,Public company
+C44265,CT,USA,1993.0,2099,Public company
+C44267,MA,USA,1946.0,2096,Private company
+C44297,CA,USA,1952.0,2038,Public company
+C44349,AZ,USA,1939.0,2844,Private company
+C44623,CA,USA,1950.0,3842,Public company
+C44836,IN,USA,1900.0,2052,Private company
+C44874,CA,USA,1899.0,2033,Public company
+C44891,NJ,USA,1963.0,2064,Subsidiary of another company
+C45039,MA,USA,1899.0,2834,Private company
+C45150,PA,USA,1948.0,2066,Private company
+C45176,NY,USA,1934.0,2844,Private company
+C45192,GA,USA,1984.0,2096,Private company
+C45377,CA,USA,1851.0,2024,Public company
+C45383,NY,USA,1861.0,2844,Private company
+C45424,MA,USA,1950.0,2043,Private company
+C45534,GA,USA,1919.0,2066,Private company
+C45629,NY,USA,1990.0,2844,Private company
+C45636,MI,USA,1980.0,2834,Subsidiary of another company
+C45689,NY,USA,1976.0,3842,Private company
+C45837,WI,USA,1975.0,2844,Private company
+C45900,KY,USA,1978.0,2841,Subsidiary of another company
+C46025,,United Kingdom,1999.0,2844,Public company
+C46416,NY,USA,1940.0,2037,Private company
+C46608,,Canada,1989.0,2096,Subsidiary of another company
+C46629,NY,USA,1969.0,2047,Private company
+C46684,IN,USA,1952.0,2096,Private company
+C46712,OH,USA,1933.0,2834,Private company
+C46802,MI,USA,1890.0,2844,Private company
+C47043,FL,USA,1988.0,2086,Subsidiary of another company
+C47087,NY,USA,1965.0,2038,Public company
+C47147,MI,USA,1907.0,2834,Private company
+C47365,CA,USA,1927.0,2676,Private company
+C47424,CA,USA,1957.0,2043,Public company
+C47788,NJ,USA,1886.0,2834,Private company
+C48138,WA,USA,1972.0,3842,Private company
+C48367,IL,USA,1989.0,2676,Public company
+C48376,FL,USA,1881.0,2844,Public company
+C48383,CA,USA,1892.0,2844,Private company
+C48455,CT,USA,1976.0,2834,Public company
+C48683,IL,USA,1987.0,2834,Private company
+C49451,NY,USA,1961.0,2676,Private company
+C49642,WA,USA,1975.0,2099,Public company
+C49768,VA,USA,1893.0,2064,Public company
+C49794,NJ,USA,1938.0,2834,Private company
+C50016,IL,USA,1999.0,2035,Public company
+C50281,IN,USA,1982.0,2022,Private company
+C50369,IL,USA,1976.0,2086,Public company
+C50488,NY,USA,1958.0,2035,Subsidiary of another company
+C50524,NY,USA,1984.0,2064,Public company
+C50581,WA,USA,1872.0,2834,Private company
+C50758,OR,USA,1974.0,2844,Subsidiary of another company
+C50828,OH,USA,1975.0,2844,Public company
+C50895,OH,USA,1984.0,2086,Subsidiary of another company
+C51852,NY,USA,1912.0,2032,Private company
+C52002,OH,USA,1986.0,2834,Subsidiary of another company
+C52091,WI,USA,1953.0,2844,Private company
+C52418,CA,USA,1918.0,2024,Private company
+C52676,CA,USA,1978.0,2834,Public company
+C52757,GA,USA,1981.0,2844,Public company
+C52771,CA,USA,1928.0,2096,Private company
+C52908,IL,USA,1979.0,2067,Public company
+C52932,IL,USA,1953.0,2066,Public company
+C52965,,Canada,1893.0,2842,Private company
+C53420,CT,USA,1979.0,2099,Subsidiary of another company
+C53758,NY,USA,1985.0,2086,Private company
+C54286,CO,USA,1940.0,2844,Private company
+C54461,PA,USA,1992.0,2096,Public company
+C54598,KY,USA,1928.0,2844,Public company
+C54982,SC,USA,1997.0,2067,Subsidiary of another company
+C55424,CA,USA,1980.0,2834,Subsidiary of another company
+C55467,CA,USA,1889.0,2676,Private company
+C55484,,Netherlands,1974.0,2032,Subsidiary of another company
+C55664,CA,USA,1960.0,2834,Private company
+C55847,MN,USA,1974.0,2052,Public company
+C56092,OR,USA,1978.0,2022,Private company
+C56566,TX,USA,1933.0,2676,Private company
+C56685,MI,USA,1967.0,2047,Private company
+C57093,TX,USA,1984.0,3842,Public company
+C57231,NJ,USA,1933.0,2066,Public company
+C57339,CT,USA,1930.0,2096,Private company
+C57342,FL,USA,1926.0,2842,Public company
+C57479,MN,USA,1951.0,2022,Private company
+C57516,MA,USA,1948.0,2096,Public company
+C57603,CA,USA,1992.0,2086,Private company
+C57927,CT,USA,1939.0,2834,Public company
+C57983,AZ,USA,1982.0,2035,Subsidiary of another company
+C58193,OH,USA,1945.0,2096,Private company
+C58577,NC,USA,1951.0,2032,Private company
+C58613,PA,USA,1978.0,2022,Private company
+C58615,KY,USA,1984.0,2022,Private company
+C58785,MO,USA,1926.0,2043,Private company
+C58806,IL,USA,1880.0,2047,Private company
+C58938,MA,USA,1947.0,2844,Public company
+C59059,NC,USA,1977.0,2844,Public company
+C59062,IL,USA,1989.0,2834,Public company
+C59217,CO,USA,1920.0,2066,Private company
+C59282,NC,USA,1982.0,2043,Public company
+C59356,GA,USA,1889.0,2842,Private company
+C59682,LA,USA,1966.0,2844,Private company
+C59766,PA,USA,1983.0,2064,Private company
+C59800,MI,USA,1955.0,2844,Private company
+C59885,GA,USA,1984.0,2051,Private company
+C59906,OH,USA,1965.0,2047,Private company
+C59913,OH,USA,1971.0,2022,Public company
+C60227,IL,USA,,2096,Private company
+C60462,MN,USA,1991.0,2051,Public company
+C60912,FL,USA,1993.0,2047,Private company
+C60913,IL,USA,1979.0,2834,Private company
+C60960,OH,USA,1981.0,2064,Public company
+C60990,TX,USA,1956.0,2022,Private company
+C61682,PA,USA,1990.0,2064,Public company
+C61738,MO,USA,1954.0,2067,Private company
+C61871,WI,USA,1881.0,2024,Private company
+C61888,NY,USA,1894.0,2844,Private company
+C61939,MI,USA,1953.0,2038,Private company
+C62462,SC,USA,1976.0,2842,Private company
+C62673,SC,USA,1981.0,2844,Public company
+C62831,OR,USA,1964.0,2032,Private company
+C62847,CO,USA,1960.0,2067,Private company
+C63102,IL,USA,1909.0,2067,Private company
+C63117,NY,USA,1950.0,2064,Private company
+C63122,CO,USA,1963.0,2844,Subsidiary of another company
+C63132,MA,USA,1987.0,2096,Public company
+C63532,CT,USA,1978.0,2024,Subsidiary of another company
+C63595,MI,USA,1843.0,2099,Private company
+C63641,NY,USA,1978.0,2067,Public company
+C63720,NY,USA,1949.0,2844,Private company
+C64121,MN,USA,1981.0,2834,Public company
+C64357,IL,USA,1965.0,2844,Private company
+C64450,CA,USA,1945.0,2844,Private company
+C64486,OH,USA,1852.0,2844,Public company
+C64574,GA,USA,1952.0,2844,Private company
+C64624,NE,USA,1889.0,2038,Public company
+C64632,WI,USA,1987.0,2024,Private company
+C64783,MI,USA,1895.0,2834,Private company
+C64892,NJ,USA,1950.0,2096,Private company
+C65100,CT,USA,1958.0,2844,Public company
+C65165,CA,USA,,2086,Public company
+C65267,MA,USA,1897.0,3842,Private company
+C65304,MA,USA,1959.0,2844,Private company
+C65507,SC,USA,1995.0,2037,Public company
+C66007,PA,USA,1876.0,2038,Private company
+C66257,TX,USA,1898.0,2035,Private company
+C66363,CT,USA,1977.0,2834,Public company
+C66436,CA,USA,1991.0,2834,Public company
+C66529,TX,USA,,3842,Subsidiary of another company
+C66642,NY,USA,1947.0,2038,Public company
+C66799,NJ,USA,1950.0,2032,Private company
+C66973,CA,USA,1953.0,2026,Private company
+C67040,NY,USA,1915.0,2676,Public company
+C67658,NY,USA,1927.0,2032,Private company
+C67866,MO,USA,1987.0,2834,Private company
+C68581,FL,USA,1991.0,2841,Private company
+C68853,TX,USA,1955.0,3842,Private company
+C68882,IL,USA,1995.0,2844,Public company
+C69007,CA,USA,1806.0,3842,Private company
+C69132,IN,USA,1961.0,2844,Private company
+C69277,IN,USA,1962.0,2067,Private company
+C69335,WA,USA,1882.0,2086,Private company
+C69336,NJ,USA,1896.0,2834,Private company
+C69423,OH,USA,1968.0,2834,Private company
+C69476,CT,USA,1960.0,2067,Public company
+C69584,NJ,USA,1952.0,2844,Private company
+C70357,NJ,USA,1944.0,2842,Private company
+C71173,SC,USA,1984.0,2095,Private company
+C71406,FL,USA,1970.0,2834,Subsidiary of another company
+C71623,FL,USA,1972.0,2844,Private company
+C71876,GA,USA,1984.0,2052,Public company
+C71933,MN,USA,1924.0,2047,Private company
+C72089,PA,USA,1982.0,2035,Public company
+C72170,GA,USA,1854.0,2095,Public company
+C72424,NJ,USA,1926.0,2844,Public company
+C72538,WI,USA,1998.0,2844,Subsidiary of another company
+C72838,WA,USA,1971.0,2834,Private company
+C72934,OH,USA,1970.0,2095,Private company
+C72967,IL,USA,1983.0,2842,Public company
+C73390,PA,USA,1993.0,2067,Public company
+C73401,WA,USA,1991.0,2026,Private company
+C73692,VA,USA,1880.0,2086,Private company
+C73799,CA,USA,1975.0,2047,Public company
+C74009,CT,USA,1969.0,2844,Subsidiary of another company
+C74038,TN,USA,1989.0,2022,Subsidiary of another company
+C75267,,Netherlands,1962.0,2844,Private company
+C75318,GA,USA,1945.0,2834,Public company
+C75887,MI,USA,1970.0,2022,Private company
+C76027,WA,USA,1932.0,2844,Private company
+C76388,FL,USA,1904.0,2099,Private company
+C76622,KY,USA,1993.0,2834,Public company
+C76886,NY,USA,1845.0,2064,Private company
+C76995,OH,USA,1975.0,2676,Private company
+C77712,IL,USA,1889.0,2844,Private company
+C77810,IL,USA,1980.0,2844,Public company
+C78244,MN,USA,1981.0,2099,Private company
+C78591,CA,USA,1980.0,2033,Private company
+C78749,CA,USA,1971.0,2026,Private company
+C78944,CO,USA,1976.0,2096,Public company
+C79242,CT,USA,1902.0,2047,Private company
+C79255,CA,USA,1999.0,2834,Public company
+C80047,CA,USA,1978.0,2834,Subsidiary of another company
+C80081,CA,USA,1978.0,2086,Public company
+C80150,WI,USA,1947.0,2024,Public company
+C80462,MN,USA,1978.0,2047,Subsidiary of another company
+C80616,CO,USA,1985.0,2676,Private company
+C80870,IN,USA,1969.0,2086,Private company
+C80946,CT,USA,1965.0,2099,Subsidiary of another company
+C80995,NE,USA,1977.0,2844,Public company
+C81005,NC,USA,1852.0,2095,Private company
+C81372,NY,USA,1968.0,2033,Public company
+C81492,,United Kingdom,1875.0,2844,Private company
+C81869,NY,USA,1906.0,2099,Private company
+C81983,CA,USA,1943.0,2067,Private company
+C82055,MO,USA,1997.0,2047,Subsidiary of another company
+C82224,CA,USA,1923.0,3842,Private company
+C82280,MI,USA,1887.0,2096,Private company
+C82429,GA,USA,1972.0,2047,Private company
+C82548,MI,USA,1852.0,2842,Private company
+C82550,NJ,USA,1886.0,2035,Private company
+C82996,MA,USA,1982.0,2052,Private company
+C83090,CA,USA,1998.0,2842,Private company
+C83121,CA,USA,1958.0,2834,Private company
+C83124,NJ,USA,1964.0,2022,Public company
+C83261,WI,USA,1894.0,2052,Private company
+C83557,WA,USA,1923.0,2834,Subsidiary of another company
+C83590,IN,USA,1971.0,2834,Private company
+C83648,MN,USA,1982.0,2033,Subsidiary of another company
+C83755,TX,USA,1964.0,2032,Private company
+C83792,CA,USA,1988.0,2067,Subsidiary of another company
+C83793,OH,USA,1948.0,2038,Public company
+C83829,IA,USA,1932.0,2022,Private company
+C84018,NC,USA,2002.0,2841,Public company
+C84570,CA,USA,1977.0,2844,Private company
+C84653,IL,USA,1968.0,2834,Private company
+C84786,WI,USA,1882.0,2024,Public company
+C84920,VA,USA,1891.0,2099,Private company
+C85285,OH,USA,1952.0,2064,Private company
+C85336,OR,USA,1969.0,2043,Private company
+C85682,NJ,USA,1974.0,2834,Private company
+C85936,CA,USA,1963.0,2096,Private company
+C86007,NJ,USA,1903.0,2038,Private company
+C86968,OR,USA,1986.0,2066,Private company
+C87065,GA,USA,1982.0,2032,Private company
+C87313,NJ,USA,1985.0,2064,Subsidiary of another company
+C87460,GA,USA,1972.0,2099,Private company
+C87630,OH,USA,1876.0,2096,Private company
+C87960,MA,USA,1992.0,2038,Private company
+C88048,OR,USA,1869.0,2842,Public company
+C88088,PA,USA,1933.0,2844,Private company
+C88200,MI,USA,1983.0,2038,Private company
+C88332,NC,USA,1964.0,2844,Private company
+C88495,FL,USA,1953.0,2099,Private company
+C88747,WA,USA,1959.0,2842,Private company
+C88860,MN,USA,1955.0,2067,Private company
+C89093,MA,USA,1984.0,2026,Private company
+C89144,CA,USA,1970.0,2844,Private company
+C89229,NJ,USA,1930.0,2024,Private company
+C89392,NY,USA,1964.0,2096,Subsidiary of another company
+C89628,NY,USA,1930.0,2834,Private company
+C89974,TX,USA,1869.0,2086,Private company
+C90097,VA,USA,1972.0,2834,Private company
+C90319,MO,USA,1969.0,3842,Private company
+C90765,CA,USA,1889.0,2841,Public company
+C90898,NC,USA,1975.0,2026,Private company
+C90937,NJ,USA,1950.0,2099,Private company
+C91124,CA,USA,1999.0,2834,Private company
+C91337,WA,USA,1906.0,2047,Public company
+C91446,MA,USA,1957.0,2096,Private company
+C91742,MO,USA,1980.0,3842,Private company
+C91823,PA,USA,1907.0,2844,Private company
+C91913,CA,USA,1967.0,2047,Private company
+C91938,OH,USA,1956.0,2844,Public company
+C92015,CA,USA,1956.0,2834,Private company
+C92281,OR,USA,1894.0,2024,Public company
+C92508,OH,USA,1963.0,2844,Private company
+C92699,IL,USA,1969.0,3842,Public company
+C92700,VA,USA,1958.0,2844,Private company
+C92817,IL,USA,1938.0,2038,Private company
+C92819,PA,USA,1970.0,2035,Private company
+C92894,CA,USA,1950.0,3842,Private company
+C92955,MO,USA,1993.0,2844,Public company
+C93254,PA,USA,1978.0,2844,Subsidiary of another company
+C93472,IN,USA,1919.0,2841,Private company
+C93632,OR,USA,1982.0,2844,Subsidiary of another company
+C93932,NY,USA,1952.0,2834,Private company
+C94142,MI,USA,1955.0,2032,Subsidiary of another company
+C94422,OH,USA,1973.0,2051,Public company
+C94652,NJ,USA,1957.0,2066,Private company
+C94781,FL,USA,1964.0,2064,Public company
+C94884,CO,USA,1979.0,2067,Subsidiary of another company
+C94900,CA,USA,1928.0,2844,Public company
+C94940,NJ,USA,1890.0,2844,Public company
+C95408,CT,USA,1857.0,2844,Public company
+C95445,MO,USA,1987.0,2064,Public company
+C95456,CA,USA,1978.0,2841,Subsidiary of another company
+C95659,NC,USA,1977.0,2024,Private company
+C95706,PA,USA,1866.0,2834,Private company
+C95722,NJ,USA,1855.0,2842,Public company
+C95783,FL,USA,1976.0,2676,Subsidiary of another company
+C95795,OH,USA,1908.0,2844,Private company
+C95847,MN,USA,1968.0,2033,Subsidiary of another company
+C96045,GA,USA,1976.0,2032,Subsidiary of another company
+C96290,FL,USA,1984.0,2844,Private company
+C96383,NJ,USA,2001.0,2033,Public company
+C96611,TX,USA,1896.0,2037,Public company
+C96617,MA,USA,1928.0,2844,Private company
+C97779,CA,USA,1983.0,2043,Subsidiary of another company
+C98233,NJ,USA,1967.0,2067,Private company
+C98300,WI,USA,1928.0,2032,Public company
+C98345,CT,USA,1985.0,2067,Public company
+C98446,GA,USA,1901.0,2064,Private company
+C98488,NY,USA,1975.0,2032,Subsidiary of another company
+C98521,PA,USA,1857.0,2844,Private company
+C98649,TX,USA,1983.0,2842,Subsidiary of another company
+C98664,TN,USA,1964.0,2842,Subsidiary of another company
+C98851,NJ,USA,1980.0,2051,Private company
+C99010,OR,USA,1965.0,2844,Subsidiary of another company
+C99114,WI,USA,1891.0,2676,Private company
+C99328,WI,USA,1975.0,2842,Public company
+C99578,CA,USA,1954.0,2834,Private company

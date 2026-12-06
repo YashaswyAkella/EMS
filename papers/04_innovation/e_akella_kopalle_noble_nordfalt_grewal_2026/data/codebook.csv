@@ -1,0 +1,68 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+s1_dept_week_sales.csv,store_no,Retailer's store number (synthetic); links all Study 1 files,,identifier/code,98189,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_dept_week_sales.csv,week,Week of the 52-week window (relative; the paper does not report the calendar period),1-52,integer,98189,0,26.480338938170263,15.013377643725237,1.0,52.0,"mean 26.48, sd 15.013, range [1, 52]"
+s1_dept_week_sales.csv,dept_code,Retailer's internal line code; merge with s1_department_master.csv (D900-D920 are non-merchandise lines),,identifier/code,98189,0,,,,,31 distinct (D102 … D920)
+s1_dept_week_sales.csv,sales_sek,Weekly sales of the line (negative for deposit refunds),SEK,float,98189,0,64414.502776889465,84242.53023348817,-21279.68,951330.36,"mean 64,414.5, sd 84,242.5, range [-21,279.7, 951,330.4]"
+s1_dept_week_sales.csv,delivery,"Extract delivery: 1 = original, 2 = corrected re-delivery that supersedes 1","1, 2",identifier/code,98189,0,,,,,2 distinct (1 … 2)
+s1_category_week_sales_sample.csv,store_no,Retailer's store number (synthetic),,identifier/code,43134,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_category_week_sales_sample.csv,week,Week of the observation window,10-13,integer,43134,0,11.500579589187184,1.1181504752266764,10.0,13.0,"mean 11.501, sd 1.118, range [10, 13]"
+s1_category_week_sales_sample.csv,category_code,Retailer's category code; merge with s1_category_master.csv,,identifier/code,43134,0,,,,,173 distinct (C20316 … C99790)
+s1_category_week_sales_sample.csv,sales_sek,Weekly category sales,SEK,float,43134,0,11116.688933787733,14193.43279305481,231.03,239530.51,"mean 11,116.7, sd 14,193.4, range [231.0, 239,530.5]"
+s1_department_master.csv,dept_code,Retailer's internal line code,,identifier/code,31,0,,,,,31 distinct (D102 … D920)
+s1_department_master.csv,dept_no,"Study department number used on the blueprint coding sheets; empty for non-merchandise lines. Only 17, 20 and 21 follow the paper (p. 14)",1-28,integer,31,3,14.5,8.225975119502044,1.0,28.0,"mean 14.5, sd 8.226, range [1, 28]"
+s1_department_master.csv,dept_name,Department name (Figure 5 labels) or non-merchandise line name,,text,31,0,,,,,"31 distinct; most common: Health and beauty (1), Fresh meat and poultry (1), Carrier bags (1)"
+s1_department_master.csv,line_type,Kind of line,department / non-merchandise,text,31,0,,,,,"2 distinct; most common: department (28), non-merchandise (3)"
+s1_category_master.csv,category_code,Retailer's category code,,identifier/code,173,0,,,,,173 distinct (C20316 … C99790)
+s1_category_master.csv,category_name,Category name,,text,173,0,,,,,"173 distinct; most common: Condoms (1), Shellfish (1), Crispbread (1)"
+s1_category_master.csv,dept_code,Department line code the category rolls up to,,identifier/code,173,0,,,,,28 distinct (D102 … D199)
+s1_stores.csv,store_no,Retailer's store number (synthetic),,identifier/code,64,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_stores.csv,store_format,Store format,Larger supermarket / Smaller supermarket,text,64,0,,,,,"2 distinct; most common: Smaller supermarket (32), Larger supermarket (32)"
+s1_stores.csv,sku_count,Number of SKUs carried,SKUs,integer,64,0,12317.6875,3779.609771891508,7180.0,18961.0,"mean 12,317.7, sd 3,779.6, range [7,180, 18,961]"
+s1_stores.csv,selling_area_sqm,Selling area,square metres,integer,64,0,1236.125,396.3319315926992,720.0,3026.0,"mean 1,236.1, sd 396.3, range [720, 3,026]"
+s1_blueprints.csv,store_no,Retailer's store number (synthetic),,identifier/code,64,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_blueprints.csv,blueprint_ref,Blueprint file reference (store number and revision),,text,64,0,,,,,"64 distinct; most common: BP-1110-r1 (1), BP-1125-r3 (1), BP-1566-r3 (1)"
+s1_blueprints.csv,drawing_scale,Scale printed on the drawing; spelling varies,e.g. 1:200 means 1 mm = 200 mm,text,64,0,,,,,"8 distinct; most common: 1:200 (37), 1:100 (9), 1 : 200 (8)"
+s1_blueprints.csv,plan_width_mm,Width of the store outline on the drawing,mm on plan,float,64,0,262.28078125,77.69293737803699,177.23,453.8,"mean 262.3, sd 77.693, range [177.2, 453.8]"
+s1_blueprints.csv,plan_depth_mm,Depth of the store outline on the drawing,mm on plan,float,64,0,173.89124999999999,52.390174727104196,120.04,313.63,"mean 173.9, sd 52.39, range [120.0, 313.6]"
+s1_blueprints.csv,entrance_x_mm,"Entrance midpoint, horizontal coordinate",mm on plan,float,64,0,121.59140624999999,115.31974603239115,7.11,407.15,"mean 121.6, sd 115.3, range [7.11, 407.1]"
+s1_blueprints.csv,entrance_y_mm,"Entrance midpoint, vertical coordinate",mm on plan,float,64,0,7.039375,2.7936912346008667,2.59,17.84,"mean 7.039, sd 2.794, range [2.59, 17.84]"
+s1_blueprints.csv,exit_x_mm,"Exit midpoint, horizontal coordinate",mm on plan,float,64,0,122.58375,82.31488784124934,28.74,342.61,"mean 122.6, sd 82.315, range [28.74, 342.6]"
+s1_blueprints.csv,exit_y_mm,"Exit midpoint, vertical coordinate",mm on plan,float,64,0,7.02546875,2.7509980467052664,2.51,17.89,"mean 7.025, sd 2.751, range [2.51, 17.89]"
+s1_blueprints.csv,coded_by,Research assistant who coded the blueprint,RA1-RA8,text,64,0,,,,,"8 distinct; most common: RA3 (8), RA7 (8), RA5 (8)"
+s1_blueprint_departments.csv,store_no,Retailer's store number (synthetic),,identifier/code,1696,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_blueprint_departments.csv,dept_no,Study department number (see s1_department_master.csv),1-28,identifier/code,1696,0,,,,,28 distinct (1 … 28)
+s1_blueprint_departments.csv,mid_x_mm,"Department midpoint, horizontal coordinate",mm on plan,float,1696,0,128.11020636792452,91.39097218064026,1.01,448.78,"mean 128.1, sd 91.391, range [1.01, 448.8]"
+s1_blueprint_departments.csv,mid_y_mm,"Department midpoint, vertical coordinate",mm on plan,float,1696,0,92.5714858490566,57.937412502341324,3.96,327.6,"mean 92.571, sd 57.937, range [3.96, 327.6]"
+s1_blueprint_departments.csv,layout_raw,Layout of the department as typed by the coder; spellings vary,racetrack / grid / free flow,text,1696,0,,,,,"15 distinct; most common: grid (915), racetrack (199), free flow (162)"
+s1_blueprint_departments.csv,n_categories_plan,Number of categories printed on the plan (missing when not legible),count,integer,1696,139,6.455362877328195,4.715978671801686,1.0,24.0,"mean 6.455, sd 4.716, range [1, 24]"
+s1_blueprint_departments.csv,area_sqm_plan,Department floor area from the plan,square metres,float,1696,0,43.48892099056603,31.769447033175666,3.91,250.74,"mean 43.489, sd 31.769, range [3.91, 250.7]"
+s1_blueprint_checks.csv,store_no,Retailer's store number (synthetic),,identifier/code,3392,0,,,,,"64 distinct (1,110 … 1,989)"
+s1_blueprint_checks.csv,dept_no,Study department number,1-28,identifier/code,3392,0,,,,,28 distinct (1 … 28)
+s1_blueprint_checks.csv,verifier,Who re-measured,Author A (first check) / Author B (second check),identifier/code,3392,0,,,,,2 distinct (Author A … Author B)
+s1_blueprint_checks.csv,mid_x_mm,"Verifier's midpoint, horizontal coordinate",mm on plan,float,3392,0,128.7118455188679,91.36291144295518,1.24,449.55,"mean 128.7, sd 91.363, range [1.24, 449.6]"
+s1_blueprint_checks.csv,mid_y_mm,"Verifier's midpoint, vertical coordinate",mm on plan,float,3392,0,91.74728183962264,56.9765780551158,5.21,308.54,"mean 91.747, sd 56.977, range [5.21, 308.5]"
+s1_blueprint_checks.csv,status,Outcome of the check,confirmed / corrected (RA value more than 5 mm off),text,3392,0,,,,,"2 distinct; most common: confirmed (3296), corrected (96)"
+s2_store_map.csv,map_dept_no,Department number on the map (0 = entrance),0-33,identifier/code,34,0,,,,,34 distinct (0 … 33)
+s2_store_map.csv,label,Department label shown on the map,,text,34,0,,,,,"34 distinct; most common: Dry foods (1), Hot beverages (1), Cold drinks (1)"
+s2_store_map.csv,centre_x_px,"Centre of the block, horizontal",pixels,integer,34,0,398.8235294117647,230.75324228172704,30.0,760.0,"mean 398.8, sd 230.8, range [30, 760]"
+s2_store_map.csv,centre_y_px,"Centre of the block, vertical (0 = top of image)",pixels,integer,34,0,239.11764705882354,133.51580651082216,80.0,540.0,"mean 239.1, sd 133.5, range [80, 540]"
+s2_responses.csv,response_id,Survey response id (synthetic),,identifier/code,200,0,,,,,200 distinct (R_03jrVYm2P7RPvfE … R_zP6DM26mgysc7vO)
+s2_responses.csv,participant_id,"Panel participant id (synthetic, 24 hex characters)",,identifier/code,200,0,,,,,200 distinct (018187990b99d8212cb4e0eb … fffb461297d95e8a68ceec9f)
+s2_responses.csv,duration_sec,Time to complete the survey,seconds,integer,200,0,431.09,184.2211144113912,126.0,1222.0,"mean 431.1, sd 184.2, range [126, 1,222]"
+s2_responses.csv,attention_check,Answer to the instructed-response item (instruction: tick strongly disagree),Likert labels,text,200,0,,,,,"2 distinct; most common: Strongly disagree (199), Somewhat agree (1)"
+s2_responses.csv,buy_5_3,Likelihood of buying products from both Department 5 and Department 3 (seasoning) on the map,1 = extremely unlikely ... 7 = extremely likely,integer,200,0,5.63,1.608113848815987,1.0,7.0,"mean 5.63, sd 1.608, range [1, 7]"
+s2_responses.csv,subunrel_5_3,Products in Departments 5 and 3 are best described as substitutes or unrelated,1 = substitutes ... 9 = unrelated,integer,200,0,5.51,2.3360620560353786,1.0,9.0,"mean 5.51, sd 2.336, range [1, 9]"
+s2_responses.csv,buy_5_6,Likelihood of buying products from both Department 5 and Department 6 (gluten free) on the map,1 = extremely unlikely ... 7 = extremely likely,integer,200,0,3.815,1.9672634872178911,1.0,7.0,"mean 3.815, sd 1.967, range [1, 7]"
+s2_responses.csv,subunrel_5_6,Products in Departments 5 and 6 are best described as substitutes or unrelated,1 = substitutes ... 9 = unrelated,integer,200,0,4.845,2.4103993705666595,1.0,9.0,"mean 4.845, sd 2.41, range [1, 9]"
+s2_responses.csv,buy_5_15,Likelihood of buying products from both Department 5 and Department 15 (cheese and platter) on the map,1 = extremely unlikely ... 7 = extremely likely,integer,200,0,5.525,1.5975405091552333,1.0,7.0,"mean 5.525, sd 1.598, range [1, 7]"
+s2_responses.csv,subunrel_5_15,Products in Departments 5 and 15 are best described as substitutes or unrelated,1 = substitutes ... 9 = unrelated,integer,200,0,5.29,2.367259934605819,1.0,9.0,"mean 5.29, sd 2.367, range [1, 9]"
+s2_responses.csv,buy_5_24,Likelihood of buying products from both Department 5 and Department 24 (household chemicals) on the map,1 = extremely unlikely ... 7 = extremely likely,integer,200,0,4.86,1.7043839424013532,1.0,7.0,"mean 4.86, sd 1.704, range [1, 7]"
+s2_responses.csv,subunrel_5_24,Products in Departments 5 and 24 are best described as substitutes or unrelated,1 = substitutes ... 9 = unrelated,integer,200,0,8.73,0.8548413705736414,2.0,9.0,"mean 8.73, sd 0.855, range [2, 9]"
+s2_responses.csv,buy_5_33,Likelihood of buying products from both Department 5 and Department 33 (babies and children) on the map,1 = extremely unlikely ... 7 = extremely likely,integer,200,0,2.58,1.740328623735461,1.0,7.0,"mean 2.58, sd 1.74, range [1, 7]"
+s2_responses.csv,subunrel_5_33,Products in Departments 5 and 33 are best described as substitutes or unrelated,1 = substitutes ... 9 = unrelated,integer,200,0,8.51,0.9923830513481254,4.0,9.0,"mean 8.51, sd 0.992, range [4, 9]"
+s2_responses.csv,gender,Gender,Woman / Man / Prefer not to say,text,200,0,,,,,"3 distinct; most common: Man (100), Woman (98), Prefer not to say (2)"
+s2_responses.csv,age,Age,years,integer,200,0,43.1,13.29336555726938,18.0,79.0,"mean 43.1, sd 13.293, range [18, 79]"
+s2_responses.csv,hh_adults,Adults in the household,count,integer,200,0,1.93,0.7053991350281731,1.0,4.0,"mean 1.93, sd 0.705, range [1, 4]"
+s2_responses.csv,hh_children,Children in the household,count,integer,200,0,0.6,0.9510639374223633,0.0,3.0,"mean 0.6, sd 0.951, range [0, 3]"
+s2_responses.csv,shop_trips_month,Grocery shopping trips in a typical month,count,integer,200,0,5.135,2.3568088040173025,1.0,13.0,"mean 5.135, sd 2.357, range [1, 13]"
+s2_responses.csv,grocery_spend_week_gbp,Average weekly grocery spending,GBP,integer,200,0,106.915,49.982185519910324,23.0,260.0,"mean 106.9, sd 49.982, range [23, 260]"

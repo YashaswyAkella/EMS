@@ -1,0 +1,1507 @@
+appl_no,drug_label,originator_name,originator_type,info_source
+NDA-910006,DRG-00548,Company 044,company,Pharmaprojects
+NDA-910052,DRG-04699,Company 041,company,Pharmaprojects
+NDA-910057,DRG-00144,Company 054,company,Pharmaprojects
+NDA-910126,DRG-02959,Company 047,company,Pharmaprojects
+NDA-910135,DRG-03094,Company 031,company,Pink Sheet
+NDA-910151,DRG-00456,Subsidiary 003,company,Pharmaprojects
+NDA-910179,DRG-00743,Company 066,company,Pharmaprojects
+NDA-910193,DRG-00230,Company 041,company,Pink Sheet
+NDA-910337,DRG-04692,Company 044,company,Pharmaprojects
+NDA-910505,DRG-02467,Company 107,company,Pharmaprojects
+NDA-910537,DRG-05064,Company 054,company,Pharmaprojects
+NDA-910626,DRG-01655,Company 012,company,Pharmaprojects
+NDA-910637,DRG-04567,Company 066,company,trade press
+NDA-910682,DRG-00183,Company 047,company,Pharmaprojects
+NDA-910694,DRG-05517,Company 015,company,Pharmaprojects
+NDA-910773,DRG-04547,Company 044,company,Pink Sheet
+NDA-910789,DRG-05699,Company 059,company,Pink Sheet
+NDA-910860,DRG-03251,Company 035,company,Pink Sheet
+NDA-910865,DRG-01751,Company 064,company,Pharmaprojects
+NDA-910915,DRG-03247,Company 023,company,Pink Sheet
+NDA-910930,DRG-05632,Company 064,company,Pharmaprojects
+NDA-911096,DRG-00181,Company 025,company,Pink Sheet
+NDA-911141,DRG-05185,Company 002,company,Pharmaprojects
+NDA-911181,DRG-02651,Company 434,company,trade press
+NDA-911192,DRG-01711,Company 031,company,Pharmaprojects
+NDA-911210,DRG-04497,Company 053,company,Pharmaprojects
+NDA-911241,DRG-05437,Company 059,company,Pharmaprojects
+NDA-911286,DRG-01960,Company 042,company,Pharmaprojects
+NDA-911307,DRG-01247,Company 023,company,Pink Sheet
+NDA-911324,DRG-02211,Company 062,company,Pharmaprojects
+NDA-911341,DRG-04039,Company 063,company,Pharmaprojects
+NDA-911456,DRG-03781,Company 064,company,Pharmaprojects
+NDA-911493,DRG-01339,Company 066,company,Pharmaprojects
+NDA-911710,DRG-02369,Company 066,company,Pharmaprojects
+NDA-911744,DRG-02385,Company 059,company,Pharmaprojects
+NDA-911834,DRG-01607,Company 036,company,Pharmaprojects
+NDA-912153,DRG-05836,Company 035,company,Pharmaprojects
+NDA-912210,DRG-03809,Company 035,company,Pharmaprojects
+NDA-912253,DRG-03907,Company 064,company,Pharmaprojects
+NDA-912544,DRG-02468,Company 063,company,Pharmaprojects
+NDA-912648,DRG-00054,Company 443,company,Pharmaprojects
+NDA-912688,DRG-03779,Company 039,company,trade press
+NDA-912736,DRG-03449,Company 062,company,Pharmaprojects
+NDA-912766,DRG-03495,Company 015,company,Pharmaprojects
+NDA-912781,DRG-02354,Company 060,company,Pink Sheet
+NDA-912793,DRG-01885,Company 060,company,Pharmaprojects
+NDA-912811,DRG-00888,Company 035,company,Pharmaprojects
+NDA-912841,DRG-01470,Company 041,company,Pink Sheet
+NDA-912901,DRG-03087,Company 028,company,Pharmaprojects
+NDA-912941,DRG-01125,Company 059,company,trade press
+NDA-912984,DRG-02437,Company 032,company,Pharmaprojects
+NDA-913030,DRG-02724,Company 433,company,Pharmaprojects
+NDA-913054,DRG-01976,Company 431,company,Pharmaprojects
+NDA-913132,DRG-04603,Company 060,company,Pharmaprojects
+NDA-913181,DRG-01678,Company 028,company,Pink Sheet
+NDA-913231,DRG-03882,Company 019,company,Pink Sheet
+NDA-913357,DRG-04828,Company 031,company,Pink Sheet
+NDA-913382,DRG-05566,Subsidiary 003,company,trade press
+NDA-913385,DRG-04296,Company 011,company,Pharmaprojects
+NDA-913518,DRG-01752,Company 066,company,Pharmaprojects
+NDA-913548,DRG-00390,Company 044,company,Pink Sheet
+NDA-913573,DRG-00945,Company 018,company,Pharmaprojects
+NDA-913582,DRG-02018,Company 041,company,Pharmaprojects
+NDA-913727,DRG-01818,Company 012,company,Pharmaprojects
+NDA-913756,DRG-04402,Company 039,company,Pharmaprojects
+NDA-913798,DRG-02548,Company 442,company,Pharmaprojects
+NDA-913970,DRG-04565,Company 423,company,Pharmaprojects
+NDA-914028,DRG-04167,Company 036,company,Pink Sheet
+NDA-914071,DRG-05605,Company 102,company,Pharmaprojects
+NDA-914101,DRG-02117,Company 066,company,Pharmaprojects
+NDA-914179,DRG-03904,Company 061,company,Pharmaprojects
+NDA-914204,DRG-03103,Company 035,company,Pharmaprojects
+NDA-914216,DRG-01649,Company 027,company,Pharmaprojects
+NDA-914231,DRG-03091,Subsidiary 004,company,Pharmaprojects
+NDA-914302,DRG-01320,Company 131,company,Pharmaprojects
+NDA-914319,DRG-04002,Company 035,company,Pharmaprojects
+NDA-914328,DRG-00090,Company 060,company,Pink Sheet
+NDA-914407,DRG-05150,Company 066,company,Pharmaprojects
+NDA-914472,DRG-05769,Company 027,company,Pink Sheet
+NDA-914492,DRG-04348,Subsidiary 008,company,Pink Sheet
+NDA-914497,DRG-01810,Company 041,company,Pharmaprojects
+NDA-914509,DRG-05513,Company 049,company,Pharmaprojects
+NDA-914525,DRG-00604,Company 035,company,trade press
+NDA-914530,DRG-02969,Company 064,company,Pink Sheet
+NDA-914558,DRG-03842,Company 064,company,Pharmaprojects
+NDA-914674,DRG-04779,Company 064,company,Pharmaprojects
+NDA-914699,DRG-02070,Company 050,company,Pharmaprojects
+NDA-914711,DRG-03445,Company 060,company,Pink Sheet
+NDA-914812,DRG-02009,Company 148,company,Pharmaprojects
+NDA-914867,DRG-03615,Company 060,company,trade press
+NDA-914891,DRG-04127,Company 064,company,Pharmaprojects
+NDA-914926,DRG-03623,Company 064,company,Pharmaprojects
+NDA-914927,DRG-00415,Company 035,company,trade press
+NDA-914958,DRG-02382,Company 440,company,Pharmaprojects
+NDA-914981,DRG-01204,Company 041,company,Pharmaprojects
+NDA-914989,DRG-04610,Company 012,company,trade press
+NDA-915118,DRG-03189,Company 047,company,Pharmaprojects
+NDA-915146,DRG-01595,Company 064,company,trade press
+NDA-915213,DRG-02848,Company 009,company,Pharmaprojects
+NDA-915221,DRG-02332,Company 032,company,Pharmaprojects
+NDA-915440,DRG-04783,Company 059,company,Pharmaprojects
+NDA-915461,DRG-00021,Company 030,company,Pink Sheet
+NDA-915558,DRG-05434,Company 030,company,trade press
+NDA-915591,DRG-01926,Company 045,company,Pharmaprojects
+NDA-915651,DRG-01297,Company 032,company,Pink Sheet
+NDA-915824,DRG-04606,Company 066,company,Pharmaprojects
+NDA-915836,DRG-01140,Company 063,company,Pharmaprojects
+NDA-915865,DRG-02375,Company 053,company,Pharmaprojects
+NDA-915884,DRG-00515,Company 053,company,Pink Sheet
+NDA-915891,DRG-00849,Company 035,company,Pink Sheet
+NDA-915968,DRG-02677,Company 044,company,Pharmaprojects
+NDA-916006,DRG-04397,Company 021,company,Pink Sheet
+NDA-916063,DRG-04430,Company 013,company,Pink Sheet
+NDA-916096,DRG-00339,Company 113,company,Pharmaprojects
+NDA-916196,DRG-05534,Company 023,company,Pharmaprojects
+NDA-916301,DRG-05538,Company 452,company,Pink Sheet
+NDA-916361,DRG-02894,Company 041,company,Pharmaprojects
+NDA-916368,DRG-04486,Company 044,company,Pharmaprojects
+NDA-916378,DRG-03503,Company 066,company,Pharmaprojects
+NDA-916456,DRG-00840,Company 064,company,Pharmaprojects
+NDA-916467,DRG-01988,Company 060,company,Pharmaprojects
+NDA-916471,DRG-00001,Company 030,company,Pink Sheet
+NDA-916481,DRG-01040,Company 053,company,Pink Sheet
+NDA-916488,DRG-00180,Company 057,company,Pink Sheet
+NDA-916632,DRG-01268,Subsidiary 003,company,Pink Sheet
+NDA-916638,DRG-00229,Company 063,company,Pharmaprojects
+NDA-916668,DRG-05457,Company 012,company,Pharmaprojects
+NDA-916716,DRG-04285,Company 013,company,Pharmaprojects
+NDA-916768,DRG-01200,Company 064,company,Pharmaprojects
+NDA-916844,DRG-04073,Company 032,company,Pharmaprojects
+NDA-916846,DRG-02130,Company 035,company,trade press
+NDA-916861,DRG-00577,Subsidiary 002,company,Pink Sheet
+NDA-916876,DRG-02372,Company 064,company,trade press
+NDA-916926,DRG-02435,Company 064,company,Pharmaprojects
+NDA-917017,DRG-02425,Subsidiary 003,company,Pharmaprojects
+NDA-917177,DRG-05172,Company 032,company,trade press
+NDA-917245,DRG-05247,Company 066,company,Pharmaprojects
+NDA-917251,DRG-03853,Company 035,company,Pharmaprojects
+NDA-917346,DRG-05584,Company 108,company,Pharmaprojects
+NDA-917445,DRG-03855,Company 179,company,Pharmaprojects
+NDA-917716,DRG-01673,Subsidiary 006,company,trade press
+NDA-917784,DRG-04346,Company 044,company,Pharmaprojects
+NDA-917815,DRG-03891,Company 008,company,Pharmaprojects
+NDA-917923,DRG-03548,Company 064,company,Pharmaprojects
+NDA-917942,DRG-00488,Company 027,company,trade press
+NDA-917952,DRG-04772,Company 066,company,Pharmaprojects
+NDA-917963,DRG-02661,Company 060,company,trade press
+NDA-917985,DRG-02323,Company 062,company,Pharmaprojects
+NDA-918030,DRG-00803,Company 059,company,Pharmaprojects
+NDA-918034,DRG-03142,Subsidiary 003,company,Pharmaprojects
+NDA-918096,DRG-00851,Company 028,company,Pharmaprojects
+NDA-918168,DRG-04332,Company 060,company,Pharmaprojects
+NDA-918206,DRG-00762,Subsidiary 009,company,Pink Sheet
+NDA-918227,DRG-04422,Company 064,company,Pink Sheet
+NDA-918231,DRG-03156,Company 058,company,trade press
+NDA-918412,DRG-04612,Company 053,company,Pharmaprojects
+NDA-918453,DRG-00466,Company 407,company,trade press
+NDA-918760,DRG-01147,Subsidiary 003,company,Pharmaprojects
+NDA-918961,DRG-03593,Company 023,company,Pharmaprojects
+NDA-919029,DRG-04046,Company 059,company,Pharmaprojects
+NDA-919045,DRG-00443,Subsidiary 004,company,trade press
+NDA-919056,DRG-04870,Company 044,company,Pharmaprojects
+NDA-919146,DRG-03847,Company 034,company,Pharmaprojects
+NDA-919158,DRG-01154,Company 006,company,Pink Sheet
+NDA-919204,DRG-05467,Subsidiary 009,company,Pharmaprojects
+NDA-919212,DRG-05168,Company 055,company,Pink Sheet
+NDA-919225,DRG-03019,Company 063,company,Pharmaprojects
+NDA-919244,DRG-03787,Subsidiary 007,company,Pharmaprojects
+NDA-919343,DRG-05402,Subsidiary 001,company,Pink Sheet
+NDA-919467,DRG-01629,Company 062,company,Pharmaprojects
+NDA-919575,DRG-00664,Company 044,company,Pharmaprojects
+NDA-919600,DRG-05131,Company 030,company,Pharmaprojects
+NDA-919613,DRG-03614,Company 061,company,trade press
+NDA-919628,DRG-03169,Company 041,company,Pink Sheet
+NDA-919678,DRG-01928,Company 060,company,Pharmaprojects
+NDA-919698,DRG-00763,Company 058,company,Pharmaprojects
+NDA-919773,DRG-05195,Company 063,company,Pink Sheet
+NDA-919831,DRG-00242,Company 012,company,Pharmaprojects
+NDA-919832,DRG-05535,Company 035,company,Pharmaprojects
+NDA-920041,DRG-04781,Company 183,company,trade press
+NDA-920130,DRG-00164,Company 016,company,Pink Sheet
+NDA-920196,DRG-03937,Company 035,company,Pink Sheet
+NDA-920213,DRG-04208,Company 039,company,Pink Sheet
+NDA-920246,DRG-00964,Company 060,company,Pharmaprojects
+NDA-920297,DRG-04744,Company 427,company,Pharmaprojects
+NDA-920324,DRG-00877,Company 030,company,trade press
+NDA-920359,DRG-04143,Company 034,company,Pharmaprojects
+NDA-920397,DRG-01808,Company 044,company,Pink Sheet
+NDA-920552,DRG-02592,Company 059,company,Pharmaprojects
+NDA-920564,DRG-02331,Company 035,company,Pharmaprojects
+NDA-920612,DRG-05167,Company 041,company,Pink Sheet
+NDA-920687,DRG-04613,Company 023,company,Pharmaprojects
+NDA-920697,DRG-05851,Company 041,company,Pharmaprojects
+NDA-920860,DRG-04627,Company 012,company,Pharmaprojects
+NDA-920893,DRG-01551,Company 435,company,Pharmaprojects
+NDA-920967,DRG-03845,Company 178,company,Pink Sheet
+NDA-921036,DRG-02826,Company 039,company,trade press
+NDA-921073,DRG-05778,Company 035,company,Pink Sheet
+NDA-921088,DRG-01362,Company 035,company,Pharmaprojects
+NDA-921248,DRG-05635,Company 057,company,Pink Sheet
+NDA-921274,DRG-03079,Company 059,company,Pharmaprojects
+NDA-921281,DRG-00861,Company 060,company,Pharmaprojects
+NDA-921378,DRG-02732,Subsidiary 001,company,Pink Sheet
+NDA-921424,DRG-03249,Company 147,company,Pink Sheet
+NDA-921521,DRG-03110,Company 194,company,Pharmaprojects
+NDA-921523,DRG-01092,Company 031,company,Pharmaprojects
+NDA-921524,DRG-04427,Company 064,company,Pharmaprojects
+NDA-921569,DRG-03727,Company 433,company,Pharmaprojects
+NDA-921631,DRG-04463,Company 035,company,Pharmaprojects
+NDA-921649,DRG-04609,Company 061,company,trade press
+NDA-921779,DRG-00080,Company 064,company,Pharmaprojects
+NDA-921814,DRG-04218,Company 060,company,Pharmaprojects
+NDA-921962,DRG-02831,Company 031,company,Pink Sheet
+NDA-922100,DRG-04871,Company 066,company,Pink Sheet
+NDA-922214,DRG-05257,Company 048,company,Pharmaprojects
+NDA-922284,DRG-00051,Company 063,company,Pharmaprojects
+NDA-922349,DRG-02501,Company 043,company,Pink Sheet
+NDA-922412,DRG-01451,Subsidiary 001,company,Pharmaprojects
+NDA-922433,DRG-03450,Company 035,company,Pharmaprojects
+NDA-922452,DRG-03417,Company 056,company,Pharmaprojects
+NDA-922506,DRG-03764,Company 047,company,Pink Sheet
+NDA-922530,DRG-03598,Company 035,company,Pharmaprojects
+NDA-922548,DRG-01837,Company 024,company,trade press
+NDA-922566,DRG-02905,Company 022,company,Pharmaprojects
+NDA-922667,DRG-05835,Company 062,company,Pharmaprojects
+NDA-922686,DRG-01847,Company 035,company,Pink Sheet
+NDA-922700,DRG-03372,Company 150,company,Pharmaprojects
+NDA-922723,DRG-04506,Company 035,company,Pharmaprojects
+NDA-922749,DRG-00350,Company 064,company,Pharmaprojects
+NDA-922761,DRG-02824,Company 024,company,Pharmaprojects
+NDA-922770,DRG-05615,Company 012,company,Pink Sheet
+NDA-922794,DRG-03956,Company 046,company,Pink Sheet
+NDA-922862,DRG-03382,Company 044,company,Pharmaprojects
+NDA-923002,DRG-05207,Company 114,company,Pharmaprojects
+NDA-923003,DRG-02614,Company 035,company,trade press
+NDA-923081,DRG-03086,Company 064,company,Pharmaprojects
+NDA-923098,DRG-04382,Company 044,company,Pharmaprojects
+NDA-923105,DRG-01388,Company 012,company,Pink Sheet
+NDA-923257,DRG-02593,Company 027,company,Pink Sheet
+NDA-923258,DRG-00349,Company 064,company,Pink Sheet
+NDA-923352,DRG-04409,Company 050,company,Pharmaprojects
+NDA-923386,DRG-00160,Company 060,company,Pharmaprojects
+NDA-923451,DRG-01149,Company 060,company,Pink Sheet
+NDA-923494,DRG-04804,Company 063,company,Pink Sheet
+NDA-923521,DRG-02560,Company 023,company,Pink Sheet
+NDA-923543,DRG-00768,Company 127,company,trade press
+NDA-923554,DRG-02149,Company 049,company,Pharmaprojects
+NDA-923561,DRG-04937,Subsidiary 001,company,Pharmaprojects
+NDA-923694,DRG-01428,Company 009,company,Pharmaprojects
+NDA-923704,DRG-04805,Company 017,company,Pharmaprojects
+NDA-924023,DRG-02071,Subsidiary 009,company,trade press
+NDA-924035,DRG-01896,Company 177,company,Pharmaprojects
+NDA-924218,DRG-01746,Company 066,company,Pharmaprojects
+NDA-924262,DRG-00550,Subsidiary 002,company,Pink Sheet
+NDA-924278,DRG-00187,Company 035,company,Pharmaprojects
+NDA-924307,DRG-02370,Company 059,company,Pharmaprojects
+NDA-924344,DRG-00701,Company 050,company,trade press
+NDA-924482,DRG-04199,Company 066,company,Pharmaprojects
+NDA-924542,DRG-05801,Company 003,company,Pharmaprojects
+NDA-924603,DRG-04175,Company 110,company,trade press
+NDA-924727,DRG-04854,Company 044,company,Pink Sheet
+NDA-924921,DRG-02763,Company 064,company,Pharmaprojects
+NDA-924931,DRG-04988,Subsidiary 004,company,Pharmaprojects
+NDA-924961,DRG-01664,Company 032,company,Pharmaprojects
+NDA-924974,DRG-05300,Company 015,company,trade press
+NDA-925041,DRG-02065,Company 421,company,trade press
+NDA-925106,DRG-00959,Company 059,company,Pharmaprojects
+NDA-925150,DRG-02830,Company 035,company,Pink Sheet
+NDA-925186,DRG-04078,Company 064,company,Pharmaprojects
+NDA-925252,DRG-01564,Company 066,company,Pharmaprojects
+NDA-925255,DRG-02306,Company 008,company,Pink Sheet
+NDA-925257,DRG-04023,Company 064,company,Pharmaprojects
+NDA-925315,DRG-04020,Company 024,company,Pharmaprojects
+NDA-925402,DRG-04769,Company 066,company,Pharmaprojects
+NDA-925623,DRG-01920,Company 022,company,Pharmaprojects
+NDA-925636,DRG-03451,Company 066,company,Pink Sheet
+NDA-925675,DRG-02871,Company 059,company,Pharmaprojects
+NDA-925676,DRG-03948,Company 044,company,Pharmaprojects
+NDA-925698,DRG-05524,Company 036,company,Pharmaprojects
+NDA-925722,DRG-03790,Company 044,company,Pink Sheet
+NDA-925836,DRG-02877,Company 035,company,Pink Sheet
+NDA-925852,DRG-03740,Company 032,company,Pharmaprojects
+NDA-925894,DRG-02899,Company 048,company,Pink Sheet
+NDA-925941,DRG-05296,Company 032,company,Pharmaprojects
+NDA-926281,DRG-00392,Company 064,company,Pharmaprojects
+NDA-926296,DRG-03797,Company 056,company,Pink Sheet
+NDA-926537,DRG-04195,Company 035,company,Pharmaprojects
+NDA-926581,DRG-04051,Company 027,company,trade press
+NDA-926602,DRG-02744,Company 407,company,Pink Sheet
+NDA-926749,DRG-02308,Company 056,company,Pharmaprojects
+NDA-926883,DRG-02630,Company 001,company,Pharmaprojects
+NDA-926886,DRG-01633,Company 030,company,Pharmaprojects
+NDA-926945,DRG-03944,Company 064,company,Pharmaprojects
+NDA-927012,DRG-05809,Company 001,company,Pharmaprojects
+NDA-927017,DRG-00512,Company 032,company,Pharmaprojects
+NDA-927019,DRG-00806,Company 032,company,trade press
+NDA-927084,DRG-00801,Company 035,company,trade press
+NDA-927095,DRG-05817,Company 066,company,Pharmaprojects
+NDA-927141,DRG-00449,Company 441,company,Pink Sheet
+NDA-927185,DRG-02747,Company 064,company,trade press
+NDA-927349,DRG-02527,Company 066,company,Pharmaprojects
+NDA-927430,DRG-03207,Company 144,company,Pink Sheet
+NDA-927522,DRG-04052,Company 064,company,Pharmaprojects
+NDA-927565,DRG-05233,Company 001,company,Pharmaprojects
+NDA-927586,DRG-02749,Company 066,company,Pharmaprojects
+NDA-927703,DRG-05255,Company 056,company,Pharmaprojects
+NDA-927732,DRG-03330,Company 063,company,Pharmaprojects
+NDA-927867,DRG-03969,Company 410,company,Pharmaprojects
+NDA-927871,DRG-02684,Company 028,company,Pharmaprojects
+NDA-927957,DRG-04742,Company 044,company,Pharmaprojects
+NDA-928020,DRG-03641,Company 005,company,Pharmaprojects
+NDA-928109,DRG-04153,Company 066,company,Pharmaprojects
+NDA-928290,DRG-02939,Company 064,company,Pharmaprojects
+NDA-928344,DRG-00271,Company 041,company,Pharmaprojects
+NDA-928375,DRG-04229,Company 058,company,Pharmaprojects
+NDA-928376,DRG-01909,Company 044,company,Pink Sheet
+NDA-928377,DRG-04897,Subsidiary 005,company,Pharmaprojects
+NDA-928389,DRG-05083,Company 064,company,Pharmaprojects
+NDA-928399,DRG-03579,Company 044,company,trade press
+NDA-928450,DRG-02421,Company 059,company,Pharmaprojects
+NDA-928499,DRG-01142,Company 032,company,Pharmaprojects
+NDA-928510,DRG-03128,Company 032,company,Pharmaprojects
+NDA-928564,DRG-01930,Company 028,company,Pharmaprojects
+NDA-928737,DRG-04159,Company 101,company,Pink Sheet
+NDA-928753,DRG-01327,Company 060,company,Pink Sheet
+NDA-928845,DRG-04114,Subsidiary 009,company,trade press
+NDA-928876,DRG-01913,Company 065,company,Pharmaprojects
+NDA-928879,DRG-05768,Company 035,company,Pharmaprojects
+NDA-928904,DRG-00053,Company 066,company,Pharmaprojects
+NDA-928948,DRG-02942,Company 044,company,Pharmaprojects
+NDA-929095,DRG-00773,Company 064,company,Pink Sheet
+NDA-929097,DRG-03733,Company 063,company,Pharmaprojects
+NDA-929119,DRG-01408,Subsidiary 009,company,Pink Sheet
+NDA-929141,DRG-02615,Company 064,company,Pink Sheet
+NDA-929143,DRG-00309,Company 041,company,Pharmaprojects
+NDA-929175,DRG-02016,Company 049,company,Pharmaprojects
+NDA-929200,DRG-04890,Company 044,company,Pharmaprojects
+NDA-929242,DRG-01295,Company 056,company,trade press
+NDA-929274,DRG-03365,Subsidiary 003,company,Pharmaprojects
+NDA-929578,DRG-01157,Company 028,company,Pharmaprojects
+NDA-929712,DRG-03474,Company 064,company,Pharmaprojects
+NDA-929723,DRG-02319,Company 032,company,Pink Sheet
+NDA-929748,DRG-04578,Company 052,company,Pharmaprojects
+NDA-929776,DRG-04776,Company 035,company,Pink Sheet
+NDA-929778,DRG-04031,Company 064,company,Pink Sheet
+NDA-929876,DRG-00237,Company 056,company,Pharmaprojects
+NDA-929923,DRG-01838,Company 066,company,Pharmaprojects
+NDA-929969,DRG-02618,Company 066,company,Pharmaprojects
+NDA-930136,DRG-00521,Company 019,company,Pink Sheet
+NDA-930244,DRG-02760,Company 059,company,Pharmaprojects
+NDA-930263,DRG-00615,Company 032,company,Pharmaprojects
+NDA-930277,DRG-00122,Company 023,company,Pharmaprojects
+NDA-930488,DRG-05674,Company 022,company,Pharmaprojects
+NDA-930539,DRG-00721,Company 007,company,Pink Sheet
+NDA-930556,DRG-03080,Company 008,company,Pink Sheet
+NDA-930637,DRG-04713,Company 060,company,Pharmaprojects
+NDA-930718,DRG-03743,Company 031,company,trade press
+NDA-930735,DRG-05443,Company 064,company,trade press
+NDA-930846,DRG-01290,Company 066,company,Pharmaprojects
+NDA-930871,DRG-05213,Company 451,company,Pharmaprojects
+NDA-930927,DRG-00852,Company 102,company,Pharmaprojects
+NDA-930943,DRG-04325,Company 012,company,Pharmaprojects
+NDA-931034,DRG-02671,Company 040,company,Pharmaprojects
+NDA-931145,DRG-03202,Company 062,company,Pink Sheet
+NDA-931147,DRG-00447,Company 424,company,Pharmaprojects
+NDA-931165,DRG-01910,Subsidiary 009,company,Pharmaprojects
+NDA-931202,DRG-01708,Company 064,company,Pharmaprojects
+NDA-931235,DRG-03225,Company 107,company,Pharmaprojects
+NDA-931471,DRG-03777,Company 035,company,Pharmaprojects
+NDA-931541,DRG-02089,Company 413,company,Pharmaprojects
+NDA-931580,DRG-05762,Company 060,company,Pharmaprojects
+NDA-931771,DRG-01457,Company 064,company,Pharmaprojects
+NDA-931777,DRG-04119,Company 032,company,Pharmaprojects
+NDA-931798,DRG-00500,Company 150,company,Pharmaprojects
+NDA-931854,DRG-03016,Company 064,company,Pharmaprojects
+NDA-931863,DRG-01340,Company 014,company,Pharmaprojects
+NDA-932042,DRG-02529,Company 023,company,Pharmaprojects
+NDA-932085,DRG-03820,Company 009,company,Pink Sheet
+NDA-932377,DRG-03283,Company 419,company,Pink Sheet
+NDA-932387,DRG-05210,Company 023,company,Pink Sheet
+NDA-932466,DRG-02338,Company 026,company,trade press
+NDA-932472,DRG-04254,Company 023,company,Pharmaprojects
+NDA-932510,DRG-00501,Company 032,company,Pharmaprojects
+NDA-932560,DRG-05658,Company 448,company,Pink Sheet
+NDA-932582,DRG-01914,Company 044,company,Pharmaprojects
+NDA-932616,DRG-00708,Company 030,company,Pharmaprojects
+NDA-932688,DRG-04986,Company 028,company,Pharmaprojects
+NDA-932767,DRG-03619,Company 044,company,Pharmaprojects
+NDA-932958,DRG-05444,Company 064,company,Pharmaprojects
+NDA-932965,DRG-01050,Company 035,company,Pharmaprojects
+NDA-932990,DRG-05416,Company 035,company,trade press
+NDA-933037,DRG-01788,Company 015,company,Pharmaprojects
+NDA-933074,DRG-05746,Company 066,company,Pink Sheet
+NDA-933083,DRG-01804,Company 051,company,Pharmaprojects
+NDA-933088,DRG-01264,Company 041,company,Pharmaprojects
+NDA-933102,DRG-03785,Company 154,company,Pink Sheet
+NDA-933117,DRG-00232,Company 064,company,Pharmaprojects
+NDA-933125,DRG-00949,Company 064,company,Pink Sheet
+NDA-933183,DRG-01646,Company 041,company,Pharmaprojects
+NDA-933198,DRG-02423,Company 064,company,Pharmaprojects
+NDA-933223,DRG-04161,Company 453,company,Pharmaprojects
+NDA-933274,DRG-05450,Company 035,company,Pharmaprojects
+NDA-933333,DRG-00351,Company 005,company,trade press
+NDA-933348,DRG-02509,Company 066,company,Pink Sheet
+NDA-933378,DRG-02737,Company 035,company,Pink Sheet
+NDA-933401,DRG-02413,Company 035,company,Pharmaprojects
+NDA-933434,DRG-02345,Company 169,company,Pharmaprojects
+NDA-933470,DRG-05787,Company 036,company,trade press
+NDA-933494,DRG-01113,Company 059,company,Pharmaprojects
+NDA-933497,DRG-02350,Company 066,company,Pharmaprojects
+NDA-933547,DRG-02859,Company 009,company,Pharmaprojects
+NDA-933553,DRG-02518,Subsidiary 001,company,trade press
+NDA-933599,DRG-03902,Company 064,company,Pharmaprojects
+NDA-933693,DRG-02046,Subsidiary 002,company,Pharmaprojects
+NDA-933696,DRG-00043,Company 036,company,Pharmaprojects
+NDA-933722,DRG-01277,Subsidiary 001,company,Pharmaprojects
+NDA-933761,DRG-00228,Company 036,company,trade press
+NDA-934083,DRG-04336,Company 064,company,Pharmaprojects
+NDA-934221,DRG-05078,Company 039,company,trade press
+NDA-934251,DRG-02346,Company 035,company,Pharmaprojects
+NDA-934294,DRG-02817,Company 024,company,Pharmaprojects
+NDA-934420,DRG-02832,Company 059,company,Pharmaprojects
+NDA-934431,DRG-03261,Company 056,company,Pharmaprojects
+NDA-934450,DRG-02082,Company 023,company,Pink Sheet
+NDA-934462,DRG-05089,Company 176,company,Pharmaprojects
+NDA-934472,DRG-05458,Subsidiary 001,company,Pink Sheet
+NDA-934767,DRG-02778,Company 064,company,Pharmaprojects
+NDA-934965,DRG-04292,Company 035,company,Pharmaprojects
+NDA-935025,DRG-05763,Company 059,company,Pharmaprojects
+NDA-935119,DRG-00570,Company 035,company,Pharmaprojects
+NDA-935128,DRG-00614,Company 023,company,Pharmaprojects
+NDA-935141,DRG-02588,Company 066,company,Pharmaprojects
+NDA-935142,DRG-02961,Company 439,company,Pink Sheet
+NDA-935162,DRG-02622,Company 009,company,Pink Sheet
+NDA-935286,DRG-04706,Company 064,company,Pharmaprojects
+NDA-935337,DRG-00950,Company 049,company,Pharmaprojects
+NDA-935375,DRG-04204,Company 131,company,Pink Sheet
+NDA-935764,DRG-02022,Company 039,company,Pharmaprojects
+NDA-935891,DRG-02583,Company 060,company,Pink Sheet
+NDA-935976,DRG-03114,Subsidiary 003,company,Pharmaprojects
+NDA-936013,DRG-05774,Company 036,company,trade press
+NDA-936018,DRG-00073,Company 026,company,trade press
+NDA-936139,DRG-02289,Company 031,company,Pharmaprojects
+NDA-936152,DRG-01697,Company 023,company,Pharmaprojects
+NDA-936207,DRG-02891,Company 054,company,Pharmaprojects
+NDA-936210,DRG-05058,Company 044,company,Pharmaprojects
+NDA-936235,DRG-00953,Company 021,company,Pink Sheet
+NDA-936262,DRG-02611,Company 035,company,Pink Sheet
+NDA-936313,DRG-02216,Company 039,company,Pink Sheet
+NDA-936412,DRG-02855,Company 044,company,Pharmaprojects
+NDA-936450,DRG-01191,Company 035,company,Pharmaprojects
+NDA-936471,DRG-03280,Company 021,company,Pharmaprojects
+NDA-936653,DRG-02190,Company 050,company,Pharmaprojects
+NDA-936737,DRG-04906,Company 022,company,Pink Sheet
+NDA-936758,DRG-00739,Company 136,company,Pink Sheet
+NDA-936813,DRG-02148,Company 130,company,trade press
+NDA-936836,DRG-02261,Company 066,company,Pharmaprojects
+NDA-936863,DRG-04977,Company 066,company,Pharmaprojects
+NDA-936864,DRG-02690,Company 184,company,Pharmaprojects
+NDA-936977,DRG-02787,Subsidiary 003,company,trade press
+NDA-937057,DRG-04317,Company 030,company,Pink Sheet
+NDA-937100,DRG-02584,Company 008,company,Pink Sheet
+NDA-937142,DRG-00994,Company 035,company,Pink Sheet
+NDA-937149,DRG-03952,Company 029,company,trade press
+NDA-937188,DRG-03256,Company 063,company,Pharmaprojects
+NDA-937196,DRG-00735,Company 036,company,Pharmaprojects
+NDA-937335,DRG-01003,Company 008,company,trade press
+NDA-937338,DRG-04089,Company 061,company,Pink Sheet
+NDA-937364,DRG-02667,Company 030,company,Pink Sheet
+NDA-937413,DRG-02978,Company 046,company,Pink Sheet
+NDA-937496,DRG-04149,Company 027,company,Pharmaprojects
+NDA-937518,DRG-00146,Company 064,company,Pharmaprojects
+NDA-937536,DRG-02843,Company 009,company,Pharmaprojects
+NDA-937551,DRG-01878,Company 035,company,Pharmaprojects
+NDA-937584,DRG-05379,Company 146,company,trade press
+NDA-937609,DRG-01686,Company 422,company,Pharmaprojects
+NDA-937690,DRG-05162,Company 064,company,Pharmaprojects
+NDA-937702,DRG-05072,Subsidiary 003,company,Pink Sheet
+NDA-937769,DRG-00193,Company 054,company,Pharmaprojects
+NDA-937822,DRG-00004,Subsidiary 001,company,Pharmaprojects
+NDA-937831,DRG-01987,Subsidiary 002,company,trade press
+NDA-938020,DRG-02752,Company 051,company,Pink Sheet
+NDA-938033,DRG-00313,Company 035,company,Pharmaprojects
+NDA-938180,DRG-01978,Company 019,company,Pink Sheet
+NDA-938225,DRG-01599,Subsidiary 009,company,trade press
+NDA-938226,DRG-02452,Subsidiary 008,company,Pharmaprojects
+NDA-938277,DRG-03126,Company 009,company,trade press
+NDA-938292,DRG-02524,Company 060,company,trade press
+NDA-938364,DRG-00962,Company 041,company,Pharmaprojects
+NDA-938381,DRG-04614,Company 055,company,Pink Sheet
+NDA-938398,DRG-05563,Company 064,company,trade press
+NDA-938492,DRG-05108,Company 037,company,Pharmaprojects
+NDA-938708,DRG-03987,Subsidiary 008,company,Pharmaprojects
+NDA-938731,DRG-03965,Company 428,company,Pharmaprojects
+NDA-938840,DRG-04927,Company 064,company,Pharmaprojects
+NDA-938974,DRG-00613,Company 037,company,Pharmaprojects
+NDA-939011,DRG-00496,Company 040,company,Pharmaprojects
+NDA-939093,DRG-00924,Company 035,company,Pharmaprojects
+NDA-939172,DRG-04722,Company 044,company,Pharmaprojects
+NDA-939178,DRG-01370,Company 161,company,Pharmaprojects
+NDA-939183,DRG-04542,Subsidiary 004,company,trade press
+NDA-939188,DRG-00486,Company 053,company,trade press
+NDA-939330,DRG-02956,Company 059,company,Pink Sheet
+NDA-939357,DRG-04517,Company 048,company,Pharmaprojects
+NDA-939366,DRG-01224,Subsidiary 005,company,trade press
+NDA-939389,DRG-03000,Company 041,company,Pharmaprojects
+NDA-939410,DRG-00323,Company 066,company,Pharmaprojects
+NDA-939533,DRG-04760,Company 027,company,Pharmaprojects
+NDA-939730,DRG-00306,Company 064,company,trade press
+NDA-939877,DRG-02908,Company 008,company,Pharmaprojects
+NDA-939942,DRG-00674,Subsidiary 009,company,trade press
+NDA-940007,DRG-04128,Company 032,company,Pink Sheet
+NDA-940042,DRG-02668,Company 036,company,Pink Sheet
+NDA-940165,DRG-00206,Company 173,company,trade press
+NDA-940214,DRG-05312,Company 041,company,trade press
+NDA-940265,DRG-00371,Company 028,company,Pharmaprojects
+NDA-940457,DRG-04446,Company 044,company,Pharmaprojects
+NDA-940508,DRG-01042,Company 066,company,trade press
+NDA-940523,DRG-05494,Company 032,company,Pharmaprojects
+NDA-940536,DRG-00657,Subsidiary 007,company,Pink Sheet
+NDA-940540,DRG-00789,Company 032,company,Pharmaprojects
+NDA-940572,DRG-03995,Subsidiary 009,company,Pharmaprojects
+NDA-940845,DRG-00574,Company 035,company,trade press
+NDA-940885,DRG-01438,Company 064,company,Pharmaprojects
+NDA-940887,DRG-03166,Company 064,company,Pharmaprojects
+NDA-940906,DRG-02727,Company 001,company,Pharmaprojects
+NDA-940930,DRG-02882,Company 035,company,Pharmaprojects
+NDA-940951,DRG-01187,Company 064,company,Pharmaprojects
+NDA-941036,DRG-03807,Company 064,company,Pharmaprojects
+NDA-941113,DRG-04186,Company 441,company,Pharmaprojects
+NDA-941182,DRG-04115,Subsidiary 004,company,Pink Sheet
+NDA-941251,DRG-02971,Company 169,company,Pharmaprojects
+NDA-941420,DRG-02512,Company 469,company,trade press
+NDA-941435,DRG-00869,Company 006,company,Pharmaprojects
+NDA-941440,DRG-02863,Company 035,company,Pharmaprojects
+NDA-941523,DRG-01709,Company 044,company,Pharmaprojects
+NDA-941566,DRG-05509,Company 064,company,Pharmaprojects
+NDA-941608,DRG-05242,Subsidiary 007,company,Pharmaprojects
+NDA-941625,DRG-01508,Company 023,company,Pharmaprojects
+NDA-941731,DRG-05702,Company 132,company,Pharmaprojects
+NDA-941744,DRG-05177,Subsidiary 004,company,Pharmaprojects
+NDA-941896,DRG-00939,Company 035,company,Pharmaprojects
+NDA-941991,DRG-04594,Company 032,company,Pharmaprojects
+NDA-942007,DRG-03555,Company 032,company,Pharmaprojects
+NDA-942183,DRG-03680,Company 457,company,Pharmaprojects
+NDA-942223,DRG-03484,Company 039,company,Pharmaprojects
+NDA-942335,DRG-01314,Company 064,company,Pharmaprojects
+NDA-942369,DRG-00029,Company 044,company,Pharmaprojects
+NDA-942380,DRG-02164,Company 064,company,Pharmaprojects
+NDA-942463,DRG-00154,Subsidiary 008,company,trade press
+NDA-942554,DRG-00075,Company 064,company,Pharmaprojects
+NDA-942579,DRG-03058,Company 044,company,Pharmaprojects
+NDA-942607,DRG-03583,Company 422,company,Pink Sheet
+NDA-942785,DRG-03241,Company 411,company,Pink Sheet
+NDA-942889,DRG-00129,Company 111,company,trade press
+NDA-942917,DRG-05485,Company 009,company,trade press
+NDA-943006,DRG-03476,Company 044,company,Pharmaprojects
+NDA-943050,DRG-03561,Company 031,company,Pink Sheet
+NDA-943073,DRG-04962,Subsidiary 009,company,Pharmaprojects
+NDA-943145,DRG-01857,Company 060,company,Pharmaprojects
+NDA-943171,DRG-03927,Company 057,company,trade press
+NDA-943185,DRG-02459,Company 012,company,Pharmaprojects
+NDA-943194,DRG-04096,Company 048,company,trade press
+NDA-943266,DRG-01425,Company 063,company,Pharmaprojects
+NDA-943274,DRG-03723,Company 027,company,Pharmaprojects
+NDA-943379,DRG-00107,Company 030,company,Pharmaprojects
+NDA-943386,DRG-05060,Company 035,company,Pharmaprojects
+NDA-943429,DRG-05412,Subsidiary 004,company,Pharmaprojects
+NDA-943462,DRG-03901,Company 032,company,Pink Sheet
+NDA-943520,DRG-01024,Company 012,company,Pharmaprojects
+NDA-943529,DRG-01163,Company 054,company,Pharmaprojects
+NDA-943564,DRG-04228,Company 012,company,trade press
+NDA-943586,DRG-02299,Company 064,company,trade press
+NDA-943601,DRG-01623,Company 003,company,Pharmaprojects
+NDA-943609,DRG-01131,Company 044,company,Pink Sheet
+NDA-943641,DRG-00785,Company 122,company,Pink Sheet
+NDA-943660,DRG-05669,Subsidiary 004,company,Pink Sheet
+NDA-943747,DRG-03557,Company 032,company,Pharmaprojects
+NDA-944006,DRG-03509,Company 032,company,Pink Sheet
+NDA-944068,DRG-03530,Company 056,company,Pharmaprojects
+NDA-944225,DRG-01924,Company 060,company,Pharmaprojects
+NDA-944288,DRG-01770,Company 066,company,Pharmaprojects
+NDA-944330,DRG-03359,Company 049,company,Pharmaprojects
+NDA-944550,DRG-02392,Company 036,company,Pink Sheet
+NDA-944578,DRG-00446,Company 030,company,Pharmaprojects
+NDA-944620,DRG-04848,Company 013,company,Pharmaprojects
+NDA-944667,DRG-04874,Company 039,company,Pink Sheet
+NDA-944715,DRG-05631,Company 012,company,Pharmaprojects
+NDA-944765,DRG-03848,Company 453,company,Pharmaprojects
+NDA-944768,DRG-04639,Company 066,company,trade press
+NDA-944842,DRG-00356,Company 059,company,Pharmaprojects
+NDA-944903,DRG-03325,Company 066,company,Pharmaprojects
+NDA-944958,DRG-03117,Company 064,company,Pink Sheet
+NDA-945046,DRG-03587,Company 064,company,Pharmaprojects
+NDA-945110,DRG-03017,Company 023,company,Pink Sheet
+NDA-945126,DRG-00766,Company 064,company,Pharmaprojects
+NDA-945131,DRG-00139,Company 036,company,Pink Sheet
+NDA-945160,DRG-00633,Company 054,company,Pharmaprojects
+NDA-945242,DRG-04924,Company 032,company,Pharmaprojects
+NDA-945268,DRG-03626,Company 403,company,Pharmaprojects
+NDA-945311,DRG-01734,Company 044,company,trade press
+NDA-945316,DRG-00473,Company 044,company,Pink Sheet
+NDA-945450,DRG-04215,Company 061,company,Pharmaprojects
+NDA-945511,DRG-05130,Company 064,company,Pharmaprojects
+NDA-945547,DRG-04621,Company 064,company,Pharmaprojects
+NDA-945805,DRG-01888,Company 064,company,trade press
+NDA-945854,DRG-02270,Subsidiary 004,company,Pink Sheet
+NDA-945872,DRG-00930,Company 063,company,Pharmaprojects
+NDA-945940,DRG-00352,Company 059,company,Pharmaprojects
+NDA-945957,DRG-03871,Company 451,company,Pink Sheet
+NDA-945969,DRG-03804,Company 402,company,Pink Sheet
+NDA-946006,DRG-03423,Company 015,company,Pharmaprojects
+NDA-946095,DRG-04130,Company 023,company,Pharmaprojects
+NDA-946096,DRG-00846,Company 044,company,trade press
+NDA-946153,DRG-00590,Company 408,company,Pharmaprojects
+NDA-946170,DRG-00056,Company 050,company,Pharmaprojects
+NDA-946175,DRG-02460,Company 064,company,Pharmaprojects
+NDA-946383,DRG-00213,Company 171,company,Pharmaprojects
+NDA-946390,DRG-05475,Company 041,company,Pharmaprojects
+NDA-946436,DRG-02743,Subsidiary 002,company,Pharmaprojects
+NDA-946457,DRG-03739,Subsidiary 004,company,trade press
+NDA-946481,DRG-01852,Company 060,company,Pharmaprojects
+NDA-946521,DRG-04500,Company 015,company,Pink Sheet
+NDA-946570,DRG-03531,Company 064,company,Pharmaprojects
+NDA-946622,DRG-03229,Company 064,company,Pharmaprojects
+NDA-946641,DRG-04887,Company 044,company,trade press
+NDA-946682,DRG-05112,Company 012,company,trade press
+NDA-946751,DRG-02835,Company 063,company,Pink Sheet
+NDA-946769,DRG-02256,Company 013,company,Pharmaprojects
+NDA-946844,DRG-00125,Company 032,company,Pharmaprojects
+NDA-946863,DRG-02538,Company 064,company,Pharmaprojects
+NDA-946981,DRG-04416,Company 039,company,Pharmaprojects
+NDA-947027,DRG-02700,Company 041,company,Pink Sheet
+NDA-947079,DRG-04037,Company 050,company,Pharmaprojects
+NDA-947118,DRG-01616,Company 064,company,Pink Sheet
+NDA-947131,DRG-01856,Subsidiary 008,company,trade press
+NDA-947239,DRG-02223,Company 060,company,Pharmaprojects
+NDA-947251,DRG-04443,Subsidiary 008,company,Pharmaprojects
+NDA-947291,DRG-05677,Company 064,company,Pharmaprojects
+NDA-947312,DRG-02002,Company 036,company,trade press
+NDA-947402,DRG-00067,Subsidiary 004,company,Pharmaprojects
+NDA-947471,DRG-01512,Company 465,company,Pharmaprojects
+NDA-947568,DRG-01945,Subsidiary 005,company,Pharmaprojects
+NDA-947669,DRG-03962,Company 032,company,Pharmaprojects
+NDA-947798,DRG-02313,Company 009,company,trade press
+NDA-947815,DRG-02837,Company 159,company,trade press
+NDA-947851,DRG-02765,Subsidiary 002,company,Pharmaprojects
+NDA-948019,DRG-03403,Company 061,company,Pharmaprojects
+NDA-948056,DRG-05643,Company 032,company,Pink Sheet
+NDA-948089,DRG-02356,Company 036,company,Pink Sheet
+NDA-948138,DRG-04946,Company 102,company,Pharmaprojects
+NDA-948150,DRG-02916,Company 061,company,Pharmaprojects
+NDA-948192,DRG-03141,Company 044,company,Pharmaprojects
+NDA-948268,DRG-05657,Company 116,company,Pink Sheet
+NDA-948326,DRG-00010,Company 457,company,trade press
+NDA-948335,DRG-02770,Company 044,company,Pharmaprojects
+NDA-948367,DRG-05100,Company 030,company,trade press
+NDA-948491,DRG-03036,Company 044,company,Pharmaprojects
+NDA-948516,DRG-04383,Company 012,company,trade press
+NDA-948627,DRG-01186,Company 044,company,Pharmaprojects
+NDA-948647,DRG-03436,Company 056,company,Pharmaprojects
+NDA-948683,DRG-05288,Company 064,company,Pink Sheet
+NDA-948838,DRG-02001,Company 012,company,Pharmaprojects
+NDA-948839,DRG-00328,Company 035,company,Pink Sheet
+NDA-949033,DRG-02581,Company 442,company,Pharmaprojects
+NDA-949059,DRG-03024,Company 036,company,trade press
+NDA-949066,DRG-02520,Company 162,company,Pharmaprojects
+NDA-949175,DRG-02505,Company 012,company,Pharmaprojects
+NDA-949241,DRG-03248,Company 060,company,Pharmaprojects
+NDA-949326,DRG-02229,Company 016,company,Pharmaprojects
+NDA-949364,DRG-00907,Company 041,company,Pharmaprojects
+NDA-949408,DRG-05118,Company 035,company,trade press
+NDA-949450,DRG-03939,Company 050,company,Pink Sheet
+NDA-949455,DRG-02621,Company 066,company,Pharmaprojects
+NDA-949581,DRG-01105,Company 056,company,Pharmaprojects
+NDA-949630,DRG-00542,Subsidiary 004,company,trade press
+NDA-949736,DRG-03961,Company 048,company,Pharmaprojects
+NDA-949790,DRG-01523,Company 192,company,Pharmaprojects
+NDA-949828,DRG-04380,Company 064,company,trade press
+NDA-949835,DRG-03759,Company 035,company,Pharmaprojects
+NDA-949871,DRG-04802,Company 059,company,Pink Sheet
+NDA-949914,DRG-00368,Company 044,company,Pink Sheet
+NDA-950011,DRG-00282,Company 016,company,Pharmaprojects
+NDA-950059,DRG-05579,Company 035,company,Pharmaprojects
+NDA-950121,DRG-01324,Company 035,company,Pharmaprojects
+NDA-950142,DRG-01047,Company 060,company,Pharmaprojects
+NDA-950147,DRG-02011,Company 002,company,Pharmaprojects
+NDA-950183,DRG-03362,Company 032,company,trade press
+NDA-950262,DRG-05720,Company 066,company,Pharmaprojects
+NDA-950286,DRG-03483,Company 064,company,Pharmaprojects
+NDA-950297,DRG-05701,Subsidiary 009,company,Pharmaprojects
+NDA-950331,DRG-05780,Company 066,company,Pharmaprojects
+NDA-950338,DRG-00901,Company 017,company,Pharmaprojects
+NDA-950373,DRG-04864,Company 058,company,Pharmaprojects
+NDA-950376,DRG-04892,Company 030,company,Pharmaprojects
+NDA-950434,DRG-04287,Company 064,company,Pink Sheet
+NDA-950472,DRG-05838,Company 059,company,Pharmaprojects
+NDA-950501,DRG-03092,Company 037,company,Pharmaprojects
+NDA-950578,DRG-04824,Company 035,company,Pink Sheet
+NDA-950645,DRG-02095,Company 041,company,Pharmaprojects
+NDA-950665,DRG-05024,Company 186,company,Pink Sheet
+NDA-950809,DRG-00253,Company 018,company,Pink Sheet
+NDA-950845,DRG-00202,Company 012,company,Pharmaprojects
+NDA-950868,DRG-00140,Company 031,company,Pharmaprojects
+NDA-951008,DRG-01773,Company 043,company,Pink Sheet
+NDA-951106,DRG-04238,Company 030,company,Pharmaprojects
+NDA-951112,DRG-02044,Company 036,company,Pharmaprojects
+NDA-951201,DRG-04810,Company 041,company,trade press
+NDA-951358,DRG-02048,Company 023,company,Pharmaprojects
+NDA-951452,DRG-02935,Company 032,company,Pharmaprojects
+NDA-951490,DRG-04205,Company 044,company,trade press
+NDA-951584,DRG-01380,Company 060,company,Pink Sheet
+NDA-951639,DRG-03751,Company 124,company,trade press
+NDA-951656,DRG-04173,Company 006,company,Pharmaprojects
+NDA-951756,DRG-04899,Subsidiary 009,company,Pharmaprojects
+NDA-951800,DRG-02955,Company 403,company,Pharmaprojects
+NDA-951928,DRG-05569,Company 020,company,Pharmaprojects
+NDA-951989,DRG-00025,Company 064,company,trade press
+NDA-952025,DRG-01991,Company 035,company,Pharmaprojects
+NDA-952047,DRG-05191,Company 066,company,Pharmaprojects
+NDA-952059,DRG-02277,Company 032,company,trade press
+NDA-952198,DRG-02397,Company 064,company,trade press
+NDA-952220,DRG-03647,Company 031,company,Pharmaprojects
+NDA-952276,DRG-04279,Company 132,company,Pharmaprojects
+NDA-952355,DRG-03990,Company 064,company,Pharmaprojects
+NDA-952498,DRG-03954,Company 063,company,Pink Sheet
+NDA-952623,DRG-04289,Company 060,company,Pink Sheet
+NDA-952667,DRG-00617,Company 066,company,Pharmaprojects
+NDA-952732,DRG-03314,Company 064,company,Pharmaprojects
+NDA-952767,DRG-05035,Subsidiary 004,company,Pharmaprojects
+NDA-952772,DRG-00883,Subsidiary 002,company,Pink Sheet
+NDA-952818,DRG-02579,Company 063,company,Pharmaprojects
+NDA-952869,DRG-00288,Subsidiary 009,company,Pharmaprojects
+NDA-952874,DRG-00063,Company 424,company,Pharmaprojects
+NDA-952888,DRG-05693,Company 044,company,Pink Sheet
+NDA-952900,DRG-03629,Company 064,company,Pharmaprojects
+NDA-952938,DRG-03586,Company 036,company,Pharmaprojects
+NDA-953026,DRG-02133,Company 039,company,trade press
+NDA-953049,DRG-00289,Company 012,company,Pharmaprojects
+NDA-953093,DRG-01813,Company 178,company,Pharmaprojects
+NDA-953145,DRG-02237,Company 044,company,Pink Sheet
+NDA-953345,DRG-00226,Company 032,company,Pink Sheet
+NDA-953383,DRG-01422,Company 035,company,Pharmaprojects
+NDA-953405,DRG-00791,Company 036,company,Pharmaprojects
+NDA-953452,DRG-03666,Company 056,company,Pharmaprojects
+NDA-953469,DRG-03446,Company 059,company,Pink Sheet
+NDA-953492,DRG-00369,Company 060,company,Pharmaprojects
+NDA-953494,DRG-05232,Company 035,company,Pharmaprojects
+NDA-953508,DRG-05197,Company 141,company,Pink Sheet
+NDA-953534,DRG-05812,Company 418,company,Pharmaprojects
+NDA-953608,DRG-04693,Company 056,company,trade press
+NDA-953643,DRG-01094,Subsidiary 005,company,Pharmaprojects
+NDA-953721,DRG-04472,Company 035,company,trade press
+NDA-953751,DRG-00426,Company 022,company,Pink Sheet
+NDA-953868,DRG-05318,Company 056,company,Pharmaprojects
+NDA-953877,DRG-03728,Company 044,company,Pharmaprojects
+NDA-953882,DRG-00927,Company 064,company,Pharmaprojects
+NDA-953936,DRG-05013,Company 044,company,Pink Sheet
+NDA-953938,DRG-01692,Company 063,company,Pharmaprojects
+NDA-954005,DRG-03427,Company 032,company,Pink Sheet
+NDA-954031,DRG-01043,Subsidiary 007,company,Pharmaprojects
+NDA-954043,DRG-04905,Subsidiary 003,company,Pharmaprojects
+NDA-954127,DRG-05088,Company 035,company,Pharmaprojects
+NDA-954236,DRG-00301,Company 420,company,Pink Sheet
+NDA-954248,DRG-03357,Company 001,company,Pharmaprojects
+NDA-954309,DRG-00178,Company 054,company,Pharmaprojects
+NDA-954336,DRG-04223,Company 035,company,Pharmaprojects
+NDA-954403,DRG-05603,Company 037,company,Pharmaprojects
+NDA-954407,DRG-05209,Company 059,company,Pink Sheet
+NDA-954466,DRG-04059,Company 064,company,Pharmaprojects
+NDA-954525,DRG-04858,Company 014,company,Pink Sheet
+NDA-954527,DRG-00366,Company 011,company,Pink Sheet
+NDA-954692,DRG-04751,Company 028,company,Pharmaprojects
+NDA-954694,DRG-01152,Company 015,company,Pharmaprojects
+NDA-954872,DRG-04943,Company 162,company,Pharmaprojects
+NDA-954993,DRG-05201,Company 035,company,Pharmaprojects
+NDA-955003,DRG-00042,Company 035,company,Pharmaprojects
+NDA-955045,DRG-02407,Company 064,company,Pharmaprojects
+NDA-955125,DRG-00114,Company 041,company,Pink Sheet
+NDA-955167,DRG-02822,Company 009,company,trade press
+NDA-955221,DRG-00379,Company 064,company,Pink Sheet
+NDA-955255,DRG-05577,Company 064,company,Pharmaprojects
+NDA-955539,DRG-00886,Company 031,company,Pharmaprojects
+NDA-955576,DRG-00495,Company 044,company,trade press
+NDA-955647,DRG-02376,Company 032,company,Pharmaprojects
+NDA-955698,DRG-05824,Company 066,company,Pharmaprojects
+NDA-955759,DRG-04537,Company 463,company,Pharmaprojects
+NDA-955906,DRG-02144,Company 003,company,Pharmaprojects
+NDA-956050,DRG-04420,Company 066,company,Pharmaprojects
+NDA-956068,DRG-00367,Company 424,company,Pharmaprojects
+NDA-956073,DRG-05519,Company 123,company,trade press
+NDA-956118,DRG-02038,Company 041,company,Pharmaprojects
+NDA-956212,DRG-00219,Company 064,company,Pharmaprojects
+NDA-956349,DRG-04678,Company 060,company,Pharmaprojects
+NDA-956435,DRG-03608,Company 041,company,Pharmaprojects
+NDA-956436,DRG-02930,Company 064,company,Pharmaprojects
+NDA-956452,DRG-00336,Company 066,company,Pharmaprojects
+NDA-956459,DRG-03404,Company 066,company,Pink Sheet
+NDA-956473,DRG-03186,Subsidiary 006,company,Pink Sheet
+NDA-956497,DRG-05828,Subsidiary 004,company,trade press
+NDA-956687,DRG-00702,Company 008,company,Pink Sheet
+NDA-956697,DRG-04227,Company 024,company,Pharmaprojects
+NDA-956709,DRG-05604,Company 035,company,Pharmaprojects
+NDA-956711,DRG-01946,Company 022,company,Pharmaprojects
+NDA-956755,DRG-04853,Company 028,company,Pharmaprojects
+NDA-956786,DRG-04912,Company 041,company,Pharmaprojects
+NDA-956879,DRG-04909,Company 032,company,Pharmaprojects
+NDA-956948,DRG-01814,Company 064,company,Pharmaprojects
+NDA-956953,DRG-05541,Company 057,company,Pharmaprojects
+NDA-956962,DRG-00804,Company 044,company,Pharmaprojects
+NDA-957009,DRG-03526,Company 045,company,Pharmaprojects
+NDA-957023,DRG-01194,Company 032,company,Pharmaprojects
+NDA-957046,DRG-05784,Subsidiary 003,company,trade press
+NDA-957164,DRG-03607,Company 028,company,Pink Sheet
+NDA-957189,DRG-01561,Subsidiary 001,company,Pharmaprojects
+NDA-957302,DRG-00607,Company 023,company,Pharmaprojects
+NDA-957308,DRG-01467,Subsidiary 009,company,Pharmaprojects
+NDA-957381,DRG-03689,Subsidiary 008,company,Pharmaprojects
+NDA-957523,DRG-02052,Company 003,company,Pink Sheet
+NDA-957536,DRG-01542,Company 007,company,Pink Sheet
+NDA-957585,DRG-03630,Company 416,company,Pink Sheet
+NDA-957587,DRG-04099,Company 066,company,Pharmaprojects
+NDA-957595,DRG-01621,Company 012,company,Pharmaprojects
+NDA-957598,DRG-00264,Company 064,company,Pharmaprojects
+NDA-957837,DRG-05832,Company 008,company,Pharmaprojects
+NDA-958039,DRG-05179,Company 031,company,Pharmaprojects
+NDA-958043,DRG-05034,Company 012,company,trade press
+NDA-958047,DRG-02539,Company 066,company,Pharmaprojects
+NDA-958232,DRG-02227,Company 403,company,Pink Sheet
+NDA-958247,DRG-01574,Company 402,company,trade press
+NDA-958298,DRG-01274,Company 032,company,Pink Sheet
+NDA-958302,DRG-02751,Company 032,company,Pharmaprojects
+NDA-958328,DRG-04644,Subsidiary 005,company,trade press
+NDA-958527,DRG-05510,Company 035,company,Pharmaprojects
+NDA-958622,DRG-03485,Company 031,company,Pink Sheet
+NDA-958643,DRG-04122,Company 019,company,trade press
+NDA-958729,DRG-04111,Company 450,company,trade press
+NDA-958818,DRG-00008,Company 134,company,Pink Sheet
+NDA-958917,DRG-04396,Company 040,company,Pharmaprojects
+NDA-959040,DRG-03711,Company 420,company,Pharmaprojects
+NDA-959051,DRG-00627,Company 120,company,Pink Sheet
+NDA-959070,DRG-04072,Company 439,company,trade press
+NDA-959379,DRG-00563,Company 035,company,trade press
+NDA-959480,DRG-02549,Company 051,company,Pharmaprojects
+NDA-959489,DRG-05055,Company 063,company,trade press
+NDA-959578,DRG-01289,Company 013,company,Pink Sheet
+NDA-959719,DRG-02542,Subsidiary 009,company,Pink Sheet
+NDA-959800,DRG-04288,Subsidiary 006,company,trade press
+NDA-959855,DRG-01398,Subsidiary 008,company,Pharmaprojects
+NDA-959878,DRG-04093,Company 041,company,Pharmaprojects
+NDA-959901,DRG-05001,Company 066,company,trade press
+NDA-959981,DRG-05037,Company 060,company,Pharmaprojects
+NDA-960040,DRG-00238,Company 190,company,Pink Sheet
+NDA-960119,DRG-03892,Company 063,company,Pharmaprojects
+NDA-960313,DRG-03999,Company 065,company,Pharmaprojects
+NDA-960322,DRG-00401,Company 041,company,Pharmaprojects
+NDA-960335,DRG-02803,Company 060,company,Pharmaprojects
+NDA-960438,DRG-03535,Subsidiary 002,company,Pharmaprojects
+NDA-960626,DRG-00071,Company 056,company,Pharmaprojects
+NDA-960646,DRG-04590,University 03,university,Pharmaprojects
+NDA-960745,DRG-02150,Company 006,company,Pharmaprojects
+NDA-960763,DRG-01294,Subsidiary 003,company,Pharmaprojects
+NDA-960874,DRG-01656,Company 044,company,Pink Sheet
+NDA-961102,DRG-01781,Company 061,company,Pharmaprojects
+NDA-961104,DRG-02734,Company 105,company,trade press
+NDA-961120,DRG-05685,Company 405,company,Pharmaprojects
+NDA-961124,DRG-03735,Company 018,company,Pharmaprojects
+NDA-961148,DRG-00831,Company 432,company,Pink Sheet
+NDA-961314,DRG-00876,Company 056,company,trade press
+NDA-961336,DRG-05724,Company 050,company,Pink Sheet
+NDA-961373,DRG-04249,Company 064,company,Pharmaprojects
+NDA-961440,DRG-04312,Subsidiary 004,company,Pharmaprojects
+NDA-961460,DRG-03352,Company 028,company,Pharmaprojects
+NDA-961533,DRG-00980,Company 028,company,Pharmaprojects
+NDA-961628,DRG-03425,Company 012,company,Pharmaprojects
+NDA-961662,DRG-01541,Company 030,company,trade press
+NDA-961701,DRG-00372,Company 009,company,Pharmaprojects
+NDA-961705,DRG-05783,Company 035,company,Pharmaprojects
+NDA-961745,DRG-01104,Subsidiary 004,company,trade press
+NDA-961755,DRG-04866,Company 044,company,Pharmaprojects
+NDA-961860,DRG-03945,Company 054,company,Pharmaprojects
+NDA-961939,DRG-03179,Company 066,company,Pharmaprojects
+NDA-961992,DRG-02233,Company 064,company,Pink Sheet
+NDA-962011,DRG-00772,Company 022,company,Pink Sheet
+NDA-962114,DRG-02195,Company 044,company,Pharmaprojects
+NDA-962351,DRG-04101,Company 455,company,Pharmaprojects
+NDA-962410,DRG-00308,Company 060,company,Pink Sheet
+NDA-962433,DRG-04401,Company 059,company,trade press
+NDA-962483,DRG-04100,Subsidiary 005,company,Pharmaprojects
+NDA-962500,DRG-02297,Company 013,company,Pharmaprojects
+NDA-962581,DRG-05249,Company 035,company,Pink Sheet
+NDA-962606,DRG-03310,Subsidiary 001,company,Pharmaprojects
+NDA-962622,DRG-03993,Company 009,company,Pharmaprojects
+NDA-962797,DRG-00911,Company 027,company,Pharmaprojects
+NDA-962885,DRG-03756,Company 035,company,Pink Sheet
+NDA-962917,DRG-02108,Company 160,company,trade press
+NDA-962919,DRG-05589,Company 041,company,trade press
+NDA-962925,DRG-03063,Company 044,company,trade press
+NDA-963027,DRG-02359,Company 059,company,Pharmaprojects
+NDA-963068,DRG-05540,Company 469,company,Pharmaprojects
+NDA-963120,DRG-04144,Company 059,company,Pharmaprojects
+NDA-963319,DRG-04658,Company 023,company,trade press
+NDA-963327,DRG-03600,Company 044,company,trade press
+NDA-963361,DRG-04252,Company 035,company,trade press
+NDA-963408,DRG-00134,Company 063,company,Pharmaprojects
+NDA-963427,DRG-02013,Company 060,company,Pharmaprojects
+NDA-963445,DRG-03030,Company 060,company,Pharmaprojects
+NDA-963482,DRG-04587,Company 107,company,Pharmaprojects
+NDA-963563,DRG-04513,Company 019,company,Pink Sheet
+NDA-963603,DRG-00320,Company 023,company,Pharmaprojects
+NDA-963604,DRG-01977,Company 012,company,Pharmaprojects
+NDA-963664,DRG-02849,Company 035,company,Pharmaprojects
+NDA-963824,DRG-02105,Company 037,company,Pharmaprojects
+NDA-963842,DRG-04248,Company 041,company,trade press
+NDA-963856,DRG-04748,Company 041,company,Pharmaprojects
+NDA-963885,DRG-04154,Company 463,company,Pharmaprojects
+NDA-963898,DRG-05012,Company 017,company,Pharmaprojects
+NDA-963906,DRG-00442,Company 044,company,Pharmaprojects
+NDA-963915,DRG-00855,Company 066,company,Pharmaprojects
+NDA-963921,DRG-00551,Company 035,company,Pharmaprojects
+NDA-963968,DRG-00628,Subsidiary 009,company,Pharmaprojects
+NDA-963975,DRG-03949,Company 023,company,Pink Sheet
+NDA-964094,DRG-01989,Company 064,company,Pink Sheet
+NDA-964207,DRG-02960,Company 064,company,Pharmaprojects
+NDA-964409,DRG-05848,Company 016,company,Pink Sheet
+NDA-964499,DRG-02986,Company 041,company,Pharmaprojects
+NDA-964575,DRG-00171,Subsidiary 004,company,Pharmaprojects
+NDA-964629,DRG-03758,Company 051,company,Pink Sheet
+NDA-964660,DRG-03291,Subsidiary 008,company,Pink Sheet
+NDA-964733,DRG-03953,Company 405,company,Pharmaprojects
+NDA-964756,DRG-02122,Company 035,company,Pink Sheet
+NDA-964771,DRG-04538,Company 045,company,Pharmaprojects
+NDA-964822,DRG-02776,University 10,university,Pharmaprojects
+NDA-964869,DRG-00580,Company 023,company,trade press
+NDA-964954,DRG-03386,Company 064,company,Pharmaprojects
+NDA-965007,DRG-02374,Company 066,company,Pharmaprojects
+NDA-965021,DRG-03018,Company 032,company,Pharmaprojects
+NDA-965024,DRG-02155,Company 064,company,trade press
+NDA-965079,DRG-01419,Company 027,company,Pink Sheet
+NDA-965092,DRG-00145,Company 035,company,Pink Sheet
+NDA-965137,DRG-01845,Company 041,company,Pink Sheet
+NDA-965155,DRG-02193,Company 440,company,Pharmaprojects
+NDA-965219,DRG-02171,Company 041,company,Pharmaprojects
+NDA-965244,DRG-03444,Company 041,company,Pink Sheet
+NDA-965275,DRG-03973,Company 044,company,trade press
+NDA-965360,DRG-01740,Company 023,company,Pharmaprojects
+NDA-965365,DRG-01803,Company 062,company,trade press
+NDA-965396,DRG-01537,Company 009,company,trade press
+NDA-965481,DRG-04702,Company 050,company,Pharmaprojects
+NDA-965562,DRG-00926,Company 064,company,Pharmaprojects
+NDA-965581,DRG-02041,Company 132,company,Pink Sheet
+NDA-965630,DRG-01783,Company 013,company,trade press
+NDA-965728,DRG-03670,Subsidiary 001,company,Pink Sheet
+NDA-965758,DRG-03109,Company 035,company,Pharmaprojects
+NDA-965799,DRG-02816,Subsidiary 007,company,Pharmaprojects
+NDA-965876,DRG-03753,Company 010,company,trade press
+NDA-965883,DRG-05712,Subsidiary 007,company,Pharmaprojects
+NDA-966043,DRG-02634,Company 409,company,Pharmaprojects
+NDA-966050,DRG-00185,Company 066,company,Pharmaprojects
+NDA-966273,DRG-02784,Company 044,company,Pink Sheet
+NDA-966294,DRG-05419,Company 066,company,Pharmaprojects
+NDA-966337,DRG-00195,Company 063,company,Pink Sheet
+NDA-966674,DRG-02775,Company 066,company,Pharmaprojects
+NDA-966889,DRG-03811,Company 015,company,trade press
+NDA-966997,DRG-02708,Company 063,company,Pink Sheet
+NDA-967129,DRG-03089,Company 011,company,Pharmaprojects
+NDA-967287,DRG-00798,Company 063,company,Pharmaprojects
+NDA-967438,DRG-03635,Company 035,company,Pharmaprojects
+NDA-967459,DRG-05359,Company 048,company,Pharmaprojects
+NDA-967502,DRG-03856,Company 051,company,Pink Sheet
+NDA-967594,DRG-01687,Company 003,company,Pharmaprojects
+NDA-967612,DRG-02172,Company 023,company,Pharmaprojects
+NDA-967637,DRG-01057,Company 003,company,trade press
+NDA-967769,DRG-04522,Company 055,company,Pharmaprojects
+NDA-967881,DRG-02561,Company 035,company,trade press
+NDA-967993,DRG-04718,Company 033,company,Pharmaprojects
+NDA-968021,DRG-01006,Company 028,company,Pharmaprojects
+NDA-968043,DRG-03065,Company 463,company,Pink Sheet
+NDA-968169,DRG-00534,Company 064,company,Pharmaprojects
+NDA-968202,DRG-03604,Company 031,company,Pink Sheet
+NDA-968222,DRG-05256,Company 042,company,Pink Sheet
+NDA-968319,DRG-04913,Company 031,company,Pharmaprojects
+NDA-968392,DRG-03196,Company 027,company,Pharmaprojects
+NDA-968525,DRG-03301,Company 035,company,Pharmaprojects
+NDA-968581,DRG-04546,Subsidiary 002,company,Pharmaprojects
+NDA-968607,DRG-05382,Company 054,company,Pink Sheet
+NDA-968671,DRG-00069,Company 030,company,trade press
+NDA-968672,DRG-03525,Company 186,company,Pharmaprojects
+NDA-968677,DRG-01846,Company 023,company,Pharmaprojects
+NDA-968686,DRG-01027,Company 033,company,Pharmaprojects
+NDA-968748,DRG-03313,Company 063,company,Pharmaprojects
+NDA-968794,DRG-05638,Subsidiary 007,company,Pharmaprojects
+NDA-968960,DRG-01097,Subsidiary 002,company,Pharmaprojects
+NDA-969053,DRG-03008,Company 017,company,Pink Sheet
+NDA-969059,DRG-00300,Company 023,company,Pharmaprojects
+NDA-969112,DRG-00995,Company 066,company,Pharmaprojects
+NDA-969113,DRG-04754,Company 001,company,Pink Sheet
+NDA-969167,DRG-02892,Company 032,company,Pharmaprojects
+NDA-969175,DRG-00923,Company 008,company,Pharmaprojects
+NDA-969241,DRG-02328,Company 041,company,Pharmaprojects
+NDA-969251,DRG-03455,Company 031,company,Pharmaprojects
+NDA-969294,DRG-02819,Company 063,company,Pharmaprojects
+NDA-969472,DRG-02210,Company 036,company,Pink Sheet
+NDA-969610,DRG-01966,Company 059,company,Pink Sheet
+NDA-969623,DRG-00474,Company 020,company,Pharmaprojects
+NDA-969719,DRG-05695,Company 064,company,trade press
+NDA-969732,DRG-02915,Company 044,company,Pharmaprojects
+NDA-969753,DRG-04993,Company 066,company,trade press
+NDA-969840,DRG-02128,Company 030,company,Pink Sheet
+NDA-969854,DRG-01182,Company 063,company,Pink Sheet
+NDA-969928,DRG-05017,Company 063,company,Pharmaprojects
+NDA-969941,DRG-04687,Company 064,company,Pink Sheet
+NDA-970038,DRG-04407,Company 412,company,Pink Sheet
+NDA-970049,DRG-02923,Company 059,company,Pink Sheet
+NDA-970067,DRG-04259,Company 057,company,Pink Sheet
+NDA-970101,DRG-00022,Company 032,company,Pharmaprojects
+NDA-970239,DRG-04219,Company 065,company,Pink Sheet
+NDA-970257,DRG-03292,Company 059,company,Pharmaprojects
+NDA-970273,DRG-04672,Company 063,company,Pharmaprojects
+NDA-970340,DRG-04390,Company 401,company,Pharmaprojects
+NDA-970377,DRG-03839,Company 064,company,Pharmaprojects
+NDA-970410,DRG-03243,Company 045,company,Pharmaprojects
+NDA-970439,DRG-01688,Company 063,company,trade press
+NDA-970440,DRG-05409,Company 015,company,Pharmaprojects
+NDA-970499,DRG-05284,Company 064,company,Pink Sheet
+NDA-970606,DRG-05474,Company 053,company,Pink Sheet
+NDA-970806,DRG-05234,Company 064,company,Pink Sheet
+NDA-970853,DRG-00689,Company 044,company,Pharmaprojects
+NDA-970883,DRG-03812,Company 061,company,trade press
+NDA-970905,DRG-03876,Company 044,company,Pink Sheet
+NDA-971011,DRG-03938,Company 051,company,Pharmaprojects
+NDA-971218,DRG-00027,Company 103,company,Pharmaprojects
+NDA-971310,DRG-02360,Company 063,company,trade press
+NDA-971322,DRG-02243,Company 012,company,Pharmaprojects
+NDA-971338,DRG-02104,Company 063,company,Pharmaprojects
+NDA-971450,DRG-03447,Company 064,company,Pink Sheet
+NDA-971483,DRG-02258,Company 064,company,Pink Sheet
+NDA-971733,DRG-02447,Subsidiary 006,company,Pharmaprojects
+NDA-971843,DRG-02758,Company 065,company,trade press
+NDA-971851,DRG-03570,Company 035,company,Pharmaprojects
+NDA-971907,DRG-01121,Company 053,company,Pharmaprojects
+NDA-971929,DRG-04138,Company 148,company,Pharmaprojects
+NDA-971943,DRG-01947,Company 023,company,Pharmaprojects
+NDA-971952,DRG-01552,Company 016,company,Pharmaprojects
+NDA-971997,DRG-02820,Company 044,company,Pink Sheet
+NDA-972021,DRG-00499,Company 028,company,Pharmaprojects
+NDA-972052,DRG-05387,Company 003,company,Pharmaprojects
+NDA-972079,DRG-00050,Company 020,company,Pharmaprojects
+NDA-972095,DRG-04502,Company 066,company,Pharmaprojects
+NDA-972104,DRG-04739,Subsidiary 008,company,Pharmaprojects
+NDA-972156,DRG-00425,Company 045,company,Pharmaprojects
+NDA-972167,DRG-00974,Company 016,company,Pharmaprojects
+NDA-972190,DRG-04935,Company 002,company,trade press
+NDA-972191,DRG-00287,Company 443,company,Pharmaprojects
+NDA-972218,DRG-04630,Company 416,company,Pharmaprojects
+NDA-972447,DRG-05253,Company 039,company,Pharmaprojects
+NDA-972478,DRG-00963,Company 001,company,Pharmaprojects
+NDA-972505,DRG-01090,Company 064,company,Pharmaprojects
+NDA-972521,DRG-01291,Company 035,company,trade press
+NDA-972647,DRG-02175,Company 059,company,Pink Sheet
+NDA-972756,DRG-02898,Company 039,company,Pink Sheet
+NDA-973010,DRG-01939,Company 035,company,Pink Sheet
+NDA-973168,DRG-04904,Company 061,company,Pink Sheet
+NDA-973346,DRG-04812,Company 032,company,trade press
+NDA-973371,DRG-03529,Company 036,company,Pharmaprojects
+NDA-973400,DRG-03069,Company 064,company,Pink Sheet
+NDA-973597,DRG-01020,Company 062,company,Pharmaprojects
+NDA-973616,DRG-02363,Company 062,company,Pink Sheet
+NDA-973780,DRG-02147,Company 044,company,Pharmaprojects
+NDA-973814,DRG-00943,Company 064,company,Pharmaprojects
+NDA-973865,DRG-03808,Company 012,company,trade press
+NDA-973889,DRG-00278,Company 064,company,Pharmaprojects
+NDA-974005,DRG-00135,Company 052,company,trade press
+NDA-974038,DRG-00028,Company 428,company,Pink Sheet
+NDA-974105,DRG-04424,Company 008,company,Pharmaprojects
+NDA-974129,DRG-04704,Company 053,company,Pharmaprojects
+NDA-974163,DRG-03829,Company 035,company,trade press
+NDA-974279,DRG-00106,Company 464,company,Pink Sheet
+NDA-974282,DRG-04799,Company 035,company,Pink Sheet
+NDA-974401,DRG-05752,Company 030,company,Pharmaprojects
+NDA-974471,DRG-00455,Company 009,company,trade press
+NDA-974526,DRG-00205,Company 032,company,Pharmaprojects
+NDA-974554,DRG-00285,Company 035,company,trade press
+NDA-974587,DRG-00838,Company 015,company,trade press
+NDA-974814,DRG-01460,Company 064,company,Pharmaprojects
+NDA-974875,DRG-00847,Company 030,company,Pharmaprojects
+NDA-975140,DRG-04147,Company 035,company,Pharmaprojects
+NDA-975147,DRG-03991,Company 052,company,trade press
+NDA-975228,DRG-03681,Company 035,company,trade press
+NDA-975284,DRG-05199,Company 054,company,Pharmaprojects
+NDA-975301,DRG-00556,Company 009,company,trade press
+NDA-975313,DRG-01733,Company 060,company,Pink Sheet
+NDA-975332,DRG-03854,Company 032,company,Pharmaprojects
+NDA-975335,DRG-00821,Company 031,company,Pharmaprojects
+NDA-975350,DRG-01391,Company 404,company,Pink Sheet
+NDA-975417,DRG-03835,Company 030,company,Pharmaprojects
+NDA-975448,DRG-01471,Company 415,company,Pharmaprojects
+NDA-975571,DRG-03200,Company 023,company,trade press
+NDA-975610,DRG-02109,Company 036,company,Pharmaprojects
+NDA-975668,DRG-03413,Company 411,company,Pharmaprojects
+NDA-975827,DRG-04080,Company 036,company,Pharmaprojects
+NDA-975946,DRG-03318,Company 064,company,Pharmaprojects
+NDA-976130,DRG-02339,Company 017,company,Pharmaprojects
+NDA-976211,DRG-00896,Company 036,company,Pink Sheet
+NDA-976224,DRG-01409,Company 035,company,Pharmaprojects
+NDA-976250,DRG-03432,Company 018,company,Pharmaprojects
+NDA-976326,DRG-00143,Company 066,company,Pharmaprojects
+NDA-976363,DRG-05184,Company 015,company,Pharmaprojects
+NDA-976371,DRG-03649,Company 064,company,Pink Sheet
+NDA-976375,DRG-03932,Company 005,company,Pharmaprojects
+NDA-976452,DRG-02004,Company 023,company,Pink Sheet
+NDA-976508,DRG-00224,Subsidiary 002,company,Pharmaprojects
+NDA-976723,DRG-02839,Company 027,company,Pink Sheet
+NDA-976735,DRG-03477,Company 035,company,trade press
+NDA-976776,DRG-04121,Company 407,company,Pink Sheet
+NDA-976801,DRG-03551,Company 044,company,Pink Sheet
+NDA-976817,DRG-02034,Company 064,company,Pharmaprojects
+NDA-976899,DRG-01990,Company 064,company,Pharmaprojects
+NDA-976907,DRG-01074,Company 035,company,trade press
+NDA-976935,DRG-04448,Company 053,company,Pink Sheet
+NDA-976937,DRG-00310,Company 452,company,trade press
+NDA-976956,DRG-05779,Company 023,company,Pharmaprojects
+NDA-976975,DRG-01251,Company 064,company,Pharmaprojects
+NDA-977015,DRG-04294,Company 035,company,Pharmaprojects
+NDA-977023,DRG-05138,Company 064,company,Pharmaprojects
+NDA-977031,DRG-04082,Company 057,company,Pharmaprojects
+NDA-977035,DRG-05585,Company 035,company,Pharmaprojects
+NDA-977036,DRG-00972,Company 058,company,Pharmaprojects
+NDA-977244,DRG-05839,Company 050,company,Pharmaprojects
+NDA-977258,DRG-00592,Company 060,company,Pharmaprojects
+NDA-977341,DRG-01404,Company 004,company,trade press
+NDA-977350,DRG-02951,Company 012,company,Pharmaprojects
+NDA-977367,DRG-03270,Company 044,company,trade press
+NDA-977368,DRG-00833,Company 060,company,Pharmaprojects
+NDA-977407,DRG-03690,Company 066,company,Pink Sheet
+NDA-977422,DRG-01330,Company 044,company,Pharmaprojects
+NDA-977507,DRG-05370,Subsidiary 009,company,trade press
+NDA-977709,DRG-00344,Company 064,company,Pharmaprojects
+NDA-977920,DRG-01000,Subsidiary 002,company,Pink Sheet
+NDA-977942,DRG-04987,Company 032,company,trade press
+NDA-977946,DRG-02508,Company 041,company,Pharmaprojects
+NDA-977979,DRG-05565,Company 044,company,Pharmaprojects
+NDA-978063,DRG-05580,Company 015,company,Pink Sheet
+NDA-978306,DRG-04009,Company 032,company,Pharmaprojects
+NDA-978322,DRG-03627,Company 064,company,Pink Sheet
+NDA-978355,DRG-02429,Company 066,company,Pharmaprojects
+NDA-978390,DRG-04282,Company 044,company,Pharmaprojects
+NDA-978586,DRG-01155,Company 013,company,Pink Sheet
+NDA-978608,DRG-01931,Company 104,company,Pharmaprojects
+NDA-978619,DRG-03618,Company 041,company,Pharmaprojects
+NDA-978716,DRG-00236,Company 063,company,Pharmaprojects
+NDA-978748,DRG-03135,Company 048,company,Pink Sheet
+NDA-978956,DRG-05044,Company 005,company,trade press
+NDA-978975,DRG-03571,Company 028,company,trade press
+NDA-978982,DRG-00221,Company 170,company,Pharmaprojects
+NDA-979015,DRG-00805,Company 062,company,Pharmaprojects
+NDA-979027,DRG-01347,Company 429,company,Pharmaprojects
+NDA-979117,DRG-03458,Subsidiary 003,company,Pharmaprojects
+NDA-979140,DRG-03054,Subsidiary 009,company,Pink Sheet
+NDA-979160,DRG-05614,Company 063,company,Pharmaprojects
+NDA-979263,DRG-01496,Company 066,company,Pink Sheet
+NDA-979301,DRG-04856,Company 063,company,Pharmaprojects
+NDA-979331,DRG-03978,Company 064,company,Pharmaprojects
+NDA-979474,DRG-00681,Company 064,company,Pharmaprojects
+NDA-979771,DRG-04534,Company 064,company,Pharmaprojects
+NDA-979803,DRG-03747,Company 028,company,Pharmaprojects
+NDA-979854,DRG-03791,Company 035,company,Pharmaprojects
+NDA-979988,DRG-03184,Subsidiary 005,company,trade press
+NDA-980003,DRG-01968,Subsidiary 001,company,Pharmaprojects
+NDA-980014,DRG-05554,Company 060,company,Pharmaprojects
+NDA-980016,DRG-01527,Company 064,company,Pink Sheet
+NDA-980046,DRG-04759,Company 059,company,Pharmaprojects
+NDA-980129,DRG-05389,Company 039,company,Pharmaprojects
+NDA-980137,DRG-02810,Company 032,company,Pharmaprojects
+NDA-980140,DRG-05068,Company 032,company,Pharmaprojects
+NDA-980228,DRG-01072,Company 066,company,Pink Sheet
+NDA-980253,DRG-00697,Company 012,company,Pharmaprojects
+NDA-980393,DRG-04267,Company 415,company,Pharmaprojects
+NDA-980541,DRG-02764,Company 044,company,Pharmaprojects
+NDA-980609,DRG-04315,Company 066,company,Pharmaprojects
+NDA-980614,DRG-00931,Company 050,company,Pink Sheet
+NDA-980625,DRG-00670,Company 044,company,Pharmaprojects
+NDA-980801,DRG-04081,Subsidiary 004,company,Pink Sheet
+NDA-980835,DRG-01060,Company 064,company,Pharmaprojects
+NDA-980881,DRG-01134,Company 427,company,Pink Sheet
+NDA-980967,DRG-05392,Company 013,company,Pink Sheet
+NDA-981002,DRG-03185,Company 111,company,Pharmaprojects
+NDA-981243,DRG-02555,Company 061,company,Pharmaprojects
+NDA-981269,DRG-05568,Company 060,company,Pharmaprojects
+NDA-981336,DRG-01800,Company 060,company,Pharmaprojects
+NDA-981467,DRG-03364,Company 044,company,Pharmaprojects
+NDA-981610,DRG-00938,Company 035,company,Pink Sheet
+NDA-981651,DRG-01009,Company 049,company,trade press
+NDA-981712,DRG-00645,Company 052,company,Pharmaprojects
+NDA-981750,DRG-02853,Company 034,company,Pink Sheet
+NDA-981775,DRG-00491,Company 064,company,Pharmaprojects
+NDA-981853,DRG-03955,Company 044,company,Pharmaprojects
+NDA-981907,DRG-03081,Subsidiary 001,company,Pink Sheet
+NDA-981933,DRG-02597,Company 030,company,Pharmaprojects
+NDA-982091,DRG-03242,Company 056,company,Pharmaprojects
+NDA-982128,DRG-02469,Company 035,company,Pharmaprojects
+NDA-982159,DRG-04415,Company 060,company,Pink Sheet
+NDA-982228,DRG-04003,Company 011,company,Pharmaprojects
+NDA-982236,DRG-00476,Company 063,company,trade press
+NDA-982332,DRG-01797,Company 060,company,Pharmaprojects
+NDA-982364,DRG-01831,Company 010,company,trade press
+NDA-982424,DRG-04545,Company 055,company,Pharmaprojects
+NDA-982444,DRG-01889,Company 032,company,Pharmaprojects
+NDA-982527,DRG-00642,Subsidiary 007,company,Pink Sheet
+NDA-982574,DRG-04369,Company 012,company,Pharmaprojects
+NDA-982738,DRG-04808,Company 059,company,Pink Sheet
+NDA-982741,DRG-03826,Company 044,company,trade press
+NDA-982813,DRG-03539,Company 066,company,Pharmaprojects
+NDA-982842,DRG-03613,Company 032,company,Pink Sheet
+NDA-982871,DRG-03471,Company 064,company,Pink Sheet
+NDA-982889,DRG-00516,Company 012,company,Pharmaprojects
+NDA-982901,DRG-02522,Company 449,company,Pharmaprojects
+NDA-983013,DRG-05036,Company 035,company,trade press
+NDA-983030,DRG-02266,Company 412,company,Pharmaprojects
+NDA-983053,DRG-03648,Company 030,company,Pharmaprojects
+NDA-983147,DRG-02528,Company 154,company,Pink Sheet
+NDA-983195,DRG-04157,Company 035,company,Pharmaprojects
+NDA-983292,DRG-01858,Company 064,company,Pharmaprojects
+NDA-983300,DRG-03577,Company 012,company,Pharmaprojects
+NDA-983327,DRG-00718,Company 445,company,Pharmaprojects
+NDA-983358,DRG-04875,Company 182,company,trade press
+NDA-983573,DRG-04209,Company 044,company,Pharmaprojects
+NDA-983586,DRG-01474,Company 453,company,Pharmaprojects
+NDA-983646,DRG-01587,Company 027,company,Pharmaprojects
+NDA-983761,DRG-01338,Company 066,company,trade press
+NDA-983799,DRG-05866,Company 015,company,Pharmaprojects
+NDA-983845,DRG-01867,Company 009,company,Pharmaprojects
+NDA-983863,DRG-01699,Subsidiary 006,company,Pharmaprojects
+NDA-983912,DRG-04700,Company 041,company,Pharmaprojects
+NDA-983933,DRG-00176,Company 044,company,trade press
+NDA-983950,DRG-01266,Company 065,company,Pharmaprojects
+NDA-983960,DRG-05163,Company 064,company,trade press
+NDA-984009,DRG-04646,Company 010,company,Pink Sheet
+NDA-984057,DRG-00386,Company 012,company,Pharmaprojects
+NDA-984137,DRG-04066,Company 066,company,Pink Sheet
+NDA-984226,DRG-04034,Company 032,company,Pink Sheet
+NDA-984292,DRG-05394,Company 053,company,trade press
+NDA-984302,DRG-01091,Company 012,company,Pharmaprojects
+NDA-984325,DRG-00582,Company 037,company,Pharmaprojects
+NDA-984335,DRG-03360,Company 044,company,Pharmaprojects
+NDA-984352,DRG-03784,Company 060,company,Pharmaprojects
+NDA-984381,DRG-00037,Company 044,company,Pink Sheet
+NDA-984428,DRG-00872,Company 016,company,trade press
+NDA-984482,DRG-05860,Company 064,company,Pharmaprojects
+NDA-984533,DRG-04953,Subsidiary 005,company,Pharmaprojects
+NDA-984610,DRG-03931,Company 032,company,Pharmaprojects
+NDA-984655,DRG-00714,Company 031,company,Pink Sheet
+NDA-984676,DRG-03074,Company 053,company,trade press
+NDA-984698,DRG-00646,Company 035,company,Pharmaprojects
+NDA-984704,DRG-05862,Company 064,company,Pharmaprojects
+NDA-984840,DRG-04865,Company 036,company,Pink Sheet
+NDA-984954,DRG-03709,Company 030,company,Pharmaprojects
+NDA-984960,DRG-04611,Company 041,company,Pharmaprojects
+NDA-984982,DRG-02604,Company 434,company,Pharmaprojects
+NDA-984988,DRG-00649,Company 123,company,Pharmaprojects
+NDA-985008,DRG-00698,Company 469,company,Pink Sheet
+NDA-985025,DRG-05243,Company 032,company,Pharmaprojects
+NDA-985040,DRG-03336,Company 035,company,Pharmaprojects
+NDA-985050,DRG-03407,Company 034,company,Pharmaprojects
+NDA-985177,DRG-05841,Company 064,company,trade press
+NDA-985319,DRG-05124,Subsidiary 007,company,Pharmaprojects
+NDA-985372,DRG-03888,Company 041,company,Pharmaprojects
+NDA-985374,DRG-01431,Subsidiary 008,company,Pink Sheet
+NDA-985402,DRG-02793,Company 061,company,Pharmaprojects
+NDA-985472,DRG-03592,Company 064,company,Pharmaprojects
+NDA-985474,DRG-01146,Company 066,company,Pharmaprojects
+NDA-985497,DRG-00450,Company 066,company,Pharmaprojects
+NDA-985513,DRG-02238,Company 041,company,Pharmaprojects
+NDA-985559,DRG-00792,Company 043,company,Pharmaprojects
+NDA-985568,DRG-01519,Company 461,company,Pharmaprojects
+NDA-985688,DRG-00480,Company 032,company,Pharmaprojects
+NDA-985729,DRG-03329,Company 052,company,Pharmaprojects
+NDA-985766,DRG-04171,Company 040,company,Pink Sheet
+NDA-985942,DRG-03124,Company 066,company,Pink Sheet
+NDA-985949,DRG-00153,Company 044,company,Pharmaprojects
+NDA-986016,DRG-04036,Company 035,company,Pharmaprojects
+NDA-986234,DRG-04813,Company 023,company,trade press
+NDA-986255,DRG-01126,Company 043,company,trade press
+NDA-986258,DRG-04989,Company 035,company,Pharmaprojects
+NDA-986334,DRG-04782,Company 060,company,Pharmaprojects
+NDA-986344,DRG-01502,Company 020,company,Pharmaprojects
+NDA-986354,DRG-05548,Company 009,company,Pharmaprojects
+NDA-986592,DRG-00437,Company 162,company,trade press
+NDA-986663,DRG-04387,Company 032,company,Pharmaprojects
+NDA-986697,DRG-00929,Company 053,company,Pink Sheet
+NDA-986765,DRG-01168,Company 042,company,trade press
+NDA-986771,DRG-04261,Company 064,company,Pharmaprojects
+NDA-986772,DRG-03998,Company 032,company,Pink Sheet
+NDA-986803,DRG-05367,Subsidiary 007,company,trade press
+NDA-986867,DRG-02874,Company 041,company,Pharmaprojects
+NDA-986893,DRG-05530,Company 041,company,trade press
+NDA-986955,DRG-03402,Company 064,company,Pharmaprojects
+NDA-986968,DRG-00307,Company 040,company,Pink Sheet
+NDA-986992,DRG-05480,Company 134,company,Pink Sheet
+NDA-987013,DRG-03575,Company 031,company,trade press
+NDA-987136,DRG-03612,Company 442,company,Pharmaprojects
+NDA-987166,DRG-01293,Company 064,company,Pharmaprojects
+NDA-987272,DRG-02386,Company 032,company,Pharmaprojects
+NDA-987293,DRG-05609,Company 032,company,Pink Sheet
+NDA-987305,DRG-05471,Company 461,company,Pharmaprojects
+NDA-987381,DRG-01951,Company 139,company,Pink Sheet
+NDA-987423,DRG-01982,Company 064,company,trade press
+NDA-987531,DRG-04231,Company 066,company,Pink Sheet
+NDA-987604,DRG-05132,Subsidiary 005,company,trade press
+NDA-987609,DRG-01755,Company 009,company,Pharmaprojects
+NDA-987613,DRG-05149,Company 422,company,Pharmaprojects
+NDA-987689,DRG-04042,Company 146,company,trade press
+NDA-987718,DRG-04582,Company 044,company,Pharmaprojects
+NDA-987804,DRG-00252,Company 023,company,Pharmaprojects
+NDA-987826,DRG-00573,Company 059,company,Pink Sheet
+NDA-987845,DRG-05639,Company 023,company,Pink Sheet
+NDA-987857,DRG-03265,Company 066,company,Pharmaprojects
+NDA-987881,DRG-04112,Company 048,company,Pharmaprojects
+NDA-987937,DRG-02533,Subsidiary 004,company,trade press
+NDA-988186,DRG-05368,Company 056,company,Pink Sheet
+NDA-988263,DRG-03405,Company 035,company,Pharmaprojects
+NDA-988332,DRG-03772,Company 001,company,Pink Sheet
+NDA-988361,DRG-01731,Subsidiary 007,company,Pink Sheet
+NDA-988383,DRG-04189,Subsidiary 001,company,Pharmaprojects
+NDA-988399,DRG-04724,Company 184,company,Pharmaprojects
+NDA-988491,DRG-00424,Company 030,company,Pharmaprojects
+NDA-988532,DRG-00856,Company 063,company,Pharmaprojects
+NDA-988581,DRG-02788,Subsidiary 007,company,Pharmaprojects
+NDA-988654,DRG-03542,Company 031,company,Pharmaprojects
+NDA-988839,DRG-02123,Company 044,company,Pink Sheet
+NDA-988845,DRG-01712,Subsidiary 002,company,Pharmaprojects
+NDA-988942,DRG-04540,Company 064,company,Pink Sheet
+NDA-988956,DRG-00104,Company 026,company,Pink Sheet
+NDA-988973,DRG-04316,Company 003,company,Pink Sheet
+NDA-989005,DRG-03724,Company 064,company,Pharmaprojects
+NDA-989016,DRG-01812,Company 030,company,trade press
+NDA-989039,DRG-05590,Company 044,company,Pharmaprojects
+NDA-989093,DRG-01036,Subsidiary 006,company,Pink Sheet
+NDA-989125,DRG-01316,Company 064,company,Pharmaprojects
+NDA-989140,DRG-05254,Company 120,company,Pharmaprojects
+NDA-989149,DRG-03830,Company 419,company,Pharmaprojects
+NDA-989202,DRG-00977,Company 019,company,Pink Sheet
+NDA-989230,DRG-01235,Company 064,company,Pharmaprojects
+NDA-989245,DRG-01239,Company 035,company,Pharmaprojects
+NDA-989319,DRG-02988,Company 035,company,trade press
+NDA-989494,DRG-03309,Company 454,company,Pharmaprojects
+NDA-989512,DRG-01601,Company 005,company,Pharmaprojects
+NDA-989642,DRG-01954,Company 012,company,Pink Sheet
+NDA-989669,DRG-04137,Company 063,company,Pharmaprojects
+NDA-989718,DRG-03304,Company 064,company,Pink Sheet
+NDA-989738,DRG-02024,Company 023,company,Pink Sheet
+NDA-989762,DRG-02159,Company 035,company,trade press
+NDA-989900,DRG-05338,Subsidiary 002,company,trade press
+NDA-989930,DRG-02045,Company 026,company,Pink Sheet
+NDA-990023,DRG-03534,Company 022,company,trade press
+NDA-990045,DRG-02226,Company 064,company,trade press
+NDA-990123,DRG-00823,Company 012,company,Pharmaprojects
+NDA-990156,DRG-05810,Company 030,company,Pharmaprojects
+NDA-990225,DRG-00117,University 05,university,Pink Sheet
+NDA-990269,DRG-04721,Company 036,company,Pharmaprojects
+NDA-990384,DRG-02080,Company 050,company,Pharmaprojects
+NDA-990413,DRG-03720,Company 064,company,Pharmaprojects
+NDA-990438,DRG-00897,Company 066,company,Pharmaprojects
+NDA-990505,DRG-02272,Company 035,company,Pharmaprojects
+NDA-990519,DRG-02698,Company 050,company,Pharmaprojects
+NDA-990608,DRG-00834,Company 013,company,Pink Sheet
+NDA-990611,DRG-03113,Company 035,company,Pink Sheet
+NDA-990650,DRG-02254,Company 044,company,trade press
+NDA-990692,DRG-03951,Company 468,company,Pharmaprojects
+NDA-990749,DRG-05660,Company 028,company,Pharmaprojects
+NDA-990870,DRG-04246,Company 035,company,Pharmaprojects
+NDA-990929,DRG-04183,Company 030,company,Pharmaprojects
+NDA-990941,DRG-02166,Subsidiary 005,company,Pink Sheet
+NDA-991088,DRG-05432,Company 426,company,Pharmaprojects
+NDA-991267,DRG-03887,Company 039,company,Pink Sheet
+NDA-991560,DRG-05298,Company 035,company,Pharmaprojects
+NDA-991657,DRG-01118,Company 050,company,Pharmaprojects
+NDA-991666,DRG-01243,Company 143,company,Pink Sheet
+NDA-991726,DRG-00572,Company 044,company,Pharmaprojects
+NDA-991877,DRG-01078,Company 023,company,Pharmaprojects
+NDA-991884,DRG-03992,Company 013,company,Pharmaprojects
+NDA-991885,DRG-01445,Subsidiary 009,company,Pharmaprojects
+NDA-991919,DRG-00731,Company 039,company,Pharmaprojects
+NDA-991993,DRG-03255,Company 032,company,Pharmaprojects
+NDA-992106,DRG-05381,Company 064,company,Pharmaprojects
+NDA-992210,DRG-01602,Company 060,company,Pharmaprojects
+NDA-992234,DRG-02985,Company 064,company,Pharmaprojects
+NDA-992250,DRG-01863,Company 060,company,trade press
+NDA-992326,DRG-02349,Company 168,company,trade press
+NDA-992388,DRG-00530,Company 022,company,Pink Sheet
+NDA-992481,DRG-02559,Company 013,company,Pharmaprojects
+NDA-992600,DRG-00102,Company 053,company,Pharmaprojects
+NDA-992601,DRG-00640,Company 056,company,Pharmaprojects
+NDA-992776,DRG-02448,Company 060,company,Pharmaprojects
+NDA-992838,DRG-03373,Company 179,company,trade press
+NDA-992957,DRG-02184,Company 015,company,Pharmaprojects
+NDA-993014,DRG-01643,Subsidiary 001,company,Pharmaprojects
+NDA-993118,DRG-04236,Company 064,company,Pink Sheet
+NDA-993161,DRG-00621,Company 028,company,Pharmaprojects
+NDA-993165,DRG-05619,Company 036,company,Pharmaprojects
+NDA-993303,DRG-01153,Company 003,company,Pharmaprojects
+NDA-993385,DRG-01864,Company 461,company,Pharmaprojects
+NDA-993405,DRG-01371,Company 066,company,Pharmaprojects
+NDA-993524,DRG-04997,Subsidiary 008,company,Pharmaprojects
+NDA-993555,DRG-05285,Company 141,company,Pharmaprojects
+NDA-993620,DRG-05173,Company 036,company,Pharmaprojects
+NDA-993622,DRG-05372,Company 041,company,Pharmaprojects
+NDA-993674,DRG-05553,Company 154,company,Pink Sheet
+NDA-993696,DRG-00428,Company 066,company,Pink Sheet
+NDA-993889,DRG-01693,Company 030,company,Pink Sheet
+NDA-994060,DRG-05721,Company 056,company,Pharmaprojects
+NDA-994233,DRG-03284,Company 014,company,Pharmaprojects
+NDA-994256,DRG-04956,Company 059,company,trade press
+NDA-994305,DRG-05330,Company 032,company,Pharmaprojects
+NDA-994325,DRG-01568,Company 066,company,Pink Sheet
+NDA-994497,DRG-04891,Company 458,company,Pink Sheet
+NDA-994568,DRG-02028,Company 167,company,Pink Sheet
+NDA-994574,DRG-03119,Company 455,company,Pharmaprojects
+NDA-994605,DRG-04410,Company 065,company,Pharmaprojects
+NDA-994607,DRG-04016,Company 432,company,Pink Sheet
+NDA-994650,DRG-03002,Subsidiary 008,company,Pharmaprojects
+NDA-994702,DRG-01532,Company 064,company,Pink Sheet
+NDA-994777,DRG-04788,Company 058,company,Pink Sheet
+NDA-994962,DRG-01723,Company 019,company,Pink Sheet
+NDA-994967,DRG-05678,Company 022,company,Pharmaprojects
+NDA-995041,DRG-01281,Company 406,company,Pink Sheet
+NDA-995052,DRG-01536,Company 032,company,Pink Sheet
+NDA-995062,DRG-02383,Company 017,company,Pink Sheet
+NDA-995127,DRG-01570,Company 042,company,trade press
+NDA-995136,DRG-05135,Company 064,company,Pharmaprojects
+NDA-995138,DRG-04652,Company 013,company,Pharmaprojects
+NDA-995160,DRG-04347,Company 041,company,Pharmaprojects
+NDA-995385,DRG-00460,Company 423,company,Pharmaprojects
+NDA-995400,DRG-00198,Company 064,company,Pink Sheet
+NDA-995418,DRG-01276,Company 054,company,trade press
+NDA-995456,DRG-05159,Company 064,company,Pharmaprojects
+NDA-995514,DRG-04757,Subsidiary 009,company,Pink Sheet
+NDA-995636,DRG-00703,Company 059,company,Pink Sheet
+NDA-995837,DRG-03915,Company 064,company,Pharmaprojects
+NDA-995842,DRG-01202,Company 032,company,Pharmaprojects
+NDA-995875,DRG-04015,Company 066,company,Pink Sheet
+NDA-995989,DRG-04932,Company 064,company,Pharmaprojects
+NDA-995995,DRG-01953,Company 449,company,trade press
+NDA-996065,DRG-04442,Company 056,company,Pink Sheet
+NDA-996118,DRG-04391,Company 035,company,Pharmaprojects
+NDA-996145,DRG-03274,Company 036,company,Pink Sheet
+NDA-996154,DRG-00072,Company 044,company,trade press
+NDA-996218,DRG-00860,Company 012,company,Pharmaprojects
+NDA-996262,DRG-04767,Company 063,company,Pharmaprojects
+NDA-996389,DRG-00881,Company 041,company,Pharmaprojects
+NDA-996516,DRG-03323,Company 064,company,Pharmaprojects
+NDA-996544,DRG-04354,Company 032,company,Pink Sheet
+NDA-996580,DRG-00407,Company 063,company,Pharmaprojects
+NDA-996608,DRG-00220,Company 035,company,Pink Sheet
+NDA-996644,DRG-03358,Company 066,company,Pharmaprojects
+NDA-996720,DRG-03465,Subsidiary 009,company,Pharmaprojects
+NDA-996783,DRG-00987,Company 029,company,Pharmaprojects
+NDA-996915,DRG-03341,Company 057,company,trade press
+NDA-996933,DRG-00922,Company 035,company,Pharmaprojects
+NDA-996935,DRG-03308,Company 019,company,trade press
+NDA-996970,DRG-05323,Company 032,company,Pink Sheet
+NDA-997400,DRG-02302,Subsidiary 004,company,Pharmaprojects
+NDA-997479,DRG-00130,Company 030,company,Pink Sheet
+NDA-997626,DRG-02225,Company 053,company,Pharmaprojects
+NDA-997667,DRG-04738,Company 021,company,Pharmaprojects
+NDA-997703,DRG-03838,Company 059,company,Pharmaprojects
+NDA-997845,DRG-05855,Company 417,company,Pharmaprojects
+NDA-997847,DRG-01915,Company 153,company,Pharmaprojects
+NDA-997898,DRG-04151,Company 059,company,Pharmaprojects
+NDA-997906,DRG-00815,Company 060,company,trade press
+NDA-997907,DRG-03269,Subsidiary 001,company,Pink Sheet
+NDA-997908,DRG-03194,Company 015,company,Pharmaprojects
+NDA-998036,DRG-00462,Company 066,company,Pink Sheet
+NDA-998040,DRG-04851,Company 454,company,Pharmaprojects
+NDA-998053,DRG-03410,Company 035,company,Pink Sheet
+NDA-998062,DRG-04625,Company 036,company,trade press
+NDA-998175,DRG-00971,Company 035,company,Pink Sheet
+NDA-998176,DRG-04536,Company 064,company,Pharmaprojects
+NDA-998215,DRG-03368,Company 035,company,Pharmaprojects
+NDA-998277,DRG-05157,Company 031,company,Pink Sheet
+NDA-998341,DRG-01488,Company 050,company,Pink Sheet
+NDA-998408,DRG-03678,Company 023,company,Pharmaprojects
+NDA-998456,DRG-05252,University 01,university,Pharmaprojects
+NDA-998603,DRG-03771,Subsidiary 004,company,Pharmaprojects
+NDA-998640,DRG-02889,Company 064,company,Pharmaprojects
+NDA-998734,DRG-00255,Company 035,company,Pink Sheet
+NDA-998792,DRG-05127,Company 126,company,trade press
+NDA-998850,DRG-02214,Company 064,company,Pharmaprojects
+NDA-998907,DRG-00946,Company 012,company,Pharmaprojects
+NDA-998954,DRG-02428,Company 026,company,Pharmaprojects
+NDA-999000,DRG-05043,Company 036,company,Pink Sheet
+NDA-999101,DRG-00970,Company 035,company,Pink Sheet
+NDA-999200,DRG-04923,Company 064,company,Pharmaprojects
+NDA-999239,DRG-00866,Company 044,company,Pharmaprojects
+NDA-999296,DRG-02244,Company 119,company,Pharmaprojects
+NDA-999328,DRG-04883,Company 035,company,Pharmaprojects
+NDA-999343,DRG-03730,Company 064,company,Pharmaprojects
+NDA-999383,DRG-01747,Company 420,company,Pharmaprojects
+NDA-999389,DRG-02910,Company 032,company,trade press
+NDA-999482,DRG-01143,Company 050,company,Pink Sheet
+NDA-999496,DRG-00810,Company 049,company,Pink Sheet
+NDA-999548,DRG-01447,Company 060,company,trade press
+NDA-999702,DRG-02442,Company 066,company,Pharmaprojects
+NDA-999738,DRG-00990,Company 044,company,Pink Sheet
+NDA-999776,DRG-02689,Company 032,company,Pharmaprojects
+NDA-999848,DRG-04184,Company 063,company,Pharmaprojects

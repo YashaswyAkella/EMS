@@ -1,0 +1,1444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wies &amp; Moorman (2015): Going Public · EMS</title>
+<meta name="description" content="Wies &amp; Moorman (2015): Going Public. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">4. Innovation (Sessions 7–8)</a><span>›</span>Wies &amp; Moorman (2015)</nav>
+<article class="content">
+<h1>Wies &amp; Moorman (2015): Going Public</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/04_innovation/c_wies_moorman_2015/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/04_innovation/c_wies_moorman_2015" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Wies, S., &amp; Moorman, C. (2015). Going public: How stock market listing changes firm innovation behavior. <em>Journal of Marketing Research, 52</em>(5), 694–709. <a href="https://doi.org/10.1509/jmr.13.0289" target="_blank" rel="noopener">https://doi.org/10.1509/jmr.13.0289</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Innovation (Sessions 7–8)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Firm-year (Eqs. 1, 3 and 4) and product launch (Eq. 2)</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>14 CSV files, 139,521 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Page numbers are the printed pages of the article. The data are described in &quot;Method&quot; (pp. 698–700).</p>
+<ul>
+<li><strong>Data sources</strong> (&quot;Data Sources&quot;, p. 698): six archival sources. A launch-tracking database (Datamonitor's ProductLaunch Analytics) covers new CPG products that U.S. firms introduced in U.S. food, drug and mass retailers. EDGAR and SDC Platinum give IPO dates (Global New Issues) and mergers and acquisitions. Compustat gives annual accounting data. ReferenceUSA and CRSP give public status and firm age. Factiva gives press coverage. The IRI Marketing Factbook gives category-level (industry) controls.</li>
+<li><strong>Sample frame and period</strong> (p. 698): U.S. firms in the launch database, 1980–2011. IPOs cluster in the mid-1990s (Figure 1, p. 700).</li>
+<li><strong>Sample construction / filters</strong> (&quot;Sample&quot;, p. 698, and footnote 1):
+<ul>
+<li>Start from 215,668 launch records.</li>
+<li>Drop records with no identifiable company or with incomplete category or breakthrough information (434).</li>
+<li>Drop companies with only one product in the period (28,709).</li>
+<li>Check each remaining firm in ReferenceUSA for an IPO in 1980–2011, and take the IPO date from the S-1 filing.</li>
+<li>Drop non-U.S. firms, firms without an unambiguous Compustat match, all-private and all-public firms, and firm-years after a delisting (145,798 in total).</li>
+<li>Use the SDC M&amp;A data to credit launches to the right firm.</li>
+<li>Changeover firms need at least three years before and after the IPO, so IPOs after March 2009 are excluded (footnote 1).</li>
+</ul>
+</li>
+<li><strong>Final sample:</strong>
+<ul>
+<li>From p. 698: 207 changeover (IPO) firms with 3,954 firm-years, and a benchmark of 158 firms that stayed private throughout, with 3,433 firm-years and 18,160 launches.</li>
+<li>From Table 3 (p. 701): the estimation samples are 7,387 firm-years (Eqs. 1 and 3), 40,731 launches (Eq. 2) and 2,848 firm-years (Eq. 4).</li>
+<li>Descriptive statistics are in Table 2 (p. 700).</li>
+</ul>
+</li>
+<li><strong>Key measures</strong> (&quot;Measures&quot;, pp. 698–699): see Section 3 below.</li>
+<li><strong>Models</strong> (&quot;Modeling and Estimation Approach&quot;, pp. 699–700):
+<ul>
+<li>Eqs. 1–3 are linear models with firm fixed effects and year dummies.</li>
+<li>Eq. 4 is a probit with year dummies.</li>
+<li>All four use firm-clustered standard errors.</li>
+<li>The follow-up and endogeneity analyses (pp. 702–705) add industry moderators (Eq. 5), a going-private sample, seasoned equity offerings, selection corrections and placebo tests.</li>
+</ul>
+</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/productlaunch_records.csv</code></td>
+<td>Datamonitor ProductLaunch Analytics</td>
+<td>a launch record (one new product)</td>
+<td>53,028</td>
+</tr>
+<tr>
+<td><code>data/ra_category_coding.csv</code></td>
+<td>Two research assistants' IRI-category coding (pp. 698–699)</td>
+<td>a launch record of a linked company</td>
+<td>50,779</td>
+</tr>
+<tr>
+<td><code>data/link_marketer_company.csv</code></td>
+<td>Research team's match of launch-database companies to the directory</td>
+<td>a marketer code</td>
+<td>611</td>
+</tr>
+<tr>
+<td><code>data/referenceusa_directory.csv</code></td>
+<td>ReferenceUSA business directory</td>
+<td>a company</td>
+<td>513</td>
+</tr>
+<tr>
+<td><code>data/identifier_links.csv</code></td>
+<td>Research team's crosswalk to SDC and Compustat identifiers</td>
+<td>a company</td>
+<td>513</td>
+</tr>
+<tr>
+<td><code>data/crsp_listing_spells.csv</code></td>
+<td>CRSP header and delisting information</td>
+<td>a listing spell</td>
+<td>352</td>
+</tr>
+<tr>
+<td><code>data/compustat_funda.csv</code></td>
+<td>Compustat Fundamentals Annual</td>
+<td>a firm-fiscal year</td>
+<td>6,780</td>
+</tr>
+<tr>
+<td><code>data/sdc_new_issues.csv</code></td>
+<td>SDC Global New Issues (with S-1 filing dates)</td>
+<td>an IPO, follow-on offering or withdrawn filing</td>
+<td>407</td>
+</tr>
+<tr>
+<td><code>data/sdc_mergers.csv</code></td>
+<td>SDC Mergers &amp; Acquisitions</td>
+<td>a deal</td>
+<td>208</td>
+</tr>
+<tr>
+<td><code>data/factiva_article_counts.csv</code></td>
+<td>Factiva company searches</td>
+<td>a company-year</td>
+<td>11,883</td>
+</tr>
+<tr>
+<td><code>data/factiva_yearly_volume.csv</code></td>
+<td>Factiva search totals</td>
+<td>a year</td>
+<td>32</td>
+</tr>
+<tr>
+<td><code>data/iri_factbook_category_year.csv</code></td>
+<td>IRI Marketing Factbook, category pages</td>
+<td>an IRI category-year</td>
+<td>1,504</td>
+</tr>
+<tr>
+<td><code>data/iri_factbook_manufacturer_shares.csv</code></td>
+<td>IRI Marketing Factbook, manufacturer share tables</td>
+<td>a category-year-manufacturer</td>
+<td>12,864</td>
+</tr>
+<tr>
+<td><code>data/crosswalk_iri_sic.csv</code></td>
+<td>Researcher-built crosswalk (assumed)</td>
+<td>an IRI category</td>
+<td>47</td>
+</tr>
+</tbody>
+</table></div>
+<p>The keys chain through the files:</p>
+<ul>
+<li><code>marketer_code</code> (launch database) links to <code>company_id</code> (directory), the firm key used throughout.</li>
+<li><code>company_id</code> links to <code>cusip6</code> (SDC) and <code>gvkey</code> (Compustat) in <code>identifier_links.csv</code>.</li>
+<li>CRSP spells carry <code>gvkey</code> and <code>permno</code>.</li>
+</ul>
+<pre><code class="language-mermaid">flowchart LR
+  PL[productlaunch_records] --&gt; L[Launches by firm and year]
+  LK[link_marketer_company] --&gt; L
+  MA[sdc_mergers] --&gt; L
+  RA[ra_category_coding] --&gt; NC[New-to-the-firm category]
+  L --&gt; NC
+  L --&gt; INN[&quot;Innovations, variety, breakthroughs&quot;]
+  DIR[referenceusa_directory] --&gt; S[&quot;Sample and Public&quot;]
+  IDL[identifier_links] --&gt; S
+  NI[sdc_new_issues] --&gt; S
+  CR[crsp_listing_spells] --&gt; S
+  DIR --&gt; AGE[Firm age]
+  CR --&gt; AGE
+  FA[factiva_article_counts] --&gt; PR[Press coverage]
+  FV[factiva_yearly_volume] --&gt; PR
+  IC[iri_factbook_category_year] --&gt; IND[&quot;Purchasing frequency, HHI, industry growth&quot;]
+  IS[iri_factbook_manufacturer_shares] --&gt; IND
+  XW[crosswalk_iri_sic] --&gt; IND
+  CS[compustat_funda] --&gt; AE[Appropriation emphasis]
+  INN --&gt; M[(&quot;Eqs. 1–4, Table 3&quot;)]
+  NC --&gt; M
+  S --&gt; M
+  AGE --&gt; M
+  PR --&gt; M
+  IND --&gt; M
+  M --&gt; F[(&quot;Eq. 5 and follow-up analyses, pp. 702–705&quot;)]
+  AE --&gt; F
+  NI --&gt; F
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>productlaunch_records.csv</code></h4><p class="desc">One row per new product introduction recorded by the launch-tracking service, including records the paper drops (no company, incomplete ratings, one-product companies).</p><p class="facts">Mimics: Datamonitor ProductLaunch Analytics (U.S. CPG introductions, 1980-2011) · One row = product introduction (launch record) · 53,028 rows × 11 columns · 3.03 MB · <a href="data/productlaunch_records.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>record_id</th><th>launch_date</th><th>marketer_code</th><th>pla_category</th><th>n_skus</th><th>new_market</th><th>new_positioning</th><th>new_merchandising</th><th>new_packaging</th><th>new_formulation</th><th>new_technology</th></tr></thead><tbody><tr><td>R0000001</td><td>1980-01-01</td><td>MK34662</td><td>Topical analgesics</td><td>1</td><td>Y</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000002</td><td>1980-01-01</td><td>MK62800</td><td>Sugarless gum</td><td>1</td><td>Y</td><td>N</td><td>N</td><td>Y</td><td>N</td><td>Y</td></tr><tr><td>R0000003</td><td>1980-01-02</td><td>MK83596</td><td>Internal analgesics</td><td>1</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000004</td><td>1980-01-03</td><td>MK93078</td><td>Sanitary napkins</td><td>1</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000005</td><td>1980-01-03</td><td>MK96366</td><td>2-in-1 hair care</td><td>4</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000006</td><td>1980-01-03</td><td>MK36378</td><td>Chocolate bars</td><td>5</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000007</td><td>1980-01-03</td><td>MK10112</td><td>Ground coffee</td><td>1</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr><tr><td>R0000008</td><td>1980-01-03</td><td>MK28412</td><td>Floor care</td><td>26</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ra_category_coding.csv</code></h4><p class="desc">Two research assistants' independent assignment of each categorised launch record of a linked company to an IRI Marketing Factbook category.</p><p class="facts">Mimics: Research-assistant coding from product descriptions (pp. 698-699) · One row = launch record · 50,779 rows × 3 columns · 0.86 MB · <a href="data/ra_category_coding.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>record_id</th><th>ra1_iri_code</th><th>ra2_iri_code</th></tr></thead><tbody><tr><td>R0000001</td><td>213</td><td>213</td></tr><tr><td>R0000002</td><td>133</td><td>133</td></tr><tr><td>R0000003</td><td>213</td><td>213</td></tr><tr><td>R0000004</td><td>323</td><td>323</td></tr><tr><td>R0000005</td><td>201</td><td>201</td></tr><tr><td>R0000006</td><td>131</td><td>131</td></tr><tr><td>R0000007</td><td>105</td><td>105</td></tr><tr><td>R0000008</td><td>311</td><td>311</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>link_marketer_company.csv</code></h4><p class="desc">Match of launch-database marketer codes to directory companies (one firm can have several marketer codes). Codes of one-launch companies were never looked up.</p><p class="facts">Mimics: Research team's name match of ProductLaunch companies to ReferenceUSA · One row = marketer code · 611 rows × 2 columns · 9 KB · <a href="data/link_marketer_company.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>marketer_code</th><th>company_id</th></tr></thead><tbody><tr><td>MK10088</td><td>C55467</td></tr><tr><td>MK10112</td><td>C14534</td></tr><tr><td>MK10234</td><td>C64574</td></tr><tr><td>MK10303</td><td>C57093</td></tr><tr><td>MK10506</td><td>C50369</td></tr><tr><td>MK10697</td><td>C20792</td></tr><tr><td>MK10854</td><td>C88747</td></tr><tr><td>MK11406</td><td>C83648</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>referenceusa_directory.csv</code></h4><p class="desc">One row per company found in the business directory, with location, incorporation, founding year, industry and status at the time of the look-up.</p><p class="facts">Mimics: ReferenceUSA business directory · One row = company · 513 rows × 6 columns · 23 KB · <a href="data/referenceusa_directory.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>company_id</th><th>hq_state</th><th>incorporation_country</th><th>founding_year</th><th>primary_sic</th><th>status_at_lookup</th></tr></thead><tbody><tr><td>C10035</td><td>MI</td><td>USA</td><td>1967.0</td><td>2096</td><td>Private company</td></tr><tr><td>C10144</td><td>MD</td><td>USA</td><td>1976.0</td><td>2844</td><td>Private company</td></tr><tr><td>C10234</td><td>MN</td><td>USA</td><td>1858.0</td><td>2035</td><td>Public company</td></tr><tr><td>C10358</td><td>GA</td><td>USA</td><td>1978.0</td><td>2095</td><td>Private company</td></tr><tr><td>C10402</td><td>MO</td><td>USA</td><td>1952.0</td><td>2032</td><td>Private company</td></tr><tr><td>C10930</td><td>MN</td><td>USA</td><td>1984.0</td><td>2067</td><td>Subsidiary of another company</td></tr><tr><td>C11297</td><td>SC</td><td>USA</td><td>1971.0</td><td>2032</td><td>Public company</td></tr><tr><td>C11612</td><td>CA</td><td>USA</td><td>1986.0</td><td>2842</td><td>Private company</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>identifier_links.csv</code></h4><p class="desc">Identifiers that connect directory companies to SDC (CUSIP-style issuer code) and Compustat/CRSP (gvkey), with the outcome of the Compustat look-up.</p><p class="facts">Mimics: Research team's identifier crosswalk · One row = company · 513 rows × 4 columns · 16 KB · <a href="data/identifier_links.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>company_id</th><th>cusip6</th><th>gvkey</th><th>compustat_match</th></tr></thead><tbody><tr><td>C10035</td><td class="na"></td><td class="na"></td><td>never listed</td></tr><tr><td>C10144</td><td class="na"></td><td class="na"></td><td>never listed</td></tr><tr><td>C10234</td><td>Z82368</td><td>900168</td><td>unique match</td></tr><tr><td>C10358</td><td>Z35318</td><td>900160</td><td>unique match</td></tr><tr><td>C10402</td><td>Z52481</td><td>900213</td><td>unique match</td></tr><tr><td>C10930</td><td>Z26804</td><td>900214</td><td>unique match</td></tr><tr><td>C11297</td><td>Z18552</td><td>900337</td><td>unique match</td></tr><tr><td>C11612</td><td class="na"></td><td class="na"></td><td>never listed</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_listing_spells.csv</code></h4><p class="desc">One row per listed security: first and last trading dates and the reason trading ended.</p><p class="facts">Mimics: CRSP stock header / delisting information · One row = security (listing spell) · 352 rows × 6 columns · 17 KB · <a href="data/crsp_listing_spells.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>gvkey</th><th>listing_start</th><th>listing_end</th><th>delist_reason</th><th>exchange</th></tr></thead><tbody><tr><td>90001</td><td>900407</td><td>1998-11-02</td><td class="na"></td><td>still listed</td><td>NASDAQ</td></tr><tr><td>90002</td><td>900395</td><td>1977-04-22</td><td class="na"></td><td>still listed</td><td>NYSE</td></tr><tr><td>90003</td><td>900337</td><td>1997-10-12</td><td class="na"></td><td>still listed</td><td>NASDAQ</td></tr><tr><td>90004</td><td>900024</td><td>1991-06-22</td><td>1999-05-11</td><td>went private</td><td>NASDAQ</td></tr><tr><td>90005</td><td>900298</td><td>1998-03-07</td><td>2008-01-24</td><td>acquired</td><td>AMEX</td></tr><tr><td>90006</td><td>900287</td><td>1958-02-17</td><td>1991-06-19</td><td>went private</td><td>NYSE</td></tr><tr><td>90007</td><td>900364</td><td>1998-10-18</td><td class="na"></td><td>still listed</td><td>NYSE</td></tr><tr><td>90008</td><td>900254</td><td>1972-11-22</td><td>2002-06-17</td><td>went private</td><td>NYSE</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_funda.csv</code></h4><p class="desc">Annual accounting items of listed CPG firms (sample firms in listed years, prospectus back-fill before some IPOs, and industry peers without launch records).</p><p class="facts">Mimics: Compustat North America Fundamentals Annual · One row = firm-fiscal year · 6,780 rows × 9 columns · 0.39 MB · <a href="data/compustat_funda.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>fyear</th><th>datadate</th><th>sale</th><th>at</th><th>emp</th><th>xad</th><th>xrd</th><th>sich</th></tr></thead><tbody><tr><td>900001</td><td>1984</td><td>1984-12-31</td><td>23.144</td><td>25.614</td><td>0.131</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1985</td><td>1985-12-31</td><td>25.317</td><td>28.644</td><td>0.131</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1986</td><td>1986-12-31</td><td>26.862</td><td>29.231</td><td>0.161</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1987</td><td>1987-12-31</td><td>30.884</td><td>36.111</td><td>0.134</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1988</td><td>1988-12-31</td><td>29.086</td><td>34.749</td><td>0.202</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1989</td><td>1989-12-31</td><td>39.436</td><td>45.147</td><td>0.141</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1990</td><td>1990-12-31</td><td>27.2</td><td>29.546</td><td>0.092</td><td class="na"></td><td class="na"></td><td>2842</td></tr><tr><td>900001</td><td>1991</td><td>1991-12-31</td><td>30.992</td><td>29.254</td><td>0.132</td><td class="na"></td><td class="na"></td><td>2842</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>sdc_new_issues.csv</code></h4><p class="desc">Equity issues by the companies: IPOs, follow-on (seasoned) offerings and IPO filings that were withdrawn.</p><p class="facts">Mimics: SDC Platinum Global New Issues (with S-1 filing dates from EDGAR) · One row = equity issue or filing · 407 rows × 7 columns · 21 KB · <a href="data/sdc_new_issues.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>issue_id</th><th>cusip6</th><th>issue_type</th><th>filing_date</th><th>issue_date</th><th>withdrawn_date</th><th>offer_amount_musd</th></tr></thead><tbody><tr><td>NI00001</td><td>Z91250</td><td>IPO</td><td>1985-09-04</td><td>1986-01-29</td><td class="na"></td><td>34.7</td></tr><tr><td>NI00002</td><td>Z64012</td><td>IPO</td><td>1986-02-27</td><td>1986-06-27</td><td class="na"></td><td class="na"></td></tr><tr><td>NI00003</td><td>Z32366</td><td>IPO</td><td>1986-08-24</td><td>1987-01-18</td><td class="na"></td><td>146.1</td></tr><tr><td>NI00004</td><td>Z78950</td><td>IPO</td><td>1986-08-31</td><td class="na"></td><td>1987-08-09</td><td class="na"></td></tr><tr><td>NI00005</td><td>Z72878</td><td>IPO</td><td>1986-09-07</td><td>1987-03-12</td><td class="na"></td><td>18.9</td></tr><tr><td>NI00006</td><td>Z22591</td><td>IPO</td><td>1986-10-07</td><td>1987-02-19</td><td class="na"></td><td>92.2</td></tr><tr><td>NI00007</td><td>Z34790</td><td>IPO</td><td>1986-11-30</td><td>1987-03-24</td><td class="na"></td><td>20.8</td></tr><tr><td>NI00008</td><td>Z40475</td><td>IPO</td><td>1986-12-08</td><td>1987-04-09</td><td class="na"></td><td>31.2</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>sdc_mergers.csv</code></h4><p class="desc">Announced deals in which a company in the files was the target.</p><p class="facts">Mimics: SDC Platinum Mergers &amp; Acquisitions · One row = deal · 208 rows × 8 columns · 15 KB · <a href="data/sdc_mergers.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>deal_id</th><th>date_announced</th><th>date_effective</th><th>target_cusip6</th><th>acquirer_cusip6</th><th>deal_type</th><th>pct_acquired</th><th>deal_status</th></tr></thead><tbody><tr><td>MA00001</td><td>1984-07-19</td><td>1985-03-14</td><td>Z23431</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00002</td><td>1984-09-29</td><td>1985-03-31</td><td>Z94814</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00003</td><td>1985-01-22</td><td>1985-07-28</td><td>Z11702</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00004</td><td>1985-02-19</td><td>1985-09-27</td><td>Z73121</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00005</td><td>1985-04-29</td><td>1985-10-18</td><td>Z57907</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00006</td><td>1985-05-30</td><td>1985-09-11</td><td>Z68737</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00007</td><td>1985-09-02</td><td>1985-11-09</td><td>Z49992</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr><tr><td>MA00008</td><td>1986-11-14</td><td>1987-02-02</td><td>Z77765</td><td class="na"></td><td>Leveraged buyout</td><td>100.0</td><td>Completed</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>factiva_article_counts.csv</code></h4><p class="desc">Number of newspaper articles mentioning the company per calendar year.</p><p class="facts">Mimics: Factiva news search by company name · One row = company-year · 11,883 rows × 3 columns · 0.17 MB · <a href="data/factiva_article_counts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>company_id</th><th>year</th><th>n_articles</th></tr></thead><tbody><tr><td>C65507</td><td>1995</td><td>104</td></tr><tr><td>C65507</td><td>1996</td><td>88</td></tr><tr><td>C65507</td><td>1997</td><td>135</td></tr><tr><td>C65507</td><td>1998</td><td>194</td></tr><tr><td>C65507</td><td>1999</td><td>293</td></tr><tr><td>C65507</td><td>2000</td><td>417</td></tr><tr><td>C65507</td><td>2001</td><td>1366</td></tr><tr><td>C65507</td><td>2002</td><td>845</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>factiva_yearly_volume.csv</code></h4><p class="desc">Total articles retrieved for the whole search universe per year (used to weight the company counts; the archive's coverage grows over time).</p><p class="facts">Mimics: Factiva search totals (ASSUMED weighting base; see README) · One row = year · 32 rows × 2 columns · 0 KB · <a href="data/factiva_yearly_volume.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>year</th><th>universe_articles</th></tr></thead><tbody><tr><td>1980</td><td>898</td></tr><tr><td>1981</td><td>896</td></tr><tr><td>1982</td><td>1632</td></tr><tr><td>1983</td><td>1320</td></tr><tr><td>1984</td><td>1948</td></tr><tr><td>1985</td><td>3405</td></tr><tr><td>1986</td><td>3654</td></tr><tr><td>1987</td><td>5279</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>iri_factbook_category_year.csv</code></h4><p class="desc">Category-level market facts per year.</p><p class="facts">Mimics: IRI Marketing Factbook (category pages) · One row = IRI category-year · 1,504 rows × 7 columns · 78 KB · <a href="data/iri_factbook_category_year.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>iri_code</th><th>iri_category</th><th>department</th><th>year</th><th>dollar_sales_musd</th><th>hh_penetration_pct</th><th>purchase_frequency</th></tr></thead><tbody><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1980</td><td>6290.6</td><td>92.68</td><td>9.36</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1981</td><td>6100.08</td><td>93.01</td><td>9.55</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1982</td><td>6415.77</td><td>95.09</td><td>9.6</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1983</td><td>6658.18</td><td>94.91</td><td>8.92</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1984</td><td>6840.19</td><td>94.92</td><td>9.75</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1985</td><td>6781.49</td><td>94.94</td><td>7.66</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1986</td><td>6347.51</td><td>96.43</td><td>9.11</td></tr><tr><td>101</td><td>Carbonated soft drinks</td><td>Beverages</td><td>1987</td><td>6141.29</td><td>95.77</td><td>10.71</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>iri_factbook_manufacturer_shares.csv</code></h4><p class="desc">Dollar shares of the leading manufacturers in each category-year, plus an 'All other' line.</p><p class="facts">Mimics: IRI Marketing Factbook (manufacturer share tables) · One row = category-year-manufacturer · 12,864 rows × 5 columns · 0.32 MB · <a href="data/iri_factbook_manufacturer_shares.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>iri_code</th><th>year</th><th>manufacturer</th><th>share_rank</th><th>dollar_share_pct</th></tr></thead><tbody><tr><td>101</td><td>1980</td><td>Mfr 003</td><td>1.0</td><td>55.8</td></tr><tr><td>101</td><td>1980</td><td>Mfr 007</td><td>2.0</td><td>19.7</td></tr><tr><td>101</td><td>1980</td><td>Mfr 017</td><td>3.0</td><td>6.9</td></tr><tr><td>101</td><td>1980</td><td>Mfr 012</td><td>4.0</td><td>3.8</td></tr><tr><td>101</td><td>1980</td><td>Mfr 001</td><td>5.0</td><td>2.6</td></tr><tr><td>101</td><td>1980</td><td>All other</td><td class="na"></td><td>11.2</td></tr><tr><td>101</td><td>1981</td><td>Mfr 003</td><td>1.0</td><td>57.2</td></tr><tr><td>101</td><td>1981</td><td>Mfr 007</td><td>2.0</td><td>18.9</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crosswalk_iri_sic.csv</code></h4><p class="desc">Assignment of each IRI category to the four-digit SIC industry it belongs to (ASSUMED; stands in for the authors' undocumented matching).</p><p class="facts">Mimics: Researcher-built crosswalk (not a commercial source) · One row = IRI category · 47 rows × 3 columns · 2 KB · <a href="data/crosswalk_iri_sic.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>iri_code</th><th>sic</th><th>sic_description</th></tr></thead><tbody><tr><td>101</td><td>2086</td><td>Soft drinks and carbonated waters</td></tr><tr><td>102</td><td>2086</td><td>Soft drinks and carbonated waters</td></tr><tr><td>103</td><td>2086</td><td>Soft drinks and carbonated waters</td></tr><tr><td>104</td><td>2037</td><td>Frozen fruits, juices and vegetables</td></tr><tr><td>105</td><td>2095</td><td>Roasted coffee</td></tr><tr><td>106</td><td>2099</td><td>Food preparations, n.e.c.</td></tr><tr><td>111</td><td>2043</td><td>Breakfast cereals</td></tr><tr><td>112</td><td>2043</td><td>Breakfast cereals</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Firm and its launches</td>
+<td>Drop launch records with a blank <code>marketer_code</code>, <code>pla_category</code> or rating flag. Drop companies with a single launch. Map <code>marketer_code</code> to <code>company_id</code> with <code>link_marketer_company.csv</code> (a firm can have several codes). For completed majority acquisitions in <code>sdc_mergers.csv</code>, move the target's launches dated after <code>date_effective</code> to the acquirer (issuer codes map to <code>company_id</code> through <code>identifier_links.csv</code>).</td>
+<td>p. 698</td>
+</tr>
+<tr>
+<td>Changeover firms and private benchmark</td>
+<td>IPO date is the earliest completed <code>IPO</code> row in <code>sdc_new_issues.csv</code> (via <code>cusip6</code>). Keep U.S.-incorporated firms, IPOs up to 31 March 2009, at least three launch years before the IPO, and <code>compustat_match == &quot;unique match&quot;</code>. Benchmark firms have no completed IPO and no CRSP listing. Firms already listed at their first launch are all-public and drop out.</td>
+<td>p. 698, footnote 1</td>
+</tr>
+<tr>
+<td>Firm-year panel</td>
+<td>One row per firm and year, from the firm's first recorded launch year to 2011, or to the delisting year (<code>listing_end</code> in <code>crsp_listing_spells.csv</code>, via <code>gvkey</code>). Years with no launches are zeros (assumed).</td>
+<td>p. 698; Table 3</td>
+</tr>
+<tr>
+<td>Public (focal variable)</td>
+<td>1 from the IPO year on (the IPO year is coded 1, assumed); 0 before the IPO and always 0 for benchmark firms.</td>
+<td>p. 699</td>
+</tr>
+<tr>
+<td>Firm innovations (Eq. 1 DV; control in Eqs. 2–4)</td>
+<td>Count launches per firm-year and take ln(1 + count).</td>
+<td>p. 698; Eq. 1, p. 699</td>
+</tr>
+<tr>
+<td>Innovation variety (Eq. 2 DV)</td>
+<td>ln(<code>n_skus</code>) for each launch.</td>
+<td>p. 698; Eq. 2, p. 699</td>
+</tr>
+<tr>
+<td>Breakthrough innovations (Eq. 3 DV)</td>
+<td>A launch is a breakthrough if any of the six flags is <code>Y</code> (<code>new_market</code>, <code>new_positioning</code>, <code>new_merchandising</code>, <code>new_packaging</code>, <code>new_formulation</code>, <code>new_technology</code>). Take ln(1 + count) per firm-year.</td>
+<td>p. 698; Eq. 3, p. 700</td>
+</tr>
+<tr>
+<td>New-to-the-firm category (Eq. 4 DV)</td>
+<td>Give each launch an IRI category from <code>ra_category_coding.csv</code>, and decide how to resolve the coders' disagreements. The variable is 1 if, in that year, the firm launches in a category absent from its earlier launches, else 0. Estimate on firm-years with at least one launch. Decide how to code the firm's first launch year (assumed 0 here).</td>
+<td>pp. 698–699; Eq. 4, p. 700</td>
+</tr>
+<tr>
+<td>Firm age</td>
+<td><code>year − founding_year</code> from <code>referenceusa_directory.csv</code>. If <code>founding_year</code> is blank, use the year of the first CRSP <code>listing_start</code>.</td>
+<td>p. 699</td>
+</tr>
+<tr>
+<td>Press coverage (size proxy)</td>
+<td><code>n_articles / universe_articles</code> of the same year. The paper calls the count &quot;weighted&quot; without saying how; the share of the year's search universe is an assumption.</td>
+<td>p. 699</td>
+</tr>
+<tr>
+<td>Industry purchasing frequency</td>
+<td>Map IRI categories to SIC codes with <code>crosswalk_iri_sic.csv</code>. Average <code>purchase_frequency</code> over the categories of the firm's industry, by year. Industry here is the directory's <code>primary_sic</code>: the paper says Compustat, which private firms lack.</td>
+<td>p. 699</td>
+</tr>
+<tr>
+<td>Industry concentration (HHI)</td>
+<td>Turn category shares (<code>iri_factbook_manufacturer_shares.csv</code>) times category sales into manufacturer shares of the industry, then sum the squared shares. Decide what to do with the &quot;All other&quot; line (excluded here).</td>
+<td>p. 699</td>
+</tr>
+<tr>
+<td>Eq. 5 moderators</td>
+<td><strong>Industry sales growth:</strong> three-year compound growth of summed <code>dollar_sales_musd</code>. <strong>Demand instability:</strong> SD of yearly industry growth (window length not given; 5 years assumed). <strong>Appropriation emphasis:</strong> (<code>xad</code> − <code>xrd</code>) / <code>at</code>, averaged over Compustat firms in the industry-year (via <code>sich</code>). <strong>HHI:</strong> as above. Mean-center each moderator and interact it with Public.</td>
+<td>pp. 702–703, Eq. 5</td>
+</tr>
+<tr>
+<td>SEO exposure</td>
+<td>Cumulative count of completed <code>Follow-on offering</code> rows, interacted with Public.</td>
+<td>p. 704</td>
+</tr>
+<tr>
+<td>IPO offer size (magnitude correction)</td>
+<td><code>offer_amount_musd</code> of the IPO row; available for about half of the IPO firms.</td>
+<td>p. 704</td>
+</tr>
+<tr>
+<td>Going-private sample</td>
+<td>Firms listed before their first launch whose CRSP spell ends with <code>went private</code> (leveraged buyouts in <code>sdc_mergers.csv</code>). Keep firms with at least three years either side of the delisting. Public is 1 while listed, and the going-private effect is minus its coefficient.</td>
+<td>pp. 703–704</td>
+</tr>
+<tr>
+<td>Selection into going public</td>
+<td>Probit on benchmark firm-years and pre-IPO changeover firm-years. The outcome is 1 in the IPO year, 0 before, and missing afterwards. Predictors are press, <code>hq_state</code>, age and industry dummies.</td>
+<td>p. 704</td>
+</tr>
+<tr>
+<td>Withdrawn IPO filings</td>
+<td>Rows of <code>sdc_new_issues.csv</code> with a <code>withdrawn_date</code>. The planned IPO date is taken as <code>filing_date</code> (assumed).</td>
+<td>p. 705</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>Records the filters must remove</strong> (<code>productlaunch_records.csv</code>): 150 records have a blank <code>marketer_code</code>, 99 a blank <code>pla_category</code>, and 181 have no rating flags. About 2,000 marketer codes have a single launch; these are single-product companies and are not in the link table.</li>
+<li><strong>One firm, several codes:</strong> 94 companies have two or three marketer codes, so count launches by <code>company_id</code>. A few secondary codes have only one launch. Dropping one-launch <em>codes</em> before linking removes them; dropping one-product <em>firms</em> after linking keeps them. Choose one and say which.</li>
+<li><strong>Mergers:</strong>
+<ul>
+<li>Acquired IPO firms keep launching under their own codes for one to four years after the deal.</li>
+<li>Only completed acquisitions of a majority stake should move those launches to the acquirer.</li>
+<li><code>sdc_mergers.csv</code> also holds rows that should not move launches: withdrawn deals, minority stake purchases (10–49%), and leveraged buyouts by management or investor groups (blank <code>acquirer_cusip6</code>).</li>
+</ul>
+</li>
+<li><strong>Out-of-scope firms</strong> you should end up dropping:
+<ul>
+<li>6 non-U.S. firms (<code>incorporation_country</code>);</li>
+<li>4 IPO firms with <code>compustat_match == &quot;multiple candidate gvkeys&quot;</code>;</li>
+<li>3 IPOs after March 2009;</li>
+<li>5 IPO firms with fewer than three launch years before the IPO (two of them launch only after listing);</li>
+<li>130 firms already listed at their first launch: 40 stay listed throughout (they are also the acquirers) and 90 later go private (the follow-up sample);</li>
+<li>60 Compustat firms with no launches, which are needed only for the industry appropriation measure.</li>
+</ul>
+</li>
+<li><strong>Status is a history, not a snapshot:</strong> <code>status_at_lookup</code> in the directory is the status on the day of the search. An acquired IPO firm shows up as a subsidiary, and a firm that went private shows up as private. Build Public from SDC and CRSP dates.</li>
+<li><strong>Delistings:</strong> firm-years after <code>listing_end</code> belong to no sample (p. 698). <code>delist_reason</code> separates acquisitions, going-private deals and exchange delistings.</li>
+<li><strong>Compustat back-fill:</strong> for IPO firms, Compustat rows can start up to two fiscal years before the IPO (prospectus data). A Compustat row is not evidence that a firm is public.</li>
+<li><strong>Fiscal years:</strong> <code>datadate</code> months vary, and about 40% of rows do not end in December. <code>fyear</code> follows the Compustat convention: fiscal years ending January–May belong to the previous year.</li>
+<li><strong>Units:</strong> USD millions for <code>sale</code>, <code>at</code>, <code>xad</code>, <code>xrd</code>, <code>offer_amount_musd</code> and <code>dollar_sales_musd</code>; thousands for <code>emp</code>; percent for shares and household penetration.</li>
+<li><strong>Missing, not zero:</strong>
+<ul>
+<li><code>xad</code> is blank in 34% of Compustat rows and <code>xrd</code> in 53% when not reported.</li>
+<li><code>sich</code> is blank in 5% of rows and, for some IPO firms, differs from the directory's <code>primary_sic</code>.</li>
+<li><code>offer_amount_musd</code> is blank for about half of the IPOs.</li>
+</ul>
+</li>
+<li><strong>Founding years:</strong> 8 companies have no founding year in the directory. The paper's fallback, the first CRSP date, gives negative ages in the pre-IPO years of an IPO firm. Compare your minimum age with Table 2 (p. 700).</li>
+<li><strong>Category coding:</strong> the two coders agree on 99.4% of records (the paper reports 99%, p. 699). Disagreements concentrate on launch-database labels that straddle two IRI categories.</li>
+<li><strong>IRI share tables:</strong> each table lists the leading manufacturers plus an &quot;All other&quot; line (blank <code>share_rank</code>). Shares are rounded to 0.1 and sum to 100 within a category-year. A manufacturer label that recurs across categories of the same department is the same manufacturer, which is what makes an industry-level HHI possible.</li>
+<li><strong>Factiva coverage grows</strong> roughly a hundredfold between 1980 and 2011 (<code>factiva_yearly_volume.csv</code>), so raw counts are not comparable across years. Company-years with no articles appear as zeros.</li>
+<li><strong>SKU top-code:</strong> <code>n_skus</code> is capped at 99, the Table 2 maximum (treated as a top-code; assumed).</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong>
+<ul>
+<li><strong>Sources, units and period</strong> (pp. 698–699). Launch years run 1980–2011, and the number of IPOs per year follows Figure 1 (p. 700) approximately.</li>
+<li><strong>Sample sizes.</strong> 207 changeover and 158 private firms (p. 698). The Section 3 choices give:
+<ul>
+<li>7,377 firm-years (paper 7,387): 3,890 changeover vs. 3,954, and 3,487 private vs. 3,433;</li>
+<li>40,681 launches (Eq. 2 N = 40,731), of which 18,577 by private firms (p. 698: 18,160);</li>
+<li>2,932 firm-years with at least one launch (Eq. 4 N = 2,848).</li>
+</ul>
+</li>
+<li><strong>Table 2 (p. 700), approximately</strong> (paper values in brackets):
+<ul>
+<li>innovations M 5.52, SD 18.3, max 357 [5.513, 19.668, 295];</li>
+<li>SKUs per launch 2.35 / 3.52 / max 99 [2.296 / 3.106 / 99];</li>
+<li>breakthroughs .32 / 1.23 [.324 / 1.343];</li>
+<li>new-to-the-firm category .080 [.078];</li>
+<li>Public .277 [.282];</li>
+<li>age 40.6 / 37.2 [41.0 / 41.0];</li>
+<li>purchasing frequency 3.85 / 2.01, range .93–15.9 [3.93 / 1.80, .917–15.873];</li>
+<li>HHI .26 / .29 [.249 / .259];</li>
+<li>press .003 / .008 [.003 / .012].</li>
+</ul>
+</li>
+<li><strong>Other reported figures:</strong>
+<ul>
+<li>press correlates .55 / .54 / .31 with sales, assets and employees in public firm-years [.51 / .47 / .32, p. 699];</li>
+<li>SEOs per changeover firm M .70, SD 1.46, max 9 [.61, 1.40, 9; p. 704];</li>
+<li>IPO proceeds available for 104 of 207 firms [p. 704];</li>
+<li>90 going-private firms, 77 with three years on each side [pp. 703–704];</li>
+<li>36 withdrawn IPO filers [p. 705];</li>
+<li>about 3% of new-category entries involve two categories in the same year [p. 698].</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Built-in relationships (direction only):</strong>
+<ul>
+<li>Going public raises both the chance of launching in a year and the number launched, phased in over the first post-IPO years (H1).</li>
+<li>It raises SKUs per launch (H2).</li>
+<li>It lowers the probability that a launch is a breakthrough (H3), after a rise in the year before the IPO (compare Figure 2, p. 702).</li>
+<li>It lowers new-category entry (H4).</li>
+<li>Older firms and firms with many launches in a year enter new categories less often. More launches mean fewer SKUs per launch and more breakthroughs (the signs of the controls in Table 3).</li>
+<li>Industry growth, appropriation emphasis and concentration soften the breakthrough decline of public firms, and demand instability barely matters (Eq. 5, p. 703).</li>
+<li>More SEOs deepen the decline (p. 704).</li>
+<li>Going private reverses the launch, SKU and new-category effects but leaves breakthrough rates unchanged (pp. 703–704).</li>
+<li>Press coverage tracks firm size and rises around the IPO.</li>
+<li>IPO timing does not depend on past launches, and withdrawn filers show no change at their planned IPO date (p. 705).</li>
+<li><strong>Check with a reference pipeline built on the Section 3 choices:</strong>
+<ul>
+<li>Public: positive in Eqs. 1–2 and negative in Eqs. 3–4, all p &lt; .01. In Eq. 1 it is ≈ .11, an 11.5% Halvorsen–Palmquist effect.</li>
+<li>ln innovations: negative in Eqs. 2 and 4 and positive in Eq. 3.</li>
+<li>Age: negative in Eq. 4.</li>
+<li>These are the signs of Table 3 (p. 701).</li>
+<li>Eq. 5 interactions: all four signs match p. 703. In this draw, instability is significant and HHI is not; the paper reports the reverse.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Not matched / simplified (assumed):</strong>
+<ul>
+<li><strong>Out-of-scope records are a sample.</strong> They let you practise every filter but are not the full funnel (53,028 records here, not 215,668), so your drop counts will not equal the 434 / 28,709 / 145,798 on p. 698.</li>
+<li><strong>Launch totals follow the tables.</strong> p. 698 attributes 40,724 launches to the changeover firms. Table 2 (5.513 × 7,387) and Table 3 (40,731 launches in Eq. 2) imply about 40,700 launches in total, and the data follow the tables. Changeover firms have about 22,100 launches.</li>
+<li><strong>Panel window.</strong> The paper does not say when a firm's panel starts. Here it starts at the first launch year, which reproduces the reported firm-year counts closely.</li>
+<li><strong>Controls are not calibrated.</strong> Purchasing frequency, HHI and press have no or small built-in effects, so their coefficients need not match Table 3 (press, for example, comes out positive in Eqs. 3–4).</li>
+<li><strong>Invented components.</strong> Categories are real IRI-style CPG categories with invented numbers. The IRI–SIC crosswalk, the manufacturer labels, all money amounts and the press weighting are invented. The HHI pooling, the age fallback, the first-year coding of the new-category variable and the instability window are assumptions.</li>
+<li><strong>Not provided.</strong> Wards/D&amp;B revenues (footnote 2, p. 699) and the data behind the insider-trading, CEO-tenure and analyst checks (p. 705, footnote 9) are not included.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li>
+<p><strong>Read first.</strong> Read &quot;Data Sources&quot;, &quot;Sample&quot; and &quot;Measures&quot; (pp. 698–699) and footnote 1.</p>
+<ul>
+<li>For each of the six sources, write down its unit of observation and the key you would use to link it to the others.</li>
+<li>Then check the launch counts on p. 698 against the Ns in Tables 2 and 3 (pp. 700–701). How many launches enter Eq. 2, and which reading of p. 698 is consistent with that?</li>
+</ul>
+</li>
+<li>
+<p><strong>Build the sample.</strong> Apply the filters of p. 698 and footnote 1 in the paper's order, and keep a funnel table (records → companies → firms → firm-years). Compare with 207 / 158 firms and 3,954 / 3,433 firm-years. Which choices move your N most?</p>
+<ul>
+<li>(a) Dropping one-launch codes before or after linking them to firms.</li>
+<li>(b) Which <code>sdc_mergers.csv</code> deals should move launches.</li>
+<li>(c) When a firm's panel starts and ends.</li>
+</ul>
+<p>The paper lists all-private firms among the deletions yet keeps 158 of them as the benchmark. What do you think was dropped?</p>
+</li>
+<li>
+<p><strong>Construct the variables</strong> in Section 3 and reproduce Table 2 (p. 700). Where do you differ, and why might that be? Pay attention to:</p>
+<ul>
+<li>the first launch year in the new-to-the-firm measure;</li>
+<li>the CRSP fallback for age, given the minimum of 2 in Table 2;</li>
+<li>the &quot;All other&quot; line and the pooling in the HHI;</li>
+<li>how you weight Factiva counts.</li>
+</ul>
+</li>
+<li>
+<p><strong>Estimate the main model.</strong></p>
+<ul>
+<li>Estimate Eqs. 1–4 (pp. 699–700) with firm-clustered standard errors and compare signs with Table 3 (p. 701).</li>
+<li>Convert the Eq. 1 Public coefficient into a percentage effect as the paper does (p. 699).</li>
+<li>Then add age to Eq. 1 next to the firm and year fixed effects. What happens, and what does it imply for the age coefficients that Table 3 reports for Eqs. 1–3?</li>
+</ul>
+</li>
+<li>
+<p><strong>Push further.</strong> Pick one of the following and state what variation identifies the effect:</p>
+<ul>
+<li>(a) Build the Eq. 5 moderators (pp. 702–703) from IRI and Compustat. Do industry conditions soften the breakthrough decline?</li>
+<li>(b) Assemble the going-private sample (pp. 703–704). Do the effects reverse, and which do not?</li>
+<li>(c) Run the SEO exposure test (p. 704).</li>
+<li>(d) Run the selection probit (p. 704) and the withdrawn-IPO placebo (p. 705).</li>
+<li>(e) Plot event-time means for changeover firms and compare with Figure 2 (p. 702).</li>
+</ul>
+</li>
+<li>
+<p><strong>Boxes and arrows.</strong> Draw the model behind H1–H4 (pp. 697–698) and the moderators on p. 703, and label each box with the column(s) that measure it.</p>
+</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>productlaunch_records.csv</code></summary><div class="inner">
+<p>One row per new product introduction recorded by the launch-tracking service, including records the paper drops (no company, incomplete ratings, one-product companies).</p>
+<ul>
+<li><strong>Mimics:</strong> Datamonitor ProductLaunch Analytics (U.S. CPG introductions, 1980-2011)</li>
+<li><strong>Unit of observation:</strong> product introduction (launch record)</li>
+<li><strong>Unique key:</strong> <code>record_id</code></li>
+<li><strong>Rows × columns:</strong> 53,028 × 11</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>record_id</code></td>
+<td>Synthetic launch record identifier (chronological)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53,028 distinct (R0000001 … R0053028)</td>
+</tr>
+<tr>
+<td><code>launch_date</code></td>
+<td>Date the introduction was recorded</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1980-01-01 to 2011-12-31</td>
+</tr>
+<tr>
+<td><code>marketer_code</code></td>
+<td>Code of the marketing company as recorded at launch; blank = company not identified. Several codes can belong to one firm (see link_marketer_company.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0.3%</td>
+<td>2,583 distinct (MK10000 … MK99962)</td>
+</tr>
+<tr>
+<td><code>pla_category</code></td>
+<td>Launch-database product category label; blank = category not recorded. Some labels span two IRI categories</td>
+<td></td>
+<td>text</td>
+<td>0.2%</td>
+<td>117 distinct; most common: Infant cereal (1784), Strained baby food (1744), Cold remedies (1288)</td>
+</tr>
+<tr>
+<td><code>n_skus</code></td>
+<td>Number of SKUs (sizes, flavors, formulations) introduced with the launch</td>
+<td>count, 1-99</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.362, sd 3.522, range [1, 99]</td>
+</tr>
+<tr>
+<td><code>new_market</code></td>
+<td>Launch targets a market new to the product type; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (51762), Y (1085)</td>
+</tr>
+<tr>
+<td><code>new_positioning</code></td>
+<td>Substantially new consumer benefit through positioning; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (52181), Y (666)</td>
+</tr>
+<tr>
+<td><code>new_merchandising</code></td>
+<td>Substantially new consumer benefit through merchandising; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (52548), Y (299)</td>
+</tr>
+<tr>
+<td><code>new_packaging</code></td>
+<td>Substantially new consumer benefit through packaging; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (52218), Y (629)</td>
+</tr>
+<tr>
+<td><code>new_formulation</code></td>
+<td>Substantially new consumer benefit through formulation; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (51747), Y (1100)</td>
+</tr>
+<tr>
+<td><code>new_technology</code></td>
+<td>Substantially new consumer benefit through technology; blank = launch not rated</td>
+<td>Y / N / blank</td>
+<td>text</td>
+<td>0.3%</td>
+<td>2 distinct; most common: N (52130), Y (717)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ra_category_coding.csv</code></summary><div class="inner">
+<p>Two research assistants' independent assignment of each categorised launch record of a linked company to an IRI Marketing Factbook category.</p>
+<ul>
+<li><strong>Mimics:</strong> Research-assistant coding from product descriptions (pp. 698-699)</li>
+<li><strong>Unit of observation:</strong> launch record</li>
+<li><strong>Unique key:</strong> <code>record_id</code></li>
+<li><strong>Rows × columns:</strong> 50,779 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>record_id</code></td>
+<td>Launch record identifier (productlaunch_records.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>50,779 distinct (R0000001 … R0053028)</td>
+</tr>
+<tr>
+<td><code>ra1_iri_code</code></td>
+<td>IRI category code assigned by coder 1 (see iri_factbook_category_year.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (101 … 323)</td>
+</tr>
+<tr>
+<td><code>ra2_iri_code</code></td>
+<td>IRI category code assigned by coder 2</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (101 … 323)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>link_marketer_company.csv</code></summary><div class="inner">
+<p>Match of launch-database marketer codes to directory companies (one firm can have several marketer codes). Codes of one-launch companies were never looked up.</p>
+<ul>
+<li><strong>Mimics:</strong> Research team's name match of ProductLaunch companies to ReferenceUSA</li>
+<li><strong>Unit of observation:</strong> marketer code</li>
+<li><strong>Unique key:</strong> <code>marketer_code</code></li>
+<li><strong>Rows × columns:</strong> 611 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>marketer_code</code></td>
+<td>Launch-database marketer code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>611 distinct (MK10088 … MK99962)</td>
+</tr>
+<tr>
+<td><code>company_id</code></td>
+<td>Synthetic directory company identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>513 distinct (C10035 … C99578)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>referenceusa_directory.csv</code></summary><div class="inner">
+<p>One row per company found in the business directory, with location, incorporation, founding year, industry and status at the time of the look-up.</p>
+<ul>
+<li><strong>Mimics:</strong> ReferenceUSA business directory</li>
+<li><strong>Unit of observation:</strong> company</li>
+<li><strong>Unique key:</strong> <code>company_id</code></li>
+<li><strong>Rows × columns:</strong> 513 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>company_id</code></td>
+<td>Synthetic company identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>513 distinct (C10035 … C99578)</td>
+</tr>
+<tr>
+<td><code>hq_state</code></td>
+<td>U.S. state of headquarters (blank if headquartered abroad)</td>
+<td></td>
+<td>text</td>
+<td>1.2%</td>
+<td>30 distinct; most common: CA (61), NY (41), NJ (40)</td>
+</tr>
+<tr>
+<td><code>incorporation_country</code></td>
+<td>Country of incorporation</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: USA (507), United Kingdom (2), Canada (2)</td>
+</tr>
+<tr>
+<td><code>founding_year</code></td>
+<td>Founding year; blank when the directory has no entry</td>
+<td>year</td>
+<td>integer</td>
+<td>1.6%</td>
+<td>mean 1,949.8, sd 38.528, range [1,806, 2,002]</td>
+</tr>
+<tr>
+<td><code>primary_sic</code></td>
+<td>Primary four-digit SIC code in the directory</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>25 distinct (2,022 … 3,842)</td>
+</tr>
+<tr>
+<td><code>status_at_lookup</code></td>
+<td>Ownership status when looked up (a snapshot, not a history)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Private company (294), Public company (143), Subsidiary of another company (76)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>identifier_links.csv</code></summary><div class="inner">
+<p>Identifiers that connect directory companies to SDC (CUSIP-style issuer code) and Compustat/CRSP (gvkey), with the outcome of the Compustat look-up.</p>
+<ul>
+<li><strong>Mimics:</strong> Research team's identifier crosswalk</li>
+<li><strong>Unit of observation:</strong> company</li>
+<li><strong>Unique key:</strong> <code>company_id</code></li>
+<li><strong>Rows × columns:</strong> 513 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>company_id</code></td>
+<td>Synthetic company identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>513 distinct (C10035 … C99578)</td>
+</tr>
+<tr>
+<td><code>cusip6</code></td>
+<td>Synthetic six-character issuer code used by SDC (blank if the company never filed)</td>
+<td></td>
+<td>text</td>
+<td>24.4%</td>
+<td>388 distinct; most common: Z82368 (1), Z73853 (1), Z38538 (1)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat company key (blank if never listed or no unambiguous match)</td>
+<td></td>
+<td>identifier/code</td>
+<td>32.2%</td>
+<td>348 distinct (900,002 … 900,412)</td>
+</tr>
+<tr>
+<td><code>compustat_match</code></td>
+<td>Outcome of the Compustat look-up</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: unique match (348), never listed (161), multiple candidate gvkeys (4)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_listing_spells.csv</code></summary><div class="inner">
+<p>One row per listed security: first and last trading dates and the reason trading ended.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP stock header / delisting information</li>
+<li><strong>Unit of observation:</strong> security (listing spell)</li>
+<li><strong>Unique key:</strong> <code>permno</code></li>
+<li><strong>Rows × columns:</strong> 352 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP-style security key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>352 distinct (90,001 … 90,352)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat company key (CRSP-Compustat link)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>352 distinct (900,002 … 900,412)</td>
+</tr>
+<tr>
+<td><code>listing_start</code></td>
+<td>First trading date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1950-10-29 to 2010-09-30</td>
+</tr>
+<tr>
+<td><code>listing_end</code></td>
+<td>Last trading date; blank if still trading at the end of 2011</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>40.6%</td>
+<td>1985-03-14 to 2010-12-05</td>
+</tr>
+<tr>
+<td><code>delist_reason</code></td>
+<td>Why trading ended (acquired, went private, dropped by exchange, still listed)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: still listed (143), went private (119), acquired (76)</td>
+</tr>
+<tr>
+<td><code>exchange</code></td>
+<td>Listing exchange</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: NASDAQ (192), NYSE (127), AMEX (33)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_funda.csv</code></summary><div class="inner">
+<p>Annual accounting items of listed CPG firms (sample firms in listed years, prospectus back-fill before some IPOs, and industry peers without launch records).</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat North America Fundamentals Annual</li>
+<li><strong>Unit of observation:</strong> firm-fiscal year</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>fyear</code></li>
+<li><strong>Rows × columns:</strong> 6,780 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat company key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>412 distinct (900,001 … 900,412)</td>
+</tr>
+<tr>
+<td><code>fyear</code></td>
+<td>Fiscal year (Compustat convention: fiscal years ending January-May belong to the prior year)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,996.3, sd 8.664, range [1,980, 2,011]</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal year-end date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1980-06-30 to 2012-04-30</td>
+</tr>
+<tr>
+<td><code>sale</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 576.7, sd 1,578.8, range [1.665, 49,268.9]</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Total assets</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 569.0, sd 1,803.2, range [1.663, 58,844.1]</td>
+</tr>
+<tr>
+<td><code>emp</code></td>
+<td>Employees</td>
+<td>thousands</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4.09, sd 14.082, range [0.003, 432.6]</td>
+</tr>
+<tr>
+<td><code>xad</code></td>
+<td>Advertising expense; blank = not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>34.2%</td>
+<td>mean 26.434, sd 47.668, range [0.077, 978.9]</td>
+</tr>
+<tr>
+<td><code>xrd</code></td>
+<td>R&amp;D expense; blank = not reported</td>
+<td>USD millions</td>
+<td>float</td>
+<td>52.7%</td>
+<td>mean 6.095, sd 12.188, range [0.008, 151.8]</td>
+</tr>
+<tr>
+<td><code>sich</code></td>
+<td>Historical four-digit SIC code; blank = not reported</td>
+<td>SIC code</td>
+<td>integer</td>
+<td>4.9%</td>
+<td>mean 2,382.4, sd 476.4, range [2,022, 3,842]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>sdc_new_issues.csv</code></summary><div class="inner">
+<p>Equity issues by the companies: IPOs, follow-on (seasoned) offerings and IPO filings that were withdrawn.</p>
+<ul>
+<li><strong>Mimics:</strong> SDC Platinum Global New Issues (with S-1 filing dates from EDGAR)</li>
+<li><strong>Unit of observation:</strong> equity issue or filing</li>
+<li><strong>Unique key:</strong> <code>issue_id</code></li>
+<li><strong>Rows × columns:</strong> 407 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>issue_id</code></td>
+<td>Synthetic issue identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>407 distinct (NI00001 … NI00407)</td>
+</tr>
+<tr>
+<td><code>cusip6</code></td>
+<td>Synthetic six-character issuer code (see identifier_links.csv)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>258 distinct; most common: Z64012 (10), Z61403 (7), Z37327 (7)</td>
+</tr>
+<tr>
+<td><code>issue_type</code></td>
+<td>IPO or follow-on offering</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: IPO (258), Follow-on offering (149)</td>
+</tr>
+<tr>
+<td><code>filing_date</code></td>
+<td>Registration filing date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1985-09-04 to 2011-10-27</td>
+</tr>
+<tr>
+<td><code>issue_date</code></td>
+<td>Date the issue was completed; blank if withdrawn</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>8.8%</td>
+<td>1986-01-29 to 2011-12-23</td>
+</tr>
+<tr>
+<td><code>withdrawn_date</code></td>
+<td>Date the filing was withdrawn; blank if completed</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>91.2%</td>
+<td>1987-08-09 to 2010-08-20</td>
+</tr>
+<tr>
+<td><code>offer_amount_musd</code></td>
+<td>Proceeds of the offer; blank = not available</td>
+<td>USD millions</td>
+<td>float</td>
+<td>42.3%</td>
+<td>mean 69.496, sd 79.088, range [3.5, 608.1]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>sdc_mergers.csv</code></summary><div class="inner">
+<p>Announced deals in which a company in the files was the target.</p>
+<ul>
+<li><strong>Mimics:</strong> SDC Platinum Mergers &amp; Acquisitions</li>
+<li><strong>Unit of observation:</strong> deal</li>
+<li><strong>Unique key:</strong> <code>deal_id</code></li>
+<li><strong>Rows × columns:</strong> 208 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>deal_id</code></td>
+<td>Synthetic deal identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>208 distinct (MA00001 … MA00208)</td>
+</tr>
+<tr>
+<td><code>date_announced</code></td>
+<td>Announcement date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>1984-07-19 to 2010-08-24</td>
+</tr>
+<tr>
+<td><code>date_effective</code></td>
+<td>Completion date; blank if not completed</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>2.4%</td>
+<td>1985-03-14 to 2010-12-05</td>
+</tr>
+<tr>
+<td><code>target_cusip6</code></td>
+<td>Issuer code of the target</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>204 distinct; most common: Z18357 (2), Z89338 (2), Z20853 (2)</td>
+</tr>
+<tr>
+<td><code>acquirer_cusip6</code></td>
+<td>Issuer code of the acquirer (blank for management or investor groups)</td>
+<td></td>
+<td>text</td>
+<td>57.2%</td>
+<td>36 distinct; most common: Z89720 (7), Z67652 (5), Z62979 (4)</td>
+</tr>
+<tr>
+<td><code>deal_type</code></td>
+<td>Acquisition, leveraged buyout or minority stake purchase</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: Leveraged buyout (119), Acquisition (81), Stake purchase (8)</td>
+</tr>
+<tr>
+<td><code>pct_acquired</code></td>
+<td>Share of the target acquired in the deal</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 96.911, sd 15.528, range [10, 100]</td>
+</tr>
+<tr>
+<td><code>deal_status</code></td>
+<td>Completed or withdrawn</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: Completed (203), Withdrawn (5)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>factiva_article_counts.csv</code></summary><div class="inner">
+<p>Number of newspaper articles mentioning the company per calendar year.</p>
+<ul>
+<li><strong>Mimics:</strong> Factiva news search by company name</li>
+<li><strong>Unit of observation:</strong> company-year</li>
+<li><strong>Unique key:</strong> <code>company_id</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 11,883 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>company_id</code></td>
+<td>Synthetic company identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>513 distinct (C10035 … C99578)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,997.8, sd 8.353, range [1,980, 2,011]</td>
+</tr>
+<tr>
+<td><code>n_articles</code></td>
+<td>Articles about the company in the year</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 62.935, sd 236.5, range [0, 8,011]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>factiva_yearly_volume.csv</code></summary><div class="inner">
+<p>Total articles retrieved for the whole search universe per year (used to weight the company counts; the archive's coverage grows over time).</p>
+<ul>
+<li><strong>Mimics:</strong> Factiva search totals (ASSUMED weighting base; see README)</li>
+<li><strong>Unit of observation:</strong> year</li>
+<li><strong>Unique key:</strong> <code>year</code></li>
+<li><strong>Rows × columns:</strong> 32 × 2</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995.5, sd 9.381, range [1,980, 2,011]</td>
+</tr>
+<tr>
+<td><code>universe_articles</code></td>
+<td>Articles retrieved for all companies searched</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 25,721.5, sd 24,752.8, range [896, 91,379]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>iri_factbook_category_year.csv</code></summary><div class="inner">
+<p>Category-level market facts per year.</p>
+<ul>
+<li><strong>Mimics:</strong> IRI Marketing Factbook (category pages)</li>
+<li><strong>Unit of observation:</strong> IRI category-year</li>
+<li><strong>Unique key:</strong> <code>iri_code</code>, <code>year</code></li>
+<li><strong>Rows × columns:</strong> 1,504 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>iri_code</code></td>
+<td>IRI category code (synthetic numbering)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (101 … 323)</td>
+</tr>
+<tr>
+<td><code>iri_category</code></td>
+<td>IRI category name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>47 distinct; most common: Carbonated soft drinks (32), Cold and allergy remedies (32), Dog food (32)</td>
+</tr>
+<tr>
+<td><code>department</code></td>
+<td>Store department of the category</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: Food (448), Health and beauty (352), Household (256)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995.5, sd 9.236, range [1,980, 2,011]</td>
+</tr>
+<tr>
+<td><code>dollar_sales_musd</code></td>
+<td>Category dollar sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 3,504.4, sd 4,158.0, range [312.0, 48,777.9]</td>
+</tr>
+<tr>
+<td><code>hh_penetration_pct</code></td>
+<td>Share of households buying the category in the year</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 67.767, sd 22.335, range [10.7, 99]</td>
+</tr>
+<tr>
+<td><code>purchase_frequency</code></td>
+<td>Purchase occasions per buying household per year</td>
+<td>trips per year</td>
+<td>float</td>
+<td>0</td>
+<td>mean 4.089, sd 2.245, range [0.93, 15.9]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>iri_factbook_manufacturer_shares.csv</code></summary><div class="inner">
+<p>Dollar shares of the leading manufacturers in each category-year, plus an 'All other' line.</p>
+<ul>
+<li><strong>Mimics:</strong> IRI Marketing Factbook (manufacturer share tables)</li>
+<li><strong>Unit of observation:</strong> category-year-manufacturer</li>
+<li><strong>Unique key:</strong> <code>iri_code</code>, <code>year</code>, <code>manufacturer</code></li>
+<li><strong>Rows × columns:</strong> 12,864 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>iri_code</code></td>
+<td>IRI category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (101 … 323)</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Calendar year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1,995.5, sd 9.233, range [1,980, 2,011]</td>
+</tr>
+<tr>
+<td><code>manufacturer</code></td>
+<td>Synthetic manufacturer label ('All other' = remaining manufacturers)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>154 distinct (All other … Mfr 221)</td>
+</tr>
+<tr>
+<td><code>share_rank</code></td>
+<td>Rank among listed manufacturers (blank for 'All other')</td>
+<td>1 = largest</td>
+<td>integer</td>
+<td>11.7%</td>
+<td>mean 4.546, sd 2.561, range [1, 10]</td>
+</tr>
+<tr>
+<td><code>dollar_share_pct</code></td>
+<td>Share of category dollar sales (rounded to 0.1)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 11.692, sd 16.86, range [0, 97]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crosswalk_iri_sic.csv</code></summary><div class="inner">
+<p>Assignment of each IRI category to the four-digit SIC industry it belongs to (ASSUMED; stands in for the authors' undocumented matching).</p>
+<ul>
+<li><strong>Mimics:</strong> Researcher-built crosswalk (not a commercial source)</li>
+<li><strong>Unit of observation:</strong> IRI category</li>
+<li><strong>Unique key:</strong> <code>iri_code</code></li>
+<li><strong>Rows × columns:</strong> 47 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>iri_code</code></td>
+<td>IRI category code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (101 … 323)</td>
+</tr>
+<tr>
+<td><code>sic</code></td>
+<td>Four-digit SIC code of the industry</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>25 distinct (2,022 … 3,842)</td>
+</tr>
+<tr>
+<td><code>sic_description</code></td>
+<td>Short description of the SIC industry</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>25 distinct; most common: Perfumes, cosmetics and toilet preparations (7), Soft drinks and carbonated waters (3), Soap and detergents (3)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../b_rubera_kirca_2012/index.html"><span class="label">← Previous</span>Rubera &amp; Kirca (2012)</a>
+<a href="../d_sorescu_chandy_prabhu_2003/index.html" style="text-align:right"><span class="label">Next →</span>Sorescu, Chandy &amp; Prabhu (2003)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

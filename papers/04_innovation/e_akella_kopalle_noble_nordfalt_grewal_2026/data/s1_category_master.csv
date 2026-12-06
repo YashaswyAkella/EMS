@@ -1,0 +1,174 @@
+category_code,category_name,dept_code
+C21779,Condoms,D102
+C22180,Conditioner,D102
+C31120,Bar soap,D102
+C42161,Vitamins and supplements,D102
+C44825,Incontinence,D102
+C45429,Facial care,D102
+C45797,Pain relief (OTC),D102
+C46789,Nail care,D102
+C50266,Toothpaste,D102
+C50410,Plasters and first aid,D102
+C54941,Hair colour,D102
+C57586,Mouthwash and dental care,D102
+C59562,Cosmetics,D102
+C60184,Shampoo,D102
+C61201,Shaving,D102
+C73497,Sun care,D102
+C74756,Hair styling,D102
+C79825,Toothbrushes,D102
+C83509,Body lotion,D102
+C85136,Shower gel,D102
+C86921,Cotton and wipes,D102
+C89370,Feminine hygiene,D102
+C93037,Deodorant,D102
+C97977,Cold and allergy (OTC),D102
+C21225,Plants and flower accessories,D112
+C69243,Cut flowers,D112
+C33714,Dips,D117
+C59255,Nuts and seeds,D117
+C82894,Popcorn and puffs,D117
+C87894,Crisps,D117
+C96500,Snack crackers,D117
+C21318,Sugar and sweeteners,D120
+C54990,Long-life milk and cream,D120
+C70463,Eggs,D120
+C24420,Cocoa drinks,D126
+C53376,Tea,D126
+C73561,Coffee,D126
+C96934,Coffee capsules,D126
+C21882,Cheese platters,D129
+C32072,Hard cheese,D129
+C38981,Sliced cheese,D129
+C84717,Grated and cooking cheese,D129
+C92011,Soft and mould cheese,D129
+C34851,Soft drinks,D130
+C37078,Low-alcohol beer and cider,D130
+C40801,Energy and sports drinks,D130
+C46330,Syrups and cordials,D130
+C49917,Juice and nectar,D130
+C61842,Mineral and sparkling water,D130
+C52999,Spices and herbs,D131
+C88600,Salt and pepper,D131
+C96669,Stock and bouillon,D131
+C31895,Quark and cottage cheese,D134
+C36515,Sour milk and kefir,D134
+C37928,Yoghurt,D134
+C37969,Butter,D134
+C52762,Chilled desserts,D134
+C56424,Milk,D134
+C56467,Margarine and spreads,D134
+C71332,Cream,D134
+C79803,Sour cream,D134
+C83014,Plant-based milk,D134
+C83174,Chilled juice,D134
+C91438,Plant-based yoghurt,D134
+C25226,Jam and spreads,D137
+C54401,Porridge and oats,D137
+C58578,Breakfast cereals,D137
+C75381,Muesli and granola,D137
+C22967,Baking nuts and dried fruit,D142
+C23882,Baking mixes,D142
+C27296,Baking sugar and decorations,D142
+C31937,Yeast and baking powder,D142
+C74530,Flour,D142
+C20680,Sliced salami,D145
+C32079,Meat spreads,D145
+C34334,Sliced roast beef,D145
+C35755,Sliced poultry,D145
+C54945,Sliced ham,D145
+C21730,Nappies,D146
+C32126,Baby food,D146
+C37531,Baby care,D146
+C27242,Indian and Middle Eastern food,D148
+C27603,Canned vegetables,D148
+C29625,Pasta sauces,D148
+C34396,Canned fish,D148
+C42333,Canned meat,D148
+C55798,Soups,D148
+C57515,Mexican food,D148
+C74949,Ketchup and mustard,D148
+C84511,Asian food,D148
+C42033,Bacon,D150
+C70190,Ready-cooked meat,D150
+C71961,Liver pate,D150
+C92516,Sausages,D150
+C98080,Meatballs,D150
+C31268,Chilled sauces and dressings,D157
+C32093,Chilled ready meals,D157
+C45595,Chilled pies and quiches,D157
+C83709,Salads,D157
+C21087,Chicken,D163
+C29245,Beef,D163
+C58656,Other poultry,D163
+C63692,Minced meat,D163
+C64897,Pork,D163
+C67552,Lamb,D163
+C73165,Marinated and barbecue meat,D163
+C20911,Disposable tableware,D166
+C22063,Cookware,D166
+C61357,Cutlery and kitchen utensils,D166
+C69481,Gluten-free products,D170
+C20316,Pasta,D179
+C24799,Crispbread,D179
+C25512,Biscuits,D179
+C36555,Dried fruit,D179
+C59491,Rice,D179
+C62318,Dried legumes,D179
+C68715,Grains and couscous,D179
+C71272,Cooking oil and vinegar,D179
+C76270,Noodles,D179
+C28093,Shellfish,D182
+C30414,Smoked and cured fish,D182
+C51904,Fresh fish counter,D182
+C41195,Frozen bakery,D186
+C43913,Frozen potato products,D186
+C49731,Frozen berries and fruit,D186
+C50586,Frozen ready meals,D186
+C57445,Frozen fish and seafood,D186
+C80177,Ice cream,D186
+C92539,Frozen desserts,D186
+C96798,Frozen vegetables,D186
+C97570,Frozen pizza,D186
+C99709,Frozen meat and poultry,D186
+C56579,Dog food,D187
+C68279,Pet accessories and litter,D187
+C71043,Cat food,D187
+C44867,Deli counter meats,D188
+C58625,Deli counter salads,D188
+C28916,Kitchen paper,D190
+C30563,Bin and freezer bags,D190
+C33929,Dishwashing liquid,D190
+C35387,Foil and cling film,D190
+C41442,Bathroom cleaners,D190
+C43865,Toilet paper,D190
+C47970,Fabric softener,D190
+C59884,All-purpose cleaners,D190
+C66059,Batteries and light bulbs,D190
+C78226,Dishwasher tablets,D190
+C88987,Laundry detergent,D190
+C74061,Soft bread,D192
+C74829,Rye and wholegrain bread,D192
+C81598,Buns and pastries,D192
+C87623,Baguettes and rolls,D192
+C95475,Tortillas and flatbread,D192
+C21014,Herbs and sprouts,D196
+C36819,Potatoes,D196
+C42068,Tomatoes and cucumbers,D196
+C49131,Citrus,D196
+C62194,Berries,D196
+C64948,Exotic fruit,D196
+C66588,Stone fruit,D196
+C72739,Lettuce and salad greens,D196
+C86667,Apples and pears,D196
+C93645,Onions and garlic,D196
+C94734,Bananas,D196
+C98987,Cabbage and other vegetables,D196
+C99790,Root vegetables,D196
+C37387,Seasonal confectionery,D199
+C58751,Pastilles,D199
+C62709,Bagged sweets,D199
+C66413,Chocolate bars,D199
+C71505,Chewing gum,D199
+C73616,Pick-and-mix,D199
+C83102,Boxed chocolates,D199

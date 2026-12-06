@@ -1,0 +1,35 @@
+map_dept_no,label,centre_x_px,centre_y_px
+1,Dry foods,60,80
+2,Other staple commodities,270,80
+3,Seasoning,130,230
+4,Baking,340,80
+5,"Foods, salads, and chilled sauce",130,80
+6,Gluten free,200,80
+7,Breakfast,410,80
+8,Customer service,480,80
+9,Processed meat,550,80
+10,Manual deli,620,80
+11,Health and beauty,690,80
+12,Pets,760,80
+13,Confectionery,60,230
+14,Seasonal products,200,230
+15,Cheese and platter,340,230
+16,Bread,270,230
+17,Cuisine,410,230
+18,Bottle return,480,230
+19,Fresh meat and poultry,550,230
+20,Cold drinks,690,230
+21,Frozen,760,230
+22,Snacks,60,380
+23,"Cans, soups, sauce, and world food",130,380
+24,Household chemicals,620,230
+25,Fruits and vegetables,200,380
+26,Hot beverages,270,380
+27,Cold cuts,340,380
+28,Promotions,410,380
+29,Fish,480,380
+30,Dairy,550,380
+31,Checkouts,620,380
+32,Flowers and flower accessories,690,380
+33,For babies and children,760,380
+0,Entrance,30,540

@@ -1,0 +1,181 @@
+study_id,citation_label,pub_year,pub_type,outlet_label,outlet_field,search_route,analysis_level,dataset_label,n_samples_reported
+S001,Author_011 & Author_181 (2007),2007,journal article,Journal_12,management,electronic database search,business unit,DS_593,1
+S002,Author_145 (2003),2003,journal article,Journal_03,marketing,issue-by-issue search,business unit,DS_459,2
+S003,Author_208 & Author_069 (1996),1996,journal article,Journal_04,marketing,electronic database search,firm,DS_371,1
+S004,Author_154 & Author_171 (2007),2007,journal article,Journal_11,management,electronic database search,firm,DS_564,1
+S005,Author_024 & Author_024 (2008),2008,conference paper,Proceedings_01,marketing,listserv request,firm,DS_164,1
+S006,Author_135 & Author_216 (1998),1998,journal article,Journal_11,management,issue-by-issue search,business unit,DS_929,1
+S007,Author_173 (2006),2006,working paper,WorkingPaper_03,management,listserv request,firm,DS_315,1
+S008,Author_106 & Author_161 (2004),2004,journal article,Journal_09,management,electronic database search,firm,DS_186,1
+S009,Author_025 (2007),2007,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_343,1
+S010,Author_018 & Author_154 (1999),1999,journal article,Journal_04,marketing,electronic database search,firm,DS_668,1
+S011,Author_027 & Author_235 (2007),2007,journal article,Journal_11,management,issue-by-issue search,firm,DS_168,1
+S012,Author_068 & Author_112 (2002),2002,journal article,Journal_15,international business,electronic database search,firm,DS_584,1
+S013,Author_099 & Author_263 (2008),2008,journal article,Journal_19,management,reference lists of earlier reviews,product,DS_271,1
+S014,Author_249 & Author_344 (2007),2007,journal article,Journal_14,management,electronic database search,firm,DS_971,1
+S015,Author_058 et al. (2005),2005,journal article,Journal_04,marketing,electronic database search,firm,DS_277,1
+S016,Author_254 (1999),1999,journal article,Journal_08,marketing,electronic database search,firm,DS_956,1
+S017,Author_169 et al. (2007),2007,journal article,Journal_17,marketing,reference lists of earlier reviews,firm,DS_648,1
+S018,Author_151 & Author_295 (1991),1991,journal article,Journal_24,international business,reference lists of earlier reviews,firm,DS_178,1
+S019,Author_321 & Author_352 (2003),2003,journal article,Journal_24,international business,reference lists of earlier reviews,firm,DS_146,1
+S020,Author_333 et al. (1993),1993,journal article,Journal_10,management,issue-by-issue search,firm,DS_975,1
+S021,Author_315 (2009),2009,journal article,Journal_21,management,reference lists of earlier reviews,firm,DS_844,1
+S022,Author_353 & Author_270 (2006),2006,working paper,WorkingPaper_02,management,listserv request,firm,DS_104,1
+S023,Author_113 & Author_034 (2009),2009,journal article,Journal_24,international business,reference lists of earlier reviews,product,DS_158,1
+S024,Author_062 et al. (2005),2005,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_783,1
+S025,Author_172 & Author_374 (2009),2009,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_107,1
+S026,Author_292 & Author_102 (2006),2006,journal article,Journal_17,marketing,reference lists of earlier reviews,firm,DS_261,1
+S027,Author_182 (2008),2008,journal article,Journal_25,international business,reference lists of earlier reviews,firm,DS_629,1
+S028,Author_003 (2007),2007,journal article,Journal_08,marketing,electronic database search,firm,DS_728,1
+S029,Author_216 & Author_375 (2000),2000,journal article,Journal_11,management,electronic database search,firm,DS_863,1
+S030,Author_232 (1986),1986,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_133,1
+S031,Author_161 & Author_278 (2008),2008,journal article,Journal_01,marketing,electronic database search,firm,DS_192,1
+S032,Author_087 & Author_361 (2002),2002,journal article,Journal_05,marketing,electronic database search,business unit,DS_283,1
+S033,Author_042 & Author_220 (2006),2006,journal article,Journal_12,management,electronic database search,firm,DS_368,1
+S034,Author_331 et al. (2006),2006,journal article,Journal_10,management,electronic database search,firm,DS_346,1
+S035,Author_361 et al. (2003),2003,journal article,Journal_01,marketing,issue-by-issue search,firm,DS_746,1
+S036,Author_338 (2008),2008,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_102,1
+S037,Author_022 (2005),2005,journal article,Journal_04,marketing,electronic database search,product,DS_898,1
+S038,Author_070 & Author_227 (2005),2005,journal article,Journal_04,marketing,electronic database search,firm,DS_388,1
+S039,Author_300 & Author_215 (2006),2006,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_378,1
+S040,Author_256 (2005),2005,journal article,Journal_20,management,reference lists of earlier reviews,firm,DS_608,1
+S041,Author_061 et al. (2007),2007,journal article,Journal_02,marketing,electronic database search,firm,DS_894,1
+S042,Author_394 & Author_313 (1992),1992,journal article,Journal_23,international business,reference lists of earlier reviews,firm,DS_545,1
+S043,Author_328 et al. (2002),2002,journal article,Journal_07,marketing,issue-by-issue search,firm,DS_905,1
+S044,Author_262 & Author_200 (2000),2000,journal article,Journal_01,marketing,electronic database search,firm,DS_327,1
+S045,Author_168 & Author_367 (2000),2000,journal article,Journal_10,management,issue-by-issue search,firm,DS_814,1
+S046,Author_361 (2003),2003,journal article,Journal_04,marketing,issue-by-issue search,firm,DS_560,1
+S047,Author_020 (2005),2005,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_122,1
+S048,Author_231 et al. (1998),1998,journal article,Journal_09,management,electronic database search,business unit,DS_395,1
+S049,Author_326 & Author_302 (2009),2009,journal article,Journal_03,marketing,electronic database search,firm,DS_525,1
+S050,Author_130 et al. (2006),2006,journal article,Journal_10,management,electronic database search,firm,DS_984,1
+S051,Author_097 (2009),2009,journal article,Journal_03,marketing,electronic database search,firm,DS_886,1
+S052,Author_018 (2005),2005,journal article,Journal_04,marketing,electronic database search,firm,DS_124,1
+S053,Author_129 et al. (2005),2005,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_621,1
+S054,Author_306 (2008),2008,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_162,1
+S055,Author_318 (2003),2003,journal article,Journal_10,management,electronic database search,firm,DS_653,1
+S056,Author_345 et al. (2009),2009,journal article,Journal_13,management,electronic database search,firm,DS_696,1
+S057,Author_255 et al. (2007),2007,journal article,Journal_15,international business,electronic database search,firm,DS_239,1
+S058,Author_362 & Author_371 (2001),2001,journal article,Journal_11,management,electronic database search,firm,DS_738,1
+S059,Author_398 et al. (1987),1987,journal article,Journal_04,marketing,electronic database search,firm,DS_634,1
+S060,Author_142 & Author_209 (2007),2007,journal article,Journal_15,international business,electronic database search,firm,DS_902,1
+S061,Author_107 (1997),1997,journal article,Journal_23,international business,reference lists of earlier reviews,firm,DS_624,1
+S062,Author_293 et al. (2006),2006,journal article,Journal_13,management,electronic database search,firm,DS_748,1
+S063,Author_092 & Author_147 (1986),1986,journal article,Journal_12,management,electronic database search,firm,DS_207,1
+S064,Author_043 et al. (2009),2009,journal article,Journal_21,management,reference lists of earlier reviews,firm,DS_105,2
+S065,Author_233 et al. (2009),2009,journal article,Journal_03,marketing,issue-by-issue search,firm,DS_803,1
+S066,Author_178 (2008),2008,journal article,Journal_13,management,issue-by-issue search,firm,DS_337,1
+S067,Author_055 et al. (1996),1996,journal article,Journal_23,international business,reference lists of earlier reviews,firm,DS_196,1
+S068,Author_210 & Author_277 (2007),2007,journal article,Journal_12,management,electronic database search,firm,DS_724,1
+S069,Author_387 & Author_041 (2009),2009,journal article,Journal_08,marketing,electronic database search,firm,DS_797,1
+S070,Author_327 et al. (2009),2009,journal article,Journal_14,management,electronic database search,firm,DS_163,1
+S071,Author_057 & Author_118 (1999),1999,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_213,1
+S072,Author_357 & Author_012 (1989),1989,journal article,Journal_01,marketing,electronic database search,firm,DS_250,1
+S073,Author_158 et al. (1997),1997,journal article,Journal_09,management,issue-by-issue search,business unit,DS_940,1
+S074,Author_278 & Author_032 (2008),2008,journal article,Journal_20,management,reference lists of earlier reviews,product,DS_566,1
+S075,Author_167 et al. (2008),2008,journal article,Journal_10,management,electronic database search,firm,DS_117,1
+S076,Author_035 (2001),2001,journal article,Journal_13,management,electronic database search,firm,DS_679,1
+S077,Author_044 (2009),2009,journal article,Journal_11,management,electronic database search,firm,DS_917,1
+S078,Author_254 & Author_086 (2004),2004,journal article,Journal_22,international business,reference lists of earlier reviews,firm,DS_584,1
+S079,Author_296 (2003),2003,journal article,Journal_21,management,reference lists of earlier reviews,firm,DS_346,1
+S080,Author_364 & Author_032 (2010),2010,working paper,WorkingPaper_01,marketing,listserv request,business unit,DS_200,1
+S081,Author_335 (1986),1986,journal article,Journal_01,marketing,electronic database search,firm,DS_299,1
+S082,Author_004 & Author_138 (2007),2007,journal article,Journal_04,marketing,electronic database search,firm,DS_969,1
+S083,Author_068 (1998),1998,journal article,Journal_05,marketing,issue-by-issue search,firm,DS_402,1
+S084,Author_313 (2007),2007,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_520,1
+S085,Author_026 (2000),2000,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_180,1
+S086,Author_271 et al. (2008),2008,journal article,Journal_02,marketing,electronic database search,business unit,DS_927,1
+S087,Author_238 et al. (2005),2005,journal article,Journal_04,marketing,electronic database search,firm,DS_756,1
+S088,Author_134 (2008),2008,journal article,Journal_04,marketing,electronic database search,firm,DS_347,2
+S089,Author_175 et al. (2005),2005,journal article,Journal_09,management,electronic database search,firm,DS_997,1
+S090,Author_083 & Author_325 (2007),2007,journal article,Journal_02,marketing,electronic database search,business unit,DS_573,1
+S091,Author_314 et al. (2009),2009,journal article,Journal_07,marketing,electronic database search,firm,DS_506,1
+S092,Author_218 (2007),2007,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_129,1
+S093,Author_160 & Author_391 (2009),2009,journal article,Journal_09,management,electronic database search,firm,DS_818,1
+S094,Author_184 et al. (2009),2009,journal article,Journal_10,management,electronic database search,firm,DS_300,1
+S095,Author_087 et al. (2009),2009,conference paper,Proceedings_05,international business,listserv request,firm,DS_290,1
+S096,Author_166 et al. (2004),2004,journal article,Journal_03,marketing,electronic database search,project,DS_705,1
+S097,Author_064 & Author_236 (2004),2004,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_144,1
+S098,Author_293 (2004),2004,journal article,Journal_03,marketing,electronic database search,firm,DS_404,1
+S099,Author_030 (2005),2005,journal article,Journal_23,international business,reference lists of earlier reviews,firm,DS_529,1
+S100,Author_052 (2009),2009,journal article,Journal_02,marketing,electronic database search,business unit,DS_455,1
+S101,Author_104 & Author_004 (2007),2007,journal article,Journal_06,marketing,issue-by-issue search,business unit,DS_643,1
+S102,Author_097 & Author_159 (2003),2003,journal article,Journal_09,management,electronic database search,firm,DS_977,1
+S103,Author_116 (2006),2006,journal article,Journal_10,management,electronic database search,firm,DS_963,1
+S104,Author_324 & Author_086 (2008),2008,journal article,Journal_15,international business,electronic database search,firm,DS_741,1
+S105,Author_232 (1991),1991,journal article,Journal_01,marketing,electronic database search,project,DS_263,1
+S106,Author_241 et al. (2000),2000,journal article,Journal_12,management,electronic database search,project,DS_282,1
+S107,Author_291 (2002),2002,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_690,1
+S108,Author_070 (2003),2003,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_841,1
+S109,Author_150 (2006),2006,journal article,Journal_15,international business,electronic database search,firm,DS_556,1
+S110,Author_108 et al. (2009),2009,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_423,1
+S111,Author_090 & Author_144 (2007),2007,journal article,Journal_11,management,issue-by-issue search,firm,DS_605,1
+S112,Author_350 & Author_068 (2009),2009,journal article,Journal_17,marketing,reference lists of earlier reviews,firm,DS_287,1
+S113,Author_276 (2004),2004,journal article,Journal_20,management,reference lists of earlier reviews,firm,DS_312,1
+S114,Author_366 (1988),1988,journal article,Journal_09,management,electronic database search,firm,DS_704,1
+S115,Author_129 (2004),2004,journal article,Journal_06,marketing,electronic database search,firm,DS_893,1
+S116,Author_016 (2001),2001,journal article,Journal_12,management,issue-by-issue search,firm,DS_496,1
+S117,Author_397 & Author_202 (2000),2000,journal article,Journal_06,marketing,electronic database search,firm,DS_933,1
+S118,Author_168 et al. (2009),2009,journal article,Journal_04,marketing,electronic database search,firm,DS_615,1
+S119,Author_349 & Author_256 (2010),2010,conference paper,Proceedings_02,marketing,listserv request,firm,DS_789,1
+S120,Author_020 et al. (1991),1991,journal article,Journal_03,marketing,issue-by-issue search,business unit,DS_142,1
+S121,Author_196 & Author_257 (2008),2008,journal article,Journal_10,management,electronic database search,business unit,DS_607,1
+S122,Author_006 et al. (2008),2008,journal article,Journal_16,marketing,reference lists of earlier reviews,project,DS_251,1
+S123,Author_182 & Author_036 (2002),2002,journal article,Journal_12,management,electronic database search,business unit,DS_161,1
+S124,Author_164 & Author_164 (2006),2006,conference paper,Proceedings_05,marketing,listserv request,firm,DS_535,1
+S125,Author_328 & Author_254 (2005),2005,journal article,Journal_05,marketing,electronic database search,firm,DS_465,1
+S126,Author_258 et al. (2001),2001,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_401,1
+S127,Author_333 (2002),2002,journal article,Journal_12,management,electronic database search,firm,DS_835,1
+S128,Author_041 et al. (2009),2009,journal article,Journal_18,marketing,reference lists of earlier reviews,business unit,DS_733,1
+S129,Author_163 & Author_334 (2007),2007,journal article,Journal_13,management,electronic database search,firm,DS_530,1
+S130,Author_197 (2008),2008,journal article,Journal_01,marketing,electronic database search,business unit,DS_518,1
+S131,Author_320 & Author_294 (2005),2005,journal article,Journal_15,international business,electronic database search,firm,DS_960,1
+S132,Author_353 (1986),1986,journal article,Journal_12,management,issue-by-issue search,firm,DS_578,2
+S133,Author_170 (2003),2003,journal article,Journal_04,marketing,electronic database search,firm,DS_637,1
+S134,Author_238 et al. (2008),2008,journal article,Journal_01,marketing,issue-by-issue search,firm,DS_507,1
+S135,Author_235 & Author_146 (2004),2004,journal article,Journal_08,marketing,electronic database search,firm,DS_875,1
+S136,Author_375 (2004),2004,journal article,Journal_14,management,electronic database search,business unit,DS_472,1
+S137,Author_393 (1993),1993,journal article,Journal_15,international business,electronic database search,firm,DS_178,1
+S138,Author_025 et al. (1995),1995,journal article,Journal_25,international business,reference lists of earlier reviews,firm,DS_206,1
+S139,Author_161 & Author_192 (2007),2007,journal article,Journal_17,marketing,reference lists of earlier reviews,firm,DS_754,1
+S140,Author_176 (1987),1987,journal article,Journal_06,marketing,issue-by-issue search,firm,DS_250,1
+S141,Author_396 et al. (1992),1992,journal article,Journal_13,management,electronic database search,firm,DS_952,1
+S142,Author_361 (2002),2002,journal article,Journal_05,marketing,electronic database search,firm,DS_392,1
+S143,Author_353 (1999),1999,journal article,Journal_20,management,reference lists of earlier reviews,firm,DS_486,1
+S144,Author_108 et al. (2003),2003,journal article,Journal_15,international business,electronic database search,firm,DS_165,1
+S145,Author_008 et al. (2009),2009,journal article,Journal_02,marketing,electronic database search,firm,DS_558,1
+S146,Author_065 et al. (2006),2006,journal article,Journal_07,marketing,electronic database search,firm,DS_885,1
+S147,Author_102 (2001),2001,journal article,Journal_22,international business,reference lists of earlier reviews,firm,DS_953,2
+S148,Author_355 (2008),2008,journal article,Journal_11,management,electronic database search,firm,DS_386,1
+S149,Author_217 et al. (2007),2007,journal article,Journal_01,marketing,electronic database search,firm,DS_134,1
+S150,Author_093 & Author_080 (2003),2003,journal article,Journal_21,management,reference lists of earlier reviews,business unit,DS_374,1
+S151,Author_145 et al. (2005),2005,journal article,Journal_01,marketing,electronic database search,firm,DS_852,1
+S152,Author_265 (2006),2006,journal article,Journal_15,international business,electronic database search,firm,DS_187,1
+S153,Author_275 (2000),2000,journal article,Journal_09,management,electronic database search,firm,DS_769,1
+S154,Author_395 & Author_301 (2008),2008,journal article,Journal_21,management,reference lists of earlier reviews,firm,DS_703,1
+S155,Author_265 et al. (1996),1996,journal article,Journal_14,management,electronic database search,business unit,DS_476,1
+S156,Author_348 & Author_331 (2009),2009,conference paper,Proceedings_04,international business,listserv request,firm,DS_369,1
+S157,Author_286 & Author_273 (2008),2008,journal article,Journal_12,management,issue-by-issue search,firm,DS_889,1
+S158,Author_071 & Author_068 (2008),2008,journal article,Journal_17,marketing,reference lists of earlier reviews,business unit,DS_613,1
+S159,Author_046 (2007),2007,journal article,Journal_15,international business,electronic database search,product,DS_720,1
+S160,Author_368 et al. (1996),1996,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_989,1
+S161,Author_092 & Author_245 (1993),1993,journal article,Journal_11,management,electronic database search,firm,DS_579,1
+S162,Author_104 & Author_029 (2002),2002,journal article,Journal_16,marketing,reference lists of earlier reviews,firm,DS_232,1
+S163,Author_015 & Author_032 (2001),2001,journal article,Journal_16,marketing,reference lists of earlier reviews,business unit,DS_677,1
+S164,Author_023 & Author_340 (2006),2006,journal article,Journal_01,marketing,electronic database search,firm,DS_987,1
+S165,Author_020 (1998),1998,journal article,Journal_05,marketing,electronic database search,firm,DS_470,1
+S166,Author_218 & Author_168 (2006),2006,journal article,Journal_15,international business,electronic database search,product,DS_442,1
+S167,Author_281 & Author_304 (2004),2004,journal article,Journal_05,marketing,electronic database search,firm,DS_522,1
+S168,Author_198 (1997),1997,journal article,Journal_10,management,electronic database search,firm,DS_349,1
+S169,Author_088 & Author_217 (1989),1989,journal article,Journal_15,international business,electronic database search,firm,DS_887,1
+S170,Author_236 (2004),2004,journal article,Journal_09,management,electronic database search,firm,DS_963,1
+S171,Author_101 (2009),2009,journal article,Journal_18,marketing,reference lists of earlier reviews,firm,DS_495,1
+S172,Author_287 & Author_233 (2002),2002,journal article,Journal_08,marketing,issue-by-issue search,firm,DS_849,1
+S173,Author_352 et al. (2009),2009,journal article,Journal_03,marketing,electronic database search,firm,DS_922,1
+S174,Author_302 et al. (1993),1993,journal article,Journal_04,marketing,electronic database search,business unit,DS_914,1
+S175,Author_061 & Author_343 (2009),2009,journal article,Journal_12,management,electronic database search,firm,DS_288,1
+S176,Author_093 (1999),1999,journal article,Journal_19,management,reference lists of earlier reviews,firm,DS_333,1
+S177,Author_381 & Author_047 (2007),2007,journal article,Journal_10,management,electronic database search,business unit,DS_804,1
+S178,Author_140 et al. (2004),2004,journal article,Journal_03,marketing,issue-by-issue search,business unit,DS_587,2
+S179,Author_300 & Author_323 (2008),2008,journal article,Journal_11,management,electronic database search,firm,DS_928,1
+S180,Author_139 et al. (1995),1995,journal article,Journal_23,international business,reference lists of earlier reviews,firm,DS_375,1
