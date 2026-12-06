@@ -1,0 +1,81 @@
+instrument,question_id,code,label
+questionnaire,pl,1,definitely would buy
+questionnaire,pl,2,probably would buy
+questionnaire,pl,3,might or might not buy
+questionnaire,pl,4,probably would not buy
+questionnaire,pl,5,definitely would not buy
+questionnaire,like,1,like it extremely
+questionnaire,like,2,like it very much
+questionnaire,like,3,like it somewhat
+questionnaire,like,4,like it a little
+questionnaire,like,5,do not like it
+questionnaire,uniq,1,extremely unique
+questionnaire,uniq,2,very unique
+questionnaire,uniq,3,somewhat unique
+questionnaire,uniq,4,slightly unique
+questionnaire,uniq,5,not at all unique
+questionnaire,att,1,strongly agree
+questionnaire,att,2,somewhat agree
+questionnaire,att,3,neither agree nor disagree
+questionnaire,att,4,somewhat disagree
+questionnaire,att,5,strongly disagree
+questionnaire,freq,1,multiple times per week
+questionnaire,freq,2,once a week
+questionnaire,freq,3,2-3 times per month
+questionnaire,freq,4,once a month
+questionnaire,freq,5,once every 2-3 months
+questionnaire,freq,6,once every 4-6 months
+questionnaire,freq,7,once every 6-11 months
+questionnaire,freq,8,once a year
+questionnaire,freq,9,less than once a year
+llm_prompt,pl,1,definitely would buy
+llm_prompt,pl,2,probably would buy
+llm_prompt,pl,3,might or might not buy
+llm_prompt,pl,4,probably would not buy
+llm_prompt,pl,5,definitely would not buy
+llm_prompt,like,1,like it extremely
+llm_prompt,like,2,like it very much
+llm_prompt,like,3,like it somewhat
+llm_prompt,like,4,like it a little
+llm_prompt,like,5,do not like it
+llm_prompt,uniq,1,extremely unique
+llm_prompt,uniq,2,very unique
+llm_prompt,uniq,3,somewhat unique
+llm_prompt,uniq,4,slightly unique
+llm_prompt,uniq,5,not at all unique
+llm_prompt,att,1,strongly agree
+llm_prompt,att,2,somewhat agree
+llm_prompt,att,3,neither agree nor disagree
+llm_prompt,att,4,somewhat disagree
+llm_prompt,att,5,strongly disagree
+llm_prompt,freq,1,once every 6-11 months
+llm_prompt,freq,2,less than once a year
+llm_prompt,freq,3,once every 2-3 months
+llm_prompt,freq,4,once a year
+llm_prompt,freq,5,multiple times per week
+llm_prompt,freq,6,once every 4-6 months
+llm_prompt,freq,7,2-3 times per month
+llm_prompt,freq,8,once a month
+llm_prompt,freq,9,once a week
+questionnaire,petfood_role,1,main pet-food shopper
+questionnaire,petfood_role,2,shares pet-food shopping
+questionnaire,petfood_role,3,not involved in pet-food shopping
+questionnaire,concept_interest,1,very likely to buy
+questionnaire,concept_interest,2,somewhat likely
+questionnaire,concept_interest,3,not sure
+questionnaire,concept_interest,4,somewhat unlikely
+questionnaire,concept_interest,5,very unlikely
+questionnaire,education,1,less than high school
+questionnaire,education,2,high school graduate
+questionnaire,education,3,some college or associate degree
+questionnaire,education,4,bachelor's degree
+questionnaire,education,5,graduate degree
+questionnaire,income_bracket,1,<15k USD
+questionnaire,income_bracket,2,15-24.9k USD
+questionnaire,income_bracket,3,25-34.9k USD
+questionnaire,income_bracket,4,35-49.9k USD
+questionnaire,income_bracket,5,50-74.9k USD
+questionnaire,income_bracket,6,75-99.9k USD
+questionnaire,income_bracket,7,100-129.9k USD
+questionnaire,income_bracket,8,130-199.9k USD
+questionnaire,income_bracket,9,200k+ USD

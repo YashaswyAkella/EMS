@@ -1,0 +1,20 @@
+task_code,task_label,marketing_area,output_modality,ai_task_type,manual_minutes_benchmark
+T01,Draft advertising copy variants,Promotion,text,feeling,90
+T02,Generate images for campaigns,Promotion,image,feeling,240
+T03,Draft social media posts,Promotion,text,feeling,45
+T04,Write product descriptions,Product,text,mechanical,30
+T05,Summarise customer reviews,Marketing research,text,mechanical,60
+T06,Draft personalised e-mail offers,Promotion,text,thinking,25
+T07,Draft sales proposals and call scripts,Sales,text,thinking,180
+T08,Act as a practice counterpart in sales training,Sales,text,feeling,60
+T09,Draft first replies to customer complaints,Customer service,text,feeling,20
+T10,Summarise recurring complaint themes,Customer service,text,thinking,120
+T11,Answer customer questions with store- or account-specific facts,Customer service,text,mechanical,3
+T12,Generate synthetic survey respondents,Marketing research,text,thinking,300
+T13,Generate new product ideas,Product,text,thinking,240
+T14,Summarise qualitative interview transcripts,Marketing research,text,mechanical,180
+T15,Draft or critique marketing plans and positioning statements,"Segmentation, targeting and positioning",text,thinking,600
+T16,Write or improve analytics code,Marketing operations,code,mechanical,240
+T17,Draft regulatory or investor disclosure text,Compliance and reporting,text,thinking,900
+T18,Translate and localise marketing content,Promotion,text,mechanical,60
+T19,Draft product label and packaging claims,Product,text,thinking,120

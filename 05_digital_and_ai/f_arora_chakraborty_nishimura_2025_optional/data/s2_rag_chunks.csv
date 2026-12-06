@@ -1,0 +1,171 @@
+chunk_id,transcript_id,chunk_no,topic_code,n_tokens,snippet
+K0001,T01,1,claim_natural,355,[synthetic excerpt] T01 pet owner on claim natural
+K0002,T01,2,claim_never_frozen,143,[synthetic excerpt] T01 pet owner on claim never frozen
+K0003,T01,3,feeding_routine,328,[synthetic excerpt] T01 pet owner on feeding routine
+K0004,T01,4,price_value,326,[synthetic excerpt] T01 pet owner on price value
+K0005,T01,5,ingredient_trust,309,[synthetic excerpt] T01 pet owner on ingredient trust
+K0006,T01,6,feeding_routine,185,[synthetic excerpt] T01 pet owner on feeding routine
+K0007,T01,7,fresh_vs_frozen,162,[synthetic excerpt] T01 pet owner on fresh vs frozen
+K0008,T01,8,feeding_routine,182,[synthetic excerpt] T01 pet owner on feeding routine
+K0009,T01,9,pet_relationship,296,[synthetic excerpt] T01 pet owner on pet relationship
+K0010,T02,1,feeding_routine,285,[synthetic excerpt] T02 pet owner on feeding routine
+K0011,T02,2,storage_handling,173,[synthetic excerpt] T02 pet owner on storage handling
+K0012,T02,3,vet_trust,188,[synthetic excerpt] T02 pet owner on vet trust
+K0013,T02,4,feeding_routine,251,[synthetic excerpt] T02 pet owner on feeding routine
+K0014,T02,5,claim_fresh,195,[synthetic excerpt] T02 pet owner on claim fresh
+K0015,T02,6,premium_motives,150,[synthetic excerpt] T02 pet owner on premium motives
+K0016,T02,7,claim_natural,281,[synthetic excerpt] T02 pet owner on claim natural
+K0017,T02,8,claim_fresh,174,[synthetic excerpt] T02 pet owner on claim fresh
+K0018,T02,9,storage_handling,258,[synthetic excerpt] T02 pet owner on storage handling
+K0019,T02,10,storage_handling,232,[synthetic excerpt] T02 pet owner on storage handling
+K0020,T02,11,claim_never_frozen,272,[synthetic excerpt] T02 pet owner on claim never frozen
+K0021,T03,1,premium_motives,300,[synthetic excerpt] T03 pet owner on premium motives
+K0022,T03,2,premium_motives,167,[synthetic excerpt] T03 pet owner on premium motives
+K0023,T03,3,premium_motives,323,[synthetic excerpt] T03 pet owner on premium motives
+K0024,T03,4,price_value,310,[synthetic excerpt] T03 pet owner on price value
+K0025,T03,5,claim_never_frozen,217,[synthetic excerpt] T03 pet owner on claim never frozen
+K0026,T03,6,feeding_routine,143,[synthetic excerpt] T03 pet owner on feeding routine
+K0027,T03,7,claim_human_grade,225,[synthetic excerpt] T03 pet owner on claim human grade
+K0028,T03,8,premium_motives,258,[synthetic excerpt] T03 pet owner on premium motives
+K0029,T03,9,feeding_routine,154,[synthetic excerpt] T03 pet owner on feeding routine
+K0030,T03,10,vet_trust,220,[synthetic excerpt] T03 pet owner on vet trust
+K0031,T03,11,fresh_vs_frozen,290,[synthetic excerpt] T03 pet owner on fresh vs frozen
+K0032,T04,1,claim_human_grade,244,[synthetic excerpt] T04 pet owner on claim human grade
+K0033,T04,2,ingredient_trust,238,[synthetic excerpt] T04 pet owner on ingredient trust
+K0034,T04,3,storage_handling,365,[synthetic excerpt] T04 pet owner on storage handling
+K0035,T04,4,claim_never_frozen,371,[synthetic excerpt] T04 pet owner on claim never frozen
+K0036,T04,5,feeding_routine,265,[synthetic excerpt] T04 pet owner on feeding routine
+K0037,T04,6,storage_handling,327,[synthetic excerpt] T04 pet owner on storage handling
+K0038,T04,7,vet_trust,280,[synthetic excerpt] T04 pet owner on vet trust
+K0039,T04,8,ingredient_trust,312,[synthetic excerpt] T04 pet owner on ingredient trust
+K0040,T04,9,price_value,356,[synthetic excerpt] T04 pet owner on price value
+K0041,T05,1,fresh_vs_frozen,281,[synthetic excerpt] T05 pet owner on fresh vs frozen
+K0042,T05,2,price_value,314,[synthetic excerpt] T05 pet owner on price value
+K0043,T05,3,storage_handling,273,[synthetic excerpt] T05 pet owner on storage handling
+K0044,T05,4,fresh_vs_frozen,172,[synthetic excerpt] T05 pet owner on fresh vs frozen
+K0045,T05,5,claim_never_frozen,231,[synthetic excerpt] T05 pet owner on claim never frozen
+K0046,T05,6,claim_human_grade,146,[synthetic excerpt] T05 pet owner on claim human grade
+K0047,T05,7,price_value,200,[synthetic excerpt] T05 pet owner on price value
+K0048,T05,8,ingredient_trust,348,[synthetic excerpt] T05 pet owner on ingredient trust
+K0049,T06,1,feeding_routine,275,[synthetic excerpt] T06 pet owner on feeding routine
+K0050,T06,2,fresh_vs_frozen,270,[synthetic excerpt] T06 pet owner on fresh vs frozen
+K0051,T06,3,feeding_routine,372,[synthetic excerpt] T06 pet owner on feeding routine
+K0052,T06,4,price_value,249,[synthetic excerpt] T06 pet owner on price value
+K0053,T06,5,feeding_routine,285,[synthetic excerpt] T06 pet owner on feeding routine
+K0054,T06,6,pet_relationship,230,[synthetic excerpt] T06 pet owner on pet relationship
+K0055,T06,7,price_value,223,[synthetic excerpt] T06 pet owner on price value
+K0056,T06,8,fresh_vs_frozen,256,[synthetic excerpt] T06 pet owner on fresh vs frozen
+K0057,T06,9,pet_relationship,347,[synthetic excerpt] T06 pet owner on pet relationship
+K0058,T06,10,feeding_routine,145,[synthetic excerpt] T06 pet owner on feeding routine
+K0059,T06,11,claim_human_grade,369,[synthetic excerpt] T06 pet owner on claim human grade
+K0060,T07,1,fresh_vs_frozen,274,[synthetic excerpt] T07 pet owner on fresh vs frozen
+K0061,T07,2,pet_relationship,296,[synthetic excerpt] T07 pet owner on pet relationship
+K0062,T07,3,pet_relationship,196,[synthetic excerpt] T07 pet owner on pet relationship
+K0063,T07,4,pet_relationship,335,[synthetic excerpt] T07 pet owner on pet relationship
+K0064,T07,5,storage_handling,275,[synthetic excerpt] T07 pet owner on storage handling
+K0065,T07,6,feeding_routine,293,[synthetic excerpt] T07 pet owner on feeding routine
+K0066,T07,7,pet_relationship,150,[synthetic excerpt] T07 pet owner on pet relationship
+K0067,T07,8,claim_human_grade,254,[synthetic excerpt] T07 pet owner on claim human grade
+K0068,T07,9,claim_human_grade,359,[synthetic excerpt] T07 pet owner on claim human grade
+K0069,T07,10,storage_handling,187,[synthetic excerpt] T07 pet owner on storage handling
+K0070,T07,11,vet_trust,207,[synthetic excerpt] T07 pet owner on vet trust
+K0071,T08,1,premium_motives,294,[synthetic excerpt] T08 pet owner on premium motives
+K0072,T08,2,pet_relationship,177,[synthetic excerpt] T08 pet owner on pet relationship
+K0073,T08,3,price_value,377,[synthetic excerpt] T08 pet owner on price value
+K0074,T08,4,pet_relationship,346,[synthetic excerpt] T08 pet owner on pet relationship
+K0075,T08,5,storage_handling,349,[synthetic excerpt] T08 pet owner on storage handling
+K0076,T08,6,price_value,155,[synthetic excerpt] T08 pet owner on price value
+K0077,T08,7,price_value,268,[synthetic excerpt] T08 pet owner on price value
+K0078,T08,8,storage_handling,231,[synthetic excerpt] T08 pet owner on storage handling
+K0079,T08,9,claim_never_frozen,174,[synthetic excerpt] T08 pet owner on claim never frozen
+K0080,T08,10,feeding_routine,157,[synthetic excerpt] T08 pet owner on feeding routine
+K0081,T09,1,feeding_routine,376,[synthetic excerpt] T09 pet owner on feeding routine
+K0082,T09,2,fresh_vs_frozen,141,[synthetic excerpt] T09 pet owner on fresh vs frozen
+K0083,T09,3,claim_never_frozen,379,[synthetic excerpt] T09 pet owner on claim never frozen
+K0084,T09,4,vet_trust,167,[synthetic excerpt] T09 pet owner on vet trust
+K0085,T09,5,claim_human_grade,262,[synthetic excerpt] T09 pet owner on claim human grade
+K0086,T09,6,claim_fresh,198,[synthetic excerpt] T09 pet owner on claim fresh
+K0087,T09,7,storage_handling,256,[synthetic excerpt] T09 pet owner on storage handling
+K0088,T09,8,storage_handling,363,[synthetic excerpt] T09 pet owner on storage handling
+K0089,T10,1,ingredient_trust,283,[synthetic excerpt] T10 pet owner on ingredient trust
+K0090,T10,2,feeding_routine,373,[synthetic excerpt] T10 pet owner on feeding routine
+K0091,T10,3,price_value,158,[synthetic excerpt] T10 pet owner on price value
+K0092,T10,4,feeding_routine,309,[synthetic excerpt] T10 pet owner on feeding routine
+K0093,T10,5,ingredient_trust,249,[synthetic excerpt] T10 pet owner on ingredient trust
+K0094,T10,6,claim_natural,276,[synthetic excerpt] T10 pet owner on claim natural
+K0095,T10,7,storage_handling,266,[synthetic excerpt] T10 pet owner on storage handling
+K0096,T10,8,pet_relationship,313,[synthetic excerpt] T10 pet owner on pet relationship
+K0097,T10,9,fresh_vs_frozen,320,[synthetic excerpt] T10 pet owner on fresh vs frozen
+K0098,T10,10,premium_motives,201,[synthetic excerpt] T10 pet owner on premium motives
+K0099,T10,11,vet_trust,149,[synthetic excerpt] T10 pet owner on vet trust
+K0100,T10,12,price_value,273,[synthetic excerpt] T10 pet owner on price value
+K0101,T11,1,fresh_vs_frozen,315,[synthetic excerpt] T11 pet owner on fresh vs frozen
+K0102,T11,2,claim_never_frozen,213,[synthetic excerpt] T11 pet owner on claim never frozen
+K0103,T11,3,premium_motives,318,[synthetic excerpt] T11 pet owner on premium motives
+K0104,T11,4,storage_handling,174,[synthetic excerpt] T11 pet owner on storage handling
+K0105,T11,5,pet_relationship,359,[synthetic excerpt] T11 pet owner on pet relationship
+K0106,T11,6,pet_relationship,272,[synthetic excerpt] T11 pet owner on pet relationship
+K0107,T11,7,claim_human_grade,213,[synthetic excerpt] T11 pet owner on claim human grade
+K0108,T11,8,price_value,304,[synthetic excerpt] T11 pet owner on price value
+K0109,T11,9,claim_fresh,365,[synthetic excerpt] T11 pet owner on claim fresh
+K0110,T11,10,feeding_routine,324,[synthetic excerpt] T11 pet owner on feeding routine
+K0111,T11,11,storage_handling,232,[synthetic excerpt] T11 pet owner on storage handling
+K0112,T11,12,storage_handling,172,[synthetic excerpt] T11 pet owner on storage handling
+K0113,T12,1,feeding_routine,236,[synthetic excerpt] T12 pet owner on feeding routine
+K0114,T12,2,premium_motives,204,[synthetic excerpt] T12 pet owner on premium motives
+K0115,T12,3,claim_natural,371,[synthetic excerpt] T12 pet owner on claim natural
+K0116,T12,4,claim_never_frozen,184,[synthetic excerpt] T12 pet owner on claim never frozen
+K0117,T12,5,fresh_vs_frozen,156,[synthetic excerpt] T12 pet owner on fresh vs frozen
+K0118,T12,6,claim_human_grade,215,[synthetic excerpt] T12 pet owner on claim human grade
+K0119,T12,7,price_value,185,[synthetic excerpt] T12 pet owner on price value
+K0120,T12,8,pet_relationship,247,[synthetic excerpt] T12 pet owner on pet relationship
+K0121,T12,9,premium_motives,152,[synthetic excerpt] T12 pet owner on premium motives
+K0122,T12,10,pet_relationship,331,[synthetic excerpt] T12 pet owner on pet relationship
+K0123,T12,11,claim_fresh,209,[synthetic excerpt] T12 pet owner on claim fresh
+K0124,T12,12,pet_relationship,253,[synthetic excerpt] T12 pet owner on pet relationship
+K0125,T13,1,claim_fresh,315,[synthetic excerpt] T13 pet owner on claim fresh
+K0126,T13,2,pet_relationship,336,[synthetic excerpt] T13 pet owner on pet relationship
+K0127,T13,3,claim_human_grade,228,[synthetic excerpt] T13 pet owner on claim human grade
+K0128,T13,4,pet_relationship,338,[synthetic excerpt] T13 pet owner on pet relationship
+K0129,T13,5,ingredient_trust,344,[synthetic excerpt] T13 pet owner on ingredient trust
+K0130,T13,6,feeding_routine,167,[synthetic excerpt] T13 pet owner on feeding routine
+K0131,T13,7,claim_never_frozen,332,[synthetic excerpt] T13 pet owner on claim never frozen
+K0132,T13,8,claim_natural,232,[synthetic excerpt] T13 pet owner on claim natural
+K0133,T13,9,price_value,249,[synthetic excerpt] T13 pet owner on price value
+K0134,T13,10,premium_motives,154,[synthetic excerpt] T13 pet owner on premium motives
+K0135,T13,11,pet_relationship,330,[synthetic excerpt] T13 pet owner on pet relationship
+K0136,T13,12,storage_handling,140,[synthetic excerpt] T13 pet owner on storage handling
+K0137,T14,1,premium_motives,378,[synthetic excerpt] T14 pet owner on premium motives
+K0138,T14,2,feeding_routine,166,[synthetic excerpt] T14 pet owner on feeding routine
+K0139,T14,3,premium_motives,344,[synthetic excerpt] T14 pet owner on premium motives
+K0140,T14,4,storage_handling,277,[synthetic excerpt] T14 pet owner on storage handling
+K0141,T14,5,claim_never_frozen,350,[synthetic excerpt] T14 pet owner on claim never frozen
+K0142,T14,6,fresh_vs_frozen,280,[synthetic excerpt] T14 pet owner on fresh vs frozen
+K0143,T14,7,ingredient_trust,154,[synthetic excerpt] T14 pet owner on ingredient trust
+K0144,T14,8,price_value,250,[synthetic excerpt] T14 pet owner on price value
+K0145,T14,9,claim_human_grade,274,[synthetic excerpt] T14 pet owner on claim human grade
+K0146,T14,10,premium_motives,247,[synthetic excerpt] T14 pet owner on premium motives
+K0147,T14,11,claim_human_grade,289,[synthetic excerpt] T14 pet owner on claim human grade
+K0148,T15,1,claim_human_grade,198,[synthetic excerpt] T15 pet owner on claim human grade
+K0149,T15,2,claim_fresh,339,[synthetic excerpt] T15 pet owner on claim fresh
+K0150,T15,3,claim_never_frozen,275,[synthetic excerpt] T15 pet owner on claim never frozen
+K0151,T15,4,pet_relationship,221,[synthetic excerpt] T15 pet owner on pet relationship
+K0152,T15,5,claim_human_grade,169,[synthetic excerpt] T15 pet owner on claim human grade
+K0153,T15,6,price_value,207,[synthetic excerpt] T15 pet owner on price value
+K0154,T15,7,claim_never_frozen,376,[synthetic excerpt] T15 pet owner on claim never frozen
+K0155,T15,8,vet_trust,359,[synthetic excerpt] T15 pet owner on vet trust
+K0156,T15,9,vet_trust,208,[synthetic excerpt] T15 pet owner on vet trust
+K0157,T15,10,price_value,348,[synthetic excerpt] T15 pet owner on price value
+K0158,T15,11,vet_trust,190,[synthetic excerpt] T15 pet owner on vet trust
+K0159,T16,1,vet_trust,167,[synthetic excerpt] T16 pet owner on vet trust
+K0160,T16,2,claim_natural,348,[synthetic excerpt] T16 pet owner on claim natural
+K0161,T16,3,fresh_vs_frozen,360,[synthetic excerpt] T16 pet owner on fresh vs frozen
+K0162,T16,4,price_value,364,[synthetic excerpt] T16 pet owner on price value
+K0163,T16,5,vet_trust,335,[synthetic excerpt] T16 pet owner on vet trust
+K0164,T16,6,price_value,241,[synthetic excerpt] T16 pet owner on price value
+K0165,T16,7,storage_handling,325,[synthetic excerpt] T16 pet owner on storage handling
+K0166,T16,8,claim_never_frozen,185,[synthetic excerpt] T16 pet owner on claim never frozen
+K0167,T16,9,claim_fresh,328,[synthetic excerpt] T16 pet owner on claim fresh
+K0168,T16,10,feeding_routine,284,[synthetic excerpt] T16 pet owner on feeding routine
+K0169,T16,11,claim_human_grade,280,[synthetic excerpt] T16 pet owner on claim human grade
+K0170,T16,12,claim_never_frozen,263,[synthetic excerpt] T16 pet owner on claim never frozen

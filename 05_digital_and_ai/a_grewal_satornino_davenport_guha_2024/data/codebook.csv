@@ -1,0 +1,79 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+firm_survey.csv,response_id,Synthetic survey response identifier,,identifier/code,328,0,,,,,328 distinct (R0001 … R0328)
+firm_survey.csv,firm_id,Synthetic firm identifier (links to use_case_register.csv and creative_ab_tests.csv),,identifier/code,328,0,,,,,320 distinct (F0001 … F0320)
+firm_survey.csv,survey_date,Date the response was submitted,YYYY-MM-DD,date,328,0,,,,,2024-02-01 to 2024-04-30
+firm_survey.csv,response_status,Whether the questionnaire was completed,complete / partial,text,328,0,,,,,"2 distinct; most common: complete (320), partial (8)"
+firm_survey.csv,respondent_role,Job title of the respondent,,text,328,0,,,,,"6 distinct; most common: Chief Data Officer (124), Chief Data and Analytics Officer (65), Chief Executive Officer (43)"
+firm_survey.csv,industry,"Industry of the firm (real category, synthetic firm)",,text,328,0,,,,,"12 distinct; most common: Marketing and advertising services (44), Consumer packaged goods (42), Banking and financial services (34)"
+firm_survey.csv,hq_region,Region of the firm's headquarters,,text,328,0,,,,,"4 distinct; most common: North America (161), Europe (94), Asia-Pacific (55)"
+firm_survey.csv,employees,Number of employees (missing when not reported),count,integer,328,11,8200.867507886436,17011.816113025758,13.0,185802.0,"mean 8,200.9, sd 17,011.8, range [13, 185,802]"
+firm_survey.csv,revenue_band_usd,Annual revenue band,USD bands,text,328,0,,,,,"5 distinct; most common: 1B-10B (135), 100M-1B (88), 10M-100M (64)"
+firm_survey.csv,data_ready_1,Internal content is well curated and of high quality (item written for this dataset),1-7,integer,328,8,3.9375,1.3677315727775,1.0,7.0,"mean 3.938, sd 1.368, range [1, 7]"
+firm_survey.csv,data_ready_2,Internal content is kept current and easy to retrieve (item written for this dataset),1-7,integer,328,8,3.99375,1.3645621204489964,1.0,7.0,"mean 3.994, sd 1.365, range [1, 7]"
+firm_survey.csv,genai_transformative,Agreement that Gen AI will transform the firm's business environment,1-7,integer,328,4,5.419753086419753,1.2844793674273172,2.0,7.0,"mean 5.42, sd 1.284, range [2, 7]"
+firm_survey.csv,genai_invest_plan,Planned change in Gen AI investment over the next 12 months,increase / no change / decrease / not sure,text,328,8,,,,,"4 distinct; most common: increase (174), no change (87), not sure (39)"
+firm_survey.csv,experimentation_locus,Where Gen AI experimentation mainly happens,individual employees / departments / whole organisation,text,328,8,,,,,"3 distinct; most common: individual employees (160), departments (96), whole organisation (64)"
+firm_survey.csv,reviewer_cost_usd_hour,Fully loaded cost of one employee hour spent reviewing Gen AI output,USD per hour,float,328,8,65.77403125,18.40751227487002,23.64,112.78,"mean 65.774, sd 18.408, range [23.64, 112.8]"
+task_catalogue.csv,task_code,Task code (links to use_case_register.csv),,identifier/code,19,0,,,,,19 distinct (T01 … T19)
+task_catalogue.csv,task_label,Short description of the task,,text,19,0,,,,,"19 distinct; most common: Draft advertising copy variants (1), Answer customer questions with store- or account-specific facts (1), Translate and localise marketing content (1)"
+task_catalogue.csv,marketing_area,Marketing function the task belongs to,,text,19,0,,,,,"8 distinct; most common: Promotion (5), Product (3), Marketing research (3)"
+task_catalogue.csv,output_modality,Type of output produced,text / image / code,text,19,0,,,,,"3 distinct; most common: text (17), image (1), code (1)"
+task_catalogue.csv,ai_task_type,Assumed classification into mechanical / thinking / feeling tasks,mechanical / thinking / feeling,text,19,0,,,,,"3 distinct; most common: thinking (8), mechanical (6), feeling (5)"
+task_catalogue.csv,manual_minutes_benchmark,Time a skilled employee needs to produce one output without Gen AI,minutes,integer,19,0,184.89473684210526,223.57248258844433,3.0,900.0,"mean 184.9, sd 223.6, range [3, 900]"
+use_case_register.csv,use_case_id,Synthetic use-case identifier,,identifier/code,1128,0,,,,,"1,128 distinct (UC00001 … UC01128)"
+use_case_register.csv,firm_id,Synthetic firm identifier (links to firm_survey.csv),,identifier/code,1128,0,,,,,291 distinct (F0001 … F0320)
+use_case_register.csv,task_code,Task code (links to task_catalogue.csv),,identifier/code,1128,0,,,,,19 distinct (T01 … T19)
+use_case_register.csv,start_month,First month the use case ran,YYYY-MM-DD (first day of month),date,1128,0,,,,,2023-01-01 to 2024-03-01
+use_case_register.csv,stage_at_survey,Deployment stage at the time of the survey,experiment / pilot / production,text,1128,0,,,,,"3 distinct; most common: experiment (612), pilot (486), production (30)"
+use_case_register.csv,output_audience,Who receives the delivered output,internal / external,text,1128,0,,,,,"2 distinct; most common: external (675), internal (453)"
+use_case_register.csv,input_type,What the model draws on: a general model; a general model fed curated internal documents at query time; a general model further trained on firm content; a model trained mainly on custom data,general / general_rag / fine_tuned / custom_trained,text,1128,0,,,,,"4 distinct; most common: general (564), general_rag (316), fine_tuned (205)"
+use_case_register.csv,augmentation,What happens between the model and the end user: nothing; programmed filters that hold flagged output for later human review; the end user decides whether to review/edit; a human must review every output before release,none / programmed_filter / user_discretion / mandatory_review,text,1128,0,,,,,"4 distinct; most common: mandatory_review (361), none (316), user_discretion (293)"
+use_case_register.csv,hosting,Where the model runs,vendor_public / vendor_enterprise (contract bars reuse of inputs) / private_cloud,text,1128,0,,,,,"3 distinct; most common: vendor_enterprise (470), private_cloud (428), vendor_public (230)"
+use_case_register.csv,setup_cost_kusd,One-off cost to build and integrate the use case,USD thousands,float,1128,0,206.96879432624112,760.6569700517714,0.2,13555.6,"mean 207.0, sd 760.7, range [0.2, 13,555.6]"
+use_case_register.csv,platform_cost_kusd_month,"Recurring licence, hosting and maintenance cost",USD thousands per month,float,1128,0,5.9096365248226945,15.763100982169354,0.02,174.21,"mean 5.91, sd 15.763, range [0.02, 174.2]"
+use_case_register.csv,outputs_per_month,Average number of outputs delivered per month (owner's report),count,integer,1128,0,2213.4858156028367,11051.374025465346,1.0,184980.0,"mean 2,213.5, sd 11,051.4, range [1, 184,980]"
+use_case_register.csv,followup_status,Status reported about 12 months after the survey; missing if the firm did not answer the follow-up,discontinued / piloting / in_production,text,1128,144,,,,,"3 distinct; most common: piloting (422), in_production (282), discontinued (280)"
+task_assessment_items.csv,use_case_id,Synthetic use-case identifier (links to use_case_register.csv),,identifier/code,1036,0,,,,,"1,036 distinct (UC00001 … UC01128)"
+task_assessment_items.csv,respondent_role,Role of the use-case owner who answered,,text,1036,0,,,,,"8 distinct; most common: Marketing manager (339), Product manager (171), Customer service manager (157)"
+task_assessment_items.csv,completed_date,Date the assessment was completed,YYYY-MM-DD,date,1036,0,,,,,2024-02-02 to 2024-05-19
+task_assessment_items.csv,BRD1,Doing this task well requires knowledge from many different domains,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.163127413127413,10.674156404331788,1.0,99.0,"mean 5.163, sd 10.674, range [1, 99]"
+task_assessment_items.csv,BRD2,Good output for this task draws on a broad range of general information,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.477799227799228,11.803810462393717,1.0,99.0,"mean 5.478, sd 11.804, range [1, 99]"
+task_assessment_items.csv,BRD3,The task benefits from ideas and examples beyond our own industry,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.7017374517374515,12.488094305930101,1.0,99.0,"mean 5.702, sd 12.488, range [1, 99]"
+task_assessment_items.csv,FSI1,"The output must reflect facts that only our firm holds (products, prices, customers)",1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.4517374517374515,11.805860612612358,1.0,99.0,"mean 5.452, sd 11.806, range [1, 99]"
+task_assessment_items.csv,FSI2,The task cannot be done well without proprietary data,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.6573359073359075,12.49507552262264,1.0,99.0,"mean 5.657, sd 12.495, range [1, 99]"
+task_assessment_items.csv,FSI3,REVERSE-WORDED: publicly available information is enough to do this task well,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.331081081081081,11.056702305989566,1.0,99.0,"mean 5.331, sd 11.057, range [1, 99]"
+task_assessment_items.csv,ERR1,A mistake in this output could seriously harm customers or the brand,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.2017374517374515,10.669512159980266,1.0,99.0,"mean 5.202, sd 10.67, range [1, 99]"
+task_assessment_items.csv,ERR2,REVERSE-WORDED: an error in this output would go largely unnoticed and cause little harm,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.327220077220077,11.050086776664173,1.0,99.0,"mean 5.327, sd 11.05, range [1, 99]"
+task_assessment_items.csv,ERR3,Errors in this output could create legal or financial exposure,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.52992277992278,12.157503891161081,1.0,99.0,"mean 5.53, sd 12.158, range [1, 99]"
+task_assessment_items.csv,PRV1,Producing this output requires entering confidential or personal data,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,7.818532818532819,18.800089530311137,1.0,99.0,"mean 7.819, sd 18.8, range [1, 99]"
+task_assessment_items.csv,PRV2,Leakage of the inputs or outputs of this task would be very damaging,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,6.920849420849421,16.504296312345733,1.0,99.0,"mean 6.921, sd 16.504, range [1, 99]"
+task_assessment_items.csv,PRV3,Customers would object if their data were used for this task by an outside provider,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,8.325289575289576,20.04187349408187,1.0,99.0,"mean 8.325, sd 20.042, range [1, 99]"
+task_assessment_items.csv,VPL1,Customers choose us because what we deliver is reliable and error-free,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.162162162162162,10.668512374587264,1.0,99.0,"mean 5.162, sd 10.669, range [1, 99]"
+task_assessment_items.csv,VPL2,Protecting users from inappropriate content is part of what we promise,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.5675675675675675,12.153537497004006,1.0,99.0,"mean 5.568, sd 12.154, range [1, 99]"
+task_assessment_items.csv,VPL3,REVERSE-WORDED: our customers care more about speed and price than about flawless output,1 = strongly disagree ... 7 = strongly agree; 99 = don't know,integer,1036,0,5.917953667953668,13.463424278258467,1.0,99.0,"mean 5.918, sd 13.463, range [1, 99]"
+output_audit_log.csv,output_id,Synthetic output identifier,,identifier/code,30898,0,,,,,"30,898 distinct (O000001 … O030898)"
+output_audit_log.csv,use_case_id,Synthetic use-case identifier (links to use_case_register.csv),,identifier/code,30898,0,,,,,"1,128 distinct (UC00001 … UC01128)"
+output_audit_log.csv,created_date,Date the output was requested,YYYY-MM-DD,date,30898,0,,,,,2024-05-01 to 2024-10-31
+output_audit_log.csv,model_seconds,Model generation time (including retrieval),seconds,float,30898,0,10.4217360346948,6.113781601517429,1.8,85.8,"mean 10.422, sd 6.114, range [1.8, 85.8]"
+output_audit_log.csv,held_for_review,Programmed filter held the output for later human review (missing unless augmentation = programmed_filter),0/1,binary 0/1,30898,26525,,,,,share = 1: 0.091
+output_audit_log.csv,edited_by_human,A human changed the draft before release (missing when no human saw it before release),0/1,binary 0/1,30898,12425,,,,,share = 1: 0.349
+output_audit_log.csv,review_minutes,Human time spent reviewing or editing this output (0 if none),minutes,float,30898,0,6.156026280018124,16.242334416202382,0.0,600.0,"mean 6.156, sd 16.242, range [0, 600]"
+output_audit_log.csv,turnaround_minutes,Time from request to delivery to the end user,minutes,float,30898,0,46.51756068353938,95.2344339498905,0.03,1651.88,"mean 46.518, sd 95.234, range [0.03, 1,651.9]"
+output_audit_log.csv,compute_cost_usd,"Variable model cost charged for this output (tokens, GPU time)",USD,float,30898,0,0.30709317755194515,0.5776766640701336,0.006,17.993,"mean 0.307, sd 0.578, range [0.006, 17.993]"
+output_audit_log.csv,audit_error,Audit found a factual error or fabricated content in the delivered output,0/1,binary 0/1,30898,0,,,,,share = 1: 0.063
+output_audit_log.csv,privacy_flag,Audit found confidential or personal data exposed (in prompts sent out or in the output),0/1,binary 0/1,30898,0,,,,,share = 1: 0.008
+output_audit_log.csv,ipr_flag,Audit found possible infringement of someone else's intellectual property,0/1,binary 0/1,30898,0,,,,,share = 1: 0.016
+output_audit_log.csv,bias_flag,Audit found biased or stereotyping content,0/1,binary 0/1,30898,0,,,,,share = 1: 0.018
+output_audit_log.csv,quality_rating,Requester's rating of the usefulness of the delivered output (missing if not rated),1 = useless ... 5 = excellent,integer,30898,3631,3.561741299006125,1.0195911298876201,1.0,5.0,"mean 3.562, sd 1.02, range [1, 5]"
+creative_ab_tests.csv,test_id,Synthetic test identifier,,identifier/code,489,0,,,,,163 distinct (AB0001 … AB0163)
+creative_ab_tests.csv,firm_id,Synthetic firm identifier (links to firm_survey.csv),,identifier/code,489,0,,,,,108 distinct (F0002 … F0317)
+creative_ab_tests.csv,channel,Advertising channel,paid_search / paid_social / display / email,text,489,0,,,,,"4 distinct; most common: paid_social (192), paid_search (150), email (93)"
+creative_ab_tests.csv,start_date,First day of the test,YYYY-MM-DD,date,489,0,,,,,2024-05-01 to 2024-09-28
+creative_ab_tests.csv,end_date,Last day of the test,YYYY-MM-DD,date,489,0,,,,,2024-05-23 to 2024-10-25
+creative_ab_tests.csv,arm,Who made the creatives,human_created / genai_unedited / genai_human_edited,identifier/code,489,0,,,,,3 distinct (genai_human_edited … human_created)
+creative_ab_tests.csv,n_creatives,Number of creative variants in the arm,count,integer,489,0,4.0552147239263805,1.4210862291227881,2.0,6.0,"mean 4.055, sd 1.421, range [2, 6]"
+creative_ab_tests.csv,creative_hours,Staff hours spent producing the arm's creatives,hours,float,489,0,6.305725971370143,7.218584275974382,0.2,52.8,"mean 6.306, sd 7.219, range [0.2, 52.8]"
+creative_ab_tests.csv,impressions,Ad impressions (e-mails delivered for the email channel),count,integer,489,0,85056.99386503067,72045.85826731005,4987.0,432625.0,"mean 85,057.0, sd 72,045.9, range [4,987, 432,625]"
+creative_ab_tests.csv,clicks,Clicks,count,integer,489,0,2246.175869120654,3001.3695695094207,58.0,31982.0,"mean 2,246.2, sd 3,001.4, range [58, 31,982]"
+creative_ab_tests.csv,leads,Leads (sign-ups or enquiries) attributed to the arm,count,integer,489,0,77.40490797546012,105.36484066325711,0.0,960.0,"mean 77.405, sd 105.4, range [0, 960]"
+creative_ab_tests.csv,media_cost_usd,Media cost of the impressions,USD,float,489,0,1128.659325153374,1626.6189739889087,3.97,13658.31,"mean 1,128.7, sd 1,626.6, range [3.97, 13,658.3]"

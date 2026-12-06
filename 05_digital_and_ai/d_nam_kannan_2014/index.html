@@ -1,0 +1,1876 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nam &amp; Kannan (2014): The Informational Value of Social Tagging Networks · EMS</title>
+<meta name="description" content="Nam &amp; Kannan (2014): The Informational Value of Social Tagging Networks. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">5. Digital and AI-Enabled Strategies (Sessions 9–10)</a><span>›</span>Nam &amp; Kannan (2014)</nav>
+<article class="content">
+<h1>Nam &amp; Kannan (2014): The Informational Value of Social Tagging Networks</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/05_digital_and_ai/d_nam_kannan_2014/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/05_digital_and_ai/d_nam_kannan_2014" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Nam, H., &amp; Kannan, P. K. (2014). The informational value of social tagging networks. <em>Journal of Marketing, 78</em>(4), 21–40. <a href="https://doi.org/10.1509/jm.12.0151" target="_blank" rel="noopener">https://doi.org/10.1509/jm.12.0151</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Digital and AI-Enabled Strategies (Sessions 9–10)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: secondary panel data (social bookmarking tags + CRSP + Compustat + I/B/E/S + news and blog counts)</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Brand (= monobrand firm) × calendar quarter</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>16 CSV files, 101,658 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<ul>
+<li><strong>Data sources:</strong> public bookmarks and the tags users attached to them on the bookmarking site Delicious, collected per corporate brand name, plus the site's monthly search counts for every key tag and brand name (pp. 29–30); a three-rater valence coding of the tags (p. 31); CRSP and Compustat for returns and accounting data (p. 30, Table 4); Fama–French–Carhart factors from Kenneth French's website (Eq. 4, p. 32); I/B/E/S analyst forecasts (p. 32); monthly article counts from Factiva and blog-post counts from Google Blog Search (p. 32); the Interbrand Best Global Brands lists 2006–2009 (p. 32).</li>
+<li><strong>Sample frame and period:</strong> monobrand firms in consumer markets such as retail, consumer electronics and Internet services (p. 29). Financial data run from 2006Q1 to 2010Q1; bookmarks before 2006 are dropped because the site's user base was still growing (p. 30). Media and blog counts cover January 2006 to May 2010 (p. 32). Everything is matched by calendar quarter (p. 30).</li>
+<li><strong>Sample construction / filters:</strong> more than 100 bookmarks per month on average; US-based and US-listed; at least ten quarters of financial data between 2006Q1 and 2010Q1; no serious M&amp;A in that window; and no more than 5% unrelated bookmarks in a hand-checked sample of 100 per brand (pp. 29–30). For the tags, 2,000 bookmarks per firm give a dictionary of 60,377 tags. Of these, 7,019 &quot;key tags&quot; appear on more than five brand bookmarks, and each brand keeps the tags that together account for 99% of its brand–tag co-occurrences (p. 30).</li>
+<li><strong>Final sample:</strong> 683,822 bookmarks for 44 firms in 14 markets (p. 30; footnote 6 lists the NAICS codes); 710 brand-quarters in Tables 5–7 (pp. 34–36). Fifteen brands are in the Interbrand top 100 in every year from 2006 to 2009, and 18 brands count as strong under the two-of-three rule (p. 32).</li>
+<li><strong>Key measures:</strong> see Section 3 (definitions in Table 4, p. 30, and Eqs. 1–7, pp. 31–33).</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/site_posts.csv</code></td>
+<td>Delicious bookmarks crawled by brand-name tag</td>
+<td>bookmark (user × page × date, all tags in one string)</td>
+<td>67,061</td>
+</tr>
+<tr>
+<td><code>data/site_tag_trends_monthly.csv</code></td>
+<td>Delicious tag search: site-wide monthly volume per tag</td>
+<td>tag (one column per month, Oct 2005–May 2010)</td>
+<td>1,070</td>
+</tr>
+<tr>
+<td><code>data/tag_valence_ratings.csv</code></td>
+<td>the authors' valence coding by three raters</td>
+<td>tag × rater</td>
+<td>2,652</td>
+</tr>
+<tr>
+<td><code>data/relevance_check_sample.csv</code></td>
+<td>hand check of 100 bookmarks per brand</td>
+<td>brand × sampled bookmark</td>
+<td>5,300</td>
+</tr>
+<tr>
+<td><code>data/brand_firm_map.csv</code></td>
+<td>the authors' list of corporate brands and their firms</td>
+<td>candidate brand</td>
+<td>53</td>
+</tr>
+<tr>
+<td><code>data/firm_header.csv</code></td>
+<td>Compustat company header</td>
+<td>firm</td>
+<td>53</td>
+</tr>
+<tr>
+<td><code>data/compustat_fundq.csv</code></td>
+<td>Compustat Fundamentals Quarterly</td>
+<td>firm × fiscal quarter</td>
+<td>1,351</td>
+</tr>
+<tr>
+<td><code>data/ccm_link.csv</code></td>
+<td>CRSP/Compustat Merged link table</td>
+<td>link period</td>
+<td>53</td>
+</tr>
+<tr>
+<td><code>data/crsp_msf.csv</code></td>
+<td>CRSP Monthly Stock File</td>
+<td>security × month</td>
+<td>4,589</td>
+</tr>
+<tr>
+<td><code>data/ff_factors_monthly.csv</code></td>
+<td>French data library, monthly factors (percent)</td>
+<td>month</td>
+<td>90</td>
+</tr>
+<tr>
+<td><code>data/ibes_detail_eps.csv</code></td>
+<td>I/B/E/S detail history, quarterly EPS estimates</td>
+<td>analyst estimate</td>
+<td>12,669</td>
+</tr>
+<tr>
+<td><code>data/ibes_actuals_eps.csv</code></td>
+<td>I/B/E/S actuals</td>
+<td>firm × fiscal quarter</td>
+<td>1,019</td>
+</tr>
+<tr>
+<td><code>data/factiva_monthly.csv</code></td>
+<td>Dow Jones Factiva article counts</td>
+<td>brand × month</td>
+<td>2,809</td>
+</tr>
+<tr>
+<td><code>data/blog_search_monthly.csv</code></td>
+<td>Google Blog Search hit counts</td>
+<td>brand × month</td>
+<td>2,809</td>
+</tr>
+<tr>
+<td><code>data/brand_ranking.csv</code></td>
+<td>Interbrand Best Global Brands (sample candidates only)</td>
+<td>year × ranked brand</td>
+<td>64</td>
+</tr>
+<tr>
+<td><code>data/sdc_ma_deals.csv</code></td>
+<td>M&amp;A deal database (SDC-style)</td>
+<td>deal</td>
+<td>16</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  P[&quot;site_posts&quot;] --&gt; T[&quot;bookmark x tag tokens (lower case, duplicates removed)&quot;]
+  RS[&quot;relevance_check_sample&quot;] --&gt; S[&quot;sample screens: 44 brands&quot;]
+  H[&quot;brand_firm_map + firm_header&quot;] --&gt; S
+  CQ[&quot;compustat_fundq&quot;] --&gt; S
+  MA[&quot;sdc_ma_deals&quot;] --&gt; S
+  S --&gt; T
+  T --&gt; K[&quot;key tags, 99% refinement, co-occurrence a_ijt&quot;]
+  TR[&quot;site_tag_trends_monthly&quot;] --&gt; K
+  TR --&gt; SP[&quot;socially popular tags: top-N volume growth&quot;]
+  V[&quot;tag_valence_ratings&quot;] --&gt; PN[&quot;positive and negative tag sets&quot;]
+  PN --&gt; SP
+  H --&gt; CF[&quot;competitor sets: NAICS 6, 4 or 2 digits&quot;]
+  K --&gt; TM[&quot;VolBK, SocialPop, Positive, Negative, CatDominance, Connectedness&quot;]
+  SP --&gt; TM
+  PN --&gt; TM
+  CF --&gt; TM
+  CR[&quot;crsp_msf + ccm_link&quot;] --&gt; AR[&quot;FFRET: Carhart abnormal return (Eq. 4)&quot;]
+  FF[&quot;ff_factors_monthly&quot;] --&gt; AR
+  CQ --&gt; ACC[&quot;Sales, ROA, SGA, MktValue, BkMk&quot;]
+  IB[&quot;ibes_detail_eps + ibes_actuals_eps&quot;] --&gt; EPS[&quot;UDEPS&quot;]
+  FA[&quot;factiva_monthly&quot;] --&gt; MB[&quot;Media, Blogs&quot;]
+  BL[&quot;blog_search_monthly&quot;] --&gt; MB
+  RK[&quot;brand_ranking&quot;] --&gt; ST[&quot;ST: strong +1, weak -1&quot;]
+  MB --&gt; ST
+  TM --&gt; UD[&quot;unanticipated changes (Eq. 6 and 7)&quot;]
+  MB --&gt; UD
+  ACC --&gt; UD
+  AR --&gt; UD
+  UD --&gt; M[(&quot;stock response model, Eq. 5&quot;)]
+  AR --&gt; M
+  EPS --&gt; M
+  ST --&gt; M
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>site_posts.csv</code></h4><p class="desc">One row per public bookmark (a user saving a URL) on the synthetic bookmarking site that carries at least one candidate brand-name tag, October 2005 - May 2010, as the site's export delivers it: the user's tags are in one space-separated string. About 0.4% of rows are exact duplicates created by the crawl.</p><p class="facts">Mimics: Delicious bookmarks crawled by brand-name tag (pp. 29-30) · One row = bookmark (user x URL x date, with its tags) · 67,061 rows × 4 columns · 4.27 MB · <a href="data/site_posts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>user_id</th><th>url_id</th><th>saved_date</th><th>tags</th></tr></thead><tbody><tr><td>u01187</td><td>r001338</td><td>2005-10-01</td><td>business halloween brand_022</td></tr><tr><td>u00036</td><td>r030396</td><td>2005-10-01</td><td>rocket kansascity sam brand_012 news halloween</td></tr><tr><td>u00038</td><td>r015456</td><td>2005-10-01</td><td>business brand_031 halloween retro brand_031_max</td></tr><tr><td>u00001</td><td>r019877</td><td>2005-10-01</td><td>tutorial brand_013 web awesome</td></tr><tr><td>u00002</td><td>r015458</td><td>2005-10-01</td><td>halloween georgia brand_031 quotes_data</td></tr><tr><td>u00878</td><td>r007177</td><td>2005-10-01</td><td>horizon brand_053</td></tr><tr><td>u00002</td><td>r026620</td><td>2005-10-01</td><td>BRAND_038 harbor cable halloween panda</td></tr><tr><td>u00741</td><td>r026630</td><td>2005-10-01</td><td>video brand_038</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>site_tag_trends_monthly.csv</code></h4><p class="desc">One row per tag in the site's tag list: number of bookmarks on the whole site (all users, all pages, not only brand bookmarks) that carry the tag in each month. Brand-name tags are included. Counts are case-insensitive and exclude crawl duplicates.</p><p class="facts">Mimics: Delicious tag search: historical monthly trend per tag (p. 30) · One row = tag · 1,070 rows × 57 columns · 0.17 MB · <a href="data/site_tag_trends_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>tag</th><th>n_2005_10</th><th>n_2005_11</th><th>n_2005_12</th><th>n_2006_01</th><th>n_2006_02</th><th>n_2006_03</th><th>n_2006_04</th><th>n_2006_05</th><th>n_2006_06</th><th>n_2006_07</th><th>n_2006_08</th><th>n_2006_09</th><th>n_2006_10</th><th>n_2006_11</th><th>n_2006_12</th><th>n_2007_01</th><th>n_2007_02</th><th>n_2007_03</th><th>n_2007_04</th><th>n_2007_05</th><th>n_2007_06</th><th>n_2007_07</th><th>n_2007_08</th><th>n_2007_09</th><th>n_2007_10</th><th>n_2007_11</th><th>n_2007_12</th><th>n_2008_01</th><th>n_2008_02</th><th>n_2008_03</th><th>n_2008_04</th><th>n_2008_05</th><th>n_2008_06</th><th>n_2008_07</th><th>n_2008_08</th><th>n_2008_09</th><th>n_2008_10</th><th>n_2008_11</th><th>n_2008_12</th><th>n_2009_01</th><th>n_2009_02</th><th>n_2009_03</th><th>n_2009_04</th><th>n_2009_05</th><th>n_2009_06</th><th>n_2009_07</th><th>n_2009_08</th><th>n_2009_09</th><th>n_2009_10</th><th>n_2009_11</th><th>n_2009_12</th><th>n_2010_01</th><th>n_2010_02</th><th>n_2010_03</th><th>n_2010_04</th><th>n_2010_05</th></tr></thead><tbody><tr><td>3dmodeling</td><td>42</td><td>49</td><td>48</td><td>39</td><td>45</td><td>53</td><td>49</td><td>37</td><td>48</td><td>41</td><td>43</td><td>48</td><td>58</td><td>54</td><td>59</td><td>56</td><td>51</td><td>43</td><td>58</td><td>46</td><td>67</td><td>62</td><td>58</td><td>63</td><td>66</td><td>49</td><td>59</td><td>70</td><td>75</td><td>73</td><td>81</td><td>66</td><td>57</td><td>82</td><td>92</td><td>79</td><td>74</td><td>55</td><td>73</td><td>60</td><td>66</td><td>79</td><td>57</td><td>65</td><td>60</td><td>80</td><td>93</td><td>69</td><td>58</td><td>82</td><td>58</td><td>74</td><td>65</td><td>85</td><td>75</td><td>82</td></tr><tr><td>3g</td><td>24</td><td>37</td><td>31</td><td>35</td><td>45</td><td>27</td><td>25</td><td>27</td><td>28</td><td>31</td><td>32</td><td>35</td><td>25</td><td>29</td><td>27</td><td>31</td><td>42</td><td>41</td><td>33</td><td>48</td><td>47</td><td>41</td><td>44</td><td>36</td><td>33</td><td>45</td><td>49</td><td>57</td><td>47</td><td>47</td><td>32</td><td>38</td><td>163</td><td>209</td><td>263</td><td>312</td><td>110</td><td>82</td><td>54</td><td>38</td><td>46</td><td>46</td><td>48</td><td>37</td><td>42</td><td>33</td><td>49</td><td>38</td><td>35</td><td>37</td><td>52</td><td>43</td><td>43</td><td>38</td><td>43</td><td>34</td></tr><tr><td>academy</td><td>6</td><td>9</td><td>10</td><td>6</td><td>10</td><td>9</td><td>3</td><td>7</td><td>4</td><td>6</td><td>5</td><td>4</td><td>9</td><td>9</td><td>10</td><td>7</td><td>2</td><td>6</td><td>10</td><td>10</td><td>11</td><td>8</td><td>15</td><td>13</td><td>4</td><td>8</td><td>8</td><td>10</td><td>4</td><td>7</td><td>10</td><td>10</td><td>8</td><td>22</td><td>8</td><td>12</td><td>12</td><td>7</td><td>11</td><td>22</td><td>11</td><td>21</td><td>17</td><td>17</td><td>21</td><td>13</td><td>14</td><td>14</td><td>7</td><td>14</td><td>12</td><td>9</td><td>12</td><td>12</td><td>12</td><td>6</td></tr><tr><td>accounting</td><td>53</td><td>57</td><td>43</td><td>41</td><td>50</td><td>52</td><td>37</td><td>54</td><td>49</td><td>62</td><td>66</td><td>57</td><td>57</td><td>56</td><td>48</td><td>46</td><td>57</td><td>49</td><td>53</td><td>52</td><td>66</td><td>61</td><td>61</td><td>58</td><td>57</td><td>73</td><td>71</td><td>56</td><td>63</td><td>53</td><td>55</td><td>75</td><td>72</td><td>74</td><td>73</td><td>70</td><td>74</td><td>72</td><td>68</td><td>83</td><td>43</td><td>86</td><td>82</td><td>62</td><td>71</td><td>58</td><td>55</td><td>64</td><td>55</td><td>74</td><td>65</td><td>66</td><td>47</td><td>55</td><td>64</td><td>47</td></tr><tr><td>actionfigures</td><td>1</td><td>4</td><td>3</td><td>0</td><td>5</td><td>4</td><td>5</td><td>4</td><td>0</td><td>5</td><td>4</td><td>2</td><td>7</td><td>6</td><td>3</td><td>8</td><td>5</td><td>4</td><td>3</td><td>6</td><td>9</td><td>5</td><td>6</td><td>8</td><td>5</td><td>5</td><td>5</td><td>2</td><td>3</td><td>0</td><td>3</td><td>1</td><td>3</td><td>6</td><td>8</td><td>9</td><td>3</td><td>5</td><td>2</td><td>6</td><td>3</td><td>4</td><td>6</td><td>4</td><td>5</td><td>7</td><td>2</td><td>3</td><td>2</td><td>6</td><td>8</td><td>3</td><td>5</td><td>6</td><td>9</td><td>4</td></tr><tr><td>activism</td><td>39</td><td>33</td><td>49</td><td>35</td><td>52</td><td>43</td><td>50</td><td>41</td><td>55</td><td>41</td><td>77</td><td>46</td><td>53</td><td>67</td><td>40</td><td>69</td><td>66</td><td>56</td><td>65</td><td>77</td><td>70</td><td>69</td><td>68</td><td>63</td><td>58</td><td>74</td><td>54</td><td>66</td><td>58</td><td>65</td><td>66</td><td>65</td><td>76</td><td>71</td><td>53</td><td>67</td><td>65</td><td>58</td><td>52</td><td>62</td><td>68</td><td>67</td><td>66</td><td>71</td><td>74</td><td>58</td><td>76</td><td>70</td><td>76</td><td>76</td><td>63</td><td>65</td><td>67</td><td>49</td><td>56</td><td>66</td></tr><tr><td>actors</td><td>28</td><td>28</td><td>33</td><td>36</td><td>40</td><td>27</td><td>36</td><td>34</td><td>31</td><td>35</td><td>31</td><td>30</td><td>28</td><td>41</td><td>46</td><td>32</td><td>34</td><td>32</td><td>35</td><td>28</td><td>37</td><td>44</td><td>40</td><td>48</td><td>51</td><td>36</td><td>42</td><td>42</td><td>38</td><td>42</td><td>46</td><td>48</td><td>33</td><td>39</td><td>51</td><td>34</td><td>36</td><td>34</td><td>42</td><td>42</td><td>47</td><td>36</td><td>44</td><td>39</td><td>46</td><td>38</td><td>49</td><td>41</td><td>34</td><td>44</td><td>37</td><td>39</td><td>40</td><td>32</td><td>31</td><td>42</td></tr><tr><td>adam</td><td>2</td><td>8</td><td>6</td><td>9</td><td>5</td><td>12</td><td>2</td><td>5</td><td>4</td><td>8</td><td>8</td><td>5</td><td>10</td><td>6</td><td>4</td><td>10</td><td>10</td><td>6</td><td>6</td><td>9</td><td>11</td><td>7</td><td>9</td><td>7</td><td>10</td><td>9</td><td>9</td><td>7</td><td>8</td><td>15</td><td>10</td><td>8</td><td>16</td><td>10</td><td>10</td><td>11</td><td>9</td><td>11</td><td>10</td><td>9</td><td>8</td><td>9</td><td>8</td><td>4</td><td>13</td><td>4</td><td>6</td><td>5</td><td>11</td><td>15</td><td>11</td><td>14</td><td>13</td><td>8</td><td>11</td><td>5</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>tag_valence_ratings.csv</code></h4><p class="desc">One row per tag and rater: three independent raters coded every tag used on more than five brand bookmarks as positive, neutral or negative.</p><p class="facts">Mimics: Authors' manual valence coding by three raters (p. 31) · One row = tag x rater · 2,652 rows × 3 columns · 55 KB · <a href="data/tag_valence_ratings.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>tag</th><th>rater_id</th><th>rating</th></tr></thead><tbody><tr><td>3g</td><td>R1</td><td>neutral</td></tr><tr><td>3g</td><td>R2</td><td>neutral</td></tr><tr><td>3g</td><td>R3</td><td>neutral</td></tr><tr><td>academy</td><td>R1</td><td>neutral</td></tr><tr><td>academy</td><td>R2</td><td>neutral</td></tr><tr><td>academy</td><td>R3</td><td>neutral</td></tr><tr><td>actionfigures</td><td>R1</td><td>neutral</td></tr><tr><td>actionfigures</td><td>R2</td><td>neutral</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>relevance_check_sample.csv</code></h4><p class="desc">One row per sampled bookmark: for every candidate brand, 100 bookmarks (2006-2010) were read and coded as related or unrelated to the firm's brand.</p><p class="facts">Mimics: Authors' manual relevance check of 100 bookmarks per brand (p. 30) · One row = brand x sampled bookmark · 5,300 rows × 4 columns · 0.12 MB · <a href="data/relevance_check_sample.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_tag</th><th>sample_no</th><th>url_id</th><th>related</th></tr></thead><tbody><tr><td>brand_007</td><td>1</td><td>r000298</td><td>1</td></tr><tr><td>brand_007</td><td>2</td><td>r000245</td><td>1</td></tr><tr><td>brand_007</td><td>3</td><td>r000274</td><td>1</td></tr><tr><td>brand_007</td><td>4</td><td>r000043</td><td>1</td></tr><tr><td>brand_007</td><td>5</td><td>r000166</td><td>1</td></tr><tr><td>brand_007</td><td>6</td><td>r000100</td><td>1</td></tr><tr><td>brand_007</td><td>7</td><td>r000112</td><td>1</td></tr><tr><td>brand_007</td><td>8</td><td>r000208</td><td>1</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>brand_firm_map.csv</code></h4><p class="desc">One row per candidate corporate brand: the brand's tag, its display label and its firm.</p><p class="facts">Mimics: Authors' hand-built list of monobrand firms and their corporate brands (p. 29) · One row = brand · 53 rows × 3 columns · 1 KB · <a href="data/brand_firm_map.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_tag</th><th>brand_label</th><th>gvkey</th></tr></thead><tbody><tr><td>brand_001</td><td>Brand 001</td><td>900009</td></tr><tr><td>brand_002</td><td>Brand 002</td><td>900046</td></tr><tr><td>brand_003</td><td>Brand 003</td><td>900052</td></tr><tr><td>brand_004</td><td>Brand 004</td><td>900031</td></tr><tr><td>brand_005</td><td>Brand 005</td><td>900032</td></tr><tr><td>brand_006</td><td>Brand 006</td><td>900019</td></tr><tr><td>brand_007</td><td>Brand 007</td><td>900012</td></tr><tr><td>brand_008</td><td>Brand 008</td><td>900023</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>firm_header.csv</code></h4><p class="desc">One row per candidate firm: identifiers, industry, location, exchange and fiscal year end.</p><p class="facts">Mimics: Compustat company header (names replaced by synthetic labels) · One row = firm · 53 rows × 7 columns · 2 KB · <a href="data/firm_header.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>conm</th><th>naics</th><th>loc</th><th>exchg</th><th>fyr</th><th>ibtic</th></tr></thead><tbody><tr><td>900001</td><td>Firm 2241</td><td>339932</td><td>USA</td><td>11</td><td>12</td><td>T3055</td></tr><tr><td>900002</td><td>Firm 6820</td><td>511210</td><td>USA</td><td>14</td><td>12</td><td>T2147</td></tr><tr><td>900003</td><td>Firm 5050</td><td>519130</td><td>USA</td><td>11</td><td>12</td><td>T3753</td></tr><tr><td>900004</td><td>Firm 2196</td><td>519130</td><td>USA</td><td>11</td><td>12</td><td>T9184</td></tr><tr><td>900005</td><td>Firm 5575</td><td>452990</td><td>USA</td><td>11</td><td>1</td><td>T8314</td></tr><tr><td>900006</td><td>Firm 6855</td><td>452910</td><td>USA</td><td>14</td><td>1</td><td>T6968</td></tr><tr><td>900007</td><td>Firm 6756</td><td>334220</td><td>USA</td><td>11</td><td>12</td><td>T4732</td></tr><tr><td>900008</td><td>Firm 0802</td><td>511210</td><td>USA</td><td>14</td><td>12</td><td>T1270</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>compustat_fundq.csv</code></h4><p class="desc">One row per firm and fiscal quarter, 2004-2010. Fiscal quarters of firms whose fiscal year ends in January end one month after calendar quarters.</p><p class="facts">Mimics: Compustat North America Fundamentals Quarterly · One row = firm-fiscal quarter · 1,351 rows × 13 columns · 0.13 MB · <a href="data/compustat_fundq.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>datadate</th><th>fyearq</th><th>fqtr</th><th>saleq</th><th>atq</th><th>ceqq</th><th>niq</th><th>oibdpq</th><th>xsgaq</th><th>epspxq</th><th>cshoq</th><th>prccq</th></tr></thead><tbody><tr><td>900001</td><td>2004-03-31</td><td>2004</td><td>1</td><td>3170.793</td><td>75812.903</td><td>47064.709</td><td>2247.907</td><td>4199.715</td><td>4778.513</td><td>1.13</td><td>1996.635</td><td>49.14</td></tr><tr><td>900001</td><td>2004-06-30</td><td>2004</td><td>2</td><td>3213.562</td><td>80748.765</td><td>49604.589</td><td>2060.807</td><td>4017.256</td><td>5262.286</td><td>1.04</td><td>1972.892</td><td>49.89</td></tr><tr><td>900001</td><td>2004-09-30</td><td>2004</td><td>3</td><td>3101.063</td><td>82090.876</td><td>49165.481</td><td>2255.807</td><td>4148.346</td><td>5271.381</td><td>1.16</td><td>1949.431</td><td>49.26</td></tr><tr><td>900001</td><td>2004-12-31</td><td>2004</td><td>4</td><td>5026.548</td><td>89345.732</td><td>54646.409</td><td>2756.074</td><td>5206.517</td><td>6709.887</td><td>1.43</td><td>1926.25</td><td>47.69</td></tr><tr><td>900001</td><td>2005-03-31</td><td>2005</td><td>1</td><td>3312.464</td><td>91618.43</td><td>57252.414</td><td>2724.881</td><td>5576.925</td><td>6699.784</td><td>1.43</td><td>1903.344</td><td>41.56</td></tr><tr><td>900001</td><td>2005-06-30</td><td>2005</td><td>2</td><td>3345.467</td><td>93545.35</td><td>48256.683</td><td>2890.338</td><td>5617.363</td><td>6450.35</td><td>1.54</td><td>1880.71</td><td>39.81</td></tr><tr><td>900001</td><td>2005-09-30</td><td>2005</td><td>3</td><td>3173.277</td><td>92414.094</td><td>46340.21</td><td>3044.372</td><td>5792.204</td><td>6673.143</td><td>1.64</td><td>1858.345</td><td>29.9</td></tr><tr><td>900001</td><td>2005-12-31</td><td>2005</td><td>4</td><td>4943.569</td><td>87394.375</td><td>43461.612</td><td>2719.446</td><td>5317.767</td><td>5712.444</td><td>1.48</td><td>1836.247</td><td>26.93</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ccm_link.csv</code></h4><p class="desc">One row per link between a Compustat firm and a CRSP security, valid from linkdt to linkenddt (empty = still valid).</p><p class="facts">Mimics: CRSP/Compustat Merged link table · One row = firm-security link period · 53 rows × 6 columns · 2 KB · <a href="data/ccm_link.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>gvkey</th><th>permno</th><th>linktype</th><th>linkprim</th><th>linkdt</th><th>linkenddt</th></tr></thead><tbody><tr><td>900001</td><td>90022</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900002</td><td>90044</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900003</td><td>90019</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900004</td><td>90020</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900005</td><td>90030</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900006</td><td>90027</td><td>LU</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900007</td><td>90051</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr><tr><td>900008</td><td>90007</td><td>LC</td><td>P</td><td>1990-01-01</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>crsp_msf.csv</code></h4><p class="desc">One row per security and month, January 2003 - June 2010.</p><p class="facts">Mimics: CRSP Monthly Stock File · One row = security-month · 4,589 rows × 5 columns · 0.18 MB · <a href="data/crsp_msf.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>permno</th><th>date</th><th>ret</th><th>prc</th><th>shrout</th></tr></thead><tbody><tr><td>90001</td><td>2003-01-31</td><td>-0.05476</td><td>-39.422</td><td>124730</td></tr><tr><td>90001</td><td>2003-02-28</td><td>0.0031</td><td>39.545</td><td>124490</td></tr><tr><td>90001</td><td>2003-03-31</td><td>-0.06803</td><td>36.854</td><td>124250</td></tr><tr><td>90001</td><td>2003-04-30</td><td>0.08081</td><td>39.833</td><td>124011</td></tr><tr><td>90001</td><td>2003-05-30</td><td>0.06172</td><td>42.291</td><td>123772</td></tr><tr><td>90001</td><td>2003-06-30</td><td>-0.0314</td><td>40.963</td><td>123534</td></tr><tr><td>90001</td><td>2003-07-31</td><td>-0.01923</td><td>40.176</td><td>123296</td></tr><tr><td>90001</td><td>2003-08-29</td><td>0.02812</td><td>41.306</td><td>123059</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ff_factors_monthly.csv</code></h4><p class="desc">One row per month: market, size, value and momentum factors and the risk-free rate.</p><p class="facts">Mimics: Fama-French 3 factors + momentum, Kenneth French's data library (synthetic values) · One row = month · 90 rows × 6 columns · 3 KB · <a href="data/ff_factors_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>yyyymm</th><th>mktrf</th><th>smb</th><th>hml</th><th>mom</th><th>rf</th></tr></thead><tbody><tr><td>200301</td><td>-3.54</td><td>1.17</td><td>-2.8</td><td>-2.87</td><td>0.083</td></tr><tr><td>200302</td><td>-0.2</td><td>-0.57</td><td>-1.21</td><td>1.29</td><td>0.083</td></tr><tr><td>200303</td><td>-0.4</td><td>3.95</td><td>0.47</td><td>-2.82</td><td>0.083</td></tr><tr><td>200304</td><td>2.23</td><td>3.0</td><td>0.8</td><td>-3.91</td><td>0.083</td></tr><tr><td>200305</td><td>4.48</td><td>-2.49</td><td>-0.22</td><td>1.66</td><td>0.083</td></tr><tr><td>200306</td><td>-4.01</td><td>-0.22</td><td>-1.98</td><td>-3.09</td><td>0.083</td></tr><tr><td>200307</td><td>-2.42</td><td>-2.17</td><td>-3.08</td><td>-3.15</td><td>0.083</td></tr><tr><td>200308</td><td>1.77</td><td>0.56</td><td>0.43</td><td>3.06</td><td>0.083</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ibes_detail_eps.csv</code></h4><p class="desc">One row per analyst EPS estimate for a fiscal quarter (all revisions kept).</p><p class="facts">Mimics: I/B/E/S Detail History, quarterly EPS estimates · One row = analyst estimate · 12,669 rows × 5 columns · 0.51 MB · <a href="data/ibes_detail_eps.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>ticker</th><th>analys</th><th>fpedats</th><th>anndats</th><th>value</th></tr></thead><tbody><tr><td>T1038</td><td>A22306</td><td>2005-09-30</td><td>2005-07-27</td><td>0.38</td></tr><tr><td>T1038</td><td>A22306</td><td>2005-09-30</td><td>2005-08-29</td><td>0.43</td></tr><tr><td>T1038</td><td>A36667</td><td>2005-09-30</td><td>2005-09-13</td><td>0.4</td></tr><tr><td>T1038</td><td>A36667</td><td>2005-09-30</td><td>2005-09-16</td><td>0.39</td></tr><tr><td>T1038</td><td>A36667</td><td>2005-09-30</td><td>2005-10-27</td><td>0.39</td></tr><tr><td>T1038</td><td>A36866</td><td>2005-09-30</td><td>2005-08-15</td><td>0.47</td></tr><tr><td>T1038</td><td>A36866</td><td>2005-09-30</td><td>2005-10-19</td><td>0.42</td></tr><tr><td>T1038</td><td>A46073</td><td>2005-09-30</td><td>2005-08-08</td><td>0.2</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>ibes_actuals_eps.csv</code></h4><p class="desc">One row per firm and fiscal quarter: actual EPS on the I/B/E/S basis and its announcement date.</p><p class="facts">Mimics: I/B/E/S Actuals, quarterly EPS · One row = firm-fiscal quarter · 1,019 rows × 4 columns · 34 KB · <a href="data/ibes_actuals_eps.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>ticker</th><th>pends</th><th>anndats</th><th>value</th></tr></thead><tbody><tr><td>T1038</td><td>2005-09-30</td><td>2005-11-03</td><td>0.36</td></tr><tr><td>T1038</td><td>2005-12-31</td><td>2006-02-11</td><td>0.33</td></tr><tr><td>T1038</td><td>2006-03-31</td><td>2006-04-21</td><td>0.32</td></tr><tr><td>T1038</td><td>2006-06-30</td><td>2006-08-02</td><td>0.32</td></tr><tr><td>T1038</td><td>2006-09-30</td><td>2006-10-26</td><td>0.36</td></tr><tr><td>T1038</td><td>2006-12-31</td><td>2007-01-20</td><td>0.36</td></tr><tr><td>T1038</td><td>2007-03-31</td><td>2007-04-19</td><td>0.32</td></tr><tr><td>T1038</td><td>2007-06-30</td><td>2007-08-11</td><td>0.3</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>factiva_monthly.csv</code></h4><p class="desc">One row per brand and month: articles in major newspapers and journals tagged with the company.</p><p class="facts">Mimics: Dow Jones Factiva article counts (p. 32) · One row = brand-month · 2,809 rows × 3 columns · 58 KB · <a href="data/factiva_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_tag</th><th>month</th><th>n_articles</th></tr></thead><tbody><tr><td>brand_007</td><td>2006-01</td><td>22</td></tr><tr><td>brand_007</td><td>2006-02</td><td>24</td></tr><tr><td>brand_007</td><td>2006-03</td><td>21</td></tr><tr><td>brand_007</td><td>2006-04</td><td>9</td></tr><tr><td>brand_007</td><td>2006-05</td><td>8</td></tr><tr><td>brand_007</td><td>2006-06</td><td>13</td></tr><tr><td>brand_007</td><td>2006-07</td><td>10</td></tr><tr><td>brand_007</td><td>2006-08</td><td>12</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>blog_search_monthly.csv</code></h4><p class="desc">One row per brand and month: blog posts mentioning the brand name, as reported by the search engine.</p><p class="facts">Mimics: Google Blog Search hit counts (p. 32) · One row = brand-month · 2,809 rows × 3 columns · 67 KB · <a href="data/blog_search_monthly.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>brand_tag</th><th>month</th><th>n_blog_posts</th></tr></thead><tbody><tr><td>brand_007</td><td>2006-01</td><td>2480</td></tr><tr><td>brand_007</td><td>2006-02</td><td>2020</td></tr><tr><td>brand_007</td><td>2006-03</td><td>2420</td></tr><tr><td>brand_007</td><td>2006-04</td><td>2700</td></tr><tr><td>brand_007</td><td>2006-05</td><td>2690</td></tr><tr><td>brand_007</td><td>2006-06</td><td>2940</td></tr><tr><td>brand_007</td><td>2006-07</td><td>2370</td></tr><tr><td>brand_007</td><td>2006-08</td><td>3100</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>brand_ranking.csv</code></h4><p class="desc">One row per year and listed brand: the brand's rank in an annual top-100 global brand ranking (only sample candidates shown).</p><p class="facts">Mimics: Interbrand Best Global Brands, 2006-2009 (p. 32) · One row = year x ranked brand · 64 rows × 3 columns · 1 KB · <a href="data/brand_ranking.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>year</th><th>rank</th><th>brand_label</th></tr></thead><tbody><tr><td>2006</td><td>2</td><td>Brand 029</td></tr><tr><td>2006</td><td>10</td><td>Brand 038</td></tr><tr><td>2006</td><td>19</td><td>Brand 035</td></tr><tr><td>2006</td><td>31</td><td>Brand 045</td></tr><tr><td>2006</td><td>34</td><td>Brand 050</td></tr><tr><td>2006</td><td>40</td><td>Brand 034</td></tr><tr><td>2006</td><td>41</td><td>Brand 001</td></tr><tr><td>2006</td><td>42</td><td>Brand 031</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>sdc_ma_deals.csv</code></h4><p class="desc">One row per announced acquisition by a candidate firm, 2004-2010.</p><p class="facts">Mimics: SDC Platinum M&amp;A deals (screen implied by p. 29) · One row = deal · 16 rows × 7 columns · 1 KB · <a href="data/sdc_ma_deals.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>deal_id</th><th>acquirer_gvkey</th><th>announce_date</th><th>effective_date</th><th>target_name</th><th>deal_value_musd</th><th>status</th></tr></thead><tbody><tr><td>1</td><td>900031</td><td>2007-06-18</td><td>2007-10-01</td><td>Target 0001</td><td>96052.0</td><td>completed</td></tr><tr><td>2</td><td>900001</td><td>2008-02-11</td><td class="na"></td><td>Target 0002</td><td>56613.8</td><td>withdrawn</td></tr><tr><td>3</td><td>900049</td><td>2008-05-19</td><td>2008-09-30</td><td>Target 0003</td><td>2476.9</td><td>completed</td></tr><tr><td>4</td><td>900035</td><td>2005-05-12</td><td>2005-08-05</td><td>Target 0004</td><td>48.1</td><td>completed</td></tr><tr><td>5</td><td>900041</td><td>2007-08-06</td><td>2007-12-22</td><td>Target 0005</td><td>2982.2</td><td>completed</td></tr><tr><td>6</td><td>900048</td><td>2008-12-15</td><td>2009-04-15</td><td>Target 0006</td><td>4773.1</td><td>completed</td></tr><tr><td>7</td><td>900050</td><td>2009-03-11</td><td>2009-06-01</td><td>Target 0007</td><td>388.1</td><td>completed</td></tr><tr><td>8</td><td>900005</td><td>2004-06-14</td><td>2004-09-12</td><td>Target 0008</td><td>2117.1</td><td>completed</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brand bookmarks N<sub>t</sub>(F<sub>i</sub>)</td>
+<td>Drop exact duplicate rows of <code>site_posts</code>, split <code>tags</code> on spaces, lower-case, keep each tag once per bookmark. A bookmark belongs to brand <em>i</em> if one of its tags is exactly <code>brand_xxx</code>. Quarter = calendar quarter of <code>saved_date</code></td>
+<td>pp. 30–31</td>
+</tr>
+<tr>
+<td>Brand familiarity (VolBK)</td>
+<td>log of N<sub>t</sub>(F<sub>i</sub>)</td>
+<td>Table 4, p. 30</td>
+</tr>
+<tr>
+<td>Key tags</td>
+<td>Non-brand tags on more than five bookmarks of the final brands; then, brand by brand, rank the tags by co-occurrence count and keep them until 99% of the brand's co-occurrences are covered</td>
+<td>p. 30</td>
+</tr>
+<tr>
+<td>Affiliation network a<sub>ijt</sub> and cosine a′<sub>ijt</sub></td>
+<td>a<sub>ijt</sub> = bookmarks of brand <em>i</em> carrying tag <em>j</em> in quarter <em>t</em>; a′<sub>ijt</sub> = a<sub>ijt</sub> / √(N<sub>t</sub>(F<sub>i</sub>) · N<sub>t</sub>(K<sub>j</sub>)), with N<sub>t</sub>(K<sub>j</sub>) the quarter's sum of the tag's site-wide monthly counts in <code>site_tag_trends_monthly</code></td>
+<td>Eq. 1a–1b, p. 31</td>
+</tr>
+<tr>
+<td>Social popularity (SocialPop)</td>
+<td>Per quarter, rank the non-negative, non-brand tags in <code>site_tag_trends_monthly</code> by volume growth from <em>t</em>−1 to <em>t</em> and take the top N; SocialPop = share of the brand's tags that are popular. Decide whether &quot;number of tags&quot; means distinct tags or tag occurrences, and whether growth is absolute or relative</td>
+<td>p. 31; Table 4</td>
+</tr>
+<tr>
+<td>Positive, Negative</td>
+<td>Majority vote of the three raters in <code>tag_valence_ratings</code> (report Fleiss' kappa); number of positive (negative) tags on the brand's bookmarks divided by N<sub>t</sub>(F<sub>i</sub>)</td>
+<td>Eq. 2, p. 31</td>
+</tr>
+<tr>
+<td>Competitor set CF<sub>i</sub></td>
+<td>The other final brands with the same NAICS code in <code>firm_header</code>; if there are none, the same first four digits, otherwise the same first two</td>
+<td>p. 31 and footnote 7</td>
+</tr>
+<tr>
+<td>Category dominance</td>
+<td>Σ<sub>j</sub> Σ<sub>i′∈CF<sub>i</sub></sub> a′<sub>ijt</sub> a′<sub>i′jt</sub></td>
+<td>Eq. 3a, p. 31</td>
+</tr>
+<tr>
+<td>Competitors' connectedness</td>
+<td>For each tag of brand <em>i</em> in quarter <em>t</em> (a<sub>ijt</sub> &gt; 0), count the competitors that also have it; average over the brand's tags</td>
+<td>Eq. 3b, p. 31</td>
+</tr>
+<tr>
+<td>Abnormal return (FFRET)</td>
+<td>Link <code>gvkey</code> to <code>permno</code> with date-valid rows of <code>ccm_link</code>; regress the monthly <code>ret</code> minus <code>rf</code> on <code>mktrf</code>, <code>smb</code>, <code>hml</code>, <code>mom</code> firm by firm (factors are in percent); abnormal return = actual minus fitted, summed over the quarter's three months</td>
+<td>Eq. 4, p. 32</td>
+</tr>
+<tr>
+<td>MktValue, BkMk</td>
+<td>log(<code>prccq</code> × <code>cshoq</code>) and log(<code>ceqq</code> / (<code>prccq</code> × <code>cshoq</code>)), after mapping fiscal quarters to calendar quarters; choose the timing (end of <em>t</em> or of <em>t</em>−1)</td>
+<td>Table 4, p. 30</td>
+</tr>
+<tr>
+<td>Sales, ROA, SGA</td>
+<td>log(<code>saleq</code>); operating ROA from <code>oibdpq</code> / <code>atq</code>; <code>xsgaq</code> / <code>atq</code></td>
+<td>Table 4, p. 30; Table 5, p. 34</td>
+</tr>
+<tr>
+<td>UDSale, UDROA, UDSGA</td>
+<td>Standardised residuals of Eq. 7: the metric on its seasonal lag (<em>t</em>−4) and the lagged seasonal change, with random firm and time effects</td>
+<td>Eq. 7, p. 33</td>
+</tr>
+<tr>
+<td>UDEPS</td>
+<td>I/B/E/S actual EPS minus the median of the analysts' latest estimates before the announcement</td>
+<td>p. 32; Table 4, p. 30; p. 33</td>
+</tr>
+<tr>
+<td>Media, Blogs</td>
+<td>log of the quarterly sums of <code>n_articles</code> and <code>n_blog_posts</code></td>
+<td>Table 4, p. 30; p. 32</td>
+</tr>
+<tr>
+<td>UD tag metrics, UDMedia, UDBlogs</td>
+<td>Standardised residuals of Eq. 6: the metric on its own lag, lagged sales and lagged FFRET, with random firm and time effects</td>
+<td>Eq. 6, p. 33</td>
+</tr>
+<tr>
+<td>Brand strength (ST)</td>
+<td>Strong if at least two of three hold: in the ranking in every year 2006–2009; above-median blog volume; above-median Factiva volume (Jan 2006–May 2010, among the 44); ST = +1 if strong, −1 otherwise</td>
+<td>p. 32; Table 7 note</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>FFRET on MktValue, BkMk, UDSale, UDEPS, UDSGA, UDMedia, UDBlogs, the six UD tag metrics, UDCatDominance × ST and UDConnectedness × ST, brand fixed effects, four year dummies, White standard errors</td>
+<td>Eq. 5, pp. 32–33; Table 7, p. 36</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<ul>
+<li><strong>One string of tags per bookmark.</strong> Tags are space-separated, in the user's order and capitalisation (about 7,500 rows contain capitals); after lower-casing, a bookmark can carry the same tag twice. Some bookmarks carry only the brand tag. The crawl left 241 exact duplicate rows.</li>
+<li><strong>Brand tags are easy to over-match.</strong> Sub-brand tags such as <code>brand_017_pro</code> start with the brand tag. 1,107 bookmarks carry two brand tags and 4 carry three; they count for every brand involved.</li>
+<li><strong>The window is wider than the paper's.</strong> Bookmarks start in October 2005 and run to the end of May 2010, so 2010Q2 has only two months. The paper drops pre-2006 data, yet Eq. 6 needs a lagged level. Taking 2006Q2–2010Q1 gives at most 44 × 16 = 704 brand-quarters, fewer than the 710 in Tables 5–7: what did the authors include?</li>
+<li><strong>A long tail of tags.</strong> About 6,600 distinct tags appear on brand bookmarks; most are one-off compounds. The trend file covers the site's tag list: every key tag, the brand tags and some community tags that never appear with a brand. Its counts are site-wide, case-insensitive and free of crawl duplicates.</li>
+<li><strong>Ambiguous brand names.</strong> Two candidate brand names also mean something else, so part of their bookmarks is off-topic; see <code>relevance_check_sample</code>. One brand has exactly 5 unrelated bookmarks out of 100. The rule says <em>more than</em> 5%, so watch floating-point comparisons.</li>
+<li><strong>Rater disagreement.</strong> Twenty tags have a 2–1 split. Some words (for example <code>recall</code>, <code>outage</code>, <code>layoffs</code>) and trending bad-news topics are coded negative by some or all raters. Negative tags must leave the popular-tag list (p. 31).</li>
+<li><strong>Screens you must reconstruct.</strong> Two brands fall below the scaled volume threshold. One firm is Canadian (<code>loc</code>), one trades OTC (<code>exchg</code> 19) and has no CRSP link, one listed in 2008 and one went private in 2008. There is a large completed acquisition (55% of the acquirer's assets, 2007), a withdrawn one (70%, 2008) and a completed mid-sized one (15%, 2008). The paper does not define &quot;serious&quot;.</li>
+<li><strong>NAICS codes.</strong> One firm reports a five-digit code (33411), so no other firm shares its six digits; the four-digit rule then gives it six competitors. NAICS 339931 has a single firm. Footnote 6 lists 15 codes for &quot;14 markets&quot;.</li>
+<li><strong>Fiscal calendars.</strong> Retailers' fiscal years end in January, so their quarters end in January, April, July and October. Two firms end the year in June and one in September, so <code>fyearq</code>/<code>fqtr</code> do not follow calendar quarters.</li>
+<li><strong>CRSP and links.</strong> <code>date</code> is the last trading day, not the month end. There are 56 negative prices (bid/ask averages). One firm changes <code>permno</code> on 2007-07-01, so it has two link rows, and some links are type <code>LU</code>. The IPO month has a missing return. Returns are decimals; the factors are in percent.</li>
+<li><strong>Analyst data.</strong> Every revision is kept, and some analysts have only stale estimates (more than 90 days old). Page 32 says median, Table 4 says mean, and p. 33 describes the subtraction the other way round. The I/B/E/S actual differs from Compustat <code>epspxq</code> in about a quarter of the firm-quarters (&quot;street&quot; EPS). One firm has no I/B/E/S ticker.</li>
+<li><strong>Media and blog counts.</strong> Some brand-months have zero articles (log of zero). Blog counts above 1,000 are rounded to three significant digits.</li>
+<li><strong>Brand rankings.</strong> The ranking file lists only sample candidates. Fifteen appear in all four years and three only in some years: reading &quot;from 2006 to 2009&quot; as &quot;any year&quot; gives 19 strong brands instead of 18.</li>
+<li><strong>Definitions that do not fit the numbers.</strong> Table 4 calls Sales &quot;log sales scaled by total assets&quot;, but Table 5's mean of 8.04 matches log sales in USD millions. Table 5's ROA of .174 matches an annualised operating ROA (4 × <code>oibdpq</code> / <code>atq</code>; assumed). Table 4 dates MktValue and BkMk &quot;at quarter <em>t</em>&quot;. <code>oibdpq</code> is missing in about 2% of firm-quarters.</li>
+<li><strong>Scale (assumed).</strong> This synthetic site is about 1/25 of Delicious, so the 100-per-month threshold becomes 4, log volumes are about ln 25 ≈ 3.2 lower, and the top-500 popular tags (about 7% of the 7,019 key tags) correspond to roughly 50–100 of the 836 key tags here.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li>
+<p><strong>Matched to the paper:</strong> 44 brands survive the screens (53 candidates), with 18 strong brands, 15 of them ranked in all four years (pp. 30, 32). NAICS codes are from footnote 6. Fleiss' kappa is about .92 (paper .904, p. 31). Means (SDs) from our own construction of the variables (2006Q2–2010Q1, N = 704, top-100 popular tags by absolute growth), with Table 5 (p. 34) in brackets:</p>
+<ul>
+<li>FFRET −.009 (.158) [−.023 (.156)]</li>
+<li>VolBK 4.06 (.76) [7.26 (1.78), i.e. 4.04 after subtracting ln 25]</li>
+<li>SocialPop .25 (.10) [.19 (.07)]</li>
+<li>Positive .27 (.21) [.26 (.13)]</li>
+<li>Negative .10 (.12) [.10 (.10)]</li>
+<li>CatDominance .28 (.17) [.25 (.23)]</li>
+<li>Connectedness 1.40 (.80) [1.87 (1.47)]</li>
+<li>Media 4.20 (1.21) [4.13 (1.28)]</li>
+<li>Blogs 11.00 (2.00) [11.11 (1.93)]</li>
+<li>Sales 8.14 (1.22) [8.04 (1.28)]</li>
+<li>EPS surprise .044 (.154) [.042 (.161)]</li>
+<li>ROA .178 (.058) [.174 (.069)]</li>
+<li>SGA .081 (.041) [.075 (.036)]</li>
+<li>MktValue 9.97 (1.32) [9.94 (1.26)]</li>
+<li>BkMk −.50 (.81) [−.50 (.75)]</li>
+</ul>
+</li>
+<li>
+<p><strong>Built-in relationships (direction only):</strong> each brand has quarterly latent states that drive its tags. Their innovations move abnormal returns in the directions of Table 7, col. 4 (p. 36):</p>
+<ul>
+<li>positive: trend links (SocialPop), positive evaluation, category dominance (more so for strong brands), sales and earnings surprises, book-to-market;</li>
+<li>negative: negative evaluation, connectedness for strong brands (positive for weak brands), SG&amp;A and size;</li>
+<li>about zero: bookmark volume, media and blogs.</li>
+</ul>
+<p>Correlations among the innovations follow the signs of Table 6 (p. 35). A general &quot;evaluative tagging&quot; state moves positive and negative tags together. Our check, with standardised residuals from fixed-effects versions of Eqs. 6–7, ran Eq. 5 with brand effects, year dummies and White errors (N = 704):</p>
+<ul>
+<li>14 of 15 signs in col. 4 agree with the paper. UDBlogs is +.0002 here and −.0011 in the paper; both are insignificant.</li>
+<li>Tag metrics: SocialPop +.016 (t 2.8), Positive +.013 (2.2), Negative −.012 (−2.3), CatDominance +.012 (1.9), Connectedness +.001 (0.1).</li>
+<li>Interactions: CatDominance × ST +.017 (2.8), Connectedness × ST −.017 (−2.7).</li>
+<li>Controls: UDSale +.012 (2.2), UDEPS +.11 (2.9), BkMk +.12 (2.9), MktValue −.07 (−1.5), UDSGA −.006 (−1.1).</li>
+<li>The signs hold for the top 50 or 200 tags, for relative instead of absolute growth, and with mixed-model residuals. R² within brands is .20 in col. 4; the paper reports .126.</li>
+</ul>
+</li>
+<li>
+<p><strong>Not matched / simplified (assumed):</strong></p>
+<ul>
+<li><strong>Scale and volumes.</strong> The 1/25 scale, and a compressed spread of bookmark volume across brands, to keep <code>site_posts.csv</code> near 4 MB.</li>
+<li><strong>Vocabulary and assignments.</strong> The tag vocabulary (generic English words, synthetic brand and sub-brand tags), every tag-type rate, the trending-topic calendar, the number of firms per NAICS code, which candidate fails which screen, and all fiscal-year ends.</li>
+<li><strong>Effect sizes.</strong> The latent effects on returns are 2–3 times Table 7's coefficients. The tag metrics built from these smaller counts measure the latent states with error (correlations of about .4–.7 with the truth), so the estimated coefficients land near the paper's.</li>
+<li><strong>Level misses.</strong>
+<ul>
+<li>Connectedness is lower and Positive more dispersed than in Table 5, because tag sets are smaller at this scale.</li>
+<li>UDPositive–UDNegative correlate .22 (paper .37).</li>
+<li>UDMedia comes out significantly negative (−.013, t −2.4), whereas the paper's coefficient is insignificant.</li>
+</ul>
+</li>
+<li><strong>Valuation ratios.</strong> The direct book-to-market effect is small. Much of the BkMk coefficient comes from fixed effects on a persistent ratio whose changes move with returns.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li>
+<p><strong>Read first.</strong> Read &quot;Data&quot; and &quot;Social tagging data collection&quot; (pp. 29–30), Table 4 (p. 30) and the metric definitions (p. 31). For each tag metric write down what is counted (bookmarks, distinct tags or tag occurrences), over which window, and what N<sub>t</sub>(K<sub>j</sub>) refers to. List every place where the text leaves you a choice.</p>
+</li>
+<li>
+<p><strong>Build the sample.</strong> Apply the screens of pp. 29–30 to the 53 candidates, in order, and report how many brands each removes. What threshold did you use for &quot;serious&quot; M&amp;A, and what happens to N if you change it? Compare your brand-quarters with the 710 in Table 5 (p. 34).</p>
+</li>
+<li>
+<p><strong>Construct the variables</strong> in Section 3 and reproduce Table 5 (p. 34) and the correlations of Table 6 (p. 35), including Fleiss' kappa (p. 31). Which metrics differ most from the paper? Which differences come from the smaller number of bookmarks per brand-quarter, and which from your definitional choices?</p>
+</li>
+<li>
+<p><strong>Estimate the main model.</strong> Obtain the unanticipated changes from Eqs. 6–7 (p. 33), first with random firm and time effects as in the paper, then with fixed effects. Estimate Eq. 5 column by column and compare signs and significance with Table 7 (p. 36). Check which way your EPS surprise is signed (pp. 32–33).</p>
+</li>
+<li>
+<p><strong>Push further.</strong> Re-run Eq. 5 with the robustness variants on pp. 36–37:</p>
+<ul>
+<li>first differences of the tag metrics instead of Eq. 6 residuals;</li>
+<li>several popular-tag cut-offs, scaled to this site, with absolute and relative growth;</li>
+<li>each single-criterion definition of brand strength;</li>
+<li>competitor sets built from tag sharing instead of NAICS codes (footnote 7, p. 31), checking how strongly the two versions of each competitive metric correlate.</li>
+</ul>
+<p>Which conclusions move? Finally, ask whether a lagged valuation ratio with about 16 quarters per firm and brand fixed effects can give an unbiased BkMk coefficient.</p>
+</li>
+<li>
+<p><strong>Boxes and arrows.</strong> Draw the conceptual model of Figure 5 (p. 27) and label each box with the column(s) in these files that measure it.</p>
+</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>site_posts.csv</code></summary><div class="inner">
+<p>One row per public bookmark (a user saving a URL) on the synthetic bookmarking site that carries at least one candidate brand-name tag, October 2005 - May 2010, as the site's export delivers it: the user's tags are in one space-separated string. About 0.4% of rows are exact duplicates created by the crawl.</p>
+<ul>
+<li><strong>Mimics:</strong> Delicious bookmarks crawled by brand-name tag (pp. 29-30)</li>
+<li><strong>Unit of observation:</strong> bookmark (user x URL x date, with its tags)</li>
+<li><strong>Unique key:</strong> (none)</li>
+<li><strong>Rows × columns:</strong> 67,061 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>user_id</code></td>
+<td>Synthetic user identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12,352 distinct (u00001 … u20000)</td>
+</tr>
+<tr>
+<td><code>url_id</code></td>
+<td>Synthetic identifier of the bookmarked web page (resource); many users can bookmark the same page</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>21,409 distinct (r000001 … r040100)</td>
+</tr>
+<tr>
+<td><code>saved_date</code></td>
+<td>Date the user saved the bookmark</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2005-10-01 to 2010-05-31</td>
+</tr>
+<tr>
+<td><code>tags</code></td>
+<td>Tags the user attached, separated by spaces, in the user's order and capitalisation; brand-name tags look like brand_017, sub-brand tags like brand_017_pro</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>58672 distinct; most common: brand_045 (351), brand_038 (274), brand_011 (191)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>site_tag_trends_monthly.csv</code></summary><div class="inner">
+<p>One row per tag in the site's tag list: number of bookmarks on the whole site (all users, all pages, not only brand bookmarks) that carry the tag in each month. Brand-name tags are included. Counts are case-insensitive and exclude crawl duplicates.</p>
+<ul>
+<li><strong>Mimics:</strong> Delicious tag search: historical monthly trend per tag (p. 30)</li>
+<li><strong>Unit of observation:</strong> tag</li>
+<li><strong>Unique key:</strong> <code>tag</code></li>
+<li><strong>Rows × columns:</strong> 1,070 × 57</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tag</code></td>
+<td>Tag (lower case)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,070 distinct (3dmodeling … zoe)</td>
+</tr>
+<tr>
+<td><code>n_2005_10</code></td>
+<td>Site-wide bookmarks with this tag in 2005-10</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 37.537, sd 93.522, range [0, 1,781]</td>
+</tr>
+<tr>
+<td><code>n_2005_11</code></td>
+<td>Site-wide bookmarks with this tag in 2005-11</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 39.351, sd 99.254, range [0, 1,936]</td>
+</tr>
+<tr>
+<td><code>n_2005_12</code></td>
+<td>Site-wide bookmarks with this tag in 2005-12</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 40.05, sd 98.526, range [0, 1,816]</td>
+</tr>
+<tr>
+<td><code>n_2006_01</code></td>
+<td>Site-wide bookmarks with this tag in 2006-01</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 39.63, sd 96.789, range [0, 1,781]</td>
+</tr>
+<tr>
+<td><code>n_2006_02</code></td>
+<td>Site-wide bookmarks with this tag in 2006-02</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 40.786, sd 100.9, range [0, 1,977]</td>
+</tr>
+<tr>
+<td><code>n_2006_03</code></td>
+<td>Site-wide bookmarks with this tag in 2006-03</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 39.977, sd 96.972, range [0, 1,915]</td>
+</tr>
+<tr>
+<td><code>n_2006_04</code></td>
+<td>Site-wide bookmarks with this tag in 2006-04</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 40.932, sd 100.6, range [0, 2,013]</td>
+</tr>
+<tr>
+<td><code>n_2006_05</code></td>
+<td>Site-wide bookmarks with this tag in 2006-05</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 41.55, sd 104.6, range [0, 2,115]</td>
+</tr>
+<tr>
+<td><code>n_2006_06</code></td>
+<td>Site-wide bookmarks with this tag in 2006-06</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 42.495, sd 106.2, range [0, 2,135]</td>
+</tr>
+<tr>
+<td><code>n_2006_07</code></td>
+<td>Site-wide bookmarks with this tag in 2006-07</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 42.794, sd 107.2, range [0, 2,188]</td>
+</tr>
+<tr>
+<td><code>n_2006_08</code></td>
+<td>Site-wide bookmarks with this tag in 2006-08</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 43.791, sd 110.1, range [0, 2,325]</td>
+</tr>
+<tr>
+<td><code>n_2006_09</code></td>
+<td>Site-wide bookmarks with this tag in 2006-09</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 44.24, sd 111.5, range [0, 2,261]</td>
+</tr>
+<tr>
+<td><code>n_2006_10</code></td>
+<td>Site-wide bookmarks with this tag in 2006-10</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 45.347, sd 112.9, range [0, 2,214]</td>
+</tr>
+<tr>
+<td><code>n_2006_11</code></td>
+<td>Site-wide bookmarks with this tag in 2006-11</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 47.46, sd 116.5, range [0, 2,245]</td>
+</tr>
+<tr>
+<td><code>n_2006_12</code></td>
+<td>Site-wide bookmarks with this tag in 2006-12</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 48.206, sd 114.5, range [0, 2,125]</td>
+</tr>
+<tr>
+<td><code>n_2007_01</code></td>
+<td>Site-wide bookmarks with this tag in 2007-01</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 47.981, sd 114.0, range [0, 2,153]</td>
+</tr>
+<tr>
+<td><code>n_2007_02</code></td>
+<td>Site-wide bookmarks with this tag in 2007-02</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 49.569, sd 121.3, range [0, 2,339]</td>
+</tr>
+<tr>
+<td><code>n_2007_03</code></td>
+<td>Site-wide bookmarks with this tag in 2007-03</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 48.774, sd 121.2, range [0, 2,443]</td>
+</tr>
+<tr>
+<td><code>n_2007_04</code></td>
+<td>Site-wide bookmarks with this tag in 2007-04</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 49.664, sd 123.2, range [0, 2,463]</td>
+</tr>
+<tr>
+<td><code>n_2007_05</code></td>
+<td>Site-wide bookmarks with this tag in 2007-05</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 51.308, sd 133.4, range [0, 2,859]</td>
+</tr>
+<tr>
+<td><code>n_2007_06</code></td>
+<td>Site-wide bookmarks with this tag in 2007-06</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 51.678, sd 132.7, range [0, 2,871]</td>
+</tr>
+<tr>
+<td><code>n_2007_07</code></td>
+<td>Site-wide bookmarks with this tag in 2007-07</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 52.879, sd 135.3, range [0, 2,932]</td>
+</tr>
+<tr>
+<td><code>n_2007_08</code></td>
+<td>Site-wide bookmarks with this tag in 2007-08</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 53.766, sd 137.6, range [0, 2,900]</td>
+</tr>
+<tr>
+<td><code>n_2007_09</code></td>
+<td>Site-wide bookmarks with this tag in 2007-09</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 55.178, sd 140.3, range [0, 2,988]</td>
+</tr>
+<tr>
+<td><code>n_2007_10</code></td>
+<td>Site-wide bookmarks with this tag in 2007-10</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 55.839, sd 135.4, range [0, 2,656]</td>
+</tr>
+<tr>
+<td><code>n_2007_11</code></td>
+<td>Site-wide bookmarks with this tag in 2007-11</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 58.73, sd 141.1, range [0, 2,770]</td>
+</tr>
+<tr>
+<td><code>n_2007_12</code></td>
+<td>Site-wide bookmarks with this tag in 2007-12</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.892, sd 144.4, range [0, 2,875]</td>
+</tr>
+<tr>
+<td><code>n_2008_01</code></td>
+<td>Site-wide bookmarks with this tag in 2008-01</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.088, sd 142.1, range [0, 2,738]</td>
+</tr>
+<tr>
+<td><code>n_2008_02</code></td>
+<td>Site-wide bookmarks with this tag in 2008-02</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.687, sd 150.7, range [0, 2,997]</td>
+</tr>
+<tr>
+<td><code>n_2008_03</code></td>
+<td>Site-wide bookmarks with this tag in 2008-03</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.112, sd 148.0, range [0, 2,922]</td>
+</tr>
+<tr>
+<td><code>n_2008_04</code></td>
+<td>Site-wide bookmarks with this tag in 2008-04</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.724, sd 149.7, range [0, 2,973]</td>
+</tr>
+<tr>
+<td><code>n_2008_05</code></td>
+<td>Site-wide bookmarks with this tag in 2008-05</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.238, sd 146.2, range [0, 3,017]</td>
+</tr>
+<tr>
+<td><code>n_2008_06</code></td>
+<td>Site-wide bookmarks with this tag in 2008-06</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.23, sd 149.1, range [0, 3,100]</td>
+</tr>
+<tr>
+<td><code>n_2008_07</code></td>
+<td>Site-wide bookmarks with this tag in 2008-07</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.678, sd 145.3, range [0, 2,840]</td>
+</tr>
+<tr>
+<td><code>n_2008_08</code></td>
+<td>Site-wide bookmarks with this tag in 2008-08</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.744, sd 148.1, range [0, 2,983]</td>
+</tr>
+<tr>
+<td><code>n_2008_09</code></td>
+<td>Site-wide bookmarks with this tag in 2008-09</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.945, sd 145.9, range [0, 2,996]</td>
+</tr>
+<tr>
+<td><code>n_2008_10</code></td>
+<td>Site-wide bookmarks with this tag in 2008-10</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 60.266, sd 146.2, range [0, 2,944]</td>
+</tr>
+<tr>
+<td><code>n_2008_11</code></td>
+<td>Site-wide bookmarks with this tag in 2008-11</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 62.364, sd 153.6, range [0, 3,219]</td>
+</tr>
+<tr>
+<td><code>n_2008_12</code></td>
+<td>Site-wide bookmarks with this tag in 2008-12</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 62.732, sd 150.5, range [0, 2,943]</td>
+</tr>
+<tr>
+<td><code>n_2009_01</code></td>
+<td>Site-wide bookmarks with this tag in 2009-01</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 60.765, sd 145.8, range [0, 2,874]</td>
+</tr>
+<tr>
+<td><code>n_2009_02</code></td>
+<td>Site-wide bookmarks with this tag in 2009-02</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 60.719, sd 148.8, range [0, 2,919]</td>
+</tr>
+<tr>
+<td><code>n_2009_03</code></td>
+<td>Site-wide bookmarks with this tag in 2009-03</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 60.068, sd 150.6, range [0, 3,215]</td>
+</tr>
+<tr>
+<td><code>n_2009_04</code></td>
+<td>Site-wide bookmarks with this tag in 2009-04</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.793, sd 145.1, range [0, 2,916]</td>
+</tr>
+<tr>
+<td><code>n_2009_05</code></td>
+<td>Site-wide bookmarks with this tag in 2009-05</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.352, sd 148.0, range [0, 3,172]</td>
+</tr>
+<tr>
+<td><code>n_2009_06</code></td>
+<td>Site-wide bookmarks with this tag in 2009-06</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.44, sd 145.0, range [0, 2,906]</td>
+</tr>
+<tr>
+<td><code>n_2009_07</code></td>
+<td>Site-wide bookmarks with this tag in 2009-07</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 58.317, sd 145.3, range [0, 3,015]</td>
+</tr>
+<tr>
+<td><code>n_2009_08</code></td>
+<td>Site-wide bookmarks with this tag in 2009-08</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.275, sd 146.8, range [0, 3,037]</td>
+</tr>
+<tr>
+<td><code>n_2009_09</code></td>
+<td>Site-wide bookmarks with this tag in 2009-09</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 59.106, sd 150.7, range [0, 3,182]</td>
+</tr>
+<tr>
+<td><code>n_2009_10</code></td>
+<td>Site-wide bookmarks with this tag in 2009-10</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 57.701, sd 143.4, range [0, 3,043]</td>
+</tr>
+<tr>
+<td><code>n_2009_11</code></td>
+<td>Site-wide bookmarks with this tag in 2009-11</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 58.775, sd 143.5, range [0, 2,939]</td>
+</tr>
+<tr>
+<td><code>n_2009_12</code></td>
+<td>Site-wide bookmarks with this tag in 2009-12</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 57.637, sd 143.2, range [0, 2,913]</td>
+</tr>
+<tr>
+<td><code>n_2010_01</code></td>
+<td>Site-wide bookmarks with this tag in 2010-01</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 56.179, sd 137.8, range [0, 2,807]</td>
+</tr>
+<tr>
+<td><code>n_2010_02</code></td>
+<td>Site-wide bookmarks with this tag in 2010-02</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 56.984, sd 142.0, range [0, 2,886]</td>
+</tr>
+<tr>
+<td><code>n_2010_03</code></td>
+<td>Site-wide bookmarks with this tag in 2010-03</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 55.657, sd 138.7, range [0, 2,841]</td>
+</tr>
+<tr>
+<td><code>n_2010_04</code></td>
+<td>Site-wide bookmarks with this tag in 2010-04</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 53.559, sd 132.1, range [0, 2,693]</td>
+</tr>
+<tr>
+<td><code>n_2010_05</code></td>
+<td>Site-wide bookmarks with this tag in 2010-05</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 53.707, sd 131.7, range [0, 2,521]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>tag_valence_ratings.csv</code></summary><div class="inner">
+<p>One row per tag and rater: three independent raters coded every tag used on more than five brand bookmarks as positive, neutral or negative.</p>
+<ul>
+<li><strong>Mimics:</strong> Authors' manual valence coding by three raters (p. 31)</li>
+<li><strong>Unit of observation:</strong> tag x rater</li>
+<li><strong>Unique key:</strong> <code>tag</code>, <code>rater_id</code></li>
+<li><strong>Rows × columns:</strong> 2,652 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tag</code></td>
+<td>Tag (lower case)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>884 distinct (3g … zoe)</td>
+</tr>
+<tr>
+<td><code>rater_id</code></td>
+<td>Rater (R1-R3)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3 distinct (R1 … R3)</td>
+</tr>
+<tr>
+<td><code>rating</code></td>
+<td>Rater's code</td>
+<td>positive / neutral / negative</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: neutral (2382), negative (158), positive (112)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>relevance_check_sample.csv</code></summary><div class="inner">
+<p>One row per sampled bookmark: for every candidate brand, 100 bookmarks (2006-2010) were read and coded as related or unrelated to the firm's brand.</p>
+<ul>
+<li><strong>Mimics:</strong> Authors' manual relevance check of 100 bookmarks per brand (p. 30)</li>
+<li><strong>Unit of observation:</strong> brand x sampled bookmark</li>
+<li><strong>Unique key:</strong> <code>brand_tag</code>, <code>sample_no</code></li>
+<li><strong>Rows × columns:</strong> 5,300 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_tag</code></td>
+<td>Brand-name tag searched</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (brand_001 … brand_053)</td>
+</tr>
+<tr>
+<td><code>sample_no</code></td>
+<td>Position in the sample (1-100)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>100 distinct (1 … 100)</td>
+</tr>
+<tr>
+<td><code>url_id</code></td>
+<td>Bookmarked page (links to site_posts.url_id)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4,014 distinct (r000012 … r040099)</td>
+</tr>
+<tr>
+<td><code>related</code></td>
+<td>Coder judged the bookmark to be about the firm's brand</td>
+<td>1 = related, 0 = unrelated</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.985</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>brand_firm_map.csv</code></summary><div class="inner">
+<p>One row per candidate corporate brand: the brand's tag, its display label and its firm.</p>
+<ul>
+<li><strong>Mimics:</strong> Authors' hand-built list of monobrand firms and their corporate brands (p. 29)</li>
+<li><strong>Unit of observation:</strong> brand</li>
+<li><strong>Unique key:</strong> <code>brand_tag</code></li>
+<li><strong>Rows × columns:</strong> 53 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_tag</code></td>
+<td>Tag used for the brand on the bookmarking site</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (brand_001 … brand_053)</td>
+</tr>
+<tr>
+<td><code>brand_label</code></td>
+<td>Brand name as written in rankings and news (synthetic)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>53 distinct; most common: Brand 001 (1), Brand 028 (1), Brand 030 (1)</td>
+</tr>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (900,001 … 900,053)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>firm_header.csv</code></summary><div class="inner">
+<p>One row per candidate firm: identifiers, industry, location, exchange and fiscal year end.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat company header (names replaced by synthetic labels)</li>
+<li><strong>Unit of observation:</strong> firm</li>
+<li><strong>Unique key:</strong> <code>gvkey</code></li>
+<li><strong>Rows × columns:</strong> 53 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (900,001 … 900,053)</td>
+</tr>
+<tr>
+<td><code>conm</code></td>
+<td>Synthetic company name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>53 distinct; most common: Firm 2241 (1), Firm 3852 (1), Firm 6205 (1)</td>
+</tr>
+<tr>
+<td><code>naics</code></td>
+<td>NAICS industry code as reported (usually 6 digits)</td>
+<td>NAICS code</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>15 distinct (33,411 … 722,211)</td>
+</tr>
+<tr>
+<td><code>loc</code></td>
+<td>Country of headquarters</td>
+<td>ISO 3-letter code</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: USA (52), CAN (1)</td>
+</tr>
+<tr>
+<td><code>exchg</code></td>
+<td>Stock exchange code</td>
+<td>11 = NYSE, 14 = NASDAQ, 19 = other OTC</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 12.34, sd 1.742, range [11, 19]</td>
+</tr>
+<tr>
+<td><code>fyr</code></td>
+<td>Fiscal year-end month</td>
+<td>1-12</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.642, sd 4.377, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>ibtic</code></td>
+<td>I/B/E/S ticker (missing if not covered by analysts)</td>
+<td></td>
+<td>text</td>
+<td>1.9%</td>
+<td>52 distinct; most common: T3055 (1), T2147 (1), T7225 (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>compustat_fundq.csv</code></summary><div class="inner">
+<p>One row per firm and fiscal quarter, 2004-2010. Fiscal quarters of firms whose fiscal year ends in January end one month after calendar quarters.</p>
+<ul>
+<li><strong>Mimics:</strong> Compustat North America Fundamentals Quarterly</li>
+<li><strong>Unit of observation:</strong> firm-fiscal quarter</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>datadate</code></li>
+<li><strong>Rows × columns:</strong> 1,351 × 13</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (900,001 … 900,053)</td>
+</tr>
+<tr>
+<td><code>datadate</code></td>
+<td>Fiscal quarter end date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2004-01-31 to 2010-06-30</td>
+</tr>
+<tr>
+<td><code>fyearq</code></td>
+<td>Fiscal year (Compustat convention)</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,006.7, sd 1.898, range [2,003, 2,010]</td>
+</tr>
+<tr>
+<td><code>fqtr</code></td>
+<td>Fiscal quarter</td>
+<td>1-4</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.446, sd 1.123, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>saleq</code></td>
+<td>Net sales</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 7,837.4, sd 12,616.1, range [232.9, 106,011.5]</td>
+</tr>
+<tr>
+<td><code>atq</code></td>
+<td>Total assets</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 58,059.8, sd 93,760.3, range [676.4, 620,926.4]</td>
+</tr>
+<tr>
+<td><code>ceqq</code></td>
+<td>Common (book) equity</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 35,020.1, sd 58,527.3, range [415.5, 402,994.1]</td>
+</tr>
+<tr>
+<td><code>niq</code></td>
+<td>Net income</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,363.0, sd 2,324.4, range [-7,346.4, 17,681.7]</td>
+</tr>
+<tr>
+<td><code>oibdpq</code></td>
+<td>Operating income before depreciation (missing when not reported)</td>
+<td>USD millions</td>
+<td>float</td>
+<td>2.0%</td>
+<td>mean 2,715.5, sd 4,398.4, range [31.862, 32,882.8]</td>
+</tr>
+<tr>
+<td><code>xsgaq</code></td>
+<td>Selling, general and administrative expense</td>
+<td>USD millions</td>
+<td>float</td>
+<td>1.9%</td>
+<td>mean 4,329.1, sd 6,684.4, range [48.227, 43,618.8]</td>
+</tr>
+<tr>
+<td><code>epspxq</code></td>
+<td>EPS, basic, excluding extraordinary items</td>
+<td>USD per share</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1.172, sd 1.156, range [-3.49, 9.63]</td>
+</tr>
+<tr>
+<td><code>cshoq</code></td>
+<td>Common shares outstanding</td>
+<td>millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1,123.1, sd 1,323.1, range [52, 7,009.2]</td>
+</tr>
+<tr>
+<td><code>prccq</code></td>
+<td>Share price at quarter end</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 45.545, sd 26.772, range [7.59, 216.7]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ccm_link.csv</code></summary><div class="inner">
+<p>One row per link between a Compustat firm and a CRSP security, valid from linkdt to linkenddt (empty = still valid).</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP/Compustat Merged link table</li>
+<li><strong>Unit of observation:</strong> firm-security link period</li>
+<li><strong>Unique key:</strong> <code>gvkey</code>, <code>permno</code>, <code>linkdt</code></li>
+<li><strong>Rows × columns:</strong> 53 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gvkey</code></td>
+<td>Synthetic Compustat-style firm key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>52 distinct (900,001 … 900,053)</td>
+</tr>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP security key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (90,001 … 90,054)</td>
+</tr>
+<tr>
+<td><code>linktype</code></td>
+<td>Link type</td>
+<td>LC = confirmed, LU = unconfirmed</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: LC (43), LU (10)</td>
+</tr>
+<tr>
+<td><code>linkprim</code></td>
+<td>Primary link marker</td>
+<td>P = primary</td>
+<td>text</td>
+<td>0</td>
+<td>1 distinct; most common: P (53)</td>
+</tr>
+<tr>
+<td><code>linkdt</code></td>
+<td>First date the link is valid</td>
+<td>YYYY-MM-DD</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>3 distinct (1990-01-01 … 2008-07-01)</td>
+</tr>
+<tr>
+<td><code>linkenddt</code></td>
+<td>Last date the link is valid (empty = ongoing)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>96.2%</td>
+<td>2007-06-30 to 2008-05-31</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>crsp_msf.csv</code></summary><div class="inner">
+<p>One row per security and month, January 2003 - June 2010.</p>
+<ul>
+<li><strong>Mimics:</strong> CRSP Monthly Stock File</li>
+<li><strong>Unit of observation:</strong> security-month</li>
+<li><strong>Unique key:</strong> <code>permno</code>, <code>date</code></li>
+<li><strong>Rows × columns:</strong> 4,589 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>permno</code></td>
+<td>Synthetic CRSP security key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (90,001 … 90,054)</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Last trading day of the month</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2003-01-31 to 2010-06-30</td>
+</tr>
+<tr>
+<td><code>ret</code></td>
+<td>Holding-period return (missing in a listing month)</td>
+<td>decimal</td>
+<td>float</td>
+<td>0.0%</td>
+<td>mean 0.001, sd 0.078, range [-0.316, 0.312]</td>
+</tr>
+<tr>
+<td><code>prc</code></td>
+<td>Closing price; negative = bid/ask average when no trade</td>
+<td>USD</td>
+<td>float</td>
+<td>0</td>
+<td>mean 43.829, sd 27.556, range [-205.9, 220.2]</td>
+</tr>
+<tr>
+<td><code>shrout</code></td>
+<td>Shares outstanding</td>
+<td>thousands</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.15e+06, sd 1.36e+06, range [52,000, 7,363,880]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ff_factors_monthly.csv</code></summary><div class="inner">
+<p>One row per month: market, size, value and momentum factors and the risk-free rate.</p>
+<ul>
+<li><strong>Mimics:</strong> Fama-French 3 factors + momentum, Kenneth French's data library (synthetic values)</li>
+<li><strong>Unit of observation:</strong> month</li>
+<li><strong>Unique key:</strong> <code>yyyymm</code></li>
+<li><strong>Rows × columns:</strong> 90 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>yyyymm</code></td>
+<td>Month</td>
+<td>YYYYMM</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>90 distinct (200,301 … 201,006)</td>
+</tr>
+<tr>
+<td><code>mktrf</code></td>
+<td>Market return minus risk-free rate</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.373, sd 4.197, range [-11.11, 8.56]</td>
+</tr>
+<tr>
+<td><code>smb</code></td>
+<td>Small minus big</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.325, sd 2.382, range [-8.93, 5.07]</td>
+</tr>
+<tr>
+<td><code>hml</code></td>
+<td>High minus low book-to-market</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.361, sd 3.032, range [-6.95, 9.36]</td>
+</tr>
+<tr>
+<td><code>mom</code></td>
+<td>Momentum (winners minus losers)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.454, sd 4.097, range [-7.25, 16.6]</td>
+</tr>
+<tr>
+<td><code>rf</code></td>
+<td>One-month T-bill rate</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.181, sd 0.14, range [0.01, 0.392]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ibes_detail_eps.csv</code></summary><div class="inner">
+<p>One row per analyst EPS estimate for a fiscal quarter (all revisions kept).</p>
+<ul>
+<li><strong>Mimics:</strong> I/B/E/S Detail History, quarterly EPS estimates</li>
+<li><strong>Unit of observation:</strong> analyst estimate</li>
+<li><strong>Unique key:</strong> <code>ticker</code>, <code>analys</code>, <code>fpedats</code>, <code>anndats</code></li>
+<li><strong>Rows × columns:</strong> 12,669 × 5</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ticker</code></td>
+<td>I/B/E/S ticker (links to firm_header.ibtic)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>52 distinct (T1038 … T9652)</td>
+</tr>
+<tr>
+<td><code>analys</code></td>
+<td>Synthetic analyst code</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,273 distinct (A10075 … A99965)</td>
+</tr>
+<tr>
+<td><code>fpedats</code></td>
+<td>Fiscal period end date being forecast</td>
+<td>YYYY-MM-DD</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>40 distinct (2005-07-31 … 2010-06-30)</td>
+</tr>
+<tr>
+<td><code>anndats</code></td>
+<td>Date the estimate was issued</td>
+<td>YYYY-MM-DD</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,896 distinct (2005-02-22 … 2010-08-09)</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>Forecast EPS</td>
+<td>USD per share</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1.276, sd 1.301, range [-3.51, 9.61]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>ibes_actuals_eps.csv</code></summary><div class="inner">
+<p>One row per firm and fiscal quarter: actual EPS on the I/B/E/S basis and its announcement date.</p>
+<ul>
+<li><strong>Mimics:</strong> I/B/E/S Actuals, quarterly EPS</li>
+<li><strong>Unit of observation:</strong> firm-fiscal quarter</li>
+<li><strong>Unique key:</strong> <code>ticker</code>, <code>pends</code></li>
+<li><strong>Rows × columns:</strong> 1,019 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ticker</code></td>
+<td>I/B/E/S ticker</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>52 distinct (T1038 … T9652)</td>
+</tr>
+<tr>
+<td><code>pends</code></td>
+<td>Fiscal period end date</td>
+<td>YYYY-MM-DD</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>40 distinct (2005-07-31 … 2010-06-30)</td>
+</tr>
+<tr>
+<td><code>anndats</code></td>
+<td>Earnings announcement date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2005-08-24 to 2010-08-13</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>Actual EPS (I/B/E/S 'street' basis, can differ from Compustat)</td>
+<td>USD per share</td>
+<td>float</td>
+<td>0</td>
+<td>mean 1.276, sd 1.25, range [-3.49, 9.63]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>factiva_monthly.csv</code></summary><div class="inner">
+<p>One row per brand and month: articles in major newspapers and journals tagged with the company.</p>
+<ul>
+<li><strong>Mimics:</strong> Dow Jones Factiva article counts (p. 32)</li>
+<li><strong>Unit of observation:</strong> brand-month</li>
+<li><strong>Unique key:</strong> <code>brand_tag</code>, <code>month</code></li>
+<li><strong>Rows × columns:</strong> 2,809 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_tag</code></td>
+<td>Brand (search target)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (brand_001 … brand_053)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>53 distinct; most common: 2006-01 (53), 2008-04 (53), 2008-06 (53)</td>
+</tr>
+<tr>
+<td><code>n_articles</code></td>
+<td>Number of articles</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 36.257, sd 48.552, range [0, 394]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>blog_search_monthly.csv</code></summary><div class="inner">
+<p>One row per brand and month: blog posts mentioning the brand name, as reported by the search engine.</p>
+<ul>
+<li><strong>Mimics:</strong> Google Blog Search hit counts (p. 32)</li>
+<li><strong>Unit of observation:</strong> brand-month</li>
+<li><strong>Unique key:</strong> <code>brand_tag</code>, <code>month</code></li>
+<li><strong>Rows × columns:</strong> 2,809 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brand_tag</code></td>
+<td>Brand (search target)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>53 distinct (brand_001 … brand_053)</td>
+</tr>
+<tr>
+<td><code>month</code></td>
+<td>Calendar month</td>
+<td>YYYY-MM</td>
+<td>text</td>
+<td>0</td>
+<td>53 distinct; most common: 2006-01 (53), 2008-04 (53), 2008-06 (53)</td>
+</tr>
+<tr>
+<td><code>n_blog_posts</code></td>
+<td>Reported number of blog posts (rounded to 3 significant digits above 1,000)</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 83,008.9, sd 182,564.7, range [263, 1,630,000]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>brand_ranking.csv</code></summary><div class="inner">
+<p>One row per year and listed brand: the brand's rank in an annual top-100 global brand ranking (only sample candidates shown).</p>
+<ul>
+<li><strong>Mimics:</strong> Interbrand Best Global Brands, 2006-2009 (p. 32)</li>
+<li><strong>Unit of observation:</strong> year x ranked brand</li>
+<li><strong>Unique key:</strong> <code>year</code>, <code>rank</code></li>
+<li><strong>Rows × columns:</strong> 64 × 3</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Ranking year</td>
+<td></td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2,007.5, sd 1.127, range [2,006, 2,009]</td>
+</tr>
+<tr>
+<td><code>rank</code></td>
+<td>Rank</td>
+<td>1-100</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>47 distinct (2 … 100)</td>
+</tr>
+<tr>
+<td><code>brand_label</code></td>
+<td>Brand name as printed in the ranking</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>18 distinct; most common: Brand 029 (4), Brand 016 (4), Brand 044 (4)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>sdc_ma_deals.csv</code></summary><div class="inner">
+<p>One row per announced acquisition by a candidate firm, 2004-2010.</p>
+<ul>
+<li><strong>Mimics:</strong> SDC Platinum M&amp;A deals (screen implied by p. 29)</li>
+<li><strong>Unit of observation:</strong> deal</li>
+<li><strong>Unique key:</strong> <code>deal_id</code></li>
+<li><strong>Rows × columns:</strong> 16 × 7</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>deal_id</code></td>
+<td>Synthetic deal identifier</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>16 distinct (1 … 16)</td>
+</tr>
+<tr>
+<td><code>acquirer_gvkey</code></td>
+<td>Acquirer's Compustat-style key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>16 distinct (900,001 … 900,051)</td>
+</tr>
+<tr>
+<td><code>announce_date</code></td>
+<td>Announcement date</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2004-06-14 to 2009-03-11</td>
+</tr>
+<tr>
+<td><code>effective_date</code></td>
+<td>Completion date (empty if not completed)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>6.2%</td>
+<td>2004-09-12 to 2009-06-01</td>
+</tr>
+<tr>
+<td><code>target_name</code></td>
+<td>Synthetic target name</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>16 distinct; most common: Target 0001 (1), Target 0002 (1), Target 0003 (1)</td>
+</tr>
+<tr>
+<td><code>deal_value_musd</code></td>
+<td>Transaction value</td>
+<td>USD millions</td>
+<td>float</td>
+<td>0</td>
+<td>mean 10,887.0, sd 26,617.9, range [23.3, 96,052]</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>Deal status</td>
+<td>completed / withdrawn</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: completed (15), withdrawn (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../c_sridhar_germann_kang_grewal_2016/index.html"><span class="label">← Previous</span>Sridhar, Germann, Kang &amp; Grewal (2016)</a>
+<a href="../e_tellis_macinnis_tirunillai_zhang_2019/index.html" style="text-align:right"><span class="label">Next →</span>Tellis, MacInnis, Tirunillai &amp; Zhang (2019)</a>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

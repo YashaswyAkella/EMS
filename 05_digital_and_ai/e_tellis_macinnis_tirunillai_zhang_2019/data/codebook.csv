@@ -1,0 +1,123 @@
+file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
+channels.csv,channel_id,Synthetic YouTube channel identifier,,identifier/code,849,0,,,,,849 distinct (ch_10191 … ch_99995)
+channels.csv,brand_label,Synthetic brand label (the paper treats channel = brand),,text,849,0,,,,,"849 distinct; most common: Brand_001 (1), Brand_559 (1), Brand_561 (1)"
+channels.csv,product_category,"Product category of the brand (real category, assumed assignment)",text,text,849,0,,,,,"14 distinct; most common: Food & beverage (102), Entertainment & media (95), Personal care & beauty (76)"
+channels.csv,s1_tracked,Channel was tracked in Study 1 (p. 8),0/1,binary 0/1,849,0,,,,,share = 1: 0.128
+channels.csv,s1_selection_route,"Why the channel was tracked in Study 1: top-100 U.S. advertiser of 2012 with a channel, or an additional brand active on YouTube (p. 8); blank if not tracked",top100_us_advertiser_2012 / active_youtube_brand,text,849,740,,,,,"2 distinct; most common: top100_us_advertiser_2012 (70), active_youtube_brand (39)"
+s1_videos_tracked.csv,video_id,Synthetic video identifier,,identifier/code,1962,0,,,,,"1,962 distinct (vid_100124 … vid_999760)"
+s1_videos_tracked.csv,channel_id,Channel that uploaded the ad (links to channels.csv),,identifier/code,1962,0,,,,,107 distinct (ch_11919 … ch_97071)
+s1_videos_tracked.csv,title,Video title (synthetic template; re-uploads repeat the title of the original upload),text,text,1962,0,,,,,"1878 distinct; most common: Brand_066 spot 039 (3), Brand_066 spot 160 (3), Brand_016 spot 023 (3)"
+s1_videos_tracked.csv,published_at_utc,Upload time,"YYYY-MM-DD HH:MM, UTC",date,1962,0,,,,,2013-11-25 10:02 to 2014-03-04 20:33
+s1_videos_tracked.csv,duration_iso8601,Ad length as returned by the API,"ISO-8601 duration, e.g. PT1M35S = 95 s",text,1962,0,,,,,"353 distinct; most common: PT30S (292), PT1M (211), PT15S (158)"
+s1_videos_tracked.csv,channel_subscribers_at_upload,Channel subscribers when the ad was uploaded (p. 8),count,integer,1962,0,122913.49643221202,259156.19998643216,848.0,2386788.0,"mean 122,913.5, sd 259,156.2, range [848, 2,386,788]"
+s1_share_polls.csv,video_id,Synthetic video identifier,,identifier/code,21362,0,,,,,"1,962 distinct (vid_100124 … vid_999760)"
+s1_share_polls.csv,polled_at_utc,Time of the API poll (on the hour),"YYYY-MM-DD HH:MM, UTC",identifier/code,21362,0,,,,,"2,073 distinct (2013-11-25 11:00 … 2014-04-06 20:00)"
+s1_share_polls.csv,shares_facebook,Cumulative shares of the ad's URL on Facebook at this poll (blank = failed API call),count,integer,21362,407,12378.411119064662,171073.40459277332,0.0,7949676.0,"mean 12,378.4, sd 171,073.4, range [0, 7,949,676]"
+s1_share_polls.csv,shares_twitter,Cumulative shares of the ad's URL on Twitter at this poll (blank = failed API call),count,integer,21362,383,4993.8345488345485,60779.75944863612,0.0,2380792.0,"mean 4,993.8, sd 60,779.8, range [0, 2,380,792]"
+s1_share_polls.csv,shares_googleplus,Cumulative shares of the ad's URL on Google+ at this poll (blank = failed API call),count,integer,21362,414,472.4398033225129,4420.494378709066,0.0,158835.0,"mean 472.4, sd 4,420.5, range [0, 158,835]"
+s1_share_polls.csv,shares_linkedin,Cumulative shares of the ad's URL on LinkedIn at this poll (blank = failed API call),count,integer,21362,398,88.54507727532913,783.088975334574,0.0,29958.0,"mean 88.545, sd 783.1, range [0, 29,958]"
+s1_share_polls.csv,shares_stumbleupon,Cumulative shares of the ad's URL on StumbleUpon at this poll (blank = failed API call),count,integer,21362,381,223.4938277489157,3026.946950713698,0.0,130937.0,"mean 223.5, sd 3,026.9, range [0, 130,937]"
+s1_share_polls.csv,shares_pinterest,Cumulative shares of the ad's URL on Pinterest at this poll (blank = failed API call),count,integer,21362,445,184.10140077448966,2388.8010765005215,0.0,86036.0,"mean 184.1, sd 2,388.8, range [0, 86,036]"
+s1_sample_draw.csv,video_id,Synthetic video identifier,,identifier/code,360,0,,,,,360 distinct (vid_101532 … vid_997948)
+s1_sample_draw.csv,stratum,"Share stratum the ad was drawn from: 1 = below the 50% quantile of 30-day shares, 2 = 50-75%, 3 = 75-90%, 4 = above 90%",1-4,integer,360,0,2.5,1.1195900562931138,1.0,4.0,"mean 2.5, sd 1.12, range [1, 4]"
+s1_sample_draw.csv,draw_order,Order in the draw list,1-360,integer,360,0,180.5,104.06728592598157,1.0,360.0,"mean 180.5, sd 104.1, range [1, 360]"
+s1_coder_ratings.csv,video_id,"Synthetic video identifier (links to the video, share and sample files)",,identifier/code,1035,0,,,,,345 distinct (vid_101532 … vid_997948)
+s1_coder_ratings.csv,coder_id,Coder identifier,S1_C1-S1_C3,identifier/code,1035,0,,,,,3 distinct (S1_C1 … S1_C3)
+s1_coder_ratings.csv,argument,"Extent of information-focused content: reasoning, factual claims, functional benefits, offers (H1; Table 2, p. 9)",0 = not at all ... 5 = very strong,integer,1035,0,2.763285024154589,1.4389594453007963,0.0,5.0,"mean 2.763, sd 1.439, range [0, 5]"
+s1_coder_ratings.csv,new_product,Ad announces a new product or service (H2a),0/1,binary 0/1,1035,0,,,,,share = 1: 0.253
+s1_coder_ratings.csv,emotion_overall,Extent to which the ad arouses emotions in general (p. 10),0 = not at all ... 5 = very strong,integer,1035,0,1.9275362318840579,1.0274591754639142,0.0,5.0,"mean 1.928, sd 1.027, range [0, 5]"
+s1_coder_ratings.csv,emo_love,Extent to which the ad arouses love (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.936231884057971,0.9584154921825626,0.0,4.0,"mean 0.936, sd 0.958, range [0, 4]"
+s1_coder_ratings.csv,emo_pride,Extent to which the ad arouses pride (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.8666666666666667,0.9265063013811737,0.0,4.0,"mean 0.867, sd 0.927, range [0, 4]"
+s1_coder_ratings.csv,emo_courage,Extent to which the ad arouses courage (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.6251207729468599,0.8076920218917855,0.0,4.0,"mean 0.625, sd 0.808, range [0, 4]"
+s1_coder_ratings.csv,emo_joy,Extent to which the ad arouses joy (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,1.1874396135265701,1.0208828786925455,0.0,4.0,"mean 1.187, sd 1.021, range [0, 4]"
+s1_coder_ratings.csv,emo_triumph,Extent to which the ad arouses triumph (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.7710144927536232,0.8865699200818885,0.0,4.0,"mean 0.771, sd 0.887, range [0, 4]"
+s1_coder_ratings.csv,emo_warmth,Extent to which the ad arouses warmth (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,1.2550724637681159,1.123281351982234,0.0,5.0,"mean 1.255, sd 1.123, range [0, 5]"
+s1_coder_ratings.csv,emo_excitement,Extent to which the ad arouses excitement (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,1.258937198067633,1.0997647149976428,0.0,5.0,"mean 1.259, sd 1.1, range [0, 5]"
+s1_coder_ratings.csv,emo_sadness,Extent to which the ad arouses sadness (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.05217391304347826,0.23516447327964576,0.0,2.0,"mean 0.052, sd 0.235, range [0, 2]"
+s1_coder_ratings.csv,emo_shame,Extent to which the ad arouses shame (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.09178743961352658,0.32657917668286424,0.0,2.0,"mean 0.092, sd 0.327, range [0, 2]"
+s1_coder_ratings.csv,emo_fear,Extent to which the ad arouses fear (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,0.08019323671497584,0.28560560610151287,0.0,2.0,"mean 0.08, sd 0.286, range [0, 2]"
+s1_coder_ratings.csv,emo_humor,Extent to which the ad arouses humour (how funny the coder found the ad) (H3; Table 2),0 = not at all ... 5 = very strong,integer,1035,0,1.2666666666666666,1.166256720828715,0.0,5.0,"mean 1.267, sd 1.166, range [0, 5]"
+s1_coder_ratings.csv,emo_anger,Extent to which the ad arouses anger (H3; Table 2),0 = not at all ... 5 = very strong,constant,1035,0,,,,,always 0
+s1_coder_ratings.csv,emo_disgust,Extent to which the ad arouses disgust (H3; Table 2),0 = not at all ... 5 = very strong,constant,1035,0,,,,,always 0
+s1_coder_ratings.csv,emo_hatred,Extent to which the ad arouses hatred (H3; Table 2),0 = not at all ... 5 = very strong,constant,1035,0,,,,,always 0
+s1_coder_ratings.csv,emo_deprivation,Extent to which the ad arouses deprivation (H3; Table 2),0 = not at all ... 5 = very strong,binary 0/1,1035,0,,,,,share = 1: 0.000966
+s1_coder_ratings.csv,emo_failure,Extent to which the ad arouses failure (H3; Table 2),0 = not at all ... 5 = very strong,binary 0/1,1035,0,,,,,share = 1: 0.004
+s1_coder_ratings.csv,surprise,Extent to which the ad departs from what a typical viewer expects (H4),0 = not at all ... 5 = very strong,integer,1035,0,0.18164251207729468,0.50705964662118,0.0,4.0,"mean 0.182, sd 0.507, range [0, 4]"
+s1_coder_ratings.csv,suspense,Extent of suspense (H4),0 = not at all ... 5 = very strong,integer,1035,0,0.1294685990338164,0.42029188500036774,0.0,3.0,"mean 0.129, sd 0.42, range [0, 3]"
+s1_coder_ratings.csv,drama,Overall rating of drama (listed in Table 2; not the paper's dramatisation scale),0 = not at all ... 5 = very strong,integer,1035,0,1.8830917874396136,1.351571227733313,0.0,5.0,"mean 1.883, sd 1.352, range [0, 5]"
+s1_coder_ratings.csv,narrator,Extent of a third-party narrator / voice-over / descriptive text (Table 2 calls it 'narrative'; p. 10),0 = not at all ... 5 = very strong,integer,1035,0,2.1845410628019324,1.3229680076004349,0.0,5.0,"mean 2.185, sd 1.323, range [0, 5]"
+s1_coder_ratings.csv,character,"Extent to which the ad uses characters (one of the two dramatisation indicators, p. 10)",0 = not at all ... 5 = very strong,integer,1035,0,2.1033816425120775,1.3753628549713035,0.0,5.0,"mean 2.103, sd 1.375, range [0, 5]"
+s1_coder_ratings.csv,plot,"Extent to which the ad has a plot (the other dramatisation indicator, p. 10)",0 = not at all ... 5 = very strong,integer,1035,0,1.7497584541062803,1.3513326897218711,0.0,5.0,"mean 1.75, sd 1.351, range [0, 5]"
+s1_coder_ratings.csv,surprise_location,Where the surprising outcome occurs (Table 2),"0 none, 1 beginning, 2 middle, 3 end, 4 throughout",integer,1035,0,0.35845410628019325,0.9645623808882541,0.0,4.0,"mean 0.358, sd 0.965, range [0, 4]"
+s1_coder_ratings.csv,sex_appeal,Ad contains sexual appeals (p. 10),0/1,binary 0/1,1035,0,,,,,share = 1: 0.056
+s1_coder_ratings.csv,baby,A baby appears as a character (p. 10),0/1,binary 0/1,1035,0,,,,,share = 1: 0.014
+s1_coder_ratings.csv,animal,An animal appears as a character (p. 10),0/1,binary 0/1,1035,0,,,,,share = 1: 0.019
+s1_coder_ratings.csv,cartoon,A cartoon character appears (p. 10),0/1,binary 0/1,1035,0,,,,,share = 1: 0.053
+s1_coder_ratings.csv,celebrity,A celebrity appears (p. 10),0/1,binary 0/1,1035,0,,,,,share = 1: 0.305
+s1_coder_ratings.csv,brand_location,Where the brand name/logo appears (H5; p. 10),"0 none, 1 early, 2 end, 3 intermittent (several places in the middle)",integer,1035,0,1.9420289855072463,0.8677109992787235,0.0,3.0,"mean 1.942, sd 0.868, range [0, 3]"
+s1_coder_ratings.csv,brand_seconds,Seconds during which the brand name/logo is shown or the brand is mentioned (H5),seconds,integer,1035,0,23.51304347826087,39.052741378810246,0.0,319.0,"mean 23.513, sd 39.053, range [0, 319]"
+s1_coder_ratings.csv,timeliness,"Ad relates to a contemporary event, e.g. a sports event or holiday (p. 10)",0/1,binary 0/1,1035,0,,,,,share = 1: 0.194
+s1_price_coding.csv,video_id,Synthetic video identifier,,identifier/code,690,0,,,,,345 distinct (vid_101532 … vid_997948)
+s1_price_coding.csv,coder_id,Price coder identifier,"S1_P1, S1_P2",identifier/code,690,0,,,,,2 distinct (S1_P1 … S1_P2)
+s1_price_coding.csv,price_level,Price level of the advertised offer (H2b),"1 low (packaged goods), 2 moderate (electronics, retail), 3 high (cars)",integer,690,0,1.6985507246376812,0.7360690227666724,1.0,3.0,"mean 1.699, sd 0.736, range [1, 3]"
+s2_youtube_videos.csv,video_id,Synthetic video identifier,,identifier/code,7700,0,,,,,"7,700 distinct (vid_100298 … vid_999858)"
+s2_youtube_videos.csv,channel_id,Channel that uploaded the ad (links to channels.csv),,identifier/code,7700,0,,,,,728 distinct (ch_10191 … ch_99995)
+s2_youtube_videos.csv,published_at_utc,Upload time,"YYYY-MM-DD HH:MM, UTC",date,7700,0,,,,,2014-01-01 14:06 to 2017-02-28 22:38
+s2_youtube_videos.csv,duration_iso8601,Ad length as returned by the API,ISO-8601 duration,text,7700,0,,,,,"565 distinct; most common: PT30S (1213), PT1M (876), PT15S (720)"
+s2_youtube_videos.csv,privacy_status,Public availability of the video at collection,public / unlisted / private / deleted,text,7700,0,,,,,"4 distinct; most common: public (7522), unlisted (90), private (50)"
+s2_youtube_videos.csv,view_count,Total views at collection (blank if not available),count,integer,7700,88,244963.37572254337,4160895.7454028362,54.0,190703154.0,"mean 244,963.4, sd 4.16e+06, range [54, 190,703,154]"
+s2_youtube_videos.csv,like_count,Likes at collection (blank if hidden or not available),count,integer,7700,323,2362.781754100583,47900.22310157824,0.0,2770160.0,"mean 2,362.8, sd 47,900.2, range [0, 2,770,160]"
+s2_youtube_videos.csv,dislike_count,Dislikes at collection (blank if hidden or not available),count,integer,7700,323,161.1171207808052,2988.6563441337385,0.0,164602.0,"mean 161.1, sd 2,988.7, range [0, 164,602]"
+s2_youtube_videos.csv,channel_subscribers,"Channel subscribers at collection, not at upload (timing assumed; p. 14 does not say)",count,integer,7700,0,189252.16961038962,482476.827245988,97.0,11127212.0,"mean 189,252.2, sd 482,476.8, range [97, 11,127,212]"
+s2_youtube_videos.csv,retrieved_at_utc,Time of the API pull,"YYYY-MM-DD HH:MM, UTC",date,7700,0,,,,,2017-03-20 09:00 to 2017-03-20 09:00
+s2_screening.csv,video_id,Synthetic video identifier,,identifier/code,7700,0,,,,,"7,700 distinct (vid_100298 … vid_999858)"
+s2_screening.csv,title_lang_auto,Language detected automatically from the title,ISO 639-1 code; und = undetermined,text,7700,0,,,,,"12 distinct; most common: en (6367), hi (134), ja (133)"
+s2_screening.csv,lang_manual_check,Language after manual verification,en / other,text,7700,0,,,,,"2 distinct; most common: en (6581), other (1119)"
+s2_screening.csv,targets_us_market,Advertised offer targets U.S. customers (manual check),0/1,binary 0/1,7700,0,,,,,share = 1: 0.778
+s2_screening.csv,content_type,Original ad or a copy/adaptation of older ads,original_ad / compilation / bloopers / reupload_of_older_ad,text,7700,0,,,,,"4 distinct; most common: original_ad (7215), reupload_of_older_ad (219), compilation (187)"
+s2_share_scrape.csv,video_id,Synthetic video identifier,,identifier/code,7700,0,,,,,"7,700 distinct (vid_100298 … vid_999858)"
+s2_share_scrape.csv,scraped_at_utc,Time of the API pull,"YYYY-MM-DD HH:MM, UTC",date,7700,0,,,,,2017-03-20 15:00 to 2017-03-20 15:00
+s2_share_scrape.csv,shares_facebook,Cumulative shares on Facebook,count,integer,7700,0,41895.434285714284,910024.2768975915,0.0,45924034.0,"mean 41,895.4, sd 910,024.3, range [0, 45,924,034]"
+s2_share_scrape.csv,shares_twitter,Cumulative shares on Twitter,count,integer,7700,0,17905.146623376622,427309.0542300268,0.0,28609856.0,"mean 17,905.1, sd 427,309.1, range [0, 28,609,856]"
+s2_share_scrape.csv,shares_googleplus,Cumulative shares on Google+,count,integer,7700,0,2623.3248051948053,35966.33057984838,0.0,1464869.0,"mean 2,623.3, sd 35,966.3, range [0, 1,464,869]"
+s2_share_scrape.csv,shares_linkedin,Cumulative shares on LinkedIn,count,integer,7700,0,1695.4423376623376,61008.98349753647,0.0,5247868.0,"mean 1,695.4, sd 61,009.0, range [0, 5,247,868]"
+s2_sample_draw.csv,video_id,Synthetic video identifier,,identifier/code,512,0,,,,,512 distinct (vid_101407 … vid_998770)
+s2_sample_draw.csv,stratum,Share stratum (1 = lowest ... 4 = highest; cut points assumed to be the 50/75/90% quantiles of eligible ads),1-4,integer,512,0,2.5,1.1191274207850657,1.0,4.0,"mean 2.5, sd 1.119, range [1, 4]"
+s2_sample_draw.csv,draw_order,Order in the draw list,1-512,integer,512,0,256.5,147.94593607125543,1.0,512.0,"mean 256.5, sd 147.9, range [1, 512]"
+s2_coder_ratings.csv,video_id,"Synthetic video identifier (links to the video, share and sample files)",,identifier/code,1535,0,,,,,512 distinct (vid_101407 … vid_998770)
+s2_coder_ratings.csv,coder_id,Coder identifier (S2_C3 = third coder who rated only items on which S2_C1 and S2_C2 disagreed; other cells blank),S2_C1-S2_C3,identifier/code,1535,0,,,,,3 distinct (S2_C1 … S2_C3)
+s2_coder_ratings.csv,argument,"Extent of information-focused content: reasoning, factual claims, functional benefits, offers (H1; Table 2, p. 9)",1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,335,3.549166666666667,1.0685820176738774,1.0,5.0,"mean 3.549, sd 1.069, range [1, 5]"
+s2_coder_ratings.csv,new_product,Ad announces a new product or service (H2a),0/1,binary 0/1,1535,468,,,,,share = 1: 0.29
+s2_coder_ratings.csv,price_level,Price level of the advertised offer (H2b),"1 low (packaged goods), 2 moderate (electronics, retail), 3 high (cars)",integer,1535,431,1.9954710144927537,0.7937752816184803,1.0,3.0,"mean 1.995, sd 0.794, range [1, 3]"
+s2_coder_ratings.csv,emotion_overall,Extent to which the ad arouses emotions in general (p. 10),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,330,2.503734439834025,0.8897875717128868,1.0,5.0,"mean 2.504, sd 0.89, range [1, 5]"
+s2_coder_ratings.csv,emo_love,Extent to which the ad arouses love (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,392,1.73665791776028,0.7680883731067586,1.0,4.0,"mean 1.737, sd 0.768, range [1, 4]"
+s2_coder_ratings.csv,emo_pride,Extent to which the ad arouses pride (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,360,1.6825531914893617,0.7779939369623657,1.0,4.0,"mean 1.683, sd 0.778, range [1, 4]"
+s2_coder_ratings.csv,emo_courage,Extent to which the ad arouses courage (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,384,1.5039096437880104,0.6592040039207658,1.0,4.0,"mean 1.504, sd 0.659, range [1, 4]"
+s2_coder_ratings.csv,emo_joy,Extent to which the ad arouses joy (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,346,1.9453322119428091,0.8594134097758684,1.0,5.0,"mean 1.945, sd 0.859, range [1, 5]"
+s2_coder_ratings.csv,emo_triumph,Extent to which the ad arouses triumph (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,387,1.5810104529616724,0.7217302347226316,1.0,5.0,"mean 1.581, sd 0.722, range [1, 5]"
+s2_coder_ratings.csv,emo_warmth,Extent to which the ad arouses warmth (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,343,1.9899328859060403,0.8921145338014075,1.0,5.0,"mean 1.99, sd 0.892, range [1, 5]"
+s2_coder_ratings.csv,emo_excitement,Extent to which the ad arouses excitement (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,339,2.00752508361204,0.8985959639811745,1.0,5.0,"mean 2.008, sd 0.899, range [1, 5]"
+s2_coder_ratings.csv,emo_sadness,Extent to which the ad arouses sadness (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,487,1.0591603053435115,0.23603712711357056,1.0,2.0,"mean 1.059, sd 0.236, range [1, 2]"
+s2_coder_ratings.csv,emo_shame,Extent to which the ad arouses shame (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,470,1.1126760563380282,0.33369495721864617,1.0,3.0,"mean 1.113, sd 0.334, range [1, 3]"
+s2_coder_ratings.csv,emo_fear,Extent to which the ad arouses fear (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,468,1.1180880974695409,0.3586519733811115,1.0,3.0,"mean 1.118, sd 0.359, range [1, 3]"
+s2_coder_ratings.csv,emo_humor,Extent to which the ad arouses humour (how funny the coder found the ad) (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,357,1.9983022071307301,0.9454072699341902,1.0,5.0,"mean 1.998, sd 0.945, range [1, 5]"
+s2_coder_ratings.csv,emo_anger,Extent to which the ad arouses anger (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),constant,1535,511,,,,,always 1
+s2_coder_ratings.csv,emo_disgust,Extent to which the ad arouses disgust (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),constant,1535,511,,,,,always 1
+s2_coder_ratings.csv,emo_hatred,Extent to which the ad arouses hatred (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),constant,1535,511,,,,,always 1
+s2_coder_ratings.csv,emo_deprivation,Extent to which the ad arouses deprivation (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,510,1.0009756097560976,0.031234752377721192,1.0,2.0,"mean 1.001, sd 0.031, range [1, 2]"
+s2_coder_ratings.csv,emo_failure,Extent to which the ad arouses failure (H3; Table 2),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,508,1.002921129503408,0.053994770986176464,1.0,2.0,"mean 1.003, sd 0.054, range [1, 2]"
+s2_coder_ratings.csv,surprise,Extent to which the ad departs from what a typical viewer expects (H4),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,470,1.1370892018779342,0.3901813928049167,1.0,4.0,"mean 1.137, sd 0.39, range [1, 4]"
+s2_coder_ratings.csv,suspense,Extent of suspense (H4),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,468,1.1105904404873477,0.36103656275489265,1.0,4.0,"mean 1.111, sd 0.361, range [1, 4]"
+s2_coder_ratings.csv,drama,Overall rating of drama (listed in Table 2; not the paper's dramatisation scale),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,360,2.3404255319148937,1.041649600546465,1.0,5.0,"mean 2.34, sd 1.042, range [1, 5]"
+s2_coder_ratings.csv,narrator,Extent of a third-party narrator / voice-over / descriptive text (Table 2 calls it 'narrative'; p. 10),1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,306,2.947925142392189,1.1142646342649176,1.0,5.0,"mean 2.948, sd 1.114, range [1, 5]"
+s2_coder_ratings.csv,character,"Extent to which the ad uses characters (one of the two dramatisation indicators, p. 10)",1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,327,2.517384105960265,1.098177647573249,1.0,5.0,"mean 2.517, sd 1.098, range [1, 5]"
+s2_coder_ratings.csv,plot,"Extent to which the ad has a plot (the other dramatisation indicator, p. 10)",1 = not at all ... 5 = very strong (3 = midpoint),integer,1535,359,2.2729591836734695,1.0684568717750131,1.0,5.0,"mean 2.273, sd 1.068, range [1, 5]"
+s2_coder_ratings.csv,surprise_location,Where the surprising outcome occurs (Table 2),"0 none, 1 beginning, 2 middle, 3 end, 4 throughout",integer,1535,468,0.31865042174320524,0.9237632351641865,0.0,4.0,"mean 0.319, sd 0.924, range [0, 4]"
+s2_coder_ratings.csv,sex_appeal,Ad contains sexual appeals (p. 10),0/1,binary 0/1,1535,491,,,,,share = 1: 0.048
+s2_coder_ratings.csv,baby,A baby appears as a character (p. 10),0/1,binary 0/1,1535,511,,,,,share = 1: 0.01
+s2_coder_ratings.csv,animal,An animal appears as a character (p. 10),0/1,binary 0/1,1535,506,,,,,share = 1: 0.009
+s2_coder_ratings.csv,cartoon,A cartoon character appears (p. 10),0/1,binary 0/1,1535,499,,,,,share = 1: 0.059
+s2_coder_ratings.csv,celebrity,A celebrity appears (p. 10),0/1,binary 0/1,1535,481,,,,,share = 1: 0.243
+s2_coder_ratings.csv,brand_location,Where the brand name/logo appears (H5; p. 10),"0 none, 1 early, 2 end, 3 intermittent (several places in the middle)",integer,1535,412,1.8414959928762245,0.9373352673960499,0.0,3.0,"mean 1.841, sd 0.937, range [0, 3]"
+s2_coder_ratings.csv,brand_seconds,Seconds during which the brand name/logo is shown or the brand is mentioned (H5),seconds,integer,1535,94,21.54823039555864,30.923302275184582,0.0,427.0,"mean 21.548, sd 30.923, range [0, 427]"
+s2_coder_ratings.csv,timeliness,"Ad relates to a contemporary event, e.g. a sports event or holiday (p. 10)",0/1,binary 0/1,1535,473,,,,,share = 1: 0.107

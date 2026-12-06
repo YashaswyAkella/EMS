@@ -1,0 +1,2092 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arora, Chakraborty &amp; Nishimura (2025): AI–Human Hybrids for Marketing Research · EMS</title>
+<meta name="description" content="Arora, Chakraborty &amp; Nishimura (2025): AI–Human Hybrids for Marketing Research. Synthetic raw data reconstructed from the paper&#x27;s methodology section (EMS: Empirical Marketing Strategy).">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/ems.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
+<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">5. Digital and AI-Enabled Strategies (Sessions 9–10)</a><span>›</span>Arora, Chakraborty &amp; Nishimura (2025)</nav>
+<article class="content">
+<h1>Arora, Chakraborty &amp; Nishimura (2025): AI–Human Hybrids for Marketing Research</h1>
+<p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/05_digital_and_ai/f_arora_chakraborty_nishimura_2025_optional/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/05_digital_and_ai/f_arora_chakraborty_nishimura_2025_optional" target="_blank" rel="noopener">Folder on GitHub</a></p>
+<blockquote>
+<p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
+</blockquote>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reference</strong></td>
+<td>Arora, N., Chakraborty, I., &amp; Nishimura, Y. (2025). AI–human hybrids for marketing research: Leveraging large language models (LLMs) as collaborators. <em>Journal of Marketing, 89</em>(2), 43–70. <a href="https://doi.org/10.1177/00222429241276529" target="_blank" rel="noopener">https://doi.org/10.1177/00222429241276529</a></td>
+</tr>
+<tr>
+<td><strong>Course block</strong></td>
+<td>Digital and AI-Enabled Strategies (Sessions 9–10, optional reading)</td>
+</tr>
+<tr>
+<td><strong>Paper type</strong></td>
+<td>Empirical: qualitative interviews (Study 1) and a concept-test survey (Study 2), each re-run with LLM-generated respondents</td>
+</tr>
+<tr>
+<td><strong>Unit of analysis in the paper</strong></td>
+<td>Study 1: answer (participant × guide question) and rater × answer; Study 2: respondent or synthetic persona × survey item</td>
+</tr>
+<tr>
+<td><strong>Raw files here</strong></td>
+<td>13 CSV files, 32,554 rows in total (see <a href="#data-dictionary">DATA_DICTIONARY.md</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="1-what-the-methodology-section-says-about-the-data">1. What the methodology section says about the data</h2>
+<p>Paraphrase only, with page and table pointers so readers have to open the paper:</p>
+<ul>
+<li><strong>Data sources:</strong>
+<ul>
+<li><strong>Study 1</strong> starts from day 1 of a five-day online in-depth interview study about Friendsgiving that a food company ran in 2019 (p. 50).
+<ul>
+<li>The interviews are re-run four times, with the LLM taking over the respondents, the sample selection and/or the moderation (Table 5, p. 50; Tables 6–8, pp. 51–52).</li>
+<li>Outputs are scored on text metrics (pp. 51–52) and rated by Prolific participants (pp. 52–53, Tables 9–10).</li>
+<li>They are also analysed by human analysts and by the LLM, and expert judges compare the results (pp. 54–56, Figure 3, Tables 11–13).</li>
+</ul>
+</li>
+<li><strong>Study 2</strong> takes the partner company's 2019 online concept test of a refrigerated dog food (pp. 57–58).
+<ul>
+<li>An LLM answers the same questions for personas copied from the respondents' profiles (Table 14, p. 58), through the pipeline of Figure 1 (p. 47).</li>
+<li>It runs zero-shot, then with two ways of adding context: earlier answers and retrieval from interview transcripts (pp. 62–64; Figure 2, p. 48).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Sample frame and period:</strong>
+<ul>
+<li>Interviews: 2019 (p. 50).</li>
+<li>Prolific evaluation: November 2024, US adults with at least high school, balanced on gender, approval rate of 90% or more (p. 52).</li>
+<li>Survey: 2019, US dog owners (pp. 57–58); the persona prompt dates it to August 2019 (Table 14).</li>
+</ul>
+</li>
+<li><strong>Sample construction / filters:</strong>
+<ul>
+<li>Study 1 evaluations use five guide questions (Table 9, p. 53) and the best-performing hybrid against the human data (pp. 52–55).</li>
+<li>Raters failing the attention check are removed (fn. 3, p. 53).</li>
+<li>Study 2 screens on dog ownership, responsibility for pet-food shopping and interest in the concept. Respondents then pick a package and evaluate two product versions (p. 58).</li>
+<li>The comparisons focus on one package × version cell (Figures 5–10, pp. 59–64).</li>
+</ul>
+</li>
+<li><strong>Final sample:</strong>
+<ul>
+<li>Study 1: 23 interviewees (p. 54), 10 LLM-proposed personas (p. 51), and 992 evaluations by 248 raters (Table 10, p. 53).</li>
+<li>Study 2: 605 completes split across the two packages (pp. 58–59, Table 15). The synthetic personas are built from these respondents' characteristics (p. 59).</li>
+</ul>
+</li>
+<li><strong>Key measures:</strong> see Section 3 below.</li>
+</ul>
+<h2 id="2-the-raw-data-in-this-folder">2. The raw data in this folder</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Mimics</th>
+<th>One row is</th>
+<th>Rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/s1_discussion_guide.csv</code></td>
+<td>Discussion-guide metadata (topics paraphrased)</td>
+<td>guide question</td>
+<td>15</td>
+</tr>
+<tr>
+<td><code>data/s1_interview_participants.csv</code></td>
+<td>Roster of interviewees and LLM personas in the five conditions</td>
+<td>participant × condition</td>
+<td>89</td>
+</tr>
+<tr>
+<td><code>data/s1_interview_turns.csv</code></td>
+<td>Turn index of the transcripts with the LLM moderator's score log</td>
+<td>participant × guide question × turn</td>
+<td>1,600</td>
+</tr>
+<tr>
+<td><code>data/s1_interview_sentences.csv</code></td>
+<td>Sentence-split transcripts (text statistics, idea code, stand-in embedding) and analysts' highlight sheets</td>
+<td>sentence</td>
+<td>7,821</td>
+</tr>
+<tr>
+<td><code>data/s1_prolific_raters.csv</code></td>
+<td>Prolific participant export</td>
+<td>rater</td>
+<td>250</td>
+</tr>
+<tr>
+<td><code>data/s1_prolific_ratings.csv</code></td>
+<td>Evaluation survey export, long format</td>
+<td>rater × answer shown</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td><code>data/s1_analysis_themes.csv</code></td>
+<td>Analysts' theme lists after manual matching</td>
+<td>analysis question × bin × theme</td>
+<td>86</td>
+</tr>
+<tr>
+<td><code>data/s1_judge_summaries.csv</code></td>
+<td>Expert-judge evaluation sheet</td>
+<td>analysis question × bin</td>
+<td>20</td>
+</tr>
+<tr>
+<td><code>data/s2_human_survey.csv</code></td>
+<td>Online-survey export (wide), incl. screen-outs and break-offs</td>
+<td>survey respondent</td>
+<td>794</td>
+</tr>
+<tr>
+<td><code>data/s2_personas.csv</code></td>
+<td>Persona table of the synthetic-respondent pipeline</td>
+<td>persona</td>
+<td>605</td>
+</tr>
+<tr>
+<td><code>data/s2_llm_calls.csv</code></td>
+<td>Request/response log of the LLM pipeline</td>
+<td>API call</td>
+<td>20,024</td>
+</tr>
+<tr>
+<td><code>data/s2_rag_chunks.csv</code></td>
+<td>Chunk table of the retrieval knowledge base</td>
+<td>transcript chunk</td>
+<td>170</td>
+</tr>
+<tr>
+<td><code>data/s2_answer_codes.csv</code></td>
+<td>Data map: value labels of the questionnaire and the LLM prompt</td>
+<td>instrument × question × code</td>
+<td>80</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-mermaid">flowchart LR
+  P[&quot;data/s1_interview_participants.csv&quot;] --&gt; D[&quot;answer documents (participant x question)&quot;]
+  T[&quot;data/s1_interview_turns.csv&quot;] --&gt; D
+  S[&quot;data/s1_interview_sentences.csv&quot;] --&gt; D
+  G[&quot;data/s1_discussion_guide.csv&quot;] --&gt; D
+  D --&gt; Q[&quot;readability, density, similarity (pp. 51-52)&quot;]
+  D --&gt; L[&quot;answer length&quot;]
+  RA[&quot;data/s1_prolific_raters.csv&quot;] --&gt; M1[(&quot;mixed model (Table 10)&quot;)]
+  RT[&quot;data/s1_prolific_ratings.csv&quot;] --&gt; M1
+  L --&gt; M1
+  S --&gt; H[&quot;highlight counts and cosine (p. 55)&quot;]
+  TH[&quot;data/s1_analysis_themes.csv&quot;] --&gt; T12[&quot;theme recovery (Table 12)&quot;]
+  JS[&quot;data/s1_judge_summaries.csv&quot;] --&gt; T13[&quot;best summary (Table 13)&quot;]
+  HS[&quot;data/s2_human_survey.csv&quot;] --&gt; HC[&quot;human answers, focal cell&quot;]
+  LC[&quot;data/s2_llm_calls.csv&quot;] --&gt; SA[&quot;parsed synthetic answers&quot;]
+  AC[&quot;data/s2_answer_codes.csv&quot;] --&gt; SA
+  PE[&quot;data/s2_personas.csv&quot;] --&gt; SA
+  RC[&quot;data/s2_rag_chunks.csv&quot;] -.-&gt; SA
+  HC --&gt; F[(&quot;Figures 5-10, Table 16&quot;)]
+  SA --&gt; F
+</code></pre>
+<p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
+<h3 id="raw-data-preview">What the raw files look like</h3>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<section class="rawfile"><h4><code>s1_discussion_guide.csv</code></h4><p class="desc">One row per question of the day-1 discussion guide that all five interview conditions used.</p><p class="facts">Mimics: Discussion-guide metadata of the 2019 online in-depth interviews (topics paraphrased) · One row = guide question · 15 rows × 4 columns · 1 KB · <a href="data/s1_discussion_guide.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>guide_q</th><th>asked_to</th><th>topic</th><th>analysis_q</th></tr></thead><tbody><tr><td>1</td><td>all</td><td>not described in the paper</td><td class="na"></td></tr><tr><td>2</td><td>all</td><td>not described in the paper</td><td class="na"></td></tr><tr><td>3</td><td>all</td><td>what they like or dislike about Friendsgiving and look forward to</td><td>1</td></tr><tr><td>4</td><td>all</td><td>not described in the paper</td><td class="na"></td></tr><tr><td>5</td><td>all</td><td>not described in the paper</td><td class="na"></td></tr><tr><td>6</td><td>host</td><td>how the host plans and prepares the party</td><td>4</td></tr><tr><td>7</td><td>host</td><td>not described in the paper</td><td class="na"></td></tr><tr><td>8</td><td>host</td><td>not described in the paper</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_interview_participants.csv</code></h4><p class="desc">One row per interview participant (human or synthetic) in each of the five conditions of Table 5.</p><p class="facts">Mimics: Respondent roster of the original interviews plus the persona lists of the LLM-hybrid runs · One row = participant x condition · 89 rows × 12 columns · 7 KB · <a href="data/s1_interview_participants.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>participant_id</th><th>condition</th><th>respondent</th><th>sample_selected_by</th><th>moderator</th><th>profile_source_id</th><th>session_date</th><th>gender</th><th>age</th><th>ethnicity</th><th>party_role</th><th>segment</th></tr></thead><tbody><tr><td>hum_01</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>female</td><td>25</td><td>white</td><td>attendee</td><td class="na"></td></tr><tr><td>hum_02</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>female</td><td>22</td><td>black</td><td>attendee</td><td class="na"></td></tr><tr><td>hum_03</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>male</td><td>24</td><td>white</td><td>attendee</td><td class="na"></td></tr><tr><td>hum_04</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>male</td><td>28</td><td>hispanic</td><td>host</td><td class="na"></td></tr><tr><td>hum_05</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>male</td><td>23</td><td>black</td><td>host</td><td class="na"></td></tr><tr><td>hum_06</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>male</td><td>34</td><td>white</td><td>host</td><td class="na"></td></tr><tr><td>hum_07</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>male</td><td>31</td><td>white</td><td>host</td><td class="na"></td></tr><tr><td>hum_08</td><td>all_human</td><td>human</td><td>human</td><td>human</td><td class="na"></td><td>2019-11-21</td><td>female</td><td>28</td><td>black</td><td>attendee</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_interview_turns.csv</code></h4><p class="desc">One row per answer turn: the answer to a guide question or to a follow-up probe.</p><p class="facts">Mimics: Turn index of the interview transcripts, with the LLM moderator's scoring log (Table 8) · One row = participant x guide question x turn · 1,600 rows × 10 columns · 79 KB · <a href="data/s1_interview_turns.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>turn_id</th><th>condition</th><th>participant_id</th><th>guide_q</th><th>turn_no</th><th>prompted_by</th><th>mod_relevance</th><th>mod_depth</th><th>mod_clarity</th><th>mod_insight</th></tr></thead><tbody><tr><td>hum_01_q01_t0</td><td>all_human</td><td>hum_01</td><td>1</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q02_t0</td><td>all_human</td><td>hum_01</td><td>2</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q03_t0</td><td>all_human</td><td>hum_01</td><td>3</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q04_t0</td><td>all_human</td><td>hum_01</td><td>4</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q05_t0</td><td>all_human</td><td>hum_01</td><td>5</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q05_t1</td><td>all_human</td><td>hum_01</td><td>5</td><td>1</td><td>human_probe</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q10_t0</td><td>all_human</td><td>hum_01</td><td>10</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q11_t0</td><td>all_human</td><td>hum_01</td><td>11</td><td>0</td><td>guide</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_interview_sentences.csv</code></h4><p class="desc">One row per sentence of every answer turn, delivered as text statistics, a content code and a stand-in embedding instead of the words (assumed simplification), plus the analysts' highlights.</p><p class="facts">Mimics: Sentence-split interview transcripts after text processing; analysts' highlighting sheets (p. 55) · One row = sentence · 7,821 rows × 25 columns · 1.20 MB · <a href="data/s1_interview_sentences.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>sentence_id</th><th>turn_id</th><th>sentence_no</th><th>n_words</th><th>n_syllables</th><th>n_polysyllables</th><th>idea_code</th><th>emb_1</th><th>emb_2</th><th>emb_3</th><th>emb_4</th><th>emb_5</th><th>emb_6</th><th>emb_7</th><th>emb_8</th><th>emb_9</th><th>emb_10</th><th>emb_11</th><th>emb_12</th><th>emb_13</th><th>emb_14</th><th>emb_15</th><th>emb_16</th><th>hl_human_analyst</th><th>hl_llm_analyst</th></tr></thead><tbody><tr><td>hum_01_q01_t0_s01</td><td>hum_01_q01_t0</td><td>1</td><td>8</td><td>15</td><td>0</td><td>q01_i10</td><td>0.763</td><td>0.275</td><td>0.437</td><td>0.359</td><td>-2.612</td><td>0.485</td><td>-1.166</td><td>-0.169</td><td>0.077</td><td>-0.696</td><td>0.055</td><td>0.532</td><td>-0.467</td><td>0.369</td><td>-0.074</td><td>0.822</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q01_t0_s02</td><td>hum_01_q01_t0</td><td>2</td><td>8</td><td>10</td><td>1</td><td>q01_i04</td><td>0.263</td><td>-0.542</td><td>-0.119</td><td>1.104</td><td>0.343</td><td>-0.64</td><td>-0.305</td><td>0.285</td><td>-0.441</td><td>0.541</td><td>0.704</td><td>-0.371</td><td>-0.436</td><td>-0.101</td><td>-0.522</td><td>-0.383</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q01_t0_s03</td><td>hum_01_q01_t0</td><td>3</td><td>8</td><td>10</td><td>1</td><td>q01_i02</td><td>1.242</td><td>-1.836</td><td>0.114</td><td>-0.788</td><td>0.802</td><td>0.569</td><td>0.749</td><td>-0.673</td><td>-0.404</td><td>0.284</td><td>0.761</td><td>0.585</td><td>-1.103</td><td>-0.007</td><td>-0.453</td><td>0.352</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q01_t0_s04</td><td>hum_01_q01_t0</td><td>4</td><td>10</td><td>11</td><td>0</td><td>q01_i02</td><td>1.175</td><td>0.721</td><td>0.247</td><td>0.797</td><td>2.005</td><td>1.565</td><td>1.26</td><td>-0.331</td><td>-0.883</td><td>-1.132</td><td>0.399</td><td>0.32</td><td>0.264</td><td>0.449</td><td>1.083</td><td>0.303</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q01_t0_s05</td><td>hum_01_q01_t0</td><td>5</td><td>16</td><td>22</td><td>1</td><td>q01_i14</td><td>0.129</td><td>0.177</td><td>-0.526</td><td>1.88</td><td>0.53</td><td>-0.931</td><td>-0.402</td><td>0.583</td><td>0.175</td><td>1.192</td><td>-0.942</td><td>-0.19</td><td>-0.022</td><td>-0.346</td><td>-0.972</td><td>0.213</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q02_t0_s01</td><td>hum_01_q02_t0</td><td>1</td><td>13</td><td>17</td><td>1</td><td>q02_i10</td><td>0.476</td><td>0.889</td><td>0.427</td><td>0.161</td><td>0.676</td><td>0.737</td><td>-0.16</td><td>-1.678</td><td>0.56</td><td>-0.163</td><td>-0.069</td><td>0.515</td><td>0.737</td><td>-0.506</td><td>-0.339</td><td>0.042</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q02_t0_s02</td><td>hum_01_q02_t0</td><td>2</td><td>3</td><td>3</td><td>0</td><td>none</td><td>0.468</td><td>-0.066</td><td>1.174</td><td>-1.035</td><td>-0.043</td><td>-1.287</td><td>0.857</td><td>0.241</td><td>0.384</td><td>0.533</td><td>-1.194</td><td>0.948</td><td>-0.562</td><td>-0.587</td><td>-0.081</td><td>1.136</td><td class="na"></td><td class="na"></td></tr><tr><td>hum_01_q03_t0_s01</td><td>hum_01_q03_t0</td><td>1</td><td>18</td><td>25</td><td>1</td><td>q03_i07</td><td>-0.641</td><td>-0.306</td><td>1.353</td><td>0.142</td><td>-0.005</td><td>0.372</td><td>-0.567</td><td>-0.216</td><td>0.936</td><td>-1.183</td><td>-0.629</td><td>0.083</td><td>1.228</td><td>-0.02</td><td>0.322</td><td>-0.248</td><td>1</td><td>0</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_prolific_raters.csv</code></h4><p class="desc">One row per Prolific participant recruited to evaluate interview answers.</p><p class="facts">Mimics: Prolific participant export with screener and demographic fields (p. 52) · One row = rater · 250 rows × 9 columns · 14 KB · <a href="data/s1_prolific_raters.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>rater_id</th><th>block</th><th>gender</th><th>age_group</th><th>education</th><th>approval_rate</th><th>attention_check</th><th>completed_on</th><th>duration_min</th></tr></thead><tbody><tr><td>PR0001</td><td>3</td><td>female</td><td>18-24</td><td>graduate</td><td>98.3</td><td>pass</td><td>2024-11-09</td><td>7.0</td></tr><tr><td>PR0002</td><td>4</td><td>female</td><td>25-34</td><td>bachelor</td><td>99.6</td><td>pass</td><td>2024-11-11</td><td>4.3</td></tr><tr><td>PR0003</td><td>2</td><td>female</td><td>35-44</td><td>some_college</td><td>99.3</td><td>pass</td><td>2024-11-11</td><td>3.8</td></tr><tr><td>PR0004</td><td>5</td><td>female</td><td>25-34</td><td>bachelor</td><td>99.6</td><td>pass</td><td>2024-11-08</td><td>6.5</td></tr><tr><td>PR0005</td><td>1</td><td>female</td><td>18-24</td><td>bachelor</td><td>99.7</td><td>pass</td><td>2024-11-12</td><td>13.2</td></tr><tr><td>PR0006</td><td>4</td><td>male</td><td>55+</td><td>bachelor</td><td>98.6</td><td>pass</td><td>2024-11-14</td><td>16.2</td></tr><tr><td>PR0007</td><td>3</td><td>female</td><td>55+</td><td>bachelor</td><td>98.4</td><td>pass</td><td>2024-11-09</td><td>7.4</td></tr><tr><td>PR0008</td><td>4</td><td>female</td><td>55+</td><td>graduate</td><td>99.3</td><td>pass</td><td>2024-11-12</td><td>6.7</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_prolific_ratings.csv</code></h4><p class="desc">One row per rater and question-answer pair shown (four per rater: two human, two LLM hybrid 3).</p><p class="facts">Mimics: Prolific/online-survey response export, long format (pp. 52-53, Table 10) · One row = rater x answer shown · 1,000 rows × 8 columns · 27 KB · <a href="data/s1_prolific_ratings.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>rater_id</th><th>position</th><th>guide_q</th><th>participant_id</th><th>clarity</th><th>relevance</th><th>depth</th><th>insightfulness</th></tr></thead><tbody><tr><td>PR0001</td><td>1</td><td>14</td><td>hy3_18</td><td>4</td><td>2</td><td>5</td><td>4</td></tr><tr><td>PR0001</td><td>2</td><td>14</td><td>hum_01</td><td>2</td><td>2</td><td>3</td><td>3</td></tr><tr><td>PR0001</td><td>3</td><td>14</td><td>hum_05</td><td>5</td><td>1</td><td>2</td><td>3</td></tr><tr><td>PR0001</td><td>4</td><td>14</td><td>hy3_02</td><td>5</td><td>4</td><td>5</td><td>5</td></tr><tr><td>PR0002</td><td>1</td><td>6</td><td>hum_09</td><td>2</td><td>2</td><td>5</td><td>3</td></tr><tr><td>PR0002</td><td>2</td><td>6</td><td>hy3_04</td><td>4</td><td>4</td><td>4</td><td>4</td></tr><tr><td>PR0002</td><td>3</td><td>6</td><td>hum_13</td><td>4</td><td>2</td><td>4</td><td>4</td></tr><tr><td>PR0002</td><td>4</td><td>6</td><td>hy3_06</td><td>4</td><td>2</td><td>4</td><td>4</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_analysis_themes.csv</code></h4><p class="desc">One row per theme reported in each of the 20 analyses (5 questions x 4 generator-analyst bins).</p><p class="facts">Mimics: Analysts' theme lists after the authors' manual matching of themes across bins (Table 12, p. 56) · One row = analysis question x bin x theme · 86 rows × 8 columns · 4 KB · <a href="data/s1_analysis_themes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>analysis_q</th><th>guide_q</th><th>bin</th><th>data_source</th><th>analyst</th><th>analyst_id</th><th>theme_no</th><th>theme_code</th></tr></thead><tbody><tr><td>1</td><td>3</td><td>HH</td><td>human_generated</td><td>human</td><td>AN01</td><td>1</td><td>aq1_th2</td></tr><tr><td>1</td><td>3</td><td>HH</td><td>human_generated</td><td>human</td><td>AN01</td><td>2</td><td>aq1_th4</td></tr><tr><td>1</td><td>3</td><td>HH</td><td>human_generated</td><td>human</td><td>AN01</td><td>3</td><td>aq1_th1</td></tr><tr><td>1</td><td>3</td><td>HH</td><td>human_generated</td><td>human</td><td>AN01</td><td>4</td><td>aq1_th3</td></tr><tr><td>1</td><td>3</td><td>HL</td><td>human_generated</td><td>llm</td><td>llm</td><td>1</td><td>aq1_th5</td></tr><tr><td>1</td><td>3</td><td>HL</td><td>human_generated</td><td>llm</td><td>llm</td><td>2</td><td>aq1_th1</td></tr><tr><td>1</td><td>3</td><td>HL</td><td>human_generated</td><td>llm</td><td>llm</td><td>3</td><td>aq1_th4</td></tr><tr><td>1</td><td>3</td><td>HL</td><td>human_generated</td><td>llm</td><td>llm</td><td>4</td><td>aq1_th2</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s1_judge_summaries.csv</code></h4><p class="desc">One row per written summary (5 questions x 4 bins) with the expert judge's verdict.</p><p class="facts">Mimics: Expert-judge evaluation sheet (Table 13, p. 56) · One row = analysis question x bin · 20 rows × 10 columns · 1 KB · <a href="data/s1_judge_summaries.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>analysis_q</th><th>guide_q</th><th>bin</th><th>data_source</th><th>analyst</th><th>display_position</th><th>summary_words</th><th>judge_id</th><th>chosen_best</th><th>reason_codes</th></tr></thead><tbody><tr><td>1</td><td>3</td><td>HH</td><td>human_generated</td><td>human</td><td>1</td><td>113</td><td>J1</td><td>0</td><td class="na"></td></tr><tr><td>1</td><td>3</td><td>HL</td><td>human_generated</td><td>llm</td><td>2</td><td>155</td><td>J1</td><td>0</td><td class="na"></td></tr><tr><td>1</td><td>3</td><td>LH</td><td>llm_generated</td><td>human</td><td>3</td><td>108</td><td>J1</td><td>1</td><td>thoroughness;concrete_new_rituals;pros_and_cons_split</td></tr><tr><td>1</td><td>3</td><td>LL</td><td>llm_generated</td><td>llm</td><td>4</td><td>153</td><td>J1</td><td>0</td><td class="na"></td></tr><tr><td>2</td><td>13</td><td>HH</td><td>human_generated</td><td>human</td><td>4</td><td>111</td><td>J2</td><td>0</td><td class="na"></td></tr><tr><td>2</td><td>13</td><td>HL</td><td>human_generated</td><td>llm</td><td>2</td><td>136</td><td>J2</td><td>1</td><td>concrete_examples</td></tr><tr><td>2</td><td>13</td><td>LH</td><td>llm_generated</td><td>human</td><td>1</td><td>122</td><td>J2</td><td>0</td><td class="na"></td></tr><tr><td>2</td><td>13</td><td>LL</td><td>llm_generated</td><td>llm</td><td>3</td><td>160</td><td>J2</td><td>0</td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_human_survey.csv</code></h4><p class="desc">One row per person who started the 2019 concept-test survey, including screen-outs and break-offs; answers are questionnaire codes (see s2_answer_codes.csv).</p><p class="facts">Mimics: Online-survey export (wide), refrigerated dog-food concept test (pp. 57-58, Table 15) · One row = survey respondent · 794 rows × 44 columns · 0.14 MB · <a href="data/s2_human_survey.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>resp_id</th><th>status</th><th>start_time</th><th>duration_min</th><th>gender</th><th>age</th><th>region</th><th>dog_owner</th><th>n_dogs</th><th>dog_stage</th><th>dog_size</th><th>petfood_role</th><th>concept_interest</th><th>package_pref</th><th>version_order</th><th>fr_pl</th><th>fr_like</th><th>fr_uniq</th><th>fr_att1</th><th>fr_att2</th><th>fr_att3</th><th>fr_att4</th><th>fr_att5</th><th>fr_att6</th><th>fr_att7</th><th>fr_freq</th><th>hg_pl</th><th>hg_like</th><th>hg_uniq</th><th>hg_att1</th><th>hg_att2</th><th>hg_att3</th><th>hg_att4</th><th>hg_att5</th><th>hg_att6</th><th>hg_att7</th><th>hg_freq</th><th>urbanicity</th><th>marital</th><th>hh_size</th><th>education</th><th>income_bracket</th><th>employment</th><th>ethnicity</th></tr></thead><tbody><tr><td>R10001</td><td>screenout_interest</td><td>2019-08-12 07:23</td><td>1.5</td><td>female</td><td>50</td><td>south</td><td>1</td><td>2</td><td>adult</td><td>small</td><td>1</td><td>3</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>R10002</td><td>complete</td><td>2019-08-12 08:01</td><td>10.3</td><td>male</td><td>30</td><td>south</td><td>1</td><td>2</td><td>adult</td><td>medium</td><td>1</td><td>2</td><td>sliceable_roll</td><td>human_grade_first</td><td>2</td><td>1</td><td>2</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>urban</td><td>married</td><td>2</td><td>4</td><td>7</td><td>full_time</td><td>other</td></tr><tr><td>R10003</td><td>complete</td><td>2019-08-12 08:36</td><td>24.9</td><td>male</td><td>20</td><td>west</td><td>1</td><td>1</td><td>adult</td><td>large</td><td>2</td><td>2</td><td>sliceable_roll</td><td>human_grade_first</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>rural</td><td>single</td><td>1</td><td>5</td><td>5</td><td>student</td><td>white</td></tr><tr><td>R10004</td><td>screenout_shopper</td><td>2019-08-12 09:18</td><td>2.6</td><td>male</td><td>32</td><td>northeast</td><td>1</td><td>2</td><td>adult</td><td>medium</td><td>3</td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td><td class="na"></td></tr><tr><td>R10005</td><td>complete</td><td>2019-08-12 09:32</td><td>7.4</td><td>male</td><td>31</td><td>northeast</td><td>1</td><td>2</td><td>adult</td><td>small</td><td>1</td><td>2</td><td>resealable_bag</td><td>fresh_first</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>rural</td><td>single</td><td>3</td><td>2</td><td>5</td><td>full_time</td><td>white</td></tr><tr><td>R10006</td><td>complete</td><td>2019-08-12 09:46</td><td>14.4</td><td>female</td><td>26</td><td>midwest</td><td>1</td><td>2</td><td>adult</td><td>medium</td><td>2</td><td>2</td><td>sliceable_roll</td><td>human_grade_first</td><td>1</td><td>2</td><td>1</td><td>2</td><td>3</td><td>1</td><td>2</td><td>3</td><td>2</td><td>3</td><td>3</td><td>2</td><td>3</td><td>1</td><td>4</td><td>4</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>suburban</td><td>single</td><td>2</td><td>2</td><td>2</td><td>full_time</td><td>white</td></tr><tr><td>R10007</td><td>complete</td><td>2019-08-12 09:48</td><td>12.5</td><td>male</td><td>28</td><td>south</td><td>1</td><td>2</td><td>senior</td><td>medium</td><td>1</td><td>2</td><td>resealable_bag</td><td>human_grade_first</td><td>2</td><td>2</td><td>2</td><td>3</td><td>4</td><td>2</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>1</td><td>2</td><td>2</td><td>2</td><td>2</td><td>3</td><td>rural</td><td>single</td><td>3</td><td>4</td><td>5</td><td>full_time</td><td>white</td></tr><tr><td>R10008</td><td>complete</td><td>2019-08-12 09:54</td><td>12.9</td><td>male</td><td>40</td><td>northeast</td><td>1</td><td>1</td><td>senior</td><td>small</td><td>2</td><td>2</td><td>sliceable_roll</td><td>human_grade_first</td><td>2</td><td>1</td><td>3</td><td>2</td><td>4</td><td>2</td><td>2</td><td>2</td><td>3</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>urban</td><td>single</td><td>1</td><td>3</td><td>6</td><td>unemployed</td><td>white</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_personas.csv</code></h4><p class="desc">One row per synthetic respondent: the profile written into the LLM's system role.</p><p class="facts">Mimics: Persona table of the synthetic-respondent pipeline (Table 14 and Figure 1, pp. 47 and 58) · One row = persona · 605 rows × 13 columns · 73 KB · <a href="data/s2_personas.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>persona_id</th><th>source_resp_id</th><th>package</th><th>gender</th><th>age</th><th>ethnicity</th><th>region</th><th>urbanicity</th><th>household_size</th><th>marital_status</th><th>education</th><th>income_usd</th><th>employment</th></tr></thead><tbody><tr><td>P0001</td><td>R10157</td><td>sliceable_roll</td><td>female</td><td>32</td><td>White or Caucasian</td><td>south</td><td>urban</td><td>4</td><td>living with partner</td><td>bachelor&#x27;s degree</td><td>30000</td><td>self employed</td></tr><tr><td>P0002</td><td>R10028</td><td>sliceable_roll</td><td>female</td><td>48</td><td>Black or African American</td><td>south</td><td>suburban</td><td>3</td><td>married</td><td>some college or associate degree</td><td>165000</td><td>unemployed</td></tr><tr><td>P0003</td><td>R10531</td><td>resealable_bag</td><td>male</td><td>23</td><td>White or Caucasian</td><td>midwest</td><td>urban</td><td>2</td><td>single</td><td>some college or associate degree</td><td>87500</td><td>part time</td></tr><tr><td>P0004</td><td>R10719</td><td>sliceable_roll</td><td>female</td><td>48</td><td>White or Caucasian</td><td>west</td><td>urban</td><td>5</td><td>married</td><td>some college or associate degree</td><td>87500</td><td>full time</td></tr><tr><td>P0005</td><td>R10094</td><td>resealable_bag</td><td>male</td><td>44</td><td>White or Caucasian</td><td>south</td><td>suburban</td><td>5</td><td>living with partner</td><td>graduate degree</td><td>62500</td><td>full time</td></tr><tr><td>P0006</td><td>R10173</td><td>resealable_bag</td><td>male</td><td>45</td><td>Asian</td><td>northeast</td><td>rural</td><td>3</td><td>married</td><td>graduate degree</td><td>42500</td><td>full time</td></tr><tr><td>P0007</td><td>R10107</td><td>sliceable_roll</td><td>male</td><td>61</td><td>White or Caucasian</td><td>south</td><td>rural</td><td>2</td><td>married</td><td>bachelor&#x27;s degree</td><td>62500</td><td>homemaker</td></tr><tr><td>P0008</td><td>R10243</td><td>resealable_bag</td><td>male</td><td>55</td><td>White or Caucasian</td><td>south</td><td>suburban</td><td>1</td><td>divorced separated</td><td>high school graduate</td><td>87500</td><td>full time</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_llm_calls.csv</code></h4><p class="desc">One row per API call: persona, condition, question, attempt and the model's raw reply. Replies that fail validation are re-asked (Figure 1, p. 47).</p><p class="facts">Mimics: Request/response log of the synthetic-survey pipeline (one model at temperature 1, p. 58) · One row = API call · 20,024 rows × 15 columns · 1.69 MB · <a href="data/s2_llm_calls.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>call_id</th><th>persona_id</th><th>condition</th><th>concept_version</th><th>q_order</th><th>question_id</th><th>attempt</th><th>temperature</th><th>history_qids</th><th>rag_chunk_ids</th><th>prompt_tokens</th><th>completion_tokens</th><th>raw_reply</th><th>passed_validation</th><th>call_time</th></tr></thead><tbody><tr><td>C000001</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>1</td><td>pl</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>250</td><td>1</td><td>1</td><td>1</td><td>2023-10-03 09:00:01</td></tr><tr><td>C000002</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>2</td><td>like</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>229</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:02</td></tr><tr><td>C000003</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>3</td><td>uniq</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>238</td><td>1</td><td>3</td><td>1</td><td>2023-10-03 09:00:03</td></tr><tr><td>C000004</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>4</td><td>att1</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>238</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:05</td></tr><tr><td>C000005</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>5</td><td>att2</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>243</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:06</td></tr><tr><td>C000006</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>6</td><td>att3</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>240</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:08</td></tr><tr><td>C000007</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>7</td><td>att4</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>228</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:09</td></tr><tr><td>C000008</td><td>P0001</td><td>LLM1</td><td>fresh</td><td>8</td><td>att5</td><td>1</td><td>1.0</td><td class="na"></td><td class="na"></td><td>230</td><td>1</td><td>2</td><td>1</td><td>2023-10-03 09:00:11</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_rag_chunks.csv</code></h4><p class="desc">One row per chunk of the RAG knowledge base built from an earlier qualitative study (16 transcripts).</p><p class="facts">Mimics: Chunk table of a vector database used for retrieval-augmented generation (Figure 2, p. 48; p. 64) · One row = transcript chunk · 170 rows × 6 columns · 14 KB · <a href="data/s2_rag_chunks.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>chunk_id</th><th>transcript_id</th><th>chunk_no</th><th>topic_code</th><th>n_tokens</th><th>snippet</th></tr></thead><tbody><tr><td>K0001</td><td>T01</td><td>1</td><td>claim_natural</td><td>355</td><td>[synthetic excerpt] T01 pet owner on claim natural</td></tr><tr><td>K0002</td><td>T01</td><td>2</td><td>claim_never_frozen</td><td>143</td><td>[synthetic excerpt] T01 pet owner on claim never frozen</td></tr><tr><td>K0003</td><td>T01</td><td>3</td><td>feeding_routine</td><td>328</td><td>[synthetic excerpt] T01 pet owner on feeding routine</td></tr><tr><td>K0004</td><td>T01</td><td>4</td><td>price_value</td><td>326</td><td>[synthetic excerpt] T01 pet owner on price value</td></tr><tr><td>K0005</td><td>T01</td><td>5</td><td>ingredient_trust</td><td>309</td><td>[synthetic excerpt] T01 pet owner on ingredient trust</td></tr><tr><td>K0006</td><td>T01</td><td>6</td><td>feeding_routine</td><td>185</td><td>[synthetic excerpt] T01 pet owner on feeding routine</td></tr><tr><td>K0007</td><td>T01</td><td>7</td><td>fresh_vs_frozen</td><td>162</td><td>[synthetic excerpt] T01 pet owner on fresh vs frozen</td></tr><tr><td>K0008</td><td>T01</td><td>8</td><td>feeding_routine</td><td>182</td><td>[synthetic excerpt] T01 pet owner on feeding routine</td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>s2_answer_codes.csv</code></h4><p class="desc">Value labels: what each answer code means in the questionnaire and in the LLM prompt.</p><p class="facts">Mimics: Survey data map / prompt answer-format specification (pp. 47, 58; Table 14) · One row = instrument x question x code · 80 rows × 4 columns · 3 KB · <a href="data/s2_answer_codes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>instrument</th><th>question_id</th><th>code</th><th>label</th></tr></thead><tbody><tr><td>questionnaire</td><td>pl</td><td>1</td><td>definitely would buy</td></tr><tr><td>questionnaire</td><td>pl</td><td>2</td><td>probably would buy</td></tr><tr><td>questionnaire</td><td>pl</td><td>3</td><td>might or might not buy</td></tr><tr><td>questionnaire</td><td>pl</td><td>4</td><td>probably would not buy</td></tr><tr><td>questionnaire</td><td>pl</td><td>5</td><td>definitely would not buy</td></tr><tr><td>questionnaire</td><td>like</td><td>1</td><td>like it extremely</td></tr><tr><td>questionnaire</td><td>like</td><td>2</td><td>like it very much</td></tr><tr><td>questionnaire</td><td>like</td><td>3</td><td>like it somewhat</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Construct in the paper</th>
+<th>How to build it from these files</th>
+<th>Where in the paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interview condition (who does what)</td>
+<td>Use <code>condition</code>, <code>respondent</code>, <code>sample_selected_by</code> and <code>moderator</code> in <code>s1_interview_participants.csv</code>. Hybrids 1 and 3 copy human profiles via <code>profile_source_id</code>.</td>
+<td>Table 5, p. 50</td>
+</tr>
+<tr>
+<td>Answer document</td>
+<td>Join sentences to turns on <code>turn_id</code>, then aggregate by <code>participant_id</code> × <code>guide_q</code>, using all turns (the guide answer plus probes).</td>
+<td>pp. 51–52</td>
+</tr>
+<tr>
+<td>Readability (SMOG, Fog, Flesch–Kincaid grade)</td>
+<td>Per document, sum <code>n_words</code>, <code>n_syllables</code> and <code>n_polysyllables</code> and count sentences, then apply the standard formulas.</td>
+<td>pp. 51–52, fn. 2</td>
+</tr>
+<tr>
+<td>Information density</td>
+<td>Number of distinct <code>idea_code</code> per document, excluding <code>none</code>. This stands in for unique tokens per document.</td>
+<td>p. 52</td>
+</tr>
+<tr>
+<td>Similarity to human data</td>
+<td>Average <code>emb_1</code>–<code>emb_16</code> per document and compare each hybrid with the human documents question by question (centroid distance, or project to 2-D).</td>
+<td>p. 52</td>
+</tr>
+<tr>
+<td>LLM moderator quality index and probe rule</td>
+<td>Mean of the four <code>mod_*</code> scores for a turn. The next turn is a probe when the mean is below 80.</td>
+<td>p. 51, Table 8</td>
+</tr>
+<tr>
+<td>LLM-generated (dummy)</td>
+<td><code>respondent == &quot;llm&quot;</code> of the participant whose answer was shown.</td>
+<td>Table 10, p. 53</td>
+</tr>
+<tr>
+<td>Answer length</td>
+<td>Total <code>n_words</code> of the whole answer (all turns) of <code>participant_id</code> × <code>guide_q</code>, taken from the sentence file.</td>
+<td>Table 10</td>
+</tr>
+<tr>
+<td>Evaluation scores</td>
+<td><code>clarity</code>, <code>relevance</code>, <code>depth</code> and <code>insightfulness</code> (1–5) after dropping raters with <code>attention_check == &quot;fail&quot;</code>.</td>
+<td>pp. 52–53</td>
+</tr>
+<tr>
+<td>Highlight overlap</td>
+<td>Within the ten tasks (5 questions × all-human or hybrid 3 data), count <code>hl_human_analyst</code> and <code>hl_llm_analyst</code>, then take the cosine similarity of the embeddings of the two sets.</td>
+<td>p. 55</td>
+</tr>
+<tr>
+<td>Theme recovery and new themes</td>
+<td>Per <code>analysis_q</code> and bin: themes shared with <code>HH</code> ÷ themes in <code>HH</code>, and themes not in <code>HH</code> ÷ themes in <code>HH</code>.</td>
+<td>Table 12, p. 56</td>
+</tr>
+<tr>
+<td>Best summary</td>
+<td><code>chosen_best</code>, <code>bin</code> and <code>display_position</code> by question.</td>
+<td>Table 13, p. 56</td>
+</tr>
+<tr>
+<td>Human benchmark</td>
+<td><code>status == &quot;complete&quot;</code> in <code>s2_human_survey.csv</code>; focal cell <code>package_pref == &quot;sliceable_roll&quot;</code>, columns <code>hg_*</code>.</td>
+<td>pp. 58–59</td>
+</tr>
+<tr>
+<td>Synthetic answers</td>
+<td>Keep <code>passed_validation == 1</code> in <code>s2_llm_calls.csv</code>, parse the code from <code>raw_reply</code>, map frequency codes from prompt order to questionnaire order, and pivot to persona × item.</td>
+<td>Figure 1, p. 47; Table 14, p. 58</td>
+</tr>
+<tr>
+<td>Mean, heterogeneity and consistency recovery</td>
+<td>Over the seven attitude items: absolute differences in means (or between persona twins), in SDs, and in the 21 inter-item correlations, for each LLM condition.</td>
+<td>Table 16, p. 62; Figures 9–10</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
+<p><strong>Interview files (Study 1)</strong></p>
+<ul>
+<li>Interview text is not included. Each sentence carries word, syllable and polysyllable counts, a content code and a 16-dimensional stand-in embedding.</li>
+<li>An answer spans several rows (sentences) and, when probed, several turns.</li>
+<li>Some guide questions were asked only to hosts or only to attendees (<code>asked_to</code>). Hybrids 2 and 4 have 10 participants each instead of 23.</li>
+<li><code>hl_*</code> columns are empty outside the ten analysis tasks, which is not the same as 0.</li>
+</ul>
+<p><strong>Prolific ratings (Study 1)</strong></p>
+<ul>
+<li>Answer length is not in the ratings file. Build it from the sentence file.</li>
+<li>Two raters failed the attention check and answered at random, so drop their eight rows.</li>
+<li>Table 10 prints a standard error for the clarity length coefficient that is out of line with the other columns.</li>
+<li>Table 10 also prints a per-word insightfulness effect that would move ratings by more than a scale point for answers a few hundred words long. Here it is set to a smaller value (Section 5).</li>
+</ul>
+<p><strong>Analysis files (Study 1)</strong></p>
+<ul>
+<li><code>analysis_q</code> 1–5 (&quot;Questions 1–5&quot; in Tables 12–13) is mapped to guide questions 3, 13, 14, 6 and 10. This mapping is assumed.</li>
+<li>With whole numbers of themes, the printed recovery and new-theme percentages for Questions 4 and 5 in Table 12 cannot all hold.</li>
+</ul>
+<p><strong>Survey file (Study 2)</strong></p>
+<ul>
+<li><code>s2_human_survey.csv</code> contains screen-outs and break-offs. Keep <code>status == &quot;complete&quot;</code>.</li>
+<li>Every complete answers both product versions in wide format (<code>fr_*</code>, <code>hg_*</code>). Break-offs answered only part of their first version.</li>
+<li>Questionnaire codes run 1 = most favourable (&quot;strongly agree&quot;, &quot;definitely would buy&quot;). Figures 6, 7 and 9 plot 5 = agree, so recode as 6 − code.</li>
+</ul>
+<p><strong>LLM log and personas (Study 2)</strong></p>
+<ul>
+<li><code>raw_reply</code> is free text. Valid replies look like <code>2</code>, <code>2.</code>, <code>Answer: 2</code> or <code>I would choose 2.</code>. Invalid replies (words, hedges such as <code>2 or 3</code>, refusals) were re-asked (<code>attempt</code> 2–3).</li>
+<li>Exactly one valid reply exists per persona × condition × version × question.</li>
+<li>The frequency options were shuffled in the prompt (Table 14). A reply code refers to the prompt's order, so map it through <code>s2_answer_codes.csv</code> (<code>llm_prompt</code> → label → <code>questionnaire</code>).</li>
+<li>LLM2 and LLM3 were run for the focal cell only.</li>
+<li><code>persona_id</code> order does not follow <code>resp_id</code>. Link twins with <code>s2_personas.source_resp_id</code>.</li>
+</ul>
+<h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
+<ul>
+<li><strong>Matched to the paper:</strong>
+<ul>
+<li><strong>Study 1 design:</strong> 23 human interviewees (p. 54); 10 LLM-proposed personas (p. 51); the probe threshold of 80 on the average of four 0–100 scores (p. 51, Table 8).</li>
+<li><strong>Prolific sample:</strong> 250 raters with four answers each (two human, two LLM), two of whom fail the attention check, in November 2024 (pp. 52–53, fn. 3).</li>
+<li><strong>Table 10:</strong> the intercepts and LLM coefficients (p. 53).</li>
+<li><strong>Highlights:</strong> 35 vs. 19 sentences per task, with similarity near .78 (p. 55).</li>
+<li><strong>Tables 12–13:</strong> the column means of Table 12 and the judges' picks and positions in Table 13 (p. 56).</li>
+<li><strong>Study 2 sample:</strong> 605 completes split 304/301 and every Table 15 percentage (pp. 58–59).</li>
+<li><strong>Focal-cell figures:</strong>
+<ul>
+<li>the means of Figures 5, 6 and 9A, with SDs taken from their ±1 SE bars (pp. 59–63);</li>
+<li>the bar counts of Figures 7–8, read off the charts (pp. 61–62);</li>
+<li>the human and LLM2 correlation matrices of Figure 10 (p. 64).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Built-in relationships (direction only):</strong>
+<ul>
+<li>LLM-written answers are longer and harder to read, and hybrid 3 is the densest and the closest to the human data (pp. 51–52).</li>
+<li>LLM answers are rated higher on depth and insightfulness but not on clarity or relevance (Table 10).</li>
+<li>The LLM analyst highlights fewer sentences (p. 55).</li>
+<li>Zero-shot synthetic answers are less dispersed and match the human mean on only some attitudes and frequency bins (pp. 59–62).</li>
+<li>Context helps heterogeneity and correlations but not bias (Table 16, pp. 62–65).</li>
+</ul>
+</li>
+<li><strong>Not matched / simplified:</strong>
+<ul>
+<li><strong>Text:</strong> transcripts are reduced to sentence statistics, idea codes and stand-in embeddings (assumed).</li>
+<li><strong>Other design details, all assumed:</strong>
+<ul>
+<li>guide length, host/attendee splits, the human probe rate, hybrid 4 reusing the hybrid-2 personas;</li>
+<li>rater age and education, answer anchors, income and education schemes;</li>
+<li>screen-out counts, run dates, and three of the four package × version cells.</li>
+</ul>
+</li>
+<li><strong>LLM2/LLM3 items 4–7:</strong> means and SDs are assumed, chosen so that the seven-item heterogeneity gap equals Table 16.</li>
+<li><strong>Table 10 insightfulness length effect:</strong> set to .002 rather than the printed .007 (assumed).</li>
+<li><strong>Table 12:</strong> the Question 4/5 recovery rows are treated as transposed (assumed).</li>
+<li><strong>LLM3 correlations:</strong> targets sit halfway between Figure 10's LLM3 matrix and the human matrix (assumed), because the printed matrices alone do not reproduce Table 16's correlation ranking.</li>
+<li><strong>Table 16 bias:</strong> read as an average absolute difference between persona twins (assumed).</li>
+<li><strong>Less noise than real data:</strong> focal-cell answers are allocated exactly to the figure shares, and rating noise is made orthogonal to the Table 10 regressors.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-exercises">6. Exercises</h2>
+<ol>
+<li><strong>Read first.</strong> Read pp. 49–52 (Tables 5–8) and pp. 57–58 (Table 14).
+<ul>
+<li>For each interview condition, write down who wrote the guide, chose the sample, answered and moderated, and find the columns that encode each role.</li>
+<li>For the survey, list the questions, scales and coding direction.</li>
+</ul>
+</li>
+<li><strong>Build the sample.</strong>
+<ul>
+<li>From <code>s2_human_survey.csv</code>, apply the screener logic of p. 58, keep the completes, and reproduce Table 15 (p. 59) and the package split.</li>
+<li>Then parse <code>s2_llm_calls.csv</code>: keep valid replies, check uniqueness, and map the frequency codes (Table 14).</li>
+<li>How many calls needed a second attempt?</li>
+</ul>
+</li>
+<li><strong>Construct the variables and reproduce Figures 5–8 (pp. 59–62).</strong> Do this for the focal cell.
+<ul>
+<li>Compare human and LLM1 means and SDs, and recode the attitudes as the figures do.</li>
+<li>Rebuild Figures 7 and 8 and run the chi-square test on frequency.</li>
+<li>Can you get p &lt; .05 for the purchase-likelihood gap stated on p. 60? Try a Welch test, a paired test using persona twins, and a variance test. Then explain what the ±1 SE bars of Figure 5 imply.</li>
+</ul>
+</li>
+<li><strong>Estimate the main model (Table 10, p. 53).</strong>
+<ul>
+<li>Compute answer length from the sentence file and merge it with ratings and rater demographics.</li>
+<li>Drop failed attention checks and fit one linear mixed model per dimension, with random effects for question and rater.</li>
+<li>Compare signs and significance with Table 10. What happens to the LLM effect on depth if you drop the length control?</li>
+</ul>
+</li>
+<li><strong>Push further.</strong>
+<ul>
+<li>(a) Compute Table 16 (p. 62) for LLM1–3, with bias measured two ways: difference of means, and the average absolute difference between persona twins. Which reproduces the printed level?</li>
+<li>(b) Compare your heterogeneity and correlation metrics with what the error bars of Figure 6 and the printed Figure 10 matrices imply.</li>
+<li>(c) Rebuild Table 12 from <code>s1_analysis_themes.csv</code> and show which printed cells cannot all hold.</li>
+<li>(d) Compute the highlight cosine on p. 55 three ways (best match, all pairs, centroids).</li>
+</ul>
+</li>
+<li><strong>Boxes and arrows.</strong> Draw the Figure 1 pipeline (p. 47) and the Figure 3 assessment design (p. 54), and label each box with the file and column(s) that record it.</li>
+</ol>
+<h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
+<pre><code class="language-bash">python generate.py
+</code></pre>
+<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<h2 id="data-dictionary">Data dictionary</h2>
+<p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
+<details class="dict-file"><summary><code>s1_discussion_guide.csv</code></summary><div class="inner">
+<p>One row per question of the day-1 discussion guide that all five interview conditions used.</p>
+<ul>
+<li><strong>Mimics:</strong> Discussion-guide metadata of the 2019 online in-depth interviews (topics paraphrased)</li>
+<li><strong>Unit of observation:</strong> guide question</li>
+<li><strong>Unique key:</strong> <code>guide_q</code></li>
+<li><strong>Rows × columns:</strong> 15 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guide_q</code></td>
+<td>Question number in the guide (numbering as in Table 9, p. 53; guide length assumed)</td>
+<td>1-15</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>15 distinct (1 … 15)</td>
+</tr>
+<tr>
+<td><code>asked_to</code></td>
+<td>Who was asked the question (Table 9; host/attendee split of questions 7-9 and 11-12 assumed)</td>
+<td>all / host / attendee</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: all (8), host (4), attendee (3)</td>
+</tr>
+<tr>
+<td><code>topic</code></td>
+<td>Short paraphrase of the topic; only the five Table 9 questions are described in the paper</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>6 distinct; most common: not described in the paper (10), what they like or dislike about Friendsgiving and look forward to (1), how the host plans and prepares the party (1)</td>
+</tr>
+<tr>
+<td><code>analysis_q</code></td>
+<td>Question number used in Tables 12-13 and in the Prolific study; mapping to the Table 9 order is assumed</td>
+<td>1-5; empty if not used</td>
+<td>integer</td>
+<td>66.7%</td>
+<td>mean 3, sd 1.581, range [1, 5]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_interview_participants.csv</code></summary><div class="inner">
+<p>One row per interview participant (human or synthetic) in each of the five conditions of Table 5.</p>
+<ul>
+<li><strong>Mimics:</strong> Respondent roster of the original interviews plus the persona lists of the LLM-hybrid runs</li>
+<li><strong>Unit of observation:</strong> participant x condition</li>
+<li><strong>Unique key:</strong> <code>participant_id</code></li>
+<li><strong>Rows × columns:</strong> 89 × 12</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>participant_id</code></td>
+<td>Synthetic participant key; the prefix gives the condition (hum, hy1-hy4)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>89 distinct (hum_01 … hy4_10)</td>
+</tr>
+<tr>
+<td><code>condition</code></td>
+<td>Interview condition (Table 5, p. 50)</td>
+<td>all_human / hybrid1 / hybrid2 / hybrid3 / hybrid4</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: all_human (23), hybrid1 (23), hybrid3 (23)</td>
+</tr>
+<tr>
+<td><code>respondent</code></td>
+<td>Who answered the questions</td>
+<td>human / llm</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: llm (66), human (23)</td>
+</tr>
+<tr>
+<td><code>sample_selected_by</code></td>
+<td>Who chose the respondent profiles</td>
+<td>human / llm</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human (69), llm (20)</td>
+</tr>
+<tr>
+<td><code>moderator</code></td>
+<td>Who asked the follow-up probes</td>
+<td>human / llm</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human (56), llm (33)</td>
+</tr>
+<tr>
+<td><code>profile_source_id</code></td>
+<td>participant_id whose profile the persona copies (hybrids 1 and 3 copy the human sample; hybrid 4 reuses the hybrid-2 personas, assumed); empty otherwise</td>
+<td></td>
+<td>identifier/code</td>
+<td>37.1%</td>
+<td>33 distinct (hum_01 … hy2_10)</td>
+</tr>
+<tr>
+<td><code>session_date</code></td>
+<td>Interview date (human) or date of the LLM run (hybrids; assumed)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2019-11-21 to 2023-11-13</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>Gender in the profile</td>
+<td>female / male / nonbinary</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: female (49), male (38), nonbinary (2)</td>
+</tr>
+<tr>
+<td><code>age</code></td>
+<td>Age in the profile</td>
+<td>years</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 29.124, sd 4.69, range [22, 39]</td>
+</tr>
+<tr>
+<td><code>ethnicity</code></td>
+<td>Ethnicity in the profile</td>
+<td>white / black / hispanic / asian</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: white (44), black (16), hispanic (16)</td>
+</tr>
+<tr>
+<td><code>party_role</code></td>
+<td>Role at this year's Friendsgiving (p. 50)</td>
+<td>host / attendee</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: host (46), attendee (43)</td>
+</tr>
+<tr>
+<td><code>segment</code></td>
+<td>Segment the LLM targeted when it proposed the sample (hybrids 2 and 4; paraphrased from p. 51)</td>
+<td>dietary_restriction / expat_or_intl_student / underrepresented_group / chef_menu_developer / general</td>
+<td>text</td>
+<td>77.5%</td>
+<td>5 distinct; most common: dietary_restriction (4), expat_or_intl_student (4), underrepresented_group (4)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_interview_turns.csv</code></summary><div class="inner">
+<p>One row per answer turn: the answer to a guide question or to a follow-up probe.</p>
+<ul>
+<li><strong>Mimics:</strong> Turn index of the interview transcripts, with the LLM moderator's scoring log (Table 8)</li>
+<li><strong>Unit of observation:</strong> participant x guide question x turn</li>
+<li><strong>Unique key:</strong> <code>turn_id</code></li>
+<li><strong>Rows × columns:</strong> 1,600 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>turn_id</code></td>
+<td>Turn key: participant_id, guide question and turn number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,600 distinct (hum_01_q01_t0 … hy4_10_q15_t1)</td>
+</tr>
+<tr>
+<td><code>condition</code></td>
+<td>Interview condition</td>
+<td>all_human / hybrid1-hybrid4</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: hybrid3 (528), all_human (339), hybrid1 (339)</td>
+</tr>
+<tr>
+<td><code>participant_id</code></td>
+<td>Participant key (s1_interview_participants.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>89 distinct (hum_01 … hy4_10)</td>
+</tr>
+<tr>
+<td><code>guide_q</code></td>
+<td>Guide question (s1_discussion_guide.csv)</td>
+<td>1-15</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 7.626, sd 4.795, range [1, 15]</td>
+</tr>
+<tr>
+<td><code>turn_no</code></td>
+<td>0 = answer to the guide question; 1, 2 = answers to follow-up probes</td>
+<td>0-2</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 0.406, sd 0.578, range [0, 2]</td>
+</tr>
+<tr>
+<td><code>prompted_by</code></td>
+<td>What prompted the turn</td>
+<td>guide / human_probe / llm_probe</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: guide (1025), llm_probe (384), human_probe (191)</td>
+</tr>
+<tr>
+<td><code>mod_relevance</code></td>
+<td>LLM moderator's score of the exchange so far on relevance (hybrids 3 and 4 only; p. 51, Table 8)</td>
+<td>0-100, steps of 5</td>
+<td>integer</td>
+<td>52.2%</td>
+<td>mean 85.779, sd 7.398, range [65, 100]</td>
+</tr>
+<tr>
+<td><code>mod_depth</code></td>
+<td>LLM moderator's score of the exchange so far on depth (hybrids 3 and 4 only; p. 51, Table 8)</td>
+<td>0-100, steps of 5</td>
+<td>integer</td>
+<td>52.2%</td>
+<td>mean 71.27, sd 13.054, range [40, 100]</td>
+</tr>
+<tr>
+<td><code>mod_clarity</code></td>
+<td>LLM moderator's score of the exchange so far on clarity (hybrids 3 and 4 only; p. 51, Table 8)</td>
+<td>0-100, steps of 5</td>
+<td>integer</td>
+<td>52.2%</td>
+<td>mean 88.082, sd 5.173, range [70, 100]</td>
+</tr>
+<tr>
+<td><code>mod_insight</code></td>
+<td>LLM moderator's score of the exchange so far on insightfulness (hybrids 3 and 4 only; p. 51, Table 8)</td>
+<td>0-100, steps of 5</td>
+<td>integer</td>
+<td>52.2%</td>
+<td>mean 73.645, sd 13.556, range [40, 100]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_interview_sentences.csv</code></summary><div class="inner">
+<p>One row per sentence of every answer turn, delivered as text statistics, a content code and a stand-in embedding instead of the words (assumed simplification), plus the analysts' highlights.</p>
+<ul>
+<li><strong>Mimics:</strong> Sentence-split interview transcripts after text processing; analysts' highlighting sheets (p. 55)</li>
+<li><strong>Unit of observation:</strong> sentence</li>
+<li><strong>Unique key:</strong> <code>sentence_id</code></li>
+<li><strong>Rows × columns:</strong> 7,821 × 25</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sentence_id</code></td>
+<td>Sentence key: turn_id plus sentence number</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>7,821 distinct (hum_01_q01_t0_s01 … hy4_10_q15_t1_s05)</td>
+</tr>
+<tr>
+<td><code>turn_id</code></td>
+<td>Turn key (s1_interview_turns.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>1,600 distinct (hum_01_q01_t0 … hy4_10_q15_t1)</td>
+</tr>
+<tr>
+<td><code>sentence_no</code></td>
+<td>Position of the sentence in the turn</td>
+<td>1, 2, ...</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.27, sd 1.888, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>n_words</code></td>
+<td>Words in the sentence</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 19.814, sd 11.153, range [2, 88]</td>
+</tr>
+<tr>
+<td><code>n_syllables</code></td>
+<td>Syllables in the sentence</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 31.826, sd 18.785, range [2, 152]</td>
+</tr>
+<tr>
+<td><code>n_polysyllables</code></td>
+<td>Words with three or more syllables</td>
+<td>count</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.07, sd 2.596, range [0, 16]</td>
+</tr>
+<tr>
+<td><code>idea_code</code></td>
+<td>Content code of the sentence (stand-in for its text; 'none' = filler such as greetings)</td>
+<td>qNN_iKK or none</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>225 distinct (none … q15_i15)</td>
+</tr>
+<tr>
+<td><code>emb_1</code></td>
+<td>Stand-in sentence embedding, dimension 1 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.075, sd 0.824, range [-3.011, 3.006]</td>
+</tr>
+<tr>
+<td><code>emb_2</code></td>
+<td>Stand-in sentence embedding, dimension 2 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.036, sd 0.801, range [-3.13, 2.944]</td>
+</tr>
+<tr>
+<td><code>emb_3</code></td>
+<td>Stand-in sentence embedding, dimension 3 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.072, sd 0.799, range [-3.012, 2.843]</td>
+</tr>
+<tr>
+<td><code>emb_4</code></td>
+<td>Stand-in sentence embedding, dimension 4 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.046, sd 0.816, range [-3.406, 3.07]</td>
+</tr>
+<tr>
+<td><code>emb_5</code></td>
+<td>Stand-in sentence embedding, dimension 5 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.016, sd 0.821, range [-3.016, 3.439]</td>
+</tr>
+<tr>
+<td><code>emb_6</code></td>
+<td>Stand-in sentence embedding, dimension 6 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.1, sd 0.797, range [-2.836, 2.78]</td>
+</tr>
+<tr>
+<td><code>emb_7</code></td>
+<td>Stand-in sentence embedding, dimension 7 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.089, sd 0.82, range [-3.485, 2.95]</td>
+</tr>
+<tr>
+<td><code>emb_8</code></td>
+<td>Stand-in sentence embedding, dimension 8 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.000806, sd 0.798, range [-3.039, 3.01]</td>
+</tr>
+<tr>
+<td><code>emb_9</code></td>
+<td>Stand-in sentence embedding, dimension 9 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.031, sd 0.817, range [-2.834, 3.049]</td>
+</tr>
+<tr>
+<td><code>emb_10</code></td>
+<td>Stand-in sentence embedding, dimension 10 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.129, sd 0.816, range [-2.591, 3.23]</td>
+</tr>
+<tr>
+<td><code>emb_11</code></td>
+<td>Stand-in sentence embedding, dimension 11 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.095, sd 0.824, range [-3.295, 2.922]</td>
+</tr>
+<tr>
+<td><code>emb_12</code></td>
+<td>Stand-in sentence embedding, dimension 12 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.034, sd 0.802, range [-3.075, 3.035]</td>
+</tr>
+<tr>
+<td><code>emb_13</code></td>
+<td>Stand-in sentence embedding, dimension 13 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.163, sd 0.807, range [-3.219, 3.203]</td>
+</tr>
+<tr>
+<td><code>emb_14</code></td>
+<td>Stand-in sentence embedding, dimension 14 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.234, sd 0.826, range [-3.057, 3.419]</td>
+</tr>
+<tr>
+<td><code>emb_15</code></td>
+<td>Stand-in sentence embedding, dimension 15 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean -0.06, sd 0.797, range [-3.005, 3.261]</td>
+</tr>
+<tr>
+<td><code>emb_16</code></td>
+<td>Stand-in sentence embedding, dimension 16 (the paper uses 768-dimensional BERT sentence embeddings, p. 52; assumed simplification)</td>
+<td>unitless</td>
+<td>float</td>
+<td>0</td>
+<td>mean 0.155, sd 0.78, range [-2.754, 2.982]</td>
+</tr>
+<tr>
+<td><code>hl_human_analyst</code></td>
+<td>1 if the human analyst assigned to this question and data source highlighted the sentence (pp. 54-55); empty outside the ten analysis tasks</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>82.4%</td>
+<td>share = 1: 0.255</td>
+</tr>
+<tr>
+<td><code>hl_llm_analyst</code></td>
+<td>1 if the LLM analyst highlighted the sentence; empty outside the ten analysis tasks</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>82.4%</td>
+<td>share = 1: 0.138</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_prolific_raters.csv</code></summary><div class="inner">
+<p>One row per Prolific participant recruited to evaluate interview answers.</p>
+<ul>
+<li><strong>Mimics:</strong> Prolific participant export with screener and demographic fields (p. 52)</li>
+<li><strong>Unit of observation:</strong> rater</li>
+<li><strong>Unique key:</strong> <code>rater_id</code></li>
+<li><strong>Rows × columns:</strong> 250 × 9</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rater_id</code></td>
+<td>Synthetic rater key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>250 distinct (PR0001 … PR0250)</td>
+</tr>
+<tr>
+<td><code>block</code></td>
+<td>Survey block; each block shows answers to one of the five Table 9 questions (block = question is assumed; Table 10 reports 5 blocks)</td>
+<td>1-5 = analysis_q</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3, sd 1.417, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>Gender (sample balanced on gender, p. 52)</td>
+<td>female / male</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: female (125), male (125)</td>
+</tr>
+<tr>
+<td><code>age_group</code></td>
+<td>Age group (distribution assumed)</td>
+<td>18-24 / 25-34 / 35-44 / 45-54 / 55+</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: 25-34 (78), 35-44 (60), 55+ (42)</td>
+</tr>
+<tr>
+<td><code>education</code></td>
+<td>Highest education (high school or more required, p. 52)</td>
+<td>high_school / some_college / bachelor / graduate</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: bachelor (85), some_college (68), high_school (60)</td>
+</tr>
+<tr>
+<td><code>approval_rate</code></td>
+<td>Prolific approval rate at recruitment (90% minimum, p. 52)</td>
+<td>percent</td>
+<td>float</td>
+<td>0</td>
+<td>mean 98.898, sd 1.048, range [93.3, 100]</td>
+</tr>
+<tr>
+<td><code>attention_check</code></td>
+<td>Result of the attention check (footnote 3, p. 53)</td>
+<td>pass / fail</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: pass (248), fail (2)</td>
+</tr>
+<tr>
+<td><code>completed_on</code></td>
+<td>Completion date (November 2024, p. 52)</td>
+<td>YYYY-MM-DD</td>
+<td>date</td>
+<td>0</td>
+<td>2024-11-04 to 2024-11-14</td>
+</tr>
+<tr>
+<td><code>duration_min</code></td>
+<td>Time spent on the survey</td>
+<td>minutes</td>
+<td>float</td>
+<td>0</td>
+<td>mean 8.309, sd 3.63, range [2.7, 22.2]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_prolific_ratings.csv</code></summary><div class="inner">
+<p>One row per rater and question-answer pair shown (four per rater: two human, two LLM hybrid 3).</p>
+<ul>
+<li><strong>Mimics:</strong> Prolific/online-survey response export, long format (pp. 52-53, Table 10)</li>
+<li><strong>Unit of observation:</strong> rater x answer shown</li>
+<li><strong>Unique key:</strong> <code>rater_id</code>, <code>position</code></li>
+<li><strong>Rows × columns:</strong> 1,000 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rater_id</code></td>
+<td>Rater key (s1_prolific_raters.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>250 distinct (PR0001 … PR0250)</td>
+</tr>
+<tr>
+<td><code>position</code></td>
+<td>Order in which the pair was shown</td>
+<td>1-4</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (1 … 4)</td>
+</tr>
+<tr>
+<td><code>guide_q</code></td>
+<td>Guide question of the pair</td>
+<td>3, 6, 10, 13, 14</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.2, sd 4.169, range [3, 14]</td>
+</tr>
+<tr>
+<td><code>participant_id</code></td>
+<td>Participant whose whole answer to guide_q was shown (all turns; assumed); links to the interview files</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>46 distinct (hum_01 … hy3_23)</td>
+</tr>
+<tr>
+<td><code>clarity</code></td>
+<td>Rating: clear and unambiguous</td>
+<td>1-5</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.91, sd 0.93, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>relevance</code></td>
+<td>Rating: relevant to the research question</td>
+<td>1-5</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.429, sd 0.966, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>depth</code></td>
+<td>Rating: detailed</td>
+<td>1-5</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.472, sd 1.017, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>insightfulness</code></td>
+<td>Rating: fresh perspective or novel suggestion</td>
+<td>1-5</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 3.44, sd 1.021, range [1, 5]</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_analysis_themes.csv</code></summary><div class="inner">
+<p>One row per theme reported in each of the 20 analyses (5 questions x 4 generator-analyst bins).</p>
+<ul>
+<li><strong>Mimics:</strong> Analysts' theme lists after the authors' manual matching of themes across bins (Table 12, p. 56)</li>
+<li><strong>Unit of observation:</strong> analysis question x bin x theme</li>
+<li><strong>Unique key:</strong> <code>analysis_q</code>, <code>bin</code>, <code>theme_no</code></li>
+<li><strong>Rows × columns:</strong> 86 × 8</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analysis_q</code></td>
+<td>Question 1-5 of Tables 12-13</td>
+<td>1-5</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>5 distinct (1 … 5)</td>
+</tr>
+<tr>
+<td><code>guide_q</code></td>
+<td>Guide question number</td>
+<td>3, 6, 10, 13, 14</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 8.953, sd 4.234, range [3, 14]</td>
+</tr>
+<tr>
+<td><code>bin</code></td>
+<td>Who generated the data and who analysed it (Figure 3, p. 54)</td>
+<td>HH / HL / LH / LL (first letter = data, second = analyst; H = human, L = LLM)</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (HH … LL)</td>
+</tr>
+<tr>
+<td><code>data_source</code></td>
+<td>Source of the answers analysed (human interviews or LLM hybrid 3)</td>
+<td>human_generated / llm_generated</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human_generated (46), llm_generated (40)</td>
+</tr>
+<tr>
+<td><code>analyst</code></td>
+<td>Who analysed</td>
+<td>human / llm</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: llm (44), human (42)</td>
+</tr>
+<tr>
+<td><code>analyst_id</code></td>
+<td>Human analyst key (AN01-AN10, one per question and data source, p. 54) or 'llm'</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>11 distinct (AN01 … llm)</td>
+</tr>
+<tr>
+<td><code>theme_no</code></td>
+<td>Order of the theme in the analyst's output</td>
+<td>1, 2, ...</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>6 distinct (1 … 6)</td>
+</tr>
+<tr>
+<td><code>theme_code</code></td>
+<td>Theme code after manual matching: the same code in two bins means the same theme</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>29 distinct (aq1_th1 … aq5_th5)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s1_judge_summaries.csv</code></summary><div class="inner">
+<p>One row per written summary (5 questions x 4 bins) with the expert judge's verdict.</p>
+<ul>
+<li><strong>Mimics:</strong> Expert-judge evaluation sheet (Table 13, p. 56)</li>
+<li><strong>Unit of observation:</strong> analysis question x bin</li>
+<li><strong>Unique key:</strong> <code>analysis_q</code>, <code>bin</code></li>
+<li><strong>Rows × columns:</strong> 20 × 10</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analysis_q</code></td>
+<td>Question 1-5 of Tables 12-13</td>
+<td>1-5</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>5 distinct (1 … 5)</td>
+</tr>
+<tr>
+<td><code>guide_q</code></td>
+<td>Guide question number</td>
+<td>3, 6, 10, 13, 14</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 9.2, sd 4.275, range [3, 14]</td>
+</tr>
+<tr>
+<td><code>bin</code></td>
+<td>Generator-analyst bin (Figure 3)</td>
+<td>HH / HL / LH / LL</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>4 distinct (HH … LL)</td>
+</tr>
+<tr>
+<td><code>data_source</code></td>
+<td>Source of the answers summarised</td>
+<td>human_generated / llm_generated</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human_generated (10), llm_generated (10)</td>
+</tr>
+<tr>
+<td><code>analyst</code></td>
+<td>Who wrote the summary</td>
+<td>human / llm</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human (10), llm (10)</td>
+</tr>
+<tr>
+<td><code>display_position</code></td>
+<td>Position shown to the judge (the 'Response #' of Table 13; positions of the non-chosen summaries assumed)</td>
+<td>1-4</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.5, sd 1.147, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>summary_words</code></td>
+<td>Length of the summary (assumed)</td>
+<td>words</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 136.3, sd 29.177, range [76, 181]</td>
+</tr>
+<tr>
+<td><code>judge_id</code></td>
+<td>Expert judge key (one judge per question, p. 55)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>5 distinct (J1 … J5)</td>
+</tr>
+<tr>
+<td><code>chosen_best</code></td>
+<td>1 if the judge picked this summary as the best</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.25</td>
+</tr>
+<tr>
+<td><code>reason_codes</code></td>
+<td>Paraphrased reasons given for the chosen summary (Table 13); empty otherwise</td>
+<td></td>
+<td>text</td>
+<td>75.0%</td>
+<td>5 distinct; most common: thoroughness;concrete_new_rituals;pros_and_cons_split (1), concrete_examples (1), broader_context;concise_format (1)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_human_survey.csv</code></summary><div class="inner">
+<p>One row per person who started the 2019 concept-test survey, including screen-outs and break-offs; answers are questionnaire codes (see s2_answer_codes.csv).</p>
+<ul>
+<li><strong>Mimics:</strong> Online-survey export (wide), refrigerated dog-food concept test (pp. 57-58, Table 15)</li>
+<li><strong>Unit of observation:</strong> survey respondent</li>
+<li><strong>Unique key:</strong> <code>resp_id</code></li>
+<li><strong>Rows × columns:</strong> 794 × 44</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>resp_id</code></td>
+<td>Synthetic respondent key (in order of survey start)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>794 distinct (R10001 … R10794)</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>Survey disposition</td>
+<td>complete / screenout_no_dog / screenout_shopper / screenout_interest / partial</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: complete (605), screenout_interest (96), screenout_shopper (41)</td>
+</tr>
+<tr>
+<td><code>start_time</code></td>
+<td>Survey start (August 2019, assumed from Table 14)</td>
+<td>YYYY-MM-DD HH:MM</td>
+<td>date</td>
+<td>0</td>
+<td>2019-08-12 07:23 to 2019-08-27 06:58</td>
+</tr>
+<tr>
+<td><code>duration_min</code></td>
+<td>Time in the survey</td>
+<td>minutes</td>
+<td>float</td>
+<td>0</td>
+<td>mean 13.251, sd 8.431, range [0.9, 56.4]</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>Gender (screener)</td>
+<td>female / male</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: male (403), female (391)</td>
+</tr>
+<tr>
+<td><code>age</code></td>
+<td>Age (screener)</td>
+<td>years</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 45.421, sd 16.033, range [18, 82]</td>
+</tr>
+<tr>
+<td><code>region</code></td>
+<td>US Census region derived from the ZIP code (screener)</td>
+<td>northeast / midwest / south / west</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: south (312), west (172), midwest (160)</td>
+</tr>
+<tr>
+<td><code>dog_owner</code></td>
+<td>Owns a dog (screener)</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.97</td>
+</tr>
+<tr>
+<td><code>n_dogs</code></td>
+<td>Number of dogs</td>
+<td>count</td>
+<td>integer</td>
+<td>3.0%</td>
+<td>mean 1.491, sd 0.709, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>dog_stage</code></td>
+<td>Life stage of the (main) dog</td>
+<td>puppy / adult / senior</td>
+<td>text</td>
+<td>3.0%</td>
+<td>3 distinct; most common: adult (470), senior (179), puppy (121)</td>
+</tr>
+<tr>
+<td><code>dog_size</code></td>
+<td>Weight class of the (main) dog</td>
+<td>small / medium / large</td>
+<td>text</td>
+<td>3.0%</td>
+<td>3 distinct; most common: small (294), medium (282), large (194)</td>
+</tr>
+<tr>
+<td><code>petfood_role</code></td>
+<td>Responsibility for buying pet food (screener; 3 ends the survey)</td>
+<td>1-3, see s2_answer_codes.csv</td>
+<td>integer</td>
+<td>3.0%</td>
+<td>mean 1.395, sd 0.588, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>concept_interest</code></td>
+<td>Likelihood to buy the refrigerated concept (screener; only likely buyers continue, p. 58; cut-off at codes 1-2 assumed)</td>
+<td>1-5, 1 = very likely</td>
+<td>integer</td>
+<td>8.2%</td>
+<td>mean 1.852, sd 0.936, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>package_pref</code></td>
+<td>Package the respondent prefers and evaluates (p. 58)</td>
+<td>resealable_bag / sliceable_roll</td>
+<td>text</td>
+<td>20.3%</td>
+<td>2 distinct; most common: resealable_bag (318), sliceable_roll (315)</td>
+</tr>
+<tr>
+<td><code>version_order</code></td>
+<td>Which of the two versions was shown first (assumed randomised)</td>
+<td>fresh_first / human_grade_first</td>
+<td>text</td>
+<td>20.3%</td>
+<td>2 distinct; most common: human_grade_first (328), fresh_first (305)</td>
+</tr>
+<tr>
+<td><code>fr_pl</code></td>
+<td>fresh (not human-grade) version: purchase likelihood of the concept</td>
+<td>1-5, 1 = definitely would buy (anchors assumed)</td>
+<td>integer</td>
+<td>21.7%</td>
+<td>mean 1.73, sd 0.719, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>fr_like</code></td>
+<td>fresh (not human-grade) version: overall liking of the concept</td>
+<td>1-5, 1 = like it extremely (anchors assumed)</td>
+<td>integer</td>
+<td>21.8%</td>
+<td>mean 1.509, sd 0.74, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>fr_uniq</code></td>
+<td>fresh (not human-grade) version: perceived uniqueness of the concept</td>
+<td>1-5, 1 = extremely unique (anchors assumed)</td>
+<td>integer</td>
+<td>21.9%</td>
+<td>mean 2.25, sd 1.014, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att1</code></td>
+<td>fresh (not human-grade) version: attitude: offers more benefits than other premium dog foods</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>21.9%</td>
+<td>mean 1.879, sd 0.918, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att2</code></td>
+<td>fresh (not human-grade) version: attitude: would serve it as the dog's main food</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>21.9%</td>
+<td>mean 2.205, sd 1.061, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att3</code></td>
+<td>fresh (not human-grade) version: attitude: convenient way to serve fresh food</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>22.3%</td>
+<td>mean 1.682, sd 0.845, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att4</code></td>
+<td>fresh (not human-grade) version: attitude: made with the healthiest ingredients</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>22.8%</td>
+<td>mean 1.672, sd 0.772, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att5</code></td>
+<td>fresh (not human-grade) version: attitude: best-quality product</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>22.8%</td>
+<td>mean 1.785, sd 0.863, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att6</code></td>
+<td>fresh (not human-grade) version: attitude: safest food for the dog</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.2%</td>
+<td>mean 1.92, sd 0.82, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_att7</code></td>
+<td>fresh (not human-grade) version: attitude: feel good about what I feed my dog</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.3%</td>
+<td>mean 1.644, sd 0.788, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>fr_freq</code></td>
+<td>fresh (not human-grade) version: expected purchase frequency</td>
+<td>1-9, see s2_answer_codes.csv</td>
+<td>integer</td>
+<td>23.4%</td>
+<td>mean 2.609, sd 1.183, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>hg_pl</code></td>
+<td>human-grade version: purchase likelihood of the concept</td>
+<td>1-5, 1 = definitely would buy (anchors assumed)</td>
+<td>integer</td>
+<td>22.4%</td>
+<td>mean 1.667, sd 0.713, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>hg_like</code></td>
+<td>human-grade version: overall liking of the concept</td>
+<td>1-5, 1 = like it extremely (anchors assumed)</td>
+<td>integer</td>
+<td>22.8%</td>
+<td>mean 1.442, sd 0.695, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>hg_uniq</code></td>
+<td>human-grade version: perceived uniqueness of the concept</td>
+<td>1-5, 1 = extremely unique (anchors assumed)</td>
+<td>integer</td>
+<td>22.8%</td>
+<td>mean 2.144, sd 1.008, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att1</code></td>
+<td>human-grade version: attitude: offers more benefits than other premium dog foods</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>22.9%</td>
+<td>mean 1.761, sd 0.859, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att2</code></td>
+<td>human-grade version: attitude: would serve it as the dog's main food</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>22.9%</td>
+<td>mean 2.075, sd 1.049, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att3</code></td>
+<td>human-grade version: attitude: convenient way to serve fresh food</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.2%</td>
+<td>mean 1.598, sd 0.807, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att4</code></td>
+<td>human-grade version: attitude: made with the healthiest ingredients</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.4%</td>
+<td>mean 1.574, sd 0.729, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att5</code></td>
+<td>human-grade version: attitude: best-quality product</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.4%</td>
+<td>mean 1.702, sd 0.829, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_att6</code></td>
+<td>human-grade version: attitude: safest food for the dog</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.6%</td>
+<td>mean 1.853, sd 0.804, range [1, 4]</td>
+</tr>
+<tr>
+<td><code>hg_att7</code></td>
+<td>human-grade version: attitude: feel good about what I feed my dog</td>
+<td>1-5, 1 = strongly agree, 5 = strongly disagree (p. 58)</td>
+<td>integer</td>
+<td>23.6%</td>
+<td>mean 1.568, sd 0.739, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>hg_freq</code></td>
+<td>human-grade version: expected purchase frequency</td>
+<td>1-9, see s2_answer_codes.csv</td>
+<td>integer</td>
+<td>23.7%</td>
+<td>mean 2.502, sd 1.178, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>urbanicity</code></td>
+<td>Area of residence</td>
+<td>urban / suburban / rural</td>
+<td>text</td>
+<td>23.8%</td>
+<td>3 distinct; most common: urban (235), suburban (221), rural (149)</td>
+</tr>
+<tr>
+<td><code>marital</code></td>
+<td>Marital status</td>
+<td>married / living_with_partner / single / divorced_separated / widowed</td>
+<td>text</td>
+<td>23.8%</td>
+<td>5 distinct; most common: married (292), single (173), living_with_partner (77)</td>
+</tr>
+<tr>
+<td><code>hh_size</code></td>
+<td>Household size</td>
+<td>persons</td>
+<td>integer</td>
+<td>23.8%</td>
+<td>mean 2.426, sd 1.07, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>education</code></td>
+<td>Highest education</td>
+<td>1-5, see s2_answer_codes.csv</td>
+<td>integer</td>
+<td>23.8%</td>
+<td>mean 3.62, sd 1.004, range [1, 5]</td>
+</tr>
+<tr>
+<td><code>income_bracket</code></td>
+<td>Annual household income bracket (scheme assumed)</td>
+<td>1-9, see s2_answer_codes.csv</td>
+<td>integer</td>
+<td>23.8%</td>
+<td>mean 5.369, sd 1.854, range [1, 9]</td>
+</tr>
+<tr>
+<td><code>employment</code></td>
+<td>Employment status</td>
+<td>full_time / part_time / self_employed / homemaker / unemployed / retired / student</td>
+<td>text</td>
+<td>23.8%</td>
+<td>7 distinct; most common: full_time (334), part_time (67), self_employed (61)</td>
+</tr>
+<tr>
+<td><code>ethnicity</code></td>
+<td>Race</td>
+<td>white / black / asian / native_american / pacific_islander / other / multiracial</td>
+<td>text</td>
+<td>23.8%</td>
+<td>7 distinct; most common: white (511), asian (49), black (23)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_personas.csv</code></summary><div class="inner">
+<p>One row per synthetic respondent: the profile written into the LLM's system role.</p>
+<ul>
+<li><strong>Mimics:</strong> Persona table of the synthetic-respondent pipeline (Table 14 and Figure 1, pp. 47 and 58)</li>
+<li><strong>Unit of observation:</strong> persona</li>
+<li><strong>Unique key:</strong> <code>persona_id</code></li>
+<li><strong>Rows × columns:</strong> 605 × 13</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>persona_id</code></td>
+<td>Synthetic persona key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>605 distinct (P0001 … P0605)</td>
+</tr>
+<tr>
+<td><code>source_resp_id</code></td>
+<td>resp_id of the human respondent whose profile the persona copies (one-to-one, assumed)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>605 distinct (R10002 … R10794)</td>
+</tr>
+<tr>
+<td><code>package</code></td>
+<td>Package the persona evaluates (same as the source respondent)</td>
+<td>resealable_bag / sliceable_roll</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: resealable_bag (304), sliceable_roll (301)</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>Gender stated in the prompt</td>
+<td>female / male</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: male (305), female (300)</td>
+</tr>
+<tr>
+<td><code>age</code></td>
+<td>Age stated in the prompt</td>
+<td>years</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 44.478, sd 15.183, range [18, 82]</td>
+</tr>
+<tr>
+<td><code>ethnicity</code></td>
+<td>Race as worded in the prompt</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: White or Caucasian (511), Asian (49), Black or African American (23)</td>
+</tr>
+<tr>
+<td><code>region</code></td>
+<td>US region stated in the prompt</td>
+<td>northeast / midwest / south / west</td>
+<td>text</td>
+<td>0</td>
+<td>4 distinct; most common: south (235), west (129), midwest (123)</td>
+</tr>
+<tr>
+<td><code>urbanicity</code></td>
+<td>Area stated in the prompt</td>
+<td>urban / suburban / rural</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: urban (235), suburban (221), rural (149)</td>
+</tr>
+<tr>
+<td><code>household_size</code></td>
+<td>Household size stated in the prompt</td>
+<td>persons</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 2.426, sd 1.07, range [1, 7]</td>
+</tr>
+<tr>
+<td><code>marital_status</code></td>
+<td>Marital status as worded in the prompt</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: married (292), single (173), living with partner (77)</td>
+</tr>
+<tr>
+<td><code>education</code></td>
+<td>Education as worded in the prompt</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>5 distinct; most common: bachelor's degree (211), some college or associate degree (169), graduate degree (131)</td>
+</tr>
+<tr>
+<td><code>income_usd</code></td>
+<td>Household income stated in the prompt (midpoint of the respondent's bracket, assumed)</td>
+<td>USD per year</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 82,479.3, sd 50,035.7, range [10,000, 250,000]</td>
+</tr>
+<tr>
+<td><code>employment</code></td>
+<td>Employment status as worded in the prompt</td>
+<td>text</td>
+<td>text</td>
+<td>0</td>
+<td>7 distinct; most common: full time (334), part time (67), self employed (61)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_llm_calls.csv</code></summary><div class="inner">
+<p>One row per API call: persona, condition, question, attempt and the model's raw reply. Replies that fail validation are re-asked (Figure 1, p. 47).</p>
+<ul>
+<li><strong>Mimics:</strong> Request/response log of the synthetic-survey pipeline (one model at temperature 1, p. 58)</li>
+<li><strong>Unit of observation:</strong> API call</li>
+<li><strong>Unique key:</strong> <code>call_id</code></li>
+<li><strong>Rows × columns:</strong> 20,024 × 15</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>call_id</code></td>
+<td>Sequential call key</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>20,024 distinct (C000001 … C020024)</td>
+</tr>
+<tr>
+<td><code>persona_id</code></td>
+<td>Persona key (s2_personas.csv)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>605 distinct (P0001 … P0605)</td>
+</tr>
+<tr>
+<td><code>condition</code></td>
+<td>LLM1 = zero-shot; LLM2 = few-shot with the persona's earlier answers; LLM3 = few-shot plus RAG (pp. 62-64). LLM2 and LLM3 were run for the sliceable, human-grade cell only (assumed)</td>
+<td>LLM1 / LLM2 / LLM3</td>
+<td>text</td>
+<td>0</td>
+<td>3 distinct; most common: LLM1 (13792), LLM2 (3140), LLM3 (3092)</td>
+</tr>
+<tr>
+<td><code>concept_version</code></td>
+<td>Concept version asked about</td>
+<td>fresh / human_grade</td>
+<td>text</td>
+<td>0</td>
+<td>2 distinct; most common: human_grade (13134), fresh (6890)</td>
+</tr>
+<tr>
+<td><code>q_order</code></td>
+<td>Position of the question in the persona's run</td>
+<td>1-11</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.841, sd 3.084, range [1, 11]</td>
+</tr>
+<tr>
+<td><code>question_id</code></td>
+<td>Question asked (paraphrased items: see codebook of s2_human_survey.csv)</td>
+<td>pl, like, uniq, att1-att7, freq</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>11 distinct (att1 … uniq)</td>
+</tr>
+<tr>
+<td><code>attempt</code></td>
+<td>Attempt number for this question (re-asked after a failed validation)</td>
+<td>1-3</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.036, sd 0.19, range [1, 3]</td>
+</tr>
+<tr>
+<td><code>temperature</code></td>
+<td>Sampling temperature</td>
+<td>1.0</td>
+<td>constant</td>
+<td>0</td>
+<td>always 1</td>
+</tr>
+<tr>
+<td><code>history_qids</code></td>
+<td>Earlier questions whose question-answer pairs were included in the prompt (few-shot); empty for LLM1</td>
+<td></td>
+<td>text</td>
+<td>72.0%</td>
+<td>9 distinct; most common: pl;like (626), pl;like;uniq;att1 (625), pl;like;uniq;att1;att2;att3;att4;att5 (625)</td>
+</tr>
+<tr>
+<td><code>rag_chunk_ids</code></td>
+<td>Knowledge-base chunks retrieved and appended to the prompt (LLM3 only; s2_rag_chunks.csv)</td>
+<td></td>
+<td>text</td>
+<td>84.6%</td>
+<td>2944 distinct; most common: K0039;K0143;K0152 (4), K0085;K0137;K0139 (3), K0027;K0039;K0118 (3)</td>
+</tr>
+<tr>
+<td><code>prompt_tokens</code></td>
+<td>Tokens sent</td>
+<td>tokens</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 404.3, sd 338.9, range [228, 1,593]</td>
+</tr>
+<tr>
+<td><code>completion_tokens</code></td>
+<td>Tokens returned</td>
+<td>tokens</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 1.435, sd 1.358, range [1, 13]</td>
+</tr>
+<tr>
+<td><code>raw_reply</code></td>
+<td>Reply text as returned; the answer code must be parsed from it (frequency codes follow the prompt's option order, see s2_answer_codes.csv)</td>
+<td></td>
+<td>text</td>
+<td>0.7%</td>
+<td>36 distinct; most common: 2 (10675), 1 (3135), 3 (1797)</td>
+</tr>
+<tr>
+<td><code>passed_validation</code></td>
+<td>1 if the pipeline could parse exactly one valid code from the reply</td>
+<td>0/1</td>
+<td>binary 0/1</td>
+<td>0</td>
+<td>share = 1: 0.965</td>
+</tr>
+<tr>
+<td><code>call_time</code></td>
+<td>Time of the call (run dates assumed)</td>
+<td>YYYY-MM-DD HH:MM:SS</td>
+<td>date</td>
+<td>0</td>
+<td>2023-10-03 09:00:01 to 2023-11-21 11:25:29</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_rag_chunks.csv</code></summary><div class="inner">
+<p>One row per chunk of the RAG knowledge base built from an earlier qualitative study (16 transcripts).</p>
+<ul>
+<li><strong>Mimics:</strong> Chunk table of a vector database used for retrieval-augmented generation (Figure 2, p. 48; p. 64)</li>
+<li><strong>Unit of observation:</strong> transcript chunk</li>
+<li><strong>Unique key:</strong> <code>chunk_id</code></li>
+<li><strong>Rows × columns:</strong> 170 × 6</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chunk_id</code></td>
+<td>Chunk key (referenced in s2_llm_calls.rag_chunk_ids)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>170 distinct (K0001 … K0170)</td>
+</tr>
+<tr>
+<td><code>transcript_id</code></td>
+<td>Transcript (respondent) of the earlier qualitative study</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>16 distinct (T01 … T16)</td>
+</tr>
+<tr>
+<td><code>chunk_no</code></td>
+<td>Position of the chunk in the transcript</td>
+<td>1, 2, ...</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 5.9, sd 3.201, range [1, 12]</td>
+</tr>
+<tr>
+<td><code>topic_code</code></td>
+<td>Main topic of the chunk (categories paraphrased from p. 64)</td>
+<td></td>
+<td>identifier/code</td>
+<td>0</td>
+<td>12 distinct (claim_fresh … vet_trust)</td>
+</tr>
+<tr>
+<td><code>n_tokens</code></td>
+<td>Length of the chunk</td>
+<td>tokens</td>
+<td>integer</td>
+<td>0</td>
+<td>mean 260.6, sd 70.704, range [140, 379]</td>
+</tr>
+<tr>
+<td><code>snippet</code></td>
+<td>Placeholder text (obviously synthetic; the real chunks are interview text)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>118 distinct; most common: [synthetic excerpt] T06 pet owner on feeding routine (4), [synthetic excerpt] T07 pet owner on pet relationship (4), [synthetic excerpt] T03 pet owner on premium motives (4)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details>
+<details class="dict-file"><summary><code>s2_answer_codes.csv</code></summary><div class="inner">
+<p>Value labels: what each answer code means in the questionnaire and in the LLM prompt.</p>
+<ul>
+<li><strong>Mimics:</strong> Survey data map / prompt answer-format specification (pp. 47, 58; Table 14)</li>
+<li><strong>Unit of observation:</strong> instrument x question x code</li>
+<li><strong>Unique key:</strong> <code>instrument</code>, <code>question_id</code>, <code>code</code></li>
+<li><strong>Rows × columns:</strong> 80 × 4</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+<th>Units / values</th>
+<th>Type</th>
+<th>Missing</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>instrument</code></td>
+<td>Where the code is used</td>
+<td>questionnaire / llm_prompt</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>2 distinct (llm_prompt … questionnaire)</td>
+</tr>
+<tr>
+<td><code>question_id</code></td>
+<td>Question or scale (att applies to att1-att7)</td>
+<td>pl, like, uniq, att, freq, petfood_role, concept_interest, education, income_bracket</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>9 distinct (att … uniq)</td>
+</tr>
+<tr>
+<td><code>code</code></td>
+<td>Answer code</td>
+<td>integer</td>
+<td>identifier/code</td>
+<td>0</td>
+<td>9 distinct (1 … 9)</td>
+</tr>
+<tr>
+<td><code>label</code></td>
+<td>Meaning of the code (anchors of pl/like/uniq and the income/education schemes are assumed)</td>
+<td></td>
+<td>text</td>
+<td>0</td>
+<td>51 distinct; most common: definitely would buy (2), strongly agree (2), less than once a year (2)</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><nav class="pager">
+<a href="../e_tellis_macinnis_tirunillai_zhang_2019/index.html"><span class="label">← Previous</span>Tellis, MacInnis, Tirunillai &amp; Zhang (2019)</a>
+<span></span>
+</nav>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>EMS: Empirical Marketing Strategy</strong> · synthetic raw data behind the readings of the PhD seminar <em>Marketing Strategy</em>, Bocconi University.</p>
+<p>All firms, brands and people in these data are fictitious, and results from them are not replications. Code and data under the MIT licence · <a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">Source on GitHub</a></p>
+</div></footer>
+<script src="../../../assets/vendor/mermaid-10.9.8/mermaid.min.js"></script>
+<script src="../../../assets/ems.js"></script>
+</body>
+</html>

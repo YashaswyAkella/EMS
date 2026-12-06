@@ -1,0 +1,606 @@
+persona_id,source_resp_id,package,gender,age,ethnicity,region,urbanicity,household_size,marital_status,education,income_usd,employment
+P0001,R10157,sliceable_roll,female,32,White or Caucasian,south,urban,4,living with partner,bachelor's degree,30000,self employed
+P0002,R10028,sliceable_roll,female,48,Black or African American,south,suburban,3,married,some college or associate degree,165000,unemployed
+P0003,R10531,resealable_bag,male,23,White or Caucasian,midwest,urban,2,single,some college or associate degree,87500,part time
+P0004,R10719,sliceable_roll,female,48,White or Caucasian,west,urban,5,married,some college or associate degree,87500,full time
+P0005,R10094,resealable_bag,male,44,White or Caucasian,south,suburban,5,living with partner,graduate degree,62500,full time
+P0006,R10173,resealable_bag,male,45,Asian,northeast,rural,3,married,graduate degree,42500,full time
+P0007,R10107,sliceable_roll,male,61,White or Caucasian,south,rural,2,married,bachelor's degree,62500,homemaker
+P0008,R10243,resealable_bag,male,55,White or Caucasian,south,suburban,1,divorced separated,high school graduate,87500,full time
+P0009,R10623,resealable_bag,female,62,White or Caucasian,south,urban,2,married,some college or associate degree,62500,full time
+P0010,R10007,resealable_bag,male,28,White or Caucasian,south,rural,3,single,bachelor's degree,62500,full time
+P0011,R10459,resealable_bag,female,48,White or Caucasian,west,urban,2,married,graduate degree,115000,full time
+P0012,R10556,resealable_bag,female,78,White or Caucasian,south,rural,2,married,some college or associate degree,165000,retired
+P0013,R10206,resealable_bag,male,66,White or Caucasian,midwest,urban,2,married,graduate degree,62500,retired
+P0014,R10436,sliceable_roll,female,73,White or Caucasian,west,rural,1,divorced separated,graduate degree,165000,full time
+P0015,R10755,resealable_bag,male,54,White or Caucasian,midwest,suburban,2,divorced separated,graduate degree,42500,full time
+P0016,R10150,sliceable_roll,male,44,White or Caucasian,midwest,suburban,4,married,some college or associate degree,87500,self employed
+P0017,R10330,resealable_bag,female,57,White or Caucasian,south,rural,3,married,some college or associate degree,87500,full time
+P0018,R10242,resealable_bag,female,25,White or Caucasian,midwest,suburban,1,single,high school graduate,87500,full time
+P0019,R10709,sliceable_roll,male,25,White or Caucasian,northeast,urban,1,single,some college or associate degree,30000,full time
+P0020,R10455,resealable_bag,male,39,White or Caucasian,midwest,rural,2,married,bachelor's degree,30000,full time
+P0021,R10407,sliceable_roll,female,41,White or Caucasian,west,urban,4,married,less than high school,42500,full time
+P0022,R10506,resealable_bag,female,50,White or Caucasian,south,suburban,5,married,bachelor's degree,62500,part time
+P0023,R10291,sliceable_roll,female,53,Black or African American,west,rural,2,married,some college or associate degree,87500,homemaker
+P0024,R10575,resealable_bag,female,41,White or Caucasian,south,urban,3,living with partner,high school graduate,62500,full time
+P0025,R10413,sliceable_roll,male,26,White or Caucasian,midwest,suburban,1,single,some college or associate degree,115000,full time
+P0026,R10697,resealable_bag,male,20,White or Caucasian,south,urban,3,living with partner,bachelor's degree,30000,full time
+P0027,R10457,resealable_bag,female,27,White or Caucasian,west,suburban,1,single,some college or associate degree,42500,homemaker
+P0028,R10342,resealable_bag,female,40,White or Caucasian,south,rural,1,single,bachelor's degree,62500,full time
+P0029,R10096,resealable_bag,female,34,White or Caucasian,northeast,rural,2,single,some college or associate degree,30000,full time
+P0030,R10632,resealable_bag,male,58,White or Caucasian,northeast,urban,1,widowed,high school graduate,87500,self employed
+P0031,R10403,sliceable_roll,male,54,White or Caucasian,midwest,urban,2,married,bachelor's degree,62500,full time
+P0032,R10298,resealable_bag,male,71,some other race,west,urban,2,married,some college or associate degree,165000,retired
+P0033,R10228,sliceable_roll,female,62,White or Caucasian,south,rural,1,divorced separated,high school graduate,87500,retired
+P0034,R10283,sliceable_roll,male,47,White or Caucasian,midwest,rural,4,married,graduate degree,115000,part time
+P0035,R10200,sliceable_roll,male,66,White or Caucasian,south,rural,4,married,high school graduate,87500,retired
+P0036,R10785,sliceable_roll,female,35,White or Caucasian,south,urban,3,married,some college or associate degree,250000,part time
+P0037,R10280,resealable_bag,male,54,White or Caucasian,northeast,urban,2,married,bachelor's degree,62500,part time
+P0038,R10123,sliceable_roll,female,29,White or Caucasian,midwest,suburban,4,living with partner,bachelor's degree,62500,full time
+P0039,R10271,resealable_bag,male,62,White or Caucasian,south,urban,2,married,bachelor's degree,87500,retired
+P0040,R10661,sliceable_roll,female,44,White or Caucasian,west,rural,2,single,some college or associate degree,20000,full time
+P0041,R10048,sliceable_roll,male,55,White or Caucasian,northeast,suburban,2,married,some college or associate degree,62500,full time
+P0042,R10357,resealable_bag,male,18,White or Caucasian,northeast,urban,4,married,some college or associate degree,165000,student
+P0043,R10005,resealable_bag,male,31,White or Caucasian,northeast,rural,3,single,high school graduate,62500,full time
+P0044,R10563,sliceable_roll,male,36,White or Caucasian,northeast,suburban,3,single,bachelor's degree,87500,full time
+P0045,R10119,resealable_bag,male,43,White or Caucasian,south,rural,1,single,graduate degree,62500,unemployed
+P0046,R10265,sliceable_roll,male,31,White or Caucasian,midwest,suburban,2,single,some college or associate degree,115000,full time
+P0047,R10305,resealable_bag,female,26,White or Caucasian,northeast,rural,3,married,some college or associate degree,62500,full time
+P0048,R10260,sliceable_roll,male,60,White or Caucasian,west,rural,2,married,bachelor's degree,87500,homemaker
+P0049,R10162,sliceable_roll,female,31,White or Caucasian,northeast,urban,4,married,bachelor's degree,62500,homemaker
+P0050,R10581,resealable_bag,female,40,White or Caucasian,south,suburban,2,married,some college or associate degree,115000,unemployed
+P0051,R10370,resealable_bag,female,28,White or Caucasian,west,suburban,3,single,high school graduate,87500,full time
+P0052,R10538,sliceable_roll,female,53,White or Caucasian,south,suburban,3,married,high school graduate,20000,full time
+P0053,R10793,resealable_bag,male,32,Asian,south,rural,2,married,graduate degree,30000,full time
+P0054,R10515,sliceable_roll,female,47,White or Caucasian,south,rural,2,divorced separated,graduate degree,62500,full time
+P0055,R10466,resealable_bag,female,19,White or Caucasian,west,suburban,1,single,high school graduate,115000,full time
+P0056,R10507,sliceable_roll,male,60,White or Caucasian,west,urban,2,living with partner,bachelor's degree,10000,self employed
+P0057,R10088,resealable_bag,male,56,White or Caucasian,south,rural,2,married,some college or associate degree,62500,self employed
+P0058,R10033,sliceable_roll,female,75,White or Caucasian,south,suburban,4,married,graduate degree,62500,retired
+P0059,R10227,sliceable_roll,female,52,White or Caucasian,northeast,urban,4,living with partner,some college or associate degree,10000,unemployed
+P0060,R10794,resealable_bag,female,27,White or Caucasian,south,urban,2,single,bachelor's degree,30000,full time
+P0061,R10442,resealable_bag,female,58,Asian,midwest,suburban,1,divorced separated,graduate degree,165000,full time
+P0062,R10622,sliceable_roll,male,28,Black or African American,northeast,urban,4,married,bachelor's degree,20000,full time
+P0063,R10058,resealable_bag,male,24,White or Caucasian,west,urban,1,single,bachelor's degree,62500,student
+P0064,R10178,resealable_bag,female,54,Black or African American,south,rural,1,widowed,graduate degree,115000,unemployed
+P0065,R10294,resealable_bag,male,36,Black or African American,south,urban,3,single,bachelor's degree,115000,full time
+P0066,R10275,resealable_bag,male,41,White or Caucasian,south,urban,1,single,high school graduate,115000,full time
+P0067,R10091,sliceable_roll,female,18,White or Caucasian,northeast,urban,2,single,bachelor's degree,62500,student
+P0068,R10416,resealable_bag,male,55,White or Caucasian,northeast,urban,2,married,graduate degree,62500,full time
+P0069,R10133,resealable_bag,male,34,White or Caucasian,west,suburban,3,living with partner,bachelor's degree,62500,full time
+P0070,R10248,sliceable_roll,male,43,White or Caucasian,midwest,urban,3,living with partner,some college or associate degree,87500,full time
+P0071,R10144,sliceable_roll,female,60,White or Caucasian,northeast,urban,1,widowed,bachelor's degree,115000,full time
+P0072,R10323,sliceable_roll,female,41,Asian,west,rural,1,single,bachelor's degree,87500,unemployed
+P0073,R10465,sliceable_roll,female,61,White or Caucasian,midwest,suburban,1,widowed,bachelor's degree,115000,full time
+P0074,R10601,sliceable_roll,male,43,White or Caucasian,northeast,suburban,2,living with partner,bachelor's degree,115000,homemaker
+P0075,R10537,sliceable_roll,male,43,White or Caucasian,midwest,suburban,1,single,some college or associate degree,115000,full time
+P0076,R10703,sliceable_roll,female,52,White or Caucasian,northeast,suburban,4,married,bachelor's degree,10000,full time
+P0077,R10399,resealable_bag,female,47,White or Caucasian,midwest,suburban,2,divorced separated,high school graduate,62500,self employed
+P0078,R10044,sliceable_roll,female,35,White or Caucasian,south,suburban,2,married,bachelor's degree,62500,full time
+P0079,R10664,sliceable_roll,female,53,multiracial,south,rural,3,married,some college or associate degree,250000,full time
+P0080,R10735,resealable_bag,male,71,White or Caucasian,south,urban,2,married,bachelor's degree,62500,full time
+P0081,R10644,resealable_bag,female,36,White or Caucasian,midwest,urban,2,married,bachelor's degree,42500,self employed
+P0082,R10525,resealable_bag,male,62,White or Caucasian,midwest,rural,3,married,bachelor's degree,30000,retired
+P0083,R10300,resealable_bag,female,53,White or Caucasian,midwest,suburban,2,married,some college or associate degree,62500,homemaker
+P0084,R10025,sliceable_roll,female,54,Black or African American,midwest,urban,3,married,some college or associate degree,10000,full time
+P0085,R10356,sliceable_roll,female,62,White or Caucasian,south,suburban,1,divorced separated,some college or associate degree,87500,full time
+P0086,R10169,resealable_bag,male,25,Asian,west,urban,2,single,graduate degree,62500,unemployed
+P0087,R10278,sliceable_roll,male,76,Asian,midwest,suburban,2,married,some college or associate degree,165000,retired
+P0088,R10730,resealable_bag,female,61,White or Caucasian,west,urban,2,married,some college or associate degree,62500,self employed
+P0089,R10657,sliceable_roll,female,38,White or Caucasian,west,suburban,1,single,high school graduate,20000,self employed
+P0090,R10299,sliceable_roll,male,57,Asian,south,suburban,2,married,high school graduate,62500,full time
+P0091,R10717,resealable_bag,female,40,White or Caucasian,northeast,rural,4,married,some college or associate degree,30000,full time
+P0092,R10756,sliceable_roll,male,48,White or Caucasian,west,urban,1,widowed,graduate degree,62500,full time
+P0093,R10184,sliceable_roll,female,22,White or Caucasian,midwest,suburban,5,single,some college or associate degree,115000,full time
+P0094,R10540,sliceable_roll,female,57,White or Caucasian,south,suburban,3,living with partner,bachelor's degree,165000,full time
+P0095,R10358,sliceable_roll,female,39,White or Caucasian,west,rural,3,married,some college or associate degree,62500,full time
+P0096,R10129,resealable_bag,male,18,White or Caucasian,west,urban,2,single,bachelor's degree,30000,student
+P0097,R10559,resealable_bag,male,35,White or Caucasian,midwest,suburban,3,single,some college or associate degree,42500,self employed
+P0098,R10120,resealable_bag,female,47,White or Caucasian,midwest,suburban,3,married,some college or associate degree,62500,unemployed
+P0099,R10617,sliceable_roll,female,55,Black or African American,northeast,suburban,3,married,bachelor's degree,30000,full time
+P0100,R10475,sliceable_roll,male,41,White or Caucasian,south,rural,2,single,graduate degree,87500,full time
+P0101,R10619,sliceable_roll,male,38,Black or African American,south,urban,1,single,graduate degree,87500,full time
+P0102,R10049,sliceable_roll,male,24,White or Caucasian,south,urban,5,single,graduate degree,62500,student
+P0103,R10202,resealable_bag,female,66,Asian,northeast,rural,2,married,high school graduate,87500,retired
+P0104,R10257,sliceable_roll,male,30,White or Caucasian,midwest,urban,2,single,high school graduate,42500,self employed
+P0105,R10704,resealable_bag,female,49,White or Caucasian,south,urban,4,married,some college or associate degree,87500,full time
+P0106,R10031,sliceable_roll,female,53,White or Caucasian,midwest,urban,2,divorced separated,high school graduate,42500,full time
+P0107,R10270,resealable_bag,female,64,White or Caucasian,midwest,suburban,2,married,some college or associate degree,115000,retired
+P0108,R10761,sliceable_roll,male,40,White or Caucasian,midwest,urban,3,married,bachelor's degree,87500,full time
+P0109,R10378,sliceable_roll,female,54,White or Caucasian,midwest,rural,1,divorced separated,some college or associate degree,165000,full time
+P0110,R10576,resealable_bag,female,49,White or Caucasian,midwest,suburban,2,married,some college or associate degree,87500,full time
+P0111,R10306,sliceable_roll,male,58,White or Caucasian,midwest,rural,2,married,bachelor's degree,87500,part time
+P0112,R10362,sliceable_roll,male,26,Asian,south,rural,4,married,graduate degree,30000,part time
+P0113,R10366,sliceable_roll,male,20,White or Caucasian,west,suburban,1,single,bachelor's degree,62500,part time
+P0114,R10115,resealable_bag,female,27,White or Caucasian,midwest,urban,3,married,graduate degree,87500,full time
+P0115,R10254,resealable_bag,female,23,White or Caucasian,south,suburban,3,married,some college or associate degree,20000,full time
+P0116,R10194,sliceable_roll,female,51,Pacific Islander,midwest,suburban,1,divorced separated,high school graduate,115000,full time
+P0117,R10290,resealable_bag,female,46,White or Caucasian,south,urban,4,married,graduate degree,42500,part time
+P0118,R10641,resealable_bag,male,23,White or Caucasian,south,rural,1,single,some college or associate degree,250000,part time
+P0119,R10744,sliceable_roll,male,21,White or Caucasian,northeast,urban,1,single,some college or associate degree,62500,full time
+P0120,R10224,sliceable_roll,male,27,White or Caucasian,west,urban,4,single,graduate degree,250000,unemployed
+P0121,R10090,resealable_bag,male,37,White or Caucasian,northeast,urban,2,single,some college or associate degree,10000,full time
+P0122,R10404,sliceable_roll,female,78,White or Caucasian,south,rural,2,married,some college or associate degree,115000,retired
+P0123,R10564,sliceable_roll,male,49,White or Caucasian,south,suburban,2,married,bachelor's degree,62500,full time
+P0124,R10547,sliceable_roll,female,56,White or Caucasian,midwest,rural,2,living with partner,graduate degree,115000,full time
+P0125,R10204,sliceable_roll,male,25,White or Caucasian,south,rural,1,single,bachelor's degree,30000,self employed
+P0126,R10544,resealable_bag,male,43,White or Caucasian,south,rural,3,married,some college or associate degree,165000,full time
+P0127,R10690,resealable_bag,male,39,some other race,south,suburban,1,single,graduate degree,165000,full time
+P0128,R10778,sliceable_roll,male,50,White or Caucasian,south,urban,1,widowed,bachelor's degree,62500,full time
+P0129,R10017,resealable_bag,male,42,White or Caucasian,south,urban,2,married,graduate degree,42500,full time
+P0130,R10603,resealable_bag,female,43,White or Caucasian,south,urban,2,single,bachelor's degree,87500,full time
+P0131,R10441,resealable_bag,female,56,White or Caucasian,west,urban,2,married,bachelor's degree,62500,full time
+P0132,R10286,sliceable_roll,male,28,White or Caucasian,south,urban,3,married,high school graduate,42500,full time
+P0133,R10295,sliceable_roll,female,27,White or Caucasian,midwest,rural,3,married,some college or associate degree,87500,full time
+P0134,R10337,sliceable_roll,male,44,White or Caucasian,south,urban,2,single,high school graduate,165000,homemaker
+P0135,R10567,sliceable_roll,male,24,White or Caucasian,south,rural,2,married,graduate degree,87500,full time
+P0136,R10394,resealable_bag,female,52,White or Caucasian,northeast,urban,3,divorced separated,some college or associate degree,250000,full time
+P0137,R10476,resealable_bag,female,60,White or Caucasian,midwest,urban,2,married,bachelor's degree,62500,full time
+P0138,R10684,resealable_bag,female,74,White or Caucasian,south,rural,2,married,graduate degree,165000,retired
+P0139,R10361,resealable_bag,female,50,White or Caucasian,midwest,urban,2,married,bachelor's degree,87500,full time
+P0140,R10633,resealable_bag,female,41,White or Caucasian,northeast,rural,2,single,some college or associate degree,115000,full time
+P0141,R10095,resealable_bag,female,31,White or Caucasian,south,urban,2,single,less than high school,115000,part time
+P0142,R10379,resealable_bag,male,43,White or Caucasian,south,suburban,2,married,bachelor's degree,42500,part time
+P0143,R10040,resealable_bag,male,58,multiracial,northeast,urban,2,married,high school graduate,30000,part time
+P0144,R10443,sliceable_roll,female,49,Black or African American,south,suburban,1,widowed,bachelor's degree,165000,part time
+P0145,R10231,sliceable_roll,male,66,White or Caucasian,northeast,urban,2,married,graduate degree,30000,part time
+P0146,R10126,sliceable_roll,female,63,White or Caucasian,midwest,urban,2,living with partner,graduate degree,87500,retired
+P0147,R10372,resealable_bag,female,26,White or Caucasian,west,rural,3,single,bachelor's degree,62500,self employed
+P0148,R10667,sliceable_roll,male,41,White or Caucasian,west,rural,2,single,some college or associate degree,250000,part time
+P0149,R10276,sliceable_roll,male,74,White or Caucasian,west,urban,2,married,high school graduate,30000,full time
+P0150,R10508,resealable_bag,male,32,White or Caucasian,midwest,suburban,2,living with partner,bachelor's degree,87500,full time
+P0151,R10145,resealable_bag,male,44,White or Caucasian,west,suburban,2,married,bachelor's degree,20000,self employed
+P0152,R10324,resealable_bag,male,20,White or Caucasian,west,rural,3,single,bachelor's degree,165000,student
+P0153,R10419,resealable_bag,female,22,White or Caucasian,northeast,rural,3,single,bachelor's degree,42500,self employed
+P0154,R10138,resealable_bag,male,34,White or Caucasian,west,suburban,2,single,bachelor's degree,115000,part time
+P0155,R10458,resealable_bag,male,28,White or Caucasian,northeast,urban,5,single,less than high school,62500,full time
+P0156,R10762,resealable_bag,male,59,White or Caucasian,south,suburban,2,married,some college or associate degree,165000,full time
+P0157,R10572,sliceable_roll,female,49,White or Caucasian,west,rural,1,divorced separated,bachelor's degree,42500,full time
+P0158,R10063,resealable_bag,female,49,White or Caucasian,west,rural,2,married,bachelor's degree,10000,full time
+P0159,R10723,sliceable_roll,female,60,Asian,west,suburban,2,married,some college or associate degree,87500,full time
+P0160,R10607,resealable_bag,male,54,White or Caucasian,south,suburban,3,living with partner,some college or associate degree,62500,full time
+P0161,R10675,resealable_bag,male,44,White or Caucasian,midwest,rural,4,living with partner,high school graduate,115000,homemaker
+P0162,R10368,resealable_bag,female,20,White or Caucasian,south,rural,1,single,bachelor's degree,87500,full time
+P0163,R10532,sliceable_roll,female,40,Asian,south,suburban,1,single,some college or associate degree,62500,full time
+P0164,R10405,resealable_bag,female,26,White or Caucasian,midwest,urban,2,living with partner,bachelor's degree,87500,full time
+P0165,R10099,resealable_bag,male,31,White or Caucasian,northeast,urban,4,single,some college or associate degree,42500,full time
+P0166,R10258,sliceable_roll,male,36,White or Caucasian,northeast,urban,4,married,bachelor's degree,30000,homemaker
+P0167,R10125,resealable_bag,male,43,Asian,west,suburban,2,single,graduate degree,87500,full time
+P0168,R10773,resealable_bag,male,27,Black or African American,west,suburban,3,living with partner,bachelor's degree,87500,full time
+P0169,R10536,resealable_bag,female,71,Black or African American,west,suburban,2,married,graduate degree,62500,retired
+P0170,R10477,resealable_bag,female,63,Asian,south,suburban,2,married,graduate degree,250000,retired
+P0171,R10624,resealable_bag,male,68,Asian,west,urban,2,married,bachelor's degree,115000,full time
+P0172,R10006,sliceable_roll,female,26,White or Caucasian,midwest,suburban,2,single,high school graduate,20000,full time
+P0173,R10220,sliceable_roll,male,43,White or Caucasian,northeast,urban,3,married,bachelor's degree,87500,homemaker
+P0174,R10375,sliceable_roll,female,50,White or Caucasian,south,rural,3,married,bachelor's degree,165000,part time
+P0175,R10491,sliceable_roll,female,29,White or Caucasian,midwest,suburban,3,single,bachelor's degree,87500,full time
+P0176,R10554,resealable_bag,female,45,White or Caucasian,northeast,suburban,1,single,graduate degree,42500,self employed
+P0177,R10056,resealable_bag,female,44,White or Caucasian,midwest,suburban,1,single,bachelor's degree,115000,full time
+P0178,R10676,resealable_bag,male,37,White or Caucasian,midwest,rural,2,single,graduate degree,115000,full time
+P0179,R10166,sliceable_roll,male,32,White or Caucasian,west,rural,2,single,bachelor's degree,42500,full time
+P0180,R10045,sliceable_roll,male,51,White or Caucasian,south,suburban,2,married,graduate degree,165000,full time
+P0181,R10440,sliceable_roll,male,58,White or Caucasian,south,urban,2,married,bachelor's degree,20000,full time
+P0182,R10077,sliceable_roll,female,38,Asian,south,suburban,1,single,bachelor's degree,115000,full time
+P0183,R10347,sliceable_roll,female,54,some other race,south,suburban,3,married,high school graduate,62500,full time
+P0184,R10010,sliceable_roll,female,32,White or Caucasian,south,urban,3,living with partner,bachelor's degree,165000,full time
+P0185,R10774,resealable_bag,male,63,White or Caucasian,northeast,urban,4,married,some college or associate degree,115000,self employed
+P0186,R10638,resealable_bag,female,19,White or Caucasian,midwest,suburban,3,married,bachelor's degree,87500,student
+P0187,R10492,sliceable_roll,female,28,White or Caucasian,northeast,rural,2,single,some college or associate degree,115000,full time
+P0188,R10679,sliceable_roll,male,21,White or Caucasian,west,rural,4,married,high school graduate,115000,full time
+P0189,R10779,resealable_bag,male,60,White or Caucasian,south,urban,2,married,some college or associate degree,62500,self employed
+P0190,R10648,resealable_bag,female,34,White or Caucasian,midwest,suburban,4,single,high school graduate,62500,full time
+P0191,R10663,sliceable_roll,male,25,White or Caucasian,northeast,rural,2,married,graduate degree,87500,full time
+P0192,R10677,resealable_bag,male,26,White or Caucasian,northeast,urban,2,married,high school graduate,115000,full time
+P0193,R10482,sliceable_roll,female,55,White or Caucasian,south,suburban,3,married,some college or associate degree,42500,full time
+P0194,R10739,sliceable_roll,male,63,White or Caucasian,northeast,urban,3,married,some college or associate degree,62500,retired
+P0195,R10599,sliceable_roll,female,47,White or Caucasian,south,urban,2,married,bachelor's degree,10000,full time
+P0196,R10121,resealable_bag,male,46,White or Caucasian,west,urban,3,married,bachelor's degree,165000,full time
+P0197,R10251,resealable_bag,male,53,White or Caucasian,midwest,suburban,2,married,bachelor's degree,87500,full time
+P0198,R10749,resealable_bag,female,20,White or Caucasian,south,suburban,2,single,some college or associate degree,87500,unemployed
+P0199,R10041,sliceable_roll,male,59,White or Caucasian,midwest,urban,2,married,bachelor's degree,42500,full time
+P0200,R10264,sliceable_roll,female,36,White or Caucasian,midwest,urban,4,married,graduate degree,62500,full time
+P0201,R10353,resealable_bag,female,38,multiracial,west,urban,3,single,bachelor's degree,30000,full time
+P0202,R10596,sliceable_roll,male,55,White or Caucasian,south,urban,1,widowed,bachelor's degree,115000,self employed
+P0203,R10613,sliceable_roll,female,36,Asian,west,urban,3,single,graduate degree,165000,full time
+P0204,R10513,resealable_bag,female,38,White or Caucasian,south,suburban,1,single,bachelor's degree,87500,full time
+P0205,R10722,resealable_bag,male,59,White or Caucasian,south,suburban,2,married,bachelor's degree,165000,full time
+P0206,R10047,sliceable_roll,male,38,White or Caucasian,northeast,rural,2,married,bachelor's degree,115000,part time
+P0207,R10495,sliceable_roll,female,36,White or Caucasian,south,rural,3,married,graduate degree,62500,full time
+P0208,R10426,sliceable_roll,male,42,White or Caucasian,northeast,suburban,4,single,high school graduate,10000,full time
+P0209,R10592,resealable_bag,male,47,White or Caucasian,northeast,suburban,5,living with partner,high school graduate,87500,full time
+P0210,R10604,sliceable_roll,female,38,White or Caucasian,northeast,suburban,2,married,bachelor's degree,87500,full time
+P0211,R10468,resealable_bag,female,41,Asian,south,urban,2,single,bachelor's degree,87500,full time
+P0212,R10479,sliceable_roll,male,25,White or Caucasian,south,rural,1,single,bachelor's degree,87500,full time
+P0213,R10116,resealable_bag,female,21,White or Caucasian,northeast,suburban,2,single,high school graduate,42500,full time
+P0214,R10474,sliceable_roll,male,60,White or Caucasian,northeast,suburban,2,married,bachelor's degree,165000,full time
+P0215,R10579,sliceable_roll,male,50,White or Caucasian,midwest,suburban,3,married,graduate degree,165000,full time
+P0216,R10752,sliceable_roll,female,54,White or Caucasian,northeast,urban,1,divorced separated,graduate degree,62500,full time
+P0217,R10387,sliceable_roll,male,35,White or Caucasian,northeast,urban,4,single,graduate degree,87500,full time
+P0218,R10702,sliceable_roll,female,55,White or Caucasian,south,urban,3,married,some college or associate degree,30000,full time
+P0219,R10692,sliceable_roll,male,75,White or Caucasian,west,suburban,2,married,high school graduate,87500,retired
+P0220,R10154,sliceable_roll,female,67,White or Caucasian,northeast,rural,2,married,bachelor's degree,87500,part time
+P0221,R10075,sliceable_roll,male,20,White or Caucasian,midwest,urban,3,married,graduate degree,20000,student
+P0222,R10284,sliceable_roll,male,18,White or Caucasian,west,urban,3,married,high school graduate,10000,full time
+P0223,R10502,sliceable_roll,male,52,White or Caucasian,south,suburban,3,married,high school graduate,87500,part time
+P0224,R10141,sliceable_roll,female,53,White or Caucasian,west,urban,3,divorced separated,some college or associate degree,87500,full time
+P0225,R10350,resealable_bag,female,66,White or Caucasian,west,suburban,3,living with partner,bachelor's degree,87500,retired
+P0226,R10743,resealable_bag,female,23,White or Caucasian,west,rural,4,married,graduate degree,62500,full time
+P0227,R10602,resealable_bag,male,49,White or Caucasian,midwest,suburban,2,married,high school graduate,115000,homemaker
+P0228,R10193,resealable_bag,female,36,White or Caucasian,south,rural,4,single,bachelor's degree,30000,self employed
+P0229,R10691,sliceable_roll,male,57,White or Caucasian,south,rural,2,living with partner,bachelor's degree,20000,full time
+P0230,R10376,resealable_bag,male,78,White or Caucasian,northeast,urban,1,divorced separated,graduate degree,87500,retired
+P0231,R10015,resealable_bag,male,18,White or Caucasian,south,urban,4,single,graduate degree,87500,student
+P0232,R10174,resealable_bag,female,46,White or Caucasian,west,urban,3,living with partner,some college or associate degree,165000,unemployed
+P0233,R10496,resealable_bag,male,74,Asian,midwest,suburban,2,married,some college or associate degree,62500,retired
+P0234,R10600,resealable_bag,female,61,White or Caucasian,northeast,urban,2,married,high school graduate,87500,full time
+P0235,R10277,sliceable_roll,female,36,White or Caucasian,west,urban,2,single,graduate degree,115000,part time
+P0236,R10274,sliceable_roll,male,80,Asian,south,urban,2,living with partner,some college or associate degree,10000,full time
+P0237,R10526,resealable_bag,male,59,White or Caucasian,south,urban,2,married,some college or associate degree,115000,full time
+P0238,R10520,resealable_bag,female,51,White or Caucasian,south,urban,1,divorced separated,bachelor's degree,62500,full time
+P0239,R10266,sliceable_roll,female,40,White or Caucasian,west,rural,3,single,graduate degree,10000,full time
+P0240,R10780,sliceable_roll,male,41,White or Caucasian,south,urban,3,single,bachelor's degree,62500,full time
+P0241,R10561,sliceable_roll,female,33,Black or African American,midwest,suburban,2,married,bachelor's degree,87500,full time
+P0242,R10388,sliceable_roll,female,55,Asian,midwest,rural,1,divorced separated,some college or associate degree,62500,full time
+P0243,R10751,resealable_bag,female,62,White or Caucasian,west,urban,2,married,graduate degree,115000,retired
+P0244,R10428,sliceable_roll,female,82,Black or African American,south,urban,2,living with partner,graduate degree,10000,retired
+P0245,R10252,resealable_bag,female,19,White or Caucasian,south,rural,5,married,bachelor's degree,62500,unemployed
+P0246,R10786,resealable_bag,female,76,White or Caucasian,northeast,urban,2,married,bachelor's degree,165000,retired
+P0247,R10542,sliceable_roll,female,20,White or Caucasian,midwest,urban,1,single,graduate degree,165000,full time
+P0248,R10078,resealable_bag,female,49,White or Caucasian,south,urban,2,married,bachelor's degree,30000,full time
+P0249,R10725,sliceable_roll,male,25,White or Caucasian,midwest,urban,1,single,bachelor's degree,10000,full time
+P0250,R10770,sliceable_roll,male,63,American Indian or Alaska Native,south,rural,2,married,graduate degree,42500,retired
+P0251,R10543,resealable_bag,female,36,White or Caucasian,midwest,suburban,5,married,some college or associate degree,115000,part time
+P0252,R10235,resealable_bag,male,60,Black or African American,northeast,suburban,2,married,graduate degree,165000,full time
+P0253,R10469,resealable_bag,female,26,White or Caucasian,northeast,suburban,2,single,graduate degree,87500,unemployed
+P0254,R10776,resealable_bag,female,55,White or Caucasian,west,urban,1,divorced separated,some college or associate degree,42500,self employed
+P0255,R10079,resealable_bag,male,54,White or Caucasian,midwest,rural,5,living with partner,graduate degree,87500,full time
+P0256,R10226,resealable_bag,female,43,White or Caucasian,south,suburban,2,single,some college or associate degree,42500,part time
+P0257,R10054,sliceable_roll,male,56,White or Caucasian,south,urban,2,married,some college or associate degree,87500,full time
+P0258,R10143,sliceable_roll,male,25,White or Caucasian,west,urban,2,single,graduate degree,115000,full time
+P0259,R10529,resealable_bag,male,38,White or Caucasian,south,urban,2,single,bachelor's degree,165000,homemaker
+P0260,R10781,resealable_bag,female,50,White or Caucasian,midwest,urban,3,divorced separated,bachelor's degree,42500,full time
+P0261,R10431,resealable_bag,female,56,White or Caucasian,south,suburban,2,married,graduate degree,115000,unemployed
+P0262,R10658,resealable_bag,male,43,White or Caucasian,south,suburban,4,married,graduate degree,62500,self employed
+P0263,R10481,resealable_bag,female,21,White or Caucasian,northeast,urban,2,married,some college or associate degree,42500,student
+P0264,R10281,sliceable_roll,male,19,White or Caucasian,northeast,urban,3,living with partner,some college or associate degree,62500,self employed
+P0265,R10434,resealable_bag,male,54,White or Caucasian,midwest,rural,2,married,some college or associate degree,87500,self employed
+P0266,R10698,resealable_bag,female,27,White or Caucasian,midwest,suburban,2,single,bachelor's degree,62500,full time
+P0267,R10461,sliceable_roll,male,42,Black or African American,south,urban,3,married,some college or associate degree,115000,full time
+P0268,R10422,resealable_bag,male,34,White or Caucasian,south,urban,6,living with partner,bachelor's degree,87500,homemaker
+P0269,R10672,resealable_bag,female,21,White or Caucasian,midwest,suburban,5,living with partner,high school graduate,165000,part time
+P0270,R10460,sliceable_roll,male,27,White or Caucasian,south,rural,3,living with partner,high school graduate,250000,full time
+P0271,R10577,sliceable_roll,male,20,White or Caucasian,west,urban,2,single,some college or associate degree,30000,student
+P0272,R10721,sliceable_roll,female,34,White or Caucasian,west,urban,4,married,high school graduate,30000,homemaker
+P0273,R10011,sliceable_roll,male,20,White or Caucasian,west,suburban,1,single,bachelor's degree,115000,student
+P0274,R10212,sliceable_roll,male,32,White or Caucasian,south,rural,1,single,bachelor's degree,62500,full time
+P0275,R10180,resealable_bag,male,49,White or Caucasian,west,urban,2,divorced separated,graduate degree,87500,full time
+P0276,R10748,sliceable_roll,female,31,Black or African American,south,urban,3,married,graduate degree,115000,full time
+P0277,R10478,resealable_bag,female,35,Asian,midwest,suburban,2,married,bachelor's degree,20000,full time
+P0278,R10609,sliceable_roll,female,34,White or Caucasian,northeast,urban,1,single,high school graduate,87500,full time
+P0279,R10570,resealable_bag,female,23,White or Caucasian,south,urban,2,single,high school graduate,62500,student
+P0280,R10019,sliceable_roll,male,46,Black or African American,northeast,suburban,4,living with partner,some college or associate degree,62500,part time
+P0281,R10360,resealable_bag,female,37,White or Caucasian,south,rural,3,single,high school graduate,30000,homemaker
+P0282,R10771,sliceable_roll,male,46,White or Caucasian,south,rural,3,widowed,graduate degree,165000,part time
+P0283,R10085,sliceable_roll,male,22,White or Caucasian,south,rural,5,single,bachelor's degree,87500,full time
+P0284,R10134,resealable_bag,male,51,White or Caucasian,west,suburban,2,married,high school graduate,62500,self employed
+P0285,R10105,sliceable_roll,female,50,White or Caucasian,south,urban,2,living with partner,bachelor's degree,42500,full time
+P0286,R10541,sliceable_roll,female,30,White or Caucasian,northeast,urban,2,single,bachelor's degree,87500,unemployed
+P0287,R10401,resealable_bag,female,31,White or Caucasian,south,suburban,3,single,high school graduate,87500,self employed
+P0288,R10191,resealable_bag,male,62,Pacific Islander,south,rural,2,married,some college or associate degree,10000,retired
+P0289,R10548,resealable_bag,male,58,Asian,south,urban,2,married,bachelor's degree,165000,full time
+P0290,R10013,resealable_bag,female,21,White or Caucasian,south,urban,1,single,bachelor's degree,115000,full time
+P0291,R10659,resealable_bag,male,46,White or Caucasian,midwest,rural,3,married,high school graduate,165000,full time
+P0292,R10787,sliceable_roll,male,35,Asian,northeast,suburban,5,single,graduate degree,62500,self employed
+P0293,R10789,sliceable_roll,female,35,Asian,northeast,rural,3,married,some college or associate degree,250000,full time
+P0294,R10039,sliceable_roll,female,55,White or Caucasian,south,urban,2,divorced separated,bachelor's degree,87500,full time
+P0295,R10673,resealable_bag,female,44,White or Caucasian,south,rural,3,married,bachelor's degree,42500,full time
+P0296,R10364,resealable_bag,male,40,White or Caucasian,west,suburban,1,single,bachelor's degree,30000,self employed
+P0297,R10678,resealable_bag,male,44,White or Caucasian,south,suburban,4,married,graduate degree,30000,part time
+P0298,R10578,resealable_bag,male,49,some other race,midwest,rural,3,living with partner,bachelor's degree,30000,part time
+P0299,R10424,resealable_bag,male,21,White or Caucasian,northeast,rural,2,single,high school graduate,62500,unemployed
+P0300,R10655,resealable_bag,male,36,White or Caucasian,south,urban,2,married,high school graduate,87500,full time
+P0301,R10128,resealable_bag,male,52,White or Caucasian,south,urban,2,married,some college or associate degree,30000,full time
+P0302,R10060,sliceable_roll,male,41,White or Caucasian,northeast,urban,1,single,graduate degree,87500,full time
+P0303,R10417,resealable_bag,male,23,White or Caucasian,midwest,suburban,2,single,high school graduate,87500,full time
+P0304,R10313,resealable_bag,female,54,White or Caucasian,northeast,suburban,2,living with partner,some college or associate degree,87500,homemaker
+P0305,R10452,sliceable_roll,female,27,White or Caucasian,midwest,suburban,2,single,bachelor's degree,87500,part time
+P0306,R10408,resealable_bag,male,59,White or Caucasian,west,suburban,2,married,bachelor's degree,62500,full time
+P0307,R10393,resealable_bag,female,74,White or Caucasian,northeast,urban,1,divorced separated,some college or associate degree,87500,full time
+P0308,R10740,resealable_bag,female,40,Black or African American,south,rural,2,single,some college or associate degree,62500,unemployed
+P0309,R10418,resealable_bag,female,42,White or Caucasian,midwest,rural,3,married,graduate degree,62500,full time
+P0310,R10055,sliceable_roll,female,31,White or Caucasian,west,rural,1,single,some college or associate degree,62500,full time
+P0311,R10763,sliceable_roll,female,54,White or Caucasian,west,rural,3,married,graduate degree,165000,full time
+P0312,R10027,sliceable_roll,male,77,White or Caucasian,northeast,suburban,2,married,high school graduate,62500,full time
+P0313,R10732,resealable_bag,female,56,White or Caucasian,south,urban,2,married,high school graduate,250000,self employed
+P0314,R10598,sliceable_roll,female,36,White or Caucasian,south,rural,3,married,bachelor's degree,10000,homemaker
+P0315,R10245,resealable_bag,male,39,White or Caucasian,south,suburban,3,married,graduate degree,115000,full time
+P0316,R10207,sliceable_roll,male,43,White or Caucasian,midwest,suburban,6,married,graduate degree,87500,full time
+P0317,R10189,resealable_bag,male,38,White or Caucasian,west,rural,3,married,some college or associate degree,20000,full time
+P0318,R10103,sliceable_roll,female,61,White or Caucasian,west,suburban,2,married,bachelor's degree,30000,unemployed
+P0319,R10646,sliceable_roll,female,21,White or Caucasian,west,suburban,3,single,some college or associate degree,250000,full time
+P0320,R10420,sliceable_roll,male,44,White or Caucasian,south,suburban,4,living with partner,high school graduate,42500,part time
+P0321,R10106,sliceable_roll,male,38,White or Caucasian,northeast,suburban,3,single,bachelor's degree,62500,full time
+P0322,R10315,sliceable_roll,female,59,Asian,west,rural,4,married,bachelor's degree,30000,full time
+P0323,R10687,resealable_bag,female,26,White or Caucasian,west,rural,1,single,some college or associate degree,87500,full time
+P0324,R10101,resealable_bag,female,69,White or Caucasian,south,rural,1,divorced separated,some college or associate degree,42500,full time
+P0325,R10187,sliceable_roll,male,27,White or Caucasian,midwest,urban,2,married,bachelor's degree,87500,full time
+P0326,R10503,sliceable_roll,female,50,White or Caucasian,south,suburban,3,widowed,some college or associate degree,62500,full time
+P0327,R10653,sliceable_roll,male,31,White or Caucasian,west,urban,2,single,bachelor's degree,62500,part time
+P0328,R10020,sliceable_roll,female,18,White or Caucasian,northeast,rural,1,single,bachelor's degree,87500,student
+P0329,R10425,resealable_bag,female,32,White or Caucasian,midwest,urban,3,single,some college or associate degree,62500,part time
+P0330,R10693,resealable_bag,male,57,White or Caucasian,northeast,suburban,2,married,bachelor's degree,42500,full time
+P0331,R10432,resealable_bag,male,58,White or Caucasian,northeast,suburban,2,married,graduate degree,165000,full time
+P0332,R10247,sliceable_roll,female,20,White or Caucasian,south,rural,2,single,bachelor's degree,115000,full time
+P0333,R10303,resealable_bag,male,77,White or Caucasian,midwest,urban,2,married,some college or associate degree,87500,retired
+P0334,R10568,sliceable_roll,female,50,Black or African American,west,urban,2,married,high school graduate,115000,full time
+P0335,R10223,resealable_bag,male,67,White or Caucasian,south,urban,2,married,high school graduate,20000,homemaker
+P0336,R10519,sliceable_roll,female,65,White or Caucasian,west,urban,2,married,graduate degree,62500,full time
+P0337,R10340,resealable_bag,male,48,White or Caucasian,midwest,urban,5,divorced separated,some college or associate degree,42500,self employed
+P0338,R10586,sliceable_roll,female,52,White or Caucasian,south,suburban,2,married,graduate degree,42500,full time
+P0339,R10302,resealable_bag,male,26,White or Caucasian,west,urban,2,single,high school graduate,165000,full time
+P0340,R10666,resealable_bag,female,82,White or Caucasian,northeast,suburban,2,living with partner,graduate degree,87500,retired
+P0341,R10314,sliceable_roll,male,31,White or Caucasian,west,rural,2,married,some college or associate degree,115000,part time
+P0342,R10769,sliceable_roll,female,64,White or Caucasian,south,rural,3,married,high school graduate,87500,retired
+P0343,R10718,sliceable_roll,male,61,White or Caucasian,west,rural,3,married,some college or associate degree,62500,self employed
+P0344,R10014,sliceable_roll,female,62,White or Caucasian,northeast,suburban,2,living with partner,high school graduate,20000,retired
+P0345,R10669,resealable_bag,male,62,White or Caucasian,south,urban,2,married,graduate degree,87500,full time
+P0346,R10720,sliceable_roll,female,52,White or Caucasian,south,urban,2,divorced separated,some college or associate degree,87500,self employed
+P0347,R10185,sliceable_roll,male,46,White or Caucasian,west,rural,1,divorced separated,graduate degree,87500,self employed
+P0348,R10171,resealable_bag,male,59,White or Caucasian,south,rural,2,living with partner,graduate degree,87500,part time
+P0349,R10218,resealable_bag,male,32,White or Caucasian,west,urban,3,married,bachelor's degree,87500,full time
+P0350,R10165,sliceable_roll,male,22,White or Caucasian,south,rural,4,living with partner,some college or associate degree,62500,student
+P0351,R10147,sliceable_roll,male,20,White or Caucasian,northeast,rural,2,married,some college or associate degree,62500,full time
+P0352,R10534,resealable_bag,male,39,White or Caucasian,midwest,urban,3,living with partner,bachelor's degree,165000,full time
+P0353,R10533,sliceable_roll,male,50,White or Caucasian,northeast,suburban,3,divorced separated,bachelor's degree,10000,full time
+P0354,R10499,sliceable_roll,male,31,White or Caucasian,midwest,suburban,2,married,bachelor's degree,87500,homemaker
+P0355,R10731,sliceable_roll,female,58,White or Caucasian,west,urban,2,married,some college or associate degree,62500,part time
+P0356,R10705,resealable_bag,male,52,White or Caucasian,south,urban,2,married,some college or associate degree,62500,full time
+P0357,R10261,resealable_bag,female,25,White or Caucasian,south,suburban,4,single,bachelor's degree,42500,full time
+P0358,R10397,resealable_bag,male,43,Asian,south,urban,3,married,some college or associate degree,62500,part time
+P0359,R10168,resealable_bag,female,25,White or Caucasian,west,suburban,3,living with partner,bachelor's degree,62500,full time
+P0360,R10386,resealable_bag,male,53,White or Caucasian,northeast,urban,2,married,graduate degree,87500,full time
+P0361,R10177,resealable_bag,male,49,Asian,south,rural,4,married,some college or associate degree,62500,self employed
+P0362,R10391,resealable_bag,female,68,White or Caucasian,south,urban,2,married,graduate degree,87500,retired
+P0363,R10331,resealable_bag,male,53,White or Caucasian,south,suburban,4,married,high school graduate,87500,self employed
+P0364,R10287,resealable_bag,male,47,Asian,south,suburban,3,married,some college or associate degree,115000,part time
+P0365,R10647,resealable_bag,male,18,White or Caucasian,south,suburban,1,single,some college or associate degree,20000,full time
+P0366,R10487,sliceable_roll,female,38,White or Caucasian,south,urban,1,single,bachelor's degree,165000,full time
+P0367,R10325,sliceable_roll,male,43,some other race,south,rural,3,single,graduate degree,10000,full time
+P0368,R10400,sliceable_roll,female,53,American Indian or Alaska Native,south,urban,3,married,graduate degree,87500,full time
+P0369,R10783,resealable_bag,female,36,White or Caucasian,south,suburban,2,single,some college or associate degree,30000,full time
+P0370,R10057,sliceable_roll,male,55,White or Caucasian,south,suburban,1,divorced separated,high school graduate,115000,full time
+P0371,R10369,resealable_bag,female,28,White or Caucasian,south,rural,2,married,some college or associate degree,10000,full time
+P0372,R10539,resealable_bag,female,66,White or Caucasian,south,suburban,1,divorced separated,graduate degree,87500,retired
+P0373,R10155,resealable_bag,male,37,White or Caucasian,south,rural,2,single,high school graduate,62500,full time
+P0374,R10587,sliceable_roll,female,35,White or Caucasian,south,suburban,3,single,bachelor's degree,87500,full time
+P0375,R10003,sliceable_roll,male,20,White or Caucasian,west,rural,1,single,graduate degree,62500,student
+P0376,R10201,resealable_bag,male,62,White or Caucasian,northeast,suburban,2,married,bachelor's degree,42500,retired
+P0377,R10510,sliceable_roll,female,81,Asian,west,urban,1,widowed,bachelor's degree,62500,retired
+P0378,R10215,sliceable_roll,female,24,White or Caucasian,west,urban,3,single,bachelor's degree,87500,full time
+P0379,R10263,resealable_bag,female,36,White or Caucasian,midwest,rural,1,single,high school graduate,115000,full time
+P0380,R10530,sliceable_roll,female,46,White or Caucasian,south,suburban,2,widowed,bachelor's degree,42500,full time
+P0381,R10122,resealable_bag,male,48,White or Caucasian,west,suburban,6,married,some college or associate degree,115000,self employed
+P0382,R10259,sliceable_roll,male,55,some other race,northeast,suburban,1,divorced separated,bachelor's degree,30000,self employed
+P0383,R10222,sliceable_roll,female,31,White or Caucasian,midwest,urban,3,married,some college or associate degree,42500,part time
+P0384,R10392,sliceable_roll,male,70,White or Caucasian,midwest,urban,2,living with partner,bachelor's degree,62500,retired
+P0385,R10110,resealable_bag,female,46,White or Caucasian,west,urban,2,married,some college or associate degree,115000,full time
+P0386,R10042,resealable_bag,male,52,White or Caucasian,northeast,suburban,3,living with partner,bachelor's degree,10000,part time
+P0387,R10639,resealable_bag,female,36,Pacific Islander,northeast,rural,2,single,bachelor's degree,115000,self employed
+P0388,R10521,resealable_bag,female,41,White or Caucasian,west,urban,2,married,some college or associate degree,115000,self employed
+P0389,R10292,sliceable_roll,male,27,American Indian or Alaska Native,west,rural,3,living with partner,bachelor's degree,62500,self employed
+P0390,R10444,resealable_bag,male,48,White or Caucasian,midwest,rural,4,married,some college or associate degree,30000,homemaker
+P0391,R10628,resealable_bag,male,49,White or Caucasian,south,suburban,2,married,high school graduate,62500,full time
+P0392,R10792,sliceable_roll,female,62,White or Caucasian,midwest,urban,2,married,graduate degree,42500,retired
+P0393,R10685,resealable_bag,female,41,White or Caucasian,south,urban,3,married,some college or associate degree,10000,full time
+P0394,R10385,resealable_bag,male,45,White or Caucasian,midwest,urban,2,living with partner,some college or associate degree,62500,part time
+P0395,R10238,resealable_bag,male,47,White or Caucasian,south,urban,5,married,some college or associate degree,62500,full time
+P0396,R10320,sliceable_roll,male,53,White or Caucasian,northeast,rural,3,married,bachelor's degree,42500,homemaker
+P0397,R10309,sliceable_roll,male,39,White or Caucasian,south,urban,2,married,bachelor's degree,115000,self employed
+P0398,R10262,sliceable_roll,male,20,White or Caucasian,south,urban,3,living with partner,some college or associate degree,115000,full time
+P0399,R10680,resealable_bag,male,61,Asian,south,suburban,1,widowed,bachelor's degree,62500,full time
+P0400,R10035,resealable_bag,female,60,American Indian or Alaska Native,south,rural,2,married,high school graduate,30000,part time
+P0401,R10175,resealable_bag,male,56,White or Caucasian,west,urban,2,married,graduate degree,42500,full time
+P0402,R10152,resealable_bag,female,63,White or Caucasian,south,rural,1,divorced separated,graduate degree,165000,retired
+P0403,R10480,resealable_bag,male,39,White or Caucasian,west,suburban,4,living with partner,some college or associate degree,62500,full time
+P0404,R10555,sliceable_roll,female,59,Black or African American,northeast,suburban,1,divorced separated,some college or associate degree,87500,full time
+P0405,R10061,sliceable_roll,female,32,White or Caucasian,south,suburban,2,single,bachelor's degree,87500,part time
+P0406,R10489,sliceable_roll,female,40,White or Caucasian,northeast,suburban,3,single,high school graduate,115000,full time
+P0407,R10509,sliceable_roll,male,41,White or Caucasian,south,suburban,3,married,graduate degree,62500,full time
+P0408,R10498,resealable_bag,male,18,White or Caucasian,northeast,urban,1,single,bachelor's degree,115000,self employed
+P0409,R10032,resealable_bag,female,42,White or Caucasian,west,rural,3,married,high school graduate,62500,homemaker
+P0410,R10112,sliceable_roll,male,59,White or Caucasian,south,suburban,2,married,bachelor's degree,87500,full time
+P0411,R10367,resealable_bag,male,71,White or Caucasian,west,suburban,2,married,bachelor's degree,250000,retired
+P0412,R10706,sliceable_roll,male,55,White or Caucasian,west,suburban,2,divorced separated,bachelor's degree,62500,self employed
+P0413,R10637,sliceable_roll,male,62,White or Caucasian,midwest,urban,2,living with partner,some college or associate degree,87500,retired
+P0414,R10668,sliceable_roll,female,40,White or Caucasian,south,rural,4,married,bachelor's degree,20000,full time
+P0415,R10197,resealable_bag,male,33,White or Caucasian,south,suburban,3,single,some college or associate degree,165000,full time
+P0416,R10790,resealable_bag,male,69,Asian,northeast,suburban,2,living with partner,some college or associate degree,30000,retired
+P0417,R10574,resealable_bag,male,47,White or Caucasian,northeast,rural,4,married,high school graduate,87500,full time
+P0418,R10726,resealable_bag,female,18,White or Caucasian,northeast,rural,2,single,bachelor's degree,165000,unemployed
+P0419,R10124,sliceable_roll,male,68,White or Caucasian,south,rural,2,married,high school graduate,87500,retired
+P0420,R10214,sliceable_roll,male,80,White or Caucasian,south,urban,2,married,graduate degree,30000,homemaker
+P0421,R10279,resealable_bag,female,53,White or Caucasian,midwest,rural,4,married,bachelor's degree,10000,unemployed
+P0422,R10545,resealable_bag,female,53,White or Caucasian,south,rural,2,living with partner,high school graduate,115000,full time
+P0423,R10438,resealable_bag,female,30,White or Caucasian,south,suburban,3,married,high school graduate,87500,full time
+P0424,R10484,resealable_bag,male,29,Asian,south,suburban,5,married,bachelor's degree,62500,unemployed
+P0425,R10208,resealable_bag,male,20,White or Caucasian,south,suburban,1,single,some college or associate degree,165000,student
+P0426,R10708,resealable_bag,male,41,White or Caucasian,northeast,rural,3,married,some college or associate degree,62500,part time
+P0427,R10585,resealable_bag,male,73,White or Caucasian,south,rural,2,living with partner,bachelor's degree,10000,retired
+P0428,R10566,sliceable_roll,female,34,White or Caucasian,northeast,urban,1,single,bachelor's degree,87500,unemployed
+P0429,R10754,sliceable_roll,male,44,White or Caucasian,west,rural,2,single,bachelor's degree,62500,unemployed
+P0430,R10268,sliceable_roll,female,41,White or Caucasian,northeast,urban,7,single,bachelor's degree,87500,part time
+P0431,R10629,sliceable_roll,female,59,White or Caucasian,west,urban,2,married,some college or associate degree,115000,full time
+P0432,R10211,resealable_bag,female,43,Asian,west,suburban,4,living with partner,bachelor's degree,62500,full time
+P0433,R10421,sliceable_roll,female,19,White or Caucasian,northeast,suburban,2,single,graduate degree,62500,full time
+P0434,R10486,sliceable_roll,male,33,White or Caucasian,south,suburban,6,living with partner,bachelor's degree,165000,full time
+P0435,R10117,resealable_bag,female,32,White or Caucasian,south,rural,1,single,bachelor's degree,87500,full time
+P0436,R10414,resealable_bag,male,25,White or Caucasian,south,suburban,2,living with partner,bachelor's degree,62500,full time
+P0437,R10038,sliceable_roll,female,31,White or Caucasian,northeast,urban,3,married,graduate degree,42500,full time
+P0438,R10741,resealable_bag,female,58,White or Caucasian,south,urban,2,married,some college or associate degree,20000,homemaker
+P0439,R10338,resealable_bag,male,46,White or Caucasian,west,suburban,2,married,some college or associate degree,165000,full time
+P0440,R10616,resealable_bag,female,53,White or Caucasian,northeast,urban,5,married,bachelor's degree,87500,full time
+P0441,R10065,sliceable_roll,female,41,White or Caucasian,midwest,suburban,3,living with partner,some college or associate degree,62500,unemployed
+P0442,R10614,sliceable_roll,male,29,White or Caucasian,west,rural,3,married,graduate degree,20000,full time
+P0443,R10683,sliceable_roll,female,76,White or Caucasian,west,suburban,2,married,bachelor's degree,62500,retired
+P0444,R10344,sliceable_roll,male,47,White or Caucasian,northeast,suburban,1,widowed,high school graduate,62500,full time
+P0445,R10695,sliceable_roll,male,68,Asian,midwest,suburban,1,widowed,some college or associate degree,62500,retired
+P0446,R10352,resealable_bag,male,64,White or Caucasian,south,urban,3,living with partner,graduate degree,165000,self employed
+P0447,R10775,sliceable_roll,female,41,White or Caucasian,south,urban,3,single,bachelor's degree,115000,homemaker
+P0448,R10109,sliceable_roll,male,43,White or Caucasian,west,suburban,2,living with partner,bachelor's degree,165000,homemaker
+P0449,R10450,resealable_bag,female,52,White or Caucasian,midwest,urban,2,married,high school graduate,42500,part time
+P0450,R10729,resealable_bag,female,21,White or Caucasian,west,urban,2,single,some college or associate degree,87500,full time
+P0451,R10528,resealable_bag,male,61,White or Caucasian,midwest,suburban,2,married,bachelor's degree,115000,part time
+P0452,R10535,resealable_bag,female,38,White or Caucasian,northeast,suburban,5,married,graduate degree,87500,full time
+P0453,R10080,resealable_bag,male,58,White or Caucasian,west,suburban,2,married,bachelor's degree,87500,full time
+P0454,R10447,sliceable_roll,female,29,White or Caucasian,west,urban,1,single,graduate degree,62500,self employed
+P0455,R10225,resealable_bag,male,22,White or Caucasian,midwest,suburban,1,single,bachelor's degree,115000,full time
+P0456,R10612,resealable_bag,male,38,White or Caucasian,midwest,rural,2,living with partner,some college or associate degree,165000,full time
+P0457,R10757,resealable_bag,female,32,White or Caucasian,west,urban,1,single,some college or associate degree,87500,homemaker
+P0458,R10715,sliceable_roll,female,38,White or Caucasian,west,suburban,5,married,bachelor's degree,115000,part time
+P0459,R10689,resealable_bag,male,23,White or Caucasian,south,rural,3,married,some college or associate degree,87500,full time
+P0460,R10782,resealable_bag,male,41,White or Caucasian,midwest,rural,4,single,high school graduate,87500,full time
+P0461,R10327,sliceable_roll,female,61,American Indian or Alaska Native,west,urban,2,divorced separated,bachelor's degree,62500,part time
+P0462,R10433,sliceable_roll,female,57,White or Caucasian,south,rural,3,married,bachelor's degree,115000,full time
+P0463,R10471,resealable_bag,male,22,White or Caucasian,northeast,suburban,2,married,bachelor's degree,87500,part time
+P0464,R10159,resealable_bag,male,51,Black or African American,south,rural,3,living with partner,bachelor's degree,62500,part time
+P0465,R10711,resealable_bag,male,52,White or Caucasian,south,suburban,4,married,graduate degree,42500,self employed
+P0466,R10764,sliceable_roll,female,51,some other race,south,urban,3,married,high school graduate,115000,part time
+P0467,R10234,resealable_bag,male,19,White or Caucasian,south,urban,3,single,bachelor's degree,42500,full time
+P0468,R10158,resealable_bag,male,39,Asian,west,urban,4,single,graduate degree,165000,homemaker
+P0469,R10229,resealable_bag,male,38,White or Caucasian,west,urban,4,married,bachelor's degree,62500,full time
+P0470,R10018,resealable_bag,male,50,White or Caucasian,west,suburban,2,widowed,bachelor's degree,87500,part time
+P0471,R10472,resealable_bag,male,39,White or Caucasian,northeast,rural,1,single,some college or associate degree,62500,full time
+P0472,R10772,sliceable_roll,male,79,White or Caucasian,midwest,urban,2,married,graduate degree,30000,retired
+P0473,R10190,sliceable_roll,male,18,White or Caucasian,south,urban,3,married,graduate degree,42500,full time
+P0474,R10501,resealable_bag,male,64,White or Caucasian,west,urban,2,living with partner,some college or associate degree,62500,part time
+P0475,R10649,sliceable_roll,male,40,White or Caucasian,south,urban,3,married,graduate degree,115000,full time
+P0476,R10282,resealable_bag,male,62,White or Caucasian,west,suburban,2,married,bachelor's degree,115000,retired
+P0477,R10343,sliceable_roll,male,53,Asian,west,suburban,2,married,graduate degree,10000,full time
+P0478,R10148,sliceable_roll,female,55,White or Caucasian,west,rural,2,married,some college or associate degree,20000,full time
+P0479,R10746,resealable_bag,male,47,White or Caucasian,northeast,urban,2,divorced separated,graduate degree,165000,self employed
+P0480,R10333,resealable_bag,female,40,White or Caucasian,midwest,suburban,1,single,bachelor's degree,62500,full time
+P0481,R10462,sliceable_roll,male,31,White or Caucasian,south,suburban,3,married,less than high school,87500,unemployed
+P0482,R10113,sliceable_roll,female,35,White or Caucasian,west,suburban,4,single,high school graduate,165000,part time
+P0483,R10631,sliceable_roll,male,63,White or Caucasian,west,suburban,2,married,bachelor's degree,62500,self employed
+P0484,R10411,sliceable_roll,male,51,White or Caucasian,south,rural,2,married,graduate degree,30000,full time
+P0485,R10625,resealable_bag,female,40,Asian,south,urban,3,married,high school graduate,165000,full time
+P0486,R10546,sliceable_roll,male,57,White or Caucasian,south,suburban,2,living with partner,some college or associate degree,42500,full time
+P0487,R10097,sliceable_roll,female,32,White or Caucasian,south,suburban,3,single,bachelor's degree,87500,full time
+P0488,R10777,resealable_bag,male,35,White or Caucasian,south,rural,2,married,graduate degree,30000,full time
+P0489,R10497,resealable_bag,female,50,Asian,west,rural,4,widowed,graduate degree,250000,full time
+P0490,R10267,resealable_bag,male,51,Pacific Islander,south,suburban,4,living with partner,some college or associate degree,30000,full time
+P0491,R10464,sliceable_roll,female,54,White or Caucasian,midwest,urban,3,married,some college or associate degree,165000,full time
+P0492,R10051,resealable_bag,female,27,White or Caucasian,midwest,suburban,1,single,bachelor's degree,42500,homemaker
+P0493,R10111,resealable_bag,female,59,some other race,south,suburban,2,married,bachelor's degree,115000,full time
+P0494,R10701,resealable_bag,male,80,White or Caucasian,south,urban,2,married,bachelor's degree,30000,retired
+P0495,R10593,sliceable_roll,female,80,White or Caucasian,northeast,suburban,2,married,high school graduate,62500,full time
+P0496,R10363,sliceable_roll,female,68,White or Caucasian,south,suburban,2,married,bachelor's degree,62500,retired
+P0497,R10146,resealable_bag,male,52,White or Caucasian,west,suburban,2,married,some college or associate degree,115000,part time
+P0498,R10217,sliceable_roll,female,47,White or Caucasian,south,suburban,5,married,graduate degree,87500,full time
+P0499,R10089,resealable_bag,female,40,White or Caucasian,midwest,rural,1,single,graduate degree,62500,full time
+P0500,R10750,resealable_bag,male,55,White or Caucasian,south,suburban,2,married,high school graduate,30000,full time
+P0501,R10199,resealable_bag,male,27,Black or African American,northeast,urban,2,living with partner,graduate degree,42500,homemaker
+P0502,R10140,resealable_bag,female,53,White or Caucasian,south,urban,2,married,some college or associate degree,87500,full time
+P0503,R10470,sliceable_roll,female,49,White or Caucasian,west,urban,3,married,graduate degree,42500,self employed
+P0504,R10084,resealable_bag,female,35,White or Caucasian,south,urban,2,single,high school graduate,30000,full time
+P0505,R10384,sliceable_roll,male,38,White or Caucasian,northeast,rural,3,married,bachelor's degree,30000,full time
+P0506,R10430,sliceable_roll,male,77,Asian,northeast,urban,2,married,graduate degree,87500,retired
+P0507,R10500,sliceable_roll,male,43,White or Caucasian,northeast,urban,4,married,bachelor's degree,62500,full time
+P0508,R10161,sliceable_roll,female,70,Asian,south,rural,2,living with partner,bachelor's degree,165000,full time
+P0509,R10562,sliceable_roll,male,31,White or Caucasian,midwest,rural,3,married,high school graduate,87500,full time
+P0510,R10093,resealable_bag,female,27,White or Caucasian,midwest,suburban,1,single,bachelor's degree,87500,full time
+P0511,R10132,sliceable_roll,male,19,White or Caucasian,south,suburban,1,single,some college or associate degree,87500,full time
+P0512,R10167,resealable_bag,female,28,White or Caucasian,south,suburban,2,single,bachelor's degree,87500,full time
+P0513,R10643,resealable_bag,female,47,White or Caucasian,west,suburban,2,married,some college or associate degree,42500,unemployed
+P0514,R10002,sliceable_roll,male,30,some other race,south,urban,2,married,bachelor's degree,115000,full time
+P0515,R10734,sliceable_roll,male,57,White or Caucasian,midwest,urban,2,married,high school graduate,62500,part time
+P0516,R10030,resealable_bag,male,33,White or Caucasian,midwest,urban,2,married,some college or associate degree,165000,full time
+P0517,R10130,resealable_bag,male,51,White or Caucasian,northeast,urban,4,married,some college or associate degree,62500,full time
+P0518,R10550,resealable_bag,female,59,White or Caucasian,midwest,rural,3,married,bachelor's degree,62500,full time
+P0519,R10605,sliceable_roll,female,44,White or Caucasian,south,suburban,3,single,some college or associate degree,62500,self employed
+P0520,R10688,resealable_bag,female,27,White or Caucasian,midwest,urban,2,single,high school graduate,87500,full time
+P0521,R10390,resealable_bag,female,46,White or Caucasian,west,urban,4,living with partner,bachelor's degree,62500,homemaker
+P0522,R10377,sliceable_roll,female,23,White or Caucasian,west,suburban,3,single,graduate degree,115000,full time
+P0523,R10736,resealable_bag,male,55,White or Caucasian,south,suburban,2,married,some college or associate degree,62500,self employed
+P0524,R10485,resealable_bag,female,18,White or Caucasian,northeast,urban,1,single,graduate degree,87500,self employed
+P0525,R10383,resealable_bag,female,27,White or Caucasian,south,suburban,2,married,some college or associate degree,250000,unemployed
+P0526,R10100,sliceable_roll,male,57,White or Caucasian,south,rural,1,divorced separated,some college or associate degree,115000,full time
+P0527,R10650,resealable_bag,female,52,White or Caucasian,midwest,rural,2,married,some college or associate degree,250000,full time
+P0528,R10527,resealable_bag,female,24,White or Caucasian,south,urban,2,married,some college or associate degree,62500,full time
+P0529,R10381,sliceable_roll,female,19,White or Caucasian,west,urban,2,living with partner,some college or associate degree,30000,student
+P0530,R10395,sliceable_roll,female,48,White or Caucasian,west,suburban,3,living with partner,some college or associate degree,87500,full time
+P0531,R10345,sliceable_roll,female,49,Asian,south,rural,3,married,high school graduate,115000,full time
+P0532,R10081,sliceable_roll,male,52,White or Caucasian,south,rural,4,married,bachelor's degree,42500,self employed
+P0533,R10355,resealable_bag,female,53,White or Caucasian,northeast,urban,3,married,some college or associate degree,62500,full time
+P0534,R10239,sliceable_roll,male,31,White or Caucasian,midwest,suburban,1,single,some college or associate degree,62500,full time
+P0535,R10334,sliceable_roll,female,61,White or Caucasian,northeast,rural,2,married,graduate degree,30000,full time
+P0536,R10052,sliceable_roll,female,54,White or Caucasian,west,suburban,3,married,bachelor's degree,30000,full time
+P0537,R10312,sliceable_roll,male,43,White or Caucasian,midwest,urban,5,married,some college or associate degree,30000,full time
+P0538,R10373,sliceable_roll,female,19,White or Caucasian,midwest,suburban,1,single,some college or associate degree,42500,homemaker
+P0539,R10046,sliceable_roll,female,55,White or Caucasian,midwest,urban,1,widowed,bachelor's degree,87500,full time
+P0540,R10071,sliceable_roll,female,49,Asian,northeast,urban,4,widowed,bachelor's degree,42500,part time
+P0541,R10307,sliceable_roll,female,54,White or Caucasian,midwest,suburban,5,married,some college or associate degree,42500,full time
+P0542,R10008,sliceable_roll,male,40,White or Caucasian,northeast,urban,1,single,some college or associate degree,87500,unemployed
+P0543,R10069,sliceable_roll,male,58,White or Caucasian,west,urban,1,widowed,bachelor's degree,42500,unemployed
+P0544,R10374,sliceable_roll,female,39,White or Caucasian,south,suburban,2,living with partner,some college or associate degree,115000,part time
+P0545,R10634,resealable_bag,female,42,White or Caucasian,south,rural,3,single,bachelor's degree,30000,full time
+P0546,R10696,resealable_bag,female,45,White or Caucasian,midwest,suburban,3,married,bachelor's degree,87500,full time
+P0547,R10665,sliceable_roll,female,39,White or Caucasian,west,urban,1,single,graduate degree,250000,full time
+P0548,R10246,sliceable_roll,female,41,White or Caucasian,south,suburban,3,single,graduate degree,115000,full time
+P0549,R10511,sliceable_roll,male,62,Asian,west,rural,2,living with partner,bachelor's degree,30000,full time
+P0550,R10068,resealable_bag,female,34,White or Caucasian,northeast,suburban,1,single,high school graduate,62500,homemaker
+P0551,R10553,sliceable_roll,male,45,White or Caucasian,south,urban,3,single,some college or associate degree,87500,self employed
+P0552,R10062,resealable_bag,female,59,White or Caucasian,south,urban,2,married,bachelor's degree,42500,self employed
+P0553,R10686,resealable_bag,female,24,White or Caucasian,south,suburban,4,single,graduate degree,62500,full time
+P0554,R10694,sliceable_roll,male,47,Asian,south,urban,4,widowed,some college or associate degree,42500,full time
+P0555,R10713,sliceable_roll,male,39,White or Caucasian,south,urban,1,single,bachelor's degree,87500,full time
+P0556,R10569,sliceable_roll,female,40,Asian,west,suburban,4,married,graduate degree,30000,full time
+P0557,R10321,sliceable_roll,female,57,White or Caucasian,south,urban,2,living with partner,some college or associate degree,165000,homemaker
+P0558,R10423,sliceable_roll,male,20,White or Caucasian,south,suburban,2,single,high school graduate,115000,student
+P0559,R10221,sliceable_roll,female,46,White or Caucasian,south,urban,1,widowed,bachelor's degree,62500,self employed
+P0560,R10765,resealable_bag,male,37,White or Caucasian,midwest,urban,2,married,graduate degree,115000,part time
+P0561,R10230,resealable_bag,male,30,White or Caucasian,south,suburban,3,married,bachelor's degree,87500,part time
+P0562,R10620,resealable_bag,male,51,White or Caucasian,midwest,urban,2,living with partner,some college or associate degree,62500,full time
+P0563,R10522,sliceable_roll,female,43,White or Caucasian,south,urban,1,single,bachelor's degree,165000,full time
+P0564,R10716,sliceable_roll,male,45,White or Caucasian,northeast,suburban,3,married,some college or associate degree,87500,part time
+P0565,R10127,resealable_bag,female,36,White or Caucasian,west,suburban,3,living with partner,bachelor's degree,42500,part time
+P0566,R10747,resealable_bag,male,68,White or Caucasian,south,suburban,2,married,graduate degree,62500,retired
+P0567,R10514,resealable_bag,female,54,Asian,south,suburban,1,divorced separated,some college or associate degree,87500,full time
+P0568,R10365,sliceable_roll,male,22,White or Caucasian,south,suburban,2,married,graduate degree,62500,part time
+P0569,R10712,resealable_bag,female,50,White or Caucasian,midwest,urban,3,married,bachelor's degree,42500,full time
+P0570,R10710,sliceable_roll,male,48,White or Caucasian,midwest,urban,5,married,graduate degree,62500,homemaker
+P0571,R10594,resealable_bag,female,58,White or Caucasian,midwest,suburban,3,married,high school graduate,30000,full time
+P0572,R10445,sliceable_roll,male,37,White or Caucasian,south,urban,1,single,high school graduate,250000,self employed
+P0573,R10524,sliceable_roll,female,51,White or Caucasian,south,suburban,3,married,bachelor's degree,115000,part time
+P0574,R10326,sliceable_roll,female,27,White or Caucasian,south,rural,3,single,high school graduate,87500,self employed
+P0575,R10289,sliceable_roll,female,60,White or Caucasian,northeast,suburban,2,married,graduate degree,115000,part time
+P0576,R10456,sliceable_roll,female,71,Asian,northeast,suburban,2,married,some college or associate degree,115000,self employed
+P0577,R10652,resealable_bag,female,64,White or Caucasian,south,urban,1,divorced separated,bachelor's degree,62500,retired
+P0578,R10029,sliceable_roll,female,73,White or Caucasian,south,rural,2,married,high school graduate,10000,retired
+P0579,R10618,sliceable_roll,female,69,White or Caucasian,midwest,urban,4,married,bachelor's degree,62500,full time
+P0580,R10380,sliceable_roll,female,45,White or Caucasian,west,urban,2,single,graduate degree,42500,full time
+P0581,R10026,resealable_bag,male,47,Asian,west,urban,4,living with partner,graduate degree,42500,full time
+P0582,R10059,sliceable_roll,male,54,White or Caucasian,northeast,urban,3,married,high school graduate,30000,full time
+P0583,R10346,sliceable_roll,male,28,White or Caucasian,midwest,suburban,2,single,some college or associate degree,20000,full time
+P0584,R10304,resealable_bag,female,61,White or Caucasian,midwest,rural,2,married,bachelor's degree,42500,full time
+P0585,R10255,sliceable_roll,male,55,White or Caucasian,south,suburban,2,married,graduate degree,115000,full time
+P0586,R10753,resealable_bag,male,47,White or Caucasian,south,suburban,3,married,bachelor's degree,87500,full time
+P0587,R10072,sliceable_roll,male,29,White or Caucasian,midwest,suburban,3,single,high school graduate,62500,full time
+P0588,R10296,resealable_bag,male,49,Black or African American,south,urban,1,divorced separated,high school graduate,115000,full time
+P0589,R10642,sliceable_roll,female,64,White or Caucasian,northeast,urban,2,living with partner,bachelor's degree,165000,retired
+P0590,R10196,resealable_bag,female,50,White or Caucasian,northeast,urban,3,divorced separated,some college or associate degree,42500,homemaker
+P0591,R10092,sliceable_roll,female,60,White or Caucasian,northeast,rural,2,married,bachelor's degree,87500,full time
+P0592,R10348,sliceable_roll,female,26,White or Caucasian,northeast,rural,1,single,graduate degree,250000,part time
+P0593,R10114,resealable_bag,female,25,White or Caucasian,midwest,urban,4,living with partner,graduate degree,30000,homemaker
+P0594,R10606,resealable_bag,female,65,White or Caucasian,south,suburban,2,living with partner,graduate degree,115000,retired
+P0595,R10316,resealable_bag,male,50,White or Caucasian,west,suburban,4,married,bachelor's degree,87500,full time
+P0596,R10023,sliceable_roll,male,19,White or Caucasian,midwest,rural,1,single,graduate degree,20000,unemployed
+P0597,R10118,sliceable_roll,male,61,White or Caucasian,west,urban,2,married,some college or associate degree,10000,full time
+P0598,R10067,resealable_bag,male,31,White or Caucasian,midwest,urban,3,married,bachelor's degree,115000,homemaker
+P0599,R10074,sliceable_roll,female,53,White or Caucasian,midwest,urban,2,married,some college or associate degree,87500,full time
+P0600,R10483,resealable_bag,male,41,White or Caucasian,northeast,suburban,2,living with partner,some college or associate degree,62500,full time
+P0601,R10493,sliceable_roll,female,30,Asian,south,urban,2,single,graduate degree,87500,full time
+P0602,R10172,sliceable_roll,female,47,White or Caucasian,south,suburban,3,married,graduate degree,42500,self employed
+P0603,R10651,sliceable_roll,female,42,multiracial,northeast,suburban,2,married,graduate degree,87500,homemaker
+P0604,R10073,sliceable_roll,male,30,White or Caucasian,northeast,suburban,2,married,bachelor's degree,165000,full time
+P0605,R10402,sliceable_roll,male,43,White or Caucasian,south,suburban,1,single,graduate degree,87500,self employed
