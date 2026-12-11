@@ -11,7 +11,7 @@ paper's **methodology section**.
 > the paper's direction. They are **not** the authors' data, contain no real firms, people or brands, and results
 > obtained from them are **not** replications and must not be cited as evidence.
 
-## Why this exists
+## Why this exists (my thoughts only: bias)
 
 Language models now summarise a paper in seconds, so it is easy to "cover" a reading without ever working through
 it. The part a summary skips is the part a researcher most needs: how the authors turned messy raw sources into the
