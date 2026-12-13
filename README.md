@@ -1,4 +1,4 @@
-# EMS: Empirical Marketing Strategy PhD semniar
+# EMS: Empirical Marketing Strategy PhD semniar (Bocconi University)
 
 **The raw data behind the readings.** Synthetic datasets that show what the **raw data** behind each reading of the
 PhD seminar *Marketing Strategy* (Bocconi University, 2027) look like. Each dataset is reconstructed from the
