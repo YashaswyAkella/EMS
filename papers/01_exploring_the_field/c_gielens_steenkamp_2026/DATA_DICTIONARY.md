@@ -11,7 +11,7 @@ _This file is written automatically by `generate.py` (via `common/msdata.py`). D
 | [`countries.csv`](data/countries.csv) | Panel providers' coverage list (Kantar, GfK and IRI household panels via AiMark) | country | 34 | 9 | country | 2 KB |
 | [`categories.csv`](data/categories.csv) | Panel provider's harmonized category list | category | 85 | 6 | category_code | 4 KB |
 | [`periods.csv`](data/periods.csv) | Panel provider's period master (week calendar) | week | 835 | 3 | period_id | 22 KB |
-| [`retailers.csv`](data/retailers.csv) | Panel provider's shop-type / banner list (names replaced by codes) | country-retailer | 84 | 5 | country, retailer_no | 3 KB |
+| [`retailers.csv`](data/retailers.csv) | Panel provider's shop-type / banner list (codes instead of names) | country-retailer | 84 | 5 | country, retailer_no | 3 KB |
 | [`brands.csv`](data/brands.csv) | Panel provider's brand dictionary for the delivered categories | brand-category-country | 302 | 5 | brand_id | 11 KB |
 | [`products.csv`](data/products.csv) | Panel provider's product (item) dictionary | SKU | 2,454 | 5 | sku_id | 49 KB |
 | [`sku_week_purchases.csv`](data/sku_week_purchases.csv) | Household-panel purchase records (Kantar / GfK / IRI via AiMark), summed by SKU and week | SKU-week | 582,165 | 4 | sku_id, period_id | 12.48 MB |
@@ -81,7 +81,7 @@ One row per panel week: the provider's running week number and calendar dates.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `period_id` | Provider's running week number |  | identifier/code | 0 | 835 distinct (783 … 1,617) |
+| `period_id` | Provider's running week number |  | identifier/code | 0 | 835 distinct (783 … 1617) |
 | `week_start` | First day of the week (Monday) | YYYY-MM-DD | date | 0 | 2004-12-27 to 2020-12-21 |
 | `week_end` | Last day of the week (Sunday) | YYYY-MM-DD | date | 0 | 2005-01-02 to 2020-12-27 |
 
@@ -89,7 +89,7 @@ One row per panel week: the provider's running week number and calendar dates.
 
 One row per retailer (banner) reported in a country panel; banner 7 is the provider's bucket for all other outlets.
 
-- **Mimics:** Panel provider's shop-type / banner list (names replaced by codes)
+- **Mimics:** Panel provider's shop-type / banner list (codes instead of names)
 - **Unit of observation:** country-retailer
 - **Unique key:** `country`, `retailer_no`
 - **Rows × columns:** 84 × 5
@@ -113,7 +113,7 @@ One row per brand line in a country-category panel: national brands, the private
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `brand_id` | Brand-line identifier (one brand in one category and country) |  | identifier/code | 0 | 302 distinct (1,001 … 1,302) |
+| `brand_id` | Brand-line identifier (one brand in one category and country) |  | identifier/code | 0 | 302 distinct (1001 … 1302) |
 | `country` | Country code (links countries.csv) |  | text | 0 | 12 distinct; most common: DE (35), GB (33), AT (29) |
 | `category_code` | Category code (links categories.csv) |  | identifier/code | 0 | 4 distinct (COF … TPA) |
 | `brand_code` | Synthetic brand-name code; the same code in another country or category is the same brand name (links brand_footprint.csv). PRIVATE LABEL and ALL OTHER BRANDS are the provider's aggregate lines |  | identifier/code | 0 | 136 distinct (ALL OTHER BRANDS … PRIVATE LABEL) |
@@ -130,8 +130,8 @@ One row per SKU (item) of the delivered brand lines.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `sku_id` | SKU identifier |  | identifier/code | 0 | 2,454 distinct (10,001 … 12,454) |
-| `brand_id` | Brand line of the SKU (links brands.csv) |  | identifier/code | 0 | 302 distinct (1,001 … 1,302) |
+| `sku_id` | SKU identifier |  | identifier/code | 0 | 2,454 distinct (10001 … 12454) |
+| `brand_id` | Brand line of the SKU (links brands.csv) |  | identifier/code | 0 | 302 distinct (1001 … 1302) |
 | `pack_size` | Content of one item | g or ml (see pack_unit) | integer | 0 | mean 911.6, sd 1,020.6, range [75, 5,000] |
 | `pack_unit` | Unit of pack_size | g / ml | text | 0 | 2 distinct; most common: ml (1371), g (1083) |
 | `multipack` | Number of items bundled in one purchased unit | count | integer | 0 | mean 1.399, sd 1.275, range [1, 6] |
@@ -147,8 +147,8 @@ One row per SKU and week with at least one purchase recorded by the panel sample
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `sku_id` | SKU (links products.csv) |  | identifier/code | 0 | 2,454 distinct (10,001 … 12,454) |
-| `period_id` | Week (links periods.csv) |  | identifier/code | 0 | 835 distinct (783 … 1,617) |
+| `sku_id` | SKU (links products.csv) |  | identifier/code | 0 | 2,454 distinct (10001 … 12454) |
+| `period_id` | Week (links periods.csv) |  | identifier/code | 0 | 835 distinct (783 … 1617) |
 | `units` | Purchased units (one unit = one multipack where multipack > 1) | units | integer | 0 | mean 231.5, sd 488.3, range [1, 15,984] |
 | `spend` | Amount paid for those units, after any discount, nominal | local currency (see countries.currency) | float | 0 | mean 61,511.5, sd 657,739.3, range [0.36, 3.6e+07] |
 
@@ -163,7 +163,7 @@ One row per national brand, month and retailer at which at least one of the bran
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 214 distinct (1,001 … 1,300) |
+| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 214 distinct (1001 … 1300) |
 | `month` | Calendar month | YYYY-MM | text | 0 | 192 distinct; most common: 2018-12 (1149), 2018-07 (1144), 2018-06 (1144) |
 | `retailer_no` | Retailer (links retailers.csv); 0 = all outlets together |  | identifier/code | 0 | 8 distinct (0 … 7) |
 | `n_items` | Number of the brand's SKUs on sale in the month at that retailer (retailer_no 0: anywhere) | count | integer | 0 | mean 2.185, sd 1.966, range [1, 20] |
@@ -226,7 +226,7 @@ One row per country, category and month: the provider's standard category measur
 
 ### `brand_footprint.csv`
 
-One row per brand-name code, country and category in which the name is sold, across all 34 countries and 85 categories (national brands of the delivered categories only).
+One row per brand-name code, country and category in which the name is sold, across all 34 countries (national brands of the delivered categories only; the names appear in 58 of the 85 categories).
 
 - **Mimics:** Provider's cross-country brand dictionary (which names appear in which panels)
 - **Unit of observation:** brand-country-category
@@ -283,7 +283,7 @@ One row per country, indicator and year (no year for the time-invariant cultural
 |---|---|---|---|---|---|
 | `country` | Country code |  | identifier/code | 0 | 12 distinct (AT … VN) |
 | `indicator` | Indicator | population / gdp_per_capita / real_gdp_growth / gini_index / power_distance / individualism / masculinity / uncertainty_avoidance / long_term_orientation / indulgence | identifier/code | 0 | 10 distinct (gdp_per_capita … uncertainty_avoidance) |
-| `year` | Year (empty for the cultural scores); the Gini index exists for some years only | year | integer | 9.8% | mean 2,012.6, sd 4.607, range [2,005, 2,020] |
+| `year` | Year (empty for the cultural scores); the Gini index exists for some years only | year | integer | 9.8% | 2005 to 2020 |
 | `value` | Indicator value, in the unit given in the next column |  | float | 0 | mean 6,831.7, sd 15,191.2, range [-7.452, 82,112.2] |
 | `unit` | Unit of value |  | text | 0 | 5 distinct; most common: million persons (192), USD, current prices (192), % per year (192) |
 | `source` | Source the row imitates |  | text | 0 | 3 distinct; most common: Euromonitor (576), World Bank (84), Hofstede, Hofstede and Minkov (2010) (72) |
@@ -314,7 +314,7 @@ ANSWER KEY (not part of any real delivery). One row per national brand line: whe
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 214 distinct (1,001 … 1,300) |
+| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 214 distinct (1001 … 1300) |
 | `passes_selection` | 1 if the line meets the share, interruption and length rules | 0 / 1 | binary 0/1 | 0 | share = 1: 0.883 |
 | `selection_note` | Rule the line fails (empty if it passes) |  | text | 88.3% | 3 distinct; most common: average share below 1% (15), fewer than three years of data (8), interruption longer than six months (2) |
 | `true_base_share` | Base volume share used by the simulator | share (0-1) | float | 0 | mean 0.137, sd 0.111, range [0.001, 0.602] |
@@ -337,7 +337,7 @@ ANSWER KEY (not part of any real delivery). One row per national brand line: whe
 
 ### `answer_key_elasticity_paths.csv`
 
-ANSWER KEY. One row per brand that passes selection and every fourth week of its span: the true weekly elasticities (linear path plus a slow wiggle).
+ANSWER KEY. One row per brand that passes selection and every fourth week of its span: the true weekly elasticities (linear path plus a slow wiggle, clipped to [-8, 2] for price and [-1, 3] for the other two).
 
 - **Mimics:** Not a real source: the simulator's true elasticity paths
 - **Unit of observation:** brand-week (every fourth week)
@@ -346,8 +346,8 @@ ANSWER KEY. One row per brand that passes selection and every fourth week of its
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 189 distinct (1,001 … 1,298) |
-| `period_id` | Week (links periods.csv) |  | identifier/code | 0 | 608 distinct (783 … 1,617) |
+| `brand_id` | Brand line (links brands.csv) |  | identifier/code | 0 | 189 distinct (1001 … 1298) |
+| `period_id` | Week (links periods.csv) |  | identifier/code | 0 | 608 distinct (783 … 1617) |
 | `true_price` | True own price elasticity in the week | elasticity | float | 0 | mean -0.639, sd 1.314, range [-8, 2] |
 | `true_assort` | True own assortment elasticity in the week | elasticity | float | 0 | mean 0.25, sd 0.543, range [-1, 2.641] |
 | `true_dist` | True own distribution elasticity in the week | elasticity | float | 0 | mean 0.194, sd 0.509, range [-1, 3] |
