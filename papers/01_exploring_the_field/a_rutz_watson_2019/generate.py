@@ -1,8 +1,8 @@
 """
 Synthetic raw data for
 
-    Rutz, O. J., & Watson, G. F. (2019). Endogeneity and marketing strategy research:
-    an overview. Journal of the Academy of Marketing Science, 47, 479-498.
+    Rutz, O. J., & Watson, G. F., IV (2019). Endogeneity and marketing strategy research:
+    an overview. Journal of the Academy of Marketing Science, 47(3), 479-498.
 
 The paper is a methods review. Apart from the Web of Science keyword counts behind
 its Fig. 1 it analyses no data. This script therefore builds an OPERATIONALISATION
@@ -206,7 +206,14 @@ def wos_files(r):
     hits = pd.DataFrame(records, columns=["query_term", "ut", "source_title", "publication_year", "document_type"])
     # export order: by query, then most recent first (as a WoS export)
     hits = hits.sort_values(["query_term", "publication_year", "ut"], ascending=[True, False, True]).reset_index(drop=True)
-    return hits, pd.DataFrame(totals)
+    # a journal-year total cannot be smaller than the records of that type in the hits
+    totals = pd.DataFrame(totals)
+    seen = hits.drop_duplicates("ut")
+    for col, types in [("n_review", ["Review"]), ("n_other_doc_types", ["Editorial Material", "Correction", "Book Review"])]:
+        n = seen[seen["document_type"].isin(types)].groupby(["source_title", "publication_year"]).size().rename("n").reset_index()
+        found = totals[["source_title", "publication_year"]].merge(n, how="left")["n"].fillna(0).astype(int)
+        totals[col] = np.maximum(totals[col], found.values)
+    return hits, totals
 
 
 # --------------------------------------------------------------------------- #
@@ -443,7 +450,7 @@ def build(r: np.random.Generator) -> dict[str, pd.DataFrame]:
         pol.append({"market_id": mids[m], "announce_date": ann.strftime("%Y-%m-%d"),
                     "effective_date": eff.strftime("%Y-%m-%d"),
                     "change": "minimum bid floor raised for retail search keywords"})
-    out["auction_policy_changes.csv"] = pd.DataFrame(pol).sort_values("effective_date").reset_index(drop=True)
+    out["auction_policy_changes.csv"] = pd.DataFrame(pol).sort_values("effective_date", key=lambda s: s.astype(object)).reset_index(drop=True)
 
     # ---- ad tracker: advertiser x calendar quarter x channel ------------------
     n_adv = np.where(r.random(N) < 0.15, 2, 1)
@@ -671,7 +678,7 @@ CODEBOOK = {
             "ut": "Synthetic accession number (SYN-WOS-nnnnnn); identifies a record across queries",
             "source_title": "Journal, as WoS prints it",
             "publication_year": ("Publication year", "year"),
-            "document_type": "WoS document type (Article; Review; Article; Proceedings Paper; Editorial Material; Correction; Book Review)",
+            "document_type": {"desc": "WoS document type, as WoS prints it; 'Article; Proceedings Paper' is one type, not two", "values": "Article, Review, 'Article; Proceedings Paper', Editorial Material, Correction, Book Review"},
         },
     },
     "wos_journal_totals.csv": {
@@ -702,7 +709,7 @@ CODEBOOK = {
     },
     "firms.csv": {
         "description": "Header of the synthetic online retailers in the panel.",
-        "mimics": "Compustat company header",
+        "mimics": "Compustat company header, plus two columns coded by the researcher (vertical, home_market_id)",
         "unit": "firm",
         "key": ["gvkey"],
         "columns": {
@@ -883,7 +890,11 @@ def main() -> None:
     r = ms.rng(SEED)
     for name, d in build(r).items():
         ms.save_csv(d, DATA_DIR, name, decimals=4)
-    ms.write_documentation(PAPER_DIR, DATA_DIR, CODEBOOK, TITLE)
+    ms.write_documentation(
+        PAPER_DIR, DATA_DIR, CODEBOOK, TITLE,
+        purpose="show the *structure* of the raw data"
+                " one would need to apply the paper's ideas (the paper itself analyses no firm data)",
+    )
 
 
 if __name__ == "__main__":
