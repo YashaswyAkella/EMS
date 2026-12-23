@@ -1249,7 +1249,7 @@ CODEBOOK = {
     "retailers.csv": {
         "description": "One row per retailer (banner) reported in a country panel; banner 7 is the provider's "
                        "bucket for all other outlets.",
-        "mimics": "Panel provider's shop-type / banner list (names replaced by codes)",
+        "mimics": "Panel provider's shop-type / banner list (codes instead of names)",
         "unit": "country-retailer",
         "key": ["country", "retailer_no"],
         "columns": {
@@ -1371,7 +1371,8 @@ CODEBOOK = {
     },
     "brand_footprint.csv": {
         "description": "One row per brand-name code, country and category in which the name is sold, across "
-                       "all 34 countries and 85 categories (national brands of the delivered categories only).",
+                       "all 34 countries (national brands of the delivered categories only; the names "
+                       "appear in 58 of the 85 categories).",
         "mimics": "Provider's cross-country brand dictionary (which names appear in which panels)",
         "unit": "brand-country-category",
         "key": ["brand_code", "country", "category_code"],
@@ -1459,7 +1460,8 @@ CODEBOOK = {
     },
     "answer_key_elasticity_paths.csv": {
         "description": "ANSWER KEY. One row per brand that passes selection and every fourth week of its "
-                       "span: the true weekly elasticities (linear path plus a slow wiggle).",
+                       "span: the true weekly elasticities (linear path plus a slow wiggle, clipped to "
+                       "[-8, 2] for price and [-1, 3] for the other two).",
         "mimics": "Not a real source: the simulator's true elasticity paths",
         "unit": "brand-week (every fourth week)",
         "key": ["brand_id", "period_id"],
