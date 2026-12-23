@@ -11,10 +11,10 @@
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
-<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+<nav aria-label="Site"><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main class="wrap">
-<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Rust, Lemon &amp; Zeithaml (2004)</nav>
+<nav class="crumbs" aria-label="You are here"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Rust, Lemon &amp; Zeithaml (2004)</nav>
 <article class="content">
 <h1>Rust, Lemon &amp; Zeithaml (2004): Return on Marketing</h1>
 <p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/01_exploring_the_field/b_rust_lemon_zeithaml_2004/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/01_exploring_the_field/b_rust_lemon_zeithaml_2004" target="_blank" rel="noopener">Folder on GitHub</a></p>
@@ -22,12 +22,6 @@
 <p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
 </blockquote>
 <div class="table-scroll"><table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td><strong>Reference</strong></td>
@@ -69,7 +63,7 @@
 <ul>
 <li>a paper-and-pencil survey of consumers in five industries: airlines, electronics stores, facial tissues, grocery and rental cars. Each covers the four or five leading brands;</li>
 <li>aggregate usage statistics from secondary sources;</li>
-<li>margins, discount rate and horizon from managers and annual reports (pp. 115–116, 120).</li>
+<li>margins, discount rate and horizon. In the method the last two come from managers (p. 115); in the example the authors assume all three, with the margins based on annual reports (p. 120).</li>
 </ul>
 </li>
 <li>
@@ -171,7 +165,7 @@
 </ul>
 </li>
 <li>
-<p><strong>CLV inputs (p. 120):</strong> horizon 3 years; discount rate 10%; airline contribution margin 15%. The number of customers is 187,747,000 US adults × 23.3% active airline users = 43,745,051.</p>
+<p><strong>CLV inputs (p. 120):</strong> the authors assume a horizon of 3 years, a discount rate of 10% and an airline contribution margin of 15%. The number of customers is 187,747,000 US adults × 23.3% active airline users = 43,745,051.</p>
 </li>
 <li>
 <p><strong>Reported results (airlines only):</strong></p>
@@ -179,7 +173,7 @@
 <li>17 variables give 11 factors (Table 2). Table 3: log-likelihood −98.46, χ²(11) = 69.25. Table 4: all 17 coefficients are positive and significant.</li>
 <li>Validation (pp. 118–120): brand constants are not significant in any industry (fn. 12). Neither random coefficients nor a probit with correlated errors helps.</li>
 <li>CLV distribution (Figures 2–4). The lost-for-good comparison is −47.3% (p. 121). Customer equity of $7.3 billion compares with a market value of $9.7 billion.</li>
-<li>Four ROI projections (Table 5).</li>
+<li>Four ROI projections (Table 5). One cost is the company's reported figure; the other costs and all rating shifts are what-if assumptions (pp. 121–122).</li>
 </ul>
 </li>
 </ul>
@@ -250,7 +244,7 @@
 </tr>
 </tbody>
 </table></div>
-<pre><code class="language-mermaid">flowchart LR
+<pre><code class="language-mermaid">flowchart TD
   RC[recruitment_contacts.csv] --&gt; FUN[screening funnel]
   BR[brand_ratings.csv] --&gt;|drop bad cases, recode 9, mean substitution| X[driver ratings]
   PB[purchase_behaviour.csv] --&gt;|last brand| L[LAST dummy]
@@ -275,7 +269,7 @@
 </code></pre>
 <p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
 <h3 id="raw-data-preview">What the raw files look like</h3>
-<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below. Keep the files of each paper in a separate folder: other papers use the same file names, and the same firm numbers for different firms.</p>
 <section class="rawfile"><h4><code>recruitment_contacts.csv</code></h4><p class="desc">One row per person approached by the research firm's recruiters, with the screener answers and the final disposition.</p><p class="facts">Mimics: Recruiter contact sheets of a professional market research firm · One row = person approached · 652 rows × 12 columns · 41 KB · <a href="data/recruitment_contacts.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>contact_id</th><th>sample_id</th><th>community</th><th>recruit_mode</th><th>contact_date</th><th>scr_purchase_1</th><th>scr_purchase_2</th><th>scr_income_20k_plus</th><th>agreed_to_attend</th><th>disposition</th><th>dq_reason</th><th>respondent_id</th></tr></thead><tbody><tr><td>C0001</td><td>S1</td><td>city</td><td>telephone</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1001</td></tr><tr><td>C0002</td><td>S1</td><td>city</td><td>telephone</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1002</td></tr><tr><td>C0003</td><td>S1</td><td>city</td><td>building intercept</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1003</td></tr><tr><td>C0004</td><td>S1</td><td>city</td><td>telephone</td><td>1998-11-21</td><td>N</td><td class="na"></td><td class="na"></td><td class="na"></td><td>NQ_PURCHASE</td><td class="na"></td><td class="na"></td></tr><tr><td>C0005</td><td>S1</td><td>city</td><td>telephone</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1004</td></tr><tr><td>C0006</td><td>S1</td><td>city</td><td>building intercept</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>DISQUALIFIED</td><td>works in marketing research or advertising</td><td class="na"></td></tr><tr><td>C0007</td><td>S1</td><td>city</td><td>building intercept</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1005</td></tr><tr><td>C0008</td><td>S1</td><td>city</td><td>telephone</td><td>1998-11-21</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>COMPLETE</td><td class="na"></td><td>R1006</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>respondents.csv</code></h4><p class="desc">One row per completed questionnaire: administration details and the demographic questions at the end of the survey.</p><p class="facts">Mimics: Questionnaire cover sheet and demographics section · One row = respondent · 355 rows × 13 columns · 19 KB · <a href="data/respondents.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>respondent_id</th><th>contact_id</th><th>sample_id</th><th>community</th><th>questionnaire_version</th><th>session_date</th><th>minutes_to_complete</th><th>incentive_usd</th><th>age</th><th>n_adults</th><th>n_children</th><th>hh_income_k</th><th>education_years</th></tr></thead><tbody><tr><td>R1001</td><td>C0001</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>26</td><td>20</td><td>39</td><td>3</td><td>0</td><td>110</td><td>17</td></tr><tr><td>R1002</td><td>C0002</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>31</td><td>20</td><td>29</td><td>2</td><td>0</td><td>90</td><td>15</td></tr><tr><td>R1003</td><td>C0003</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>29</td><td>20</td><td>29</td><td>2</td><td>2</td><td class="na"></td><td>15</td></tr><tr><td>R1004</td><td>C0005</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>33</td><td>20</td><td>41</td><td>1</td><td>0</td><td>180</td><td>18</td></tr><tr><td>R1005</td><td>C0007</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>31</td><td>20</td><td>36</td><td>2</td><td>2</td><td>40</td><td>15</td></tr><tr><td>R1006</td><td>C0008</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>21</td><td>20</td><td>48</td><td>2</td><td>0</td><td>40</td><td>16</td></tr><tr><td>R1007</td><td>C0027</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>21</td><td>20</td><td>31</td><td>2</td><td>1</td><td>75</td><td>15</td></tr><tr><td>R1008</td><td>C0029</td><td>S1</td><td>city</td><td>A</td><td>1998-12-05</td><td>40</td><td>20</td><td>43</td><td>3</td><td>0</td><td>55</td><td>15</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>purchase_behaviour.csv</code></h4><p class="desc">One row per respondent and industry: most recent brand, typical spend and purchase frequency, and the relationship items, which refer to the most recent brand only.</p><p class="facts">Mimics: Questionnaire sections Q1, Q3-Q4 and the relationship block (Appendix B structure) · One row = respondent x industry · 610 rows × 12 columns · 28 KB · <a href="data/purchase_behaviour.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>respondent_id</th><th>industry</th><th>last_brand</th><th>spend_code</th><th>freq_code</th><th>r_loyalty_invest</th><th>r_preferential</th><th>r_know_procedures</th><th>r_knows_me</th><th>r_recognised_special</th><th>r_community</th><th>r_trust</th></tr></thead><tbody><tr><td>R1001</td><td>electronics_stores</td><td>ElecStore_B</td><td>3</td><td>3</td><td>2</td><td>2</td><td>4</td><td>4</td><td>4</td><td class="na"></td><td>4</td></tr><tr><td>R1001</td><td>rental_cars</td><td>RentalCar_B</td><td>2</td><td>4</td><td>2</td><td>3</td><td>3</td><td>3</td><td>2</td><td class="na"></td><td>3</td></tr><tr><td>R1002</td><td>electronics_stores</td><td>ElecStore_B</td><td>1</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td class="na"></td><td>2</td></tr><tr><td>R1002</td><td>rental_cars</td><td>RentalCar_A</td><td>2</td><td>3</td><td>5</td><td>5</td><td>5</td><td>4</td><td>4</td><td class="na"></td><td>5</td></tr><tr><td>R1003</td><td>electronics_stores</td><td>ElecStore_D</td><td>3</td><td>4</td><td>3</td><td>4</td><td>5</td><td>3</td><td>4</td><td class="na"></td><td>1</td></tr><tr><td>R1003</td><td>rental_cars</td><td>RentalCar_A</td><td>4</td><td>4</td><td>3</td><td>3</td><td>4</td><td>2</td><td>3</td><td class="na"></td><td>4</td></tr><tr><td>R1004</td><td>electronics_stores</td><td>ElecStore_D</td><td>1</td><td>3</td><td>5</td><td>4</td><td>5</td><td>5</td><td>4</td><td class="na"></td><td>3</td></tr><tr><td>R1004</td><td>rental_cars</td><td>RentalCar_B</td><td>1</td><td>4</td><td>1</td><td>1</td><td>2</td><td>2</td><td>1</td><td class="na"></td><td>5</td></tr></tbody></table></div></section>
@@ -283,8 +277,8 @@
 <section class="rawfile"><h4><code>questionnaire_items.csv</code></h4><p class="desc">The questionnaire of each industry module, item by item, with paraphrased wording and the answer scale.</p><p class="facts">Mimics: Survey instrument (Appendix B lists the airline version) · One row = industry x question · 95 rows × 7 columns · 14 KB · <a href="data/questionnaire_items.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>industry</th><th>question_no</th><th>column</th><th>block</th><th>asked_about</th><th>wording_paraphrased</th><th>response_scale</th></tr></thead><tbody><tr><td>airlines</td><td>1</td><td>last_brand</td><td>behaviour</td><td>one answer</td><td>Which brand did you buy from most recently? (Airline_A, Airline_B, Airline_C, Airline_D)</td><td>brand name</td></tr><tr><td>airlines</td><td>2</td><td>next_purchase_pct</td><td>behaviour</td><td>each brand</td><td>Chance (in %) that your next purchase will be from each brand; the answers should total 100</td><td>0-100 per brand</td></tr><tr><td>airlines</td><td>3</td><td>spend_code</td><td>behaviour</td><td>one answer</td><td>Typical amount spent per purchase</td><td>code, see response_options</td></tr><tr><td>airlines</td><td>4</td><td>freq_code</td><td>behaviour</td><td>one answer</td><td>How often you buy in this category</td><td>code, see response_options</td></tr><tr><td>airlines</td><td>5</td><td>v_quality</td><td>value</td><td>each brand</td><td>Overall quality of the brand</td><td>1 = very low quality, 5 = very high quality; 9 = don&#x27;t know</td></tr><tr><td>airlines</td><td>6</td><td>v_price</td><td>value</td><td>each brand</td><td>How competitive the brand&#x27;s prices are</td><td>1 = not at all competitive, 5 = very competitive; 9 = don&#x27;t know</td></tr><tr><td>airlines</td><td>7</td><td>v_convenience</td><td>value</td><td>each brand</td><td>The brand is there when and where I need it</td><td>1 = strongly disagree, 5 = strongly agree; 9 = don&#x27;t know</td></tr><tr><td>airlines</td><td>8</td><td>b_ad_attention</td><td>brand</td><td>each brand</td><td>I tend to notice the brand&#x27;s advertising in the media</td><td>1 = strongly disagree, 5 = strongly agree; 9 = don&#x27;t know</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>response_options.csv</code></h4><p class="desc">Answer categories of the spend and frequency questions.</p><p class="facts">Mimics: Survey instrument (pre-coded answer boxes) · One row = industry x question x code · 56 rows × 4 columns · 2 KB · <a href="data/response_options.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>industry</th><th>column</th><th>code</th><th>label</th></tr></thead><tbody><tr><td>airlines</td><td>spend_code</td><td>1</td><td>under $300</td></tr><tr><td>airlines</td><td>spend_code</td><td>2</td><td>$300-599</td></tr><tr><td>airlines</td><td>spend_code</td><td>3</td><td>$600-899</td></tr><tr><td>airlines</td><td>spend_code</td><td>4</td><td>$900-1,199</td></tr><tr><td>airlines</td><td>spend_code</td><td>5</td><td>$1,200-1,499</td></tr><tr><td>airlines</td><td>spend_code</td><td>6</td><td>$1,500-1,799</td></tr><tr><td>airlines</td><td>spend_code</td><td>7</td><td>$1,800-2,099</td></tr><tr><td>airlines</td><td>spend_code</td><td>8</td><td>$2,100 or more</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>market_inputs.csv</code></h4><p class="desc">Population and usage statistics used to project average CLV to customer equity.</p><p class="facts">Mimics: Census and secondary usage statistics (p. 117, p. 120) · One row = industry · 5 rows × 7 columns · 1 KB · <a href="data/market_inputs.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>industry</th><th>market_scope</th><th>population_base_label</th><th>population_base</th><th>user_share</th><th>customers_pop</th><th>source_note</th></tr></thead><tbody><tr><td>airlines</td><td>national</td><td>US adults</td><td>187747000</td><td>0.233</td><td>43745051</td><td>Stated in the paper (p. 120): adults x share who are active airline users</td></tr><tr><td>facial_tissues</td><td>national</td><td>US adults</td><td>187747000</td><td>0.55</td><td>103260850</td><td>ASSUMED</td></tr><tr><td>rental_cars</td><td>national</td><td>US adults</td><td>187747000</td><td>0.17</td><td>31916990</td><td>ASSUMED</td></tr><tr><td>electronics_stores</td><td>local</td><td>Adults in the city sampled</td><td>205000</td><td>0.78</td><td>159900</td><td>ASSUMED</td></tr><tr><td>grocery</td><td>local</td><td>Households in the local trade area</td><td>15000</td><td>1.0</td><td>15000</td><td>ASSUMED</td></tr></tbody></table></div></section>
-<section class="rawfile"><h4><code>brand_inputs.csv</code></h4><p class="desc">Management and financial inputs per brand.</p><p class="facts">Mimics: Manager interviews and annual reports (pp. 115-116, 120) · One row = brand · 22 rows × 8 columns · 1 KB · <a href="data/brand_inputs.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>industry</th><th>brand</th><th>contribution_margin</th><th>discount_rate</th><th>horizon_years</th><th>actual_market_share</th><th>share_price_jan1999_usd</th><th>shares_outstanding_m</th></tr></thead><tbody><tr><td>airlines</td><td>Airline_A</td><td>0.15</td><td>0.1</td><td>3</td><td>0.36</td><td>60.0</td><td>161.3</td></tr><tr><td>airlines</td><td>Airline_B</td><td>0.15</td><td>0.1</td><td>3</td><td>0.27</td><td class="na"></td><td class="na"></td></tr><tr><td>airlines</td><td>Airline_C</td><td>0.15</td><td>0.1</td><td>3</td><td>0.22</td><td class="na"></td><td class="na"></td></tr><tr><td>airlines</td><td>Airline_D</td><td>0.15</td><td>0.1</td><td>3</td><td>0.15</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_A</td><td>0.22</td><td>0.1</td><td>3</td><td>0.36</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_B</td><td>0.22</td><td>0.1</td><td>3</td><td>0.29</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_C</td><td>0.22</td><td>0.1</td><td>3</td><td>0.21</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_D</td><td>0.22</td><td>0.1</td><td>3</td><td>0.14</td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
-<section class="rawfile"><h4><code>investment_scenarios.csv</code></h4><p class="desc">The four marketing expenditures evaluated in Table 5: inputs only (cost, rating shift, region); the projected effects are for you to compute.</p><p class="facts">Mimics: Table 5 inputs (company-reported costs and manager-supplied rating shifts) · One row = scenario · 4 rows × 9 columns · 1 KB · <a href="data/investment_scenarios.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>scenario_id</th><th>industry</th><th>brand</th><th>expenditure</th><th>items_shifted</th><th>rating_shift</th><th>region</th><th>investment_usd</th><th>note</th></tr></thead><tbody><tr><td>T5_1</td><td>airlines</td><td>Airline_A</td><td>Upgrade of the coach passenger cabin (more legroom)</td><td>s_cabin</td><td>0.2</td><td>national</td><td>70000000</td><td>Shift is in a quality sub-driver; translate it into the quality driver before using the model</td></tr><tr><td>T5_2</td><td>facial_tissues</td><td>Tissue_A</td><td>Advertising campaign</td><td>b_ad_attention</td><td>0.3</td><td>national</td><td>45000000</td><td class="na"></td></tr><tr><td>T5_3</td><td>airlines</td><td>Airline_B</td><td>Corporate ethics programme</td><td>b_ethics</td><td>0.1</td><td>national</td><td>50000000</td><td class="na"></td></tr><tr><td>T5_4</td><td>grocery</td><td>Grocery_A</td><td>Loyalty programme improvements</td><td>r_loyalty_invest;r_preferential</td><td>0.5</td><td>local</td><td>100000</td><td>Both loyalty-programme items shift by the stated amount</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
+<section class="rawfile"><h4><code>brand_inputs.csv</code></h4><p class="desc">Management and financial inputs per brand.</p><p class="facts">Mimics: Manager interviews, annual reports and the authors' assumptions (pp. 115-116, 120-121) · One row = brand · 22 rows × 8 columns · 1 KB · <a href="data/brand_inputs.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>industry</th><th>brand</th><th>contribution_margin</th><th>discount_rate</th><th>horizon_years</th><th>actual_market_share</th><th>share_price_jan1999_usd</th><th>shares_outstanding_m</th></tr></thead><tbody><tr><td>airlines</td><td>Airline_A</td><td>0.15</td><td>0.1</td><td>3</td><td>0.36</td><td>60.0</td><td>161.3</td></tr><tr><td>airlines</td><td>Airline_B</td><td>0.15</td><td>0.1</td><td>3</td><td>0.27</td><td class="na"></td><td class="na"></td></tr><tr><td>airlines</td><td>Airline_C</td><td>0.15</td><td>0.1</td><td>3</td><td>0.22</td><td class="na"></td><td class="na"></td></tr><tr><td>airlines</td><td>Airline_D</td><td>0.15</td><td>0.1</td><td>3</td><td>0.15</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_A</td><td>0.22</td><td>0.1</td><td>3</td><td>0.36</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_B</td><td>0.22</td><td>0.1</td><td>3</td><td>0.29</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_C</td><td>0.22</td><td>0.1</td><td>3</td><td>0.21</td><td class="na"></td><td class="na"></td></tr><tr><td>electronics_stores</td><td>ElecStore_D</td><td>0.22</td><td>0.1</td><td>3</td><td>0.14</td><td class="na"></td><td class="na"></td></tr></tbody></table></div></section>
+<section class="rawfile"><h4><code>investment_scenarios.csv</code></h4><p class="desc">The four marketing expenditures evaluated in Table 5: inputs only (cost, rating shift, region); the projected effects are for you to compute.</p><p class="facts">Mimics: Table 5 inputs (pp. 121-122): the airline cabin cost is the company's reported figure; the other three costs and all four rating shifts are the authors' what-if assumptions · One row = scenario · 4 rows × 9 columns · 1 KB · <a href="data/investment_scenarios.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>scenario_id</th><th>industry</th><th>brand</th><th>expenditure</th><th>items_shifted</th><th>rating_shift</th><th>region</th><th>investment_usd</th><th>note</th></tr></thead><tbody><tr><td>T5_1</td><td>airlines</td><td>Airline_A</td><td>Upgrade of the coach passenger cabin (more legroom)</td><td>s_cabin</td><td>0.2</td><td>national</td><td>70000000</td><td>Shift is in a quality sub-driver; translate it into the quality driver before using the model</td></tr><tr><td>T5_2</td><td>facial_tissues</td><td>Tissue_A</td><td>Advertising campaign</td><td>b_ad_attention</td><td>0.3</td><td>national</td><td>45000000</td><td class="na"></td></tr><tr><td>T5_3</td><td>airlines</td><td>Airline_B</td><td>Corporate ethics programme</td><td>b_ethics</td><td>0.1</td><td>national</td><td>50000000</td><td class="na"></td></tr><tr><td>T5_4</td><td>grocery</td><td>Grocery_A</td><td>Loyalty programme improvements</td><td>r_loyalty_invest;r_preferential</td><td>0.5</td><td>local</td><td>100000</td><td>Both loyalty-programme items shift by the stated amount</td></tr></tbody></table></div></section><h2 id="3-from-raw-data-to-the-papers-variables">3. From raw data to the paper's variables</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -327,11 +321,11 @@
 <tr>
 <td>Factors</td>
 <td>PCA of the correlation matrix of LAST + 16 drivers over respondent × brand rows (384 airline rows). Keep eigenvalues above .5, varimax-rotate, and compute factor scores F = ZA*.</td>
-<td>p. 117–118, Table 2, App. A</td>
+<td>pp. 117–118, Table 2, App. A</td>
 </tr>
 <tr>
 <td>Logit on factors</td>
-<td>Maximise Σ<sub>i</sub>Σ<sub>k</sub> p*<sub>ik</sub> log P<sub>ik</sub>(γ), with no intercepts. Log-likelihood of the null model is 96 × log(1/4) = −133.08.</td>
+<td>Maximise Σ<sub>i</sub>Σ<sub>k</sub> p*<sub>ik</sub> log P<sub>ik</sub>(γ), with no intercepts. This is what standard logit software fits to proportions (p. 124); Eq. A3 as printed weights the likelihoods, not their logs. Log-likelihood of the null model is 96 × log(1/4) = −133.08.</td>
 <td>Table 3, Eq. A3</td>
 </tr>
 <tr>
@@ -341,8 +335,8 @@
 </tr>
 <tr>
 <td>Switching matrix M<sub>i</sub></td>
-<td>Row j: logit over brands k of β'X<sub>ik</sub> + β<sub>LAST</sub>·1[k = j] + the relationship term. The relationship term applies only when j is the respondent's actual last brand; on other rows it is 0, the average.</td>
-<td>Eqs. 3–4</td>
+<td>Row j: logit over brands k of β'X<sub>ik</sub> (value and brand drivers only), plus, for the repeat choice k = j only, β<sub>LAST</sub> and the relationship term (β times the centred <code>r_*</code> items). The relationship term is used only in the row of the respondent's actual last brand; in the other rows we set it to 0, the average, because the survey did not ask about those brands (assumed).</td>
+<td>Eqs. 3–4, p. 114</td>
 </tr>
 <tr>
 <td>f<sub>i</sub>, v<sub>ij</sub></td>
@@ -351,8 +345,8 @@
 </tr>
 <tr>
 <td>CLV</td>
-<td>Σ<sub>t=0..T</sub> (1+d)<sup>−t/f</sup> · v · margin · B<sub>ijt</sub>, with B<sub>it</sub> = A<sub>i</sub>M<sub>i</sub><sup>t</sup>, A<sub>i</sub> = p*<sub>i</sub> and T = int(H·f). Use Eqs. A10–A11 when T &gt; 15.</td>
-<td>Eq. 5, App. A</td>
+<td>Σ<sub>t=0..T</sub> (1+d)<sup>−t/f</sup> · v · margin · B<sub>ijt</sub>, with B<sub>it</sub> = A<sub>i</sub>M<sub>i</sub><sup>t</sup>, A<sub>i</sub> = p*<sub>i</sub> and T = int(H·f). When T &gt; 15, sum all the terms, or use Eqs. A10–A11 with the per-purchase discount rate d* = (1+d)<sup>1/f</sup> − 1, which is what Eq. 5 implies. Take care here: the expression for d* printed above Eq. A10 gives about 100% per purchase, which removes almost all value after purchase 15.</td>
+<td>Eq. 5, p. 115, App. A (p. 125)</td>
 </tr>
 <tr>
 <td>Customer equity, CES</td>
@@ -437,7 +431,7 @@
 <li><strong>Matched to the paper (stated values):</strong>
 <ul>
 <li>the recruitment funnel of each sample, exactly (p. 117);</li>
-<li>the demographic means: small town / city age 47 / 39, income $91k / $70k, 2 adults and 1 child, education 17 / 16.8 years (p. 117);</li>
+<li>the demographic means: small town / city age 47 / 39, income $91k / $70k, 2 adults and 1 child, education 17 years in the small town (p. 117; the city's 16.8 is assumed, the paper says only that it was similar);</li>
 <li>100 airline questionnaires, 96 usable after removing the four bad cases (p. 120);</li>
 <li>fieldwork dates, $20 incentive and about 30 minutes;</li>
 <li>the airline answer categories (Appendix B);</li>
@@ -461,6 +455,9 @@
 <p><em>Significance does not match.</em> Eq. A8 with Table 3-sized factor standard errors gives z values of .55 to 3.3, so several drivers are not significant. The paper's Table 4 standard errors are much smaller.</p>
 </li>
 <li>
+<p><em>The conservative ROI does not match either.</em> For the same reason, β − 1.645·SE is negative for <code>v_quality</code> (.38 − 1.645 × .28 = −.08), so the conservative cabin ROI comes out negative (about −134%). The paper's stays positive (34.2%, p. 122).</p>
+</li>
+<li>
 <p><em>Brand-constant tests.</em> Not significant in all five industries (LR = .03–.20).</p>
 </li>
 <li>
@@ -475,7 +472,7 @@
 <p><em>Lost-for-good.</em> −46.7% (paper −47.3%).</p>
 </li>
 <li>
-<p><em>Table 5 signs all match (paper's figures in brackets):</em></p>
+<p><em>Table 5 signs all match at the point estimates (paper's figures in brackets):</em></p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -562,14 +559,14 @@
 <li>Fit the fractional logit on the factors and map back with β = A*γ*.</li>
 <li>Compare signs with Table 4. Compare your standard errors from Eq. A8 with the paper's: are all drivers still significant?</li>
 <li>Fit the logit directly on the 17 variables. Which estimates change sign, and why did the authors use principal components (p. 116)?</li>
-<li>Test brand-specific constants (p. 119, fn. 12).</li>
+<li>Test brand-specific constants (p. 118, fn. 12).</li>
 </ul>
 </li>
 <li><strong>Push further: CLV and ROI.</strong>
 <ul>
-<li>Compute CLV for every respondent and brand (Eq. 5, with A10–A11). Reproduce Figures 2–4 and the lost-for-good comparison (p. 121).</li>
+<li>Compute CLV for every respondent and brand (Eq. 5; for T &gt; 15 see the CLV row in Section 3). If you use the shortcut of Eqs. A10–A11, check it against the full sum. Reproduce Figures 2–4 and the lost-for-good comparison (p. 121).</li>
 <li>Project customer equity and compare it with the focal airline's market value.</li>
-<li>Evaluate the four scenarios of Table 5. Then redo the cabin scenario three ways: with the shift applied straight to <code>v_quality</code>, with the conservative coefficient (Eq. 9), and with K<sub>j</sub>-calibrated probabilities.</li>
+<li>Evaluate the four scenarios of Table 5. Then redo the cabin scenario three ways: with the shift applied straight to <code>v_quality</code>, with the conservative coefficient (Eq. 9; Section 5 says why its sign differs from the paper's), and with K<sub>j</sub>-calibrated probabilities.</li>
 <li>How fragile is each ROI to your choices for the spend and frequency categories?</li>
 </ul>
 </li>
@@ -584,7 +581,7 @@
 <h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
 <pre><code class="language-bash">python generate.py
 </code></pre>
-<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<p>Seeded and deterministic; requires <code>numpy</code>, <code>pandas</code> and a copy of the whole repository, because it imports <code>common/msdata.py</code>. It overwrites <code>data/</code> and <code>DATA_DICTIONARY.md</code>.</p>
 <h2 id="data-dictionary">Data dictionary</h2>
 <p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
 <details class="dict-file"><summary><code>recruitment_contacts.csv</code></summary><div class="inner">
@@ -895,7 +892,7 @@
 </tr>
 <tr>
 <td><code>r_loyalty_invest</code></td>
-<td>Relationship item, about the most recent brand: i have built up a lot in this brand's loyalty programme</td>
+<td>Relationship item, about the most recent brand: I have built up a lot in this brand's loyalty programme</td>
 <td>1-5; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>20.7%</td>
@@ -911,7 +908,7 @@
 </tr>
 <tr>
 <td><code>r_know_procedures</code></td>
-<td>Relationship item, about the most recent brand: i am familiar with how this brand does things</td>
+<td>Relationship item, about the most recent brand: I am familiar with how this brand does things</td>
 <td>1-5; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>2.6%</td>
@@ -935,7 +932,7 @@
 </tr>
 <tr>
 <td><code>r_community</code></td>
-<td>Relationship item, about the most recent brand: i feel part of a community of this brand's customers</td>
+<td>Relationship item, about the most recent brand: I feel part of a community of this brand's customers</td>
 <td>1-5; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>65.2%</td>
@@ -943,7 +940,7 @@
 </tr>
 <tr>
 <td><code>r_trust</code></td>
-<td>Relationship item, about the most recent brand: i trust this brand a great deal</td>
+<td>Relationship item, about the most recent brand: I trust this brand a great deal</td>
 <td>1-5; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>0.7%</td>
@@ -1022,7 +1019,7 @@
 </tr>
 <tr>
 <td><code>v_convenience</code></td>
-<td>Value item, rated for each brand: the brand is there when and where i need it</td>
+<td>Value item, rated for each brand: the brand is there when and where I need it</td>
 <td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
 <td>integer</td>
 <td>1.4%</td>
@@ -1030,7 +1027,7 @@
 </tr>
 <tr>
 <td><code>b_ad_attention</code></td>
-<td>Brand item, rated for each brand: i tend to notice the brand's advertising in the media</td>
+<td>Brand item, rated for each brand: I tend to notice the brand's advertising in the media</td>
 <td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
 <td>integer</td>
 <td>2.1%</td>
@@ -1038,7 +1035,7 @@
 </tr>
 <tr>
 <td><code>b_info_attention</code></td>
-<td>Brand item, rated for each brand: i read the information the brand sends me</td>
+<td>Brand item, rated for each brand: I read the information the brand sends me</td>
 <td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
 <td>integer</td>
 <td>2.4%</td>
@@ -1055,7 +1052,7 @@
 <tr>
 <td><code>b_events</code></td>
 <td>Brand item, rated for each brand: the brand sponsors events in the community</td>
-<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
+<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>19.1%</td>
 <td>mean 2.969, sd 1.312, range [1, 9]</td>
@@ -1079,7 +1076,7 @@
 <tr>
 <td><code>s_cabin</code></td>
 <td>Quality sub-driver (airlines only), rated for each brand: comfort of the passenger cabin (seat space, legroom)</td>
-<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
+<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>85.5%</td>
 <td>mean 3.173, sd 1.367, range [1, 9]</td>
@@ -1087,7 +1084,7 @@
 <tr>
 <td><code>s_ontime</code></td>
 <td>Quality sub-driver (airlines only), rated for each brand: flights leave and arrive on time</td>
-<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
+<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>85.4%</td>
 <td>mean 3.239, sd 1.218, range [1, 9]</td>
@@ -1095,7 +1092,7 @@
 <tr>
 <td><code>s_staff</code></td>
 <td>Quality sub-driver (airlines only), rated for each brand: courtesy and helpfulness of the airline's staff</td>
-<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer</td>
+<td>1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer</td>
 <td>integer</td>
 <td>85.5%</td>
 <td>mean 3.215, sd 1.297, range [1, 9]</td>
@@ -1319,7 +1316,7 @@
 <details class="dict-file"><summary><code>brand_inputs.csv</code></summary><div class="inner">
 <p>Management and financial inputs per brand.</p>
 <ul>
-<li><strong>Mimics:</strong> Manager interviews and annual reports (pp. 115-116, 120)</li>
+<li><strong>Mimics:</strong> Manager interviews, annual reports and the authors' assumptions (pp. 115-116, 120-121)</li>
 <li><strong>Unit of observation:</strong> brand</li>
 <li><strong>Unique key:</strong> <code>brand</code></li>
 <li><strong>Rows × columns:</strong> 22 × 8</li>
@@ -1406,7 +1403,7 @@
 <details class="dict-file"><summary><code>investment_scenarios.csv</code></summary><div class="inner">
 <p>The four marketing expenditures evaluated in Table 5: inputs only (cost, rating shift, region); the projected effects are for you to compute.</p>
 <ul>
-<li><strong>Mimics:</strong> Table 5 inputs (company-reported costs and manager-supplied rating shifts)</li>
+<li><strong>Mimics:</strong> Table 5 inputs (pp. 121-122): the airline cabin cost is the company's reported figure; the other three costs and all four rating shifts are the authors' what-if assumptions</li>
 <li><strong>Unit of observation:</strong> scenario</li>
 <li><strong>Unique key:</strong> <code>scenario_id</code></li>
 <li><strong>Rows × columns:</strong> 4 × 9</li>
@@ -1497,7 +1494,7 @@
 </tr>
 </tbody>
 </table></div>
-</div></details><nav class="pager">
+</div></details><nav class="pager" aria-label="Previous and next paper">
 <a href="../a_rutz_watson_2019/index.html"><span class="label">← Previous</span>Rutz &amp; Watson (2019)</a>
 <a href="../c_gielens_steenkamp_2026/index.html" style="text-align:right"><span class="label">Next →</span>Gielens &amp; Steenkamp (2026)</a>
 </nav>

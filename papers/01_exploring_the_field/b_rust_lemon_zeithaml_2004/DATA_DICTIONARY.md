@@ -15,8 +15,8 @@ _This file is written automatically by `generate.py` (via `common/msdata.py`). D
 | [`questionnaire_items.csv`](data/questionnaire_items.csv) | Survey instrument (Appendix B lists the airline version) | industry x question | 95 | 7 | industry, question_no | 14 KB |
 | [`response_options.csv`](data/response_options.csv) | Survey instrument (pre-coded answer boxes) | industry x question x code | 56 | 4 | industry, column, code | 2 KB |
 | [`market_inputs.csv`](data/market_inputs.csv) | Census and secondary usage statistics (p. 117, p. 120) | industry | 5 | 7 | industry | 1 KB |
-| [`brand_inputs.csv`](data/brand_inputs.csv) | Manager interviews and annual reports (pp. 115-116, 120) | brand | 22 | 8 | brand | 1 KB |
-| [`investment_scenarios.csv`](data/investment_scenarios.csv) | Table 5 inputs (company-reported costs and manager-supplied rating shifts) | scenario | 4 | 9 | scenario_id | 1 KB |
+| [`brand_inputs.csv`](data/brand_inputs.csv) | Manager interviews, annual reports and the authors' assumptions (pp. 115-116, 120-121) | brand | 22 | 8 | brand | 1 KB |
+| [`investment_scenarios.csv`](data/investment_scenarios.csv) | Table 5 inputs (pp. 121-122): the airline cabin cost is the company's reported figure; the other three costs and all four rating shifts are the authors' what-if assumptions | scenario | 4 | 9 | scenario_id | 1 KB |
 
 A machine-readable version of this dictionary is in [`data/codebook.csv`](data/codebook.csv).
 
@@ -87,13 +87,13 @@ One row per respondent and industry: most recent brand, typical spend and purcha
 | `last_brand` | Brand bought most recently (Q1) |  | text | 0 | 22 distinct; most common: RentalCar_A (47), ElecStore_A (44), Tissue_B (41) |
 | `spend_code` | Typical spend per purchase (Q3), category code | see response_options.csv | identifier/code | 0 | 8 distinct (1 … 8) |
 | `freq_code` | Purchase frequency (Q4), category code; 1 = most frequent | see response_options.csv | identifier/code | 0 | 6 distinct (1 … 6) |
-| `r_loyalty_invest` | Relationship item, about the most recent brand: i have built up a lot in this brand's loyalty programme | 1-5; blank = not asked in this industry, or no answer | integer | 20.7% | mean 2.808, sd 1.064, range [1, 5] |
+| `r_loyalty_invest` | Relationship item, about the most recent brand: I have built up a lot in this brand's loyalty programme | 1-5; blank = not asked in this industry, or no answer | integer | 20.7% | mean 2.808, sd 1.064, range [1, 5] |
 | `r_preferential` | Relationship item, about the most recent brand: special treatment from the loyalty programme matters to me | 1-5; blank = not asked in this industry, or no answer | integer | 20.3% | mean 2.868, sd 1.063, range [1, 5] |
-| `r_know_procedures` | Relationship item, about the most recent brand: i am familiar with how this brand does things | 1-5; blank = not asked in this industry, or no answer | integer | 2.6% | mean 3.288, sd 1.091, range [1, 5] |
+| `r_know_procedures` | Relationship item, about the most recent brand: I am familiar with how this brand does things | 1-5; blank = not asked in this industry, or no answer | integer | 2.6% | mean 3.288, sd 1.091, range [1, 5] |
 | `r_knows_me` | Relationship item, about the most recent brand: this brand holds a lot of information about me | 1-5; blank = not asked in this industry, or no answer | integer | 21.5% | mean 2.914, sd 1.099, range [1, 5] |
 | `r_recognised_special` | Relationship item, about the most recent brand: this brand treats me as a valued, special customer | 1-5; blank = not asked in this industry, or no answer | integer | 21.3% | mean 2.871, sd 1.163, range [1, 5] |
-| `r_community` | Relationship item, about the most recent brand: i feel part of a community of this brand's customers | 1-5; blank = not asked in this industry, or no answer | integer | 65.2% | mean 2.741, sd 1.145, range [1, 5] |
-| `r_trust` | Relationship item, about the most recent brand: i trust this brand a great deal | 1-5; blank = not asked in this industry, or no answer | integer | 0.7% | mean 3.437, sd 1.029, range [1, 5] |
+| `r_community` | Relationship item, about the most recent brand: I feel part of a community of this brand's customers | 1-5; blank = not asked in this industry, or no answer | integer | 65.2% | mean 2.741, sd 1.145, range [1, 5] |
+| `r_trust` | Relationship item, about the most recent brand: I trust this brand a great deal | 1-5; blank = not asked in this industry, or no answer | integer | 0.7% | mean 3.437, sd 1.029, range [1, 5] |
 
 ### `brand_ratings.csv`
 
@@ -112,16 +112,16 @@ One row per respondent, industry and brand: the stated probability that the next
 | `next_purchase_pct` | Stated probability of buying this brand next time, as written (blank = box left empty) | percent | integer | 5.9% | mean 24.057, sd 22.593, range [0, 100] |
 | `v_quality` | Value item, rated for each brand: overall quality of the brand | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.4% | mean 3.474, sd 1.246, range [1, 9] |
 | `v_price` | Value item, rated for each brand: how competitive the brand's prices are | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.8% | mean 3.392, sd 1.35, range [1, 9] |
-| `v_convenience` | Value item, rated for each brand: the brand is there when and where i need it | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.4% | mean 3.46, sd 1.321, range [1, 9] |
-| `b_ad_attention` | Brand item, rated for each brand: i tend to notice the brand's advertising in the media | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 2.1% | mean 3.278, sd 1.307, range [1, 9] |
-| `b_info_attention` | Brand item, rated for each brand: i read the information the brand sends me | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 2.4% | mean 3.109, sd 1.315, range [1, 9] |
+| `v_convenience` | Value item, rated for each brand: the brand is there when and where I need it | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.4% | mean 3.46, sd 1.321, range [1, 9] |
+| `b_ad_attention` | Brand item, rated for each brand: I tend to notice the brand's advertising in the media | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 2.1% | mean 3.278, sd 1.307, range [1, 9] |
+| `b_info_attention` | Brand item, rated for each brand: I read the information the brand sends me | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 2.4% | mean 3.109, sd 1.315, range [1, 9] |
 | `b_citizenship` | Brand item, rated for each brand: the brand has a reputation as a good corporate citizen | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.8% | mean 3.186, sd 1.267, range [1, 9] |
-| `b_events` | Brand item, rated for each brand: the brand sponsors events in the community | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 19.1% | mean 2.969, sd 1.312, range [1, 9] |
+| `b_events` | Brand item, rated for each brand: the brand sponsors events in the community | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer | integer | 19.1% | mean 2.969, sd 1.312, range [1, 9] |
 | `b_ethics` | Brand item, rated for each brand: the brand treats its customers and staff ethically | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.7% | mean 3.262, sd 1.305, range [1, 9] |
 | `b_image_fit` | Brand item, rated for each brand: the brand's image suits my personality | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 1.8% | mean 3.166, sd 1.295, range [1, 9] |
-| `s_cabin` | Quality sub-driver (airlines only), rated for each brand: comfort of the passenger cabin (seat space, legroom) | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 85.5% | mean 3.173, sd 1.367, range [1, 9] |
-| `s_ontime` | Quality sub-driver (airlines only), rated for each brand: flights leave and arrive on time | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 85.4% | mean 3.239, sd 1.218, range [1, 9] |
-| `s_staff` | Quality sub-driver (airlines only), rated for each brand: courtesy and helpfulness of the airline's staff | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer | integer | 85.5% | mean 3.215, sd 1.297, range [1, 9] |
+| `s_cabin` | Quality sub-driver (airlines only), rated for each brand: comfort of the passenger cabin (seat space, legroom) | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer | integer | 85.5% | mean 3.173, sd 1.367, range [1, 9] |
+| `s_ontime` | Quality sub-driver (airlines only), rated for each brand: flights leave and arrive on time | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer | integer | 85.4% | mean 3.239, sd 1.218, range [1, 9] |
+| `s_staff` | Quality sub-driver (airlines only), rated for each brand: courtesy and helpfulness of the airline's staff | 1-5 (see questionnaire_items for anchors); 9 = don't know; blank = not asked in this industry, or no answer | integer | 85.5% | mean 3.215, sd 1.297, range [1, 9] |
 
 ### `questionnaire_items.csv`
 
@@ -181,7 +181,7 @@ Population and usage statistics used to project average CLV to customer equity.
 
 Management and financial inputs per brand.
 
-- **Mimics:** Manager interviews and annual reports (pp. 115-116, 120)
+- **Mimics:** Manager interviews, annual reports and the authors' assumptions (pp. 115-116, 120-121)
 - **Unit of observation:** brand
 - **Unique key:** `brand`
 - **Rows × columns:** 22 × 8
@@ -201,7 +201,7 @@ Management and financial inputs per brand.
 
 The four marketing expenditures evaluated in Table 5: inputs only (cost, rating shift, region); the projected effects are for you to compute.
 
-- **Mimics:** Table 5 inputs (company-reported costs and manager-supplied rating shifts)
+- **Mimics:** Table 5 inputs (pp. 121-122): the airline cabin cost is the company's reported figure; the other three costs and all four rating shifts are the authors' what-if assumptions
 - **Unit of observation:** scenario
 - **Unique key:** `scenario_id`
 - **Rows × columns:** 4 × 9

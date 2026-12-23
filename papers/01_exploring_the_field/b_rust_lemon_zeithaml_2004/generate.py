@@ -301,7 +301,7 @@ ACTUAL_SHARE = {  # 'true' market shares used for calibration (ASSUMED values)
     "grocery": [.14, .30, .27, .18, .11],
     "facial_tissues": [.27, .36, .22, .15],
 }
-FOCAL_EQUITY = dict(brand="Airline_A", share_price=60.0, shares_m=161.3)  # p. 120
+FOCAL_EQUITY = dict(brand="Airline_A", share_price=60.0, shares_m=161.3)  # p. 121
 
 # Table 5: inputs of the four evaluated expenditures (outputs are left to students)
 SCENARIOS = [
@@ -710,14 +710,17 @@ def build(r: np.random.Generator) -> dict[str, pd.DataFrame]:
 # 7. Codebook
 # --------------------------------------------------------------------------- #
 _RATE = "1-5 (see questionnaire_items for anchors); 9 = don't know; blank = no answer"
+_RATE_SOME = _RATE.replace("blank = no answer", "blank = not asked in this industry, or no answer")
 
 
 def _item_cols(items, about):
     out = {}
     for it in items:
         blk, w, _ = WORDING[it]
-        out[it] = {"desc": f"{blk.capitalize()} item, {about}: {w.lower()}",
-                   "values": _RATE if about == "rated for each brand" else
+        w = w if w.startswith("I ") else w[0].lower() + w[1:]
+        rate = _RATE_SOME if it in TISSUE_SKIP or it in SUB_ITEMS else _RATE
+        out[it] = {"desc": f"{blk.capitalize()} item, {about}: {w}",
+                   "values": rate if about == "rated for each brand" else
                    "1-5; blank = not asked in this industry, or no answer"}
     return out
 
@@ -861,7 +864,7 @@ CODEBOOK = {
     },
     "brand_inputs.csv": {
         "description": "Management and financial inputs per brand.",
-        "mimics": "Manager interviews and annual reports (pp. 115-116, 120)",
+        "mimics": "Manager interviews, annual reports and the authors' assumptions (pp. 115-116, 120-121)",
         "unit": "brand",
         "key": ["brand"],
         "columns": {
@@ -879,7 +882,8 @@ CODEBOOK = {
     "investment_scenarios.csv": {
         "description": "The four marketing expenditures evaluated in Table 5: inputs only (cost, "
                        "rating shift, region); the projected effects are for you to compute.",
-        "mimics": "Table 5 inputs (company-reported costs and manager-supplied rating shifts)",
+        "mimics": "Table 5 inputs (pp. 121-122): the airline cabin cost is the company's reported figure; the other "
+                  "three costs and all four rating shifts are the authors' what-if assumptions",
         "unit": "scenario",
         "key": ["scenario_id"],
         "columns": {
