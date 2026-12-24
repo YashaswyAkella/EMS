@@ -32,8 +32,8 @@ One row per candidate record found in the issue-by-issue search of the 15 journa
 |---|---|---|---|---|---|
 | `record_id` | Screening record identifier (sorted by journal, year, issue, page) |  | identifier/code | 0 | 1,270 distinct (S00001 … S01270) |
 | `article_id` | Synthetic article identifier; eligible articles use the same id in the coder files. A duplicate record carries its own id |  | identifier/code | 0 | 1,270 distinct (K0001 … K1270) |
-| `journal` | Journal as typed by the screener (mostly the full title; some abbreviations, capitalisation variants and trailing spaces) | 15 journals | text | 0 | 21 distinct; most common: Journal of Marketing (221), Journal of Business Research (186), Industrial Marketing Management (156) |
-| `pub_year` | Publication year | year | integer | 0 | mean 2,003.6, sd 9.051, range [1,979, 2,015] |
+| `journal` | Journal as typed by the screener (mostly the full title; five abbreviations and one name in capitals) | 15 journals | text | 0 | 21 distinct; most common: Journal of Marketing (221), Journal of Business Research (186), Industrial Marketing Management (156) |
+| `pub_year` | Publication year | year | integer | 0 | 1979 to 2015 |
 | `issue` | Issue number within the volume year |  | integer | 0 | mean 3.636, sd 2.499, range [1, 12] |
 | `first_page` | First page of the article (synthetic) | page | integer | 0 | mean 431.4, sd 399.1, range [1, 1,795] |
 | `doc_type` | Document type | article / research note / review / meta-analysis | text | 0 | 4 distinct; most common: article (1166), research note (68), review (22) |
