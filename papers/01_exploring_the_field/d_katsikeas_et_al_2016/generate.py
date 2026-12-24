@@ -1133,6 +1133,13 @@ def screening_log(df, r):
         order = r.permutation(grp.index.to_numpy())
         lengths = r.integers(9, 24, size=len(order))
         log.loc[order, "first_page"] = (iss - 1) * 160 + 1 + np.concatenate([[0], np.cumsum(lengths)[:-1]])
+    # no record is older than its journal: such an out-of-window record becomes a 2015 record of the journal
+    # that precedes it in the sorted log, which leaves the order and every identifier as they are
+    first_year = {j[0]: j[4] for j in JOURNALS}
+    names = sorted(first_year)
+    old = log["pub_year"] < log["journal"].map(first_year)
+    log.loc[old, "journal"] = log.loc[old, "journal"].map(lambda j: names[names.index(j) - 1])
+    log.loc[old, "pub_year"] = 2015
     # duplicate records of eligible articles (same bibliographic data, journal typed differently)
     dups = []
     for a in r.choice(df.index.to_numpy(), size=N_DUPLICATES, replace=False):
@@ -1282,8 +1289,8 @@ CODEBOOK = {
             "record_id": "Screening record identifier (sorted by journal, year, issue, page)",
             "article_id": "Synthetic article identifier; eligible articles use the same id in the coder files. "
                           "A duplicate record carries its own id",
-            "journal": {"desc": "Journal as typed by the screener (mostly the full title; some abbreviations, "
-                                "capitalisation variants and trailing spaces)", "values": "15 journals"},
+            "journal": {"desc": "Journal as typed by the screener (mostly the full title; five abbreviations "
+                                "and one name in capitals)", "values": "15 journals"},
             "pub_year": ("Publication year", "year"),
             "issue": "Issue number within the volume year",
             "first_page": ("First page of the article (synthetic)", "page"),
