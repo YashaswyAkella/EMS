@@ -839,7 +839,7 @@ S00837,K0837,Journal of Personal Selling & Sales Management,2008,1,1,article,pri
 S00838,K0838,Journal of Personal Selling & Sales Management,2010,2,161,article,primary,dependent variable,firm,1,0,profitability of key customers (manager rating); profitability (rating)
 S00839,K0839,Journal of Personal Selling & Sales Management,2012,3,321,article,secondary,dependent variable,firm,1,0,sales growth relative to competitors; overall profitability relative to competitors
 S00840,K0840,Journal of Personal Selling & Sales Management,2014,3,321,article,primary,dependent variable,salesperson,1,0,salesperson performance
-S00841,K0841,Journal of Product Innovation Management,1980,1,1,article,primary,dependent variable,firm,1,0,ROA
+S00841,K0841,Journal of Personal Selling & Sales Management,2015,1,1,article,primary,dependent variable,firm,1,0,ROA
 S00842,K0842,Journal of Product Innovation Management,1984,1,1,article,primary,dependent variable,business unit,1,0,overall profitability relative to competitors; ROA (self-reported)
 S00843,K0843,Journal of Product Innovation Management,1984,3,321,article,none,dependent variable,firm,1,0,conceptual framework; no data
 S00844,K0844,Journal of Product Innovation Management,1984,3,339,article,secondary,dependent variable,consumer,1,1,brand choice probabilities
@@ -1179,7 +1179,7 @@ S01177,K1177,Management Science,2011,12,1761,article,secondary,dependent variabl
 S01178,K1178,Management Science,2012,4,481,article,primary,dependent variable,firm,1,0,overall satisfaction rating; brand awareness
 S01179,K1179,Management Science,2014,8,1121,article,secondary,dependent variable,firm,1,0,market share (volume); patents granted
 S01180,K1180,Management Science,2014,11,1601,article,primary and secondary,dependent variable,product/brand,1,0,market share relative to largest competitor (rating); product performance (manager rating)
-S01181,K1181,Marketing Science,1980,3,321,article,primary,dependent variable,firm,1,0,profitability (rating)
+S01181,K1181,Management Science,2015,3,321,article,primary,dependent variable,firm,1,0,profitability (rating)
 S01182,K1182,Marketing Science,1982,4,481,article,secondary,dependent variable,firm,1,0,sales revenue (annual report); net income
 S01183,K1183,Marketing Science,1984,3,321,article,secondary,dependent variable,firm,0,0,"ROA (drivers: ownership, leverage)"
 S01184,K1184,Marketing Science,1984,4,481,article,primary,dependent variable,salesperson,1,0,salesperson performance
