@@ -11,10 +11,10 @@
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="../../../index.html"><span class="logo">EMS</span><span class="brand-text">Empirical Marketing Strategy</span></a>
-<nav><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
+<nav aria-label="Site"><a href="../../../index.html#paper-index">Papers</a><a href="../../../make/index.html">Make a dataset</a><a href="../../../index.html#how-to-use-it-in-the-seminar">How to use</a><a href="https://github.com/yashaswyakella/EMS" target="_blank" rel="noopener">GitHub</a></nav>
 </div></header>
 <main class="wrap">
-<nav class="crumbs"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Katsikeas, Morgan, Leonidou &amp; Hult (2016)</nav>
+<nav class="crumbs" aria-label="You are here"><a href="../../../index.html">EMS</a><span>›</span><a href="../index.html">1. Exploring the Field of Marketing Strategy (Sessions 1–2)</a><span>›</span>Katsikeas, Morgan, Leonidou &amp; Hult (2016)</nav>
 <article class="content">
 <h1>Katsikeas, Morgan, Leonidou &amp; Hult (2016): Assessing Performance Outcomes in Marketing</h1>
 <p class="page-actions"><a class="chip" href="#raw-data-preview">Preview the raw files</a><a class="chip" href="#data-dictionary">Data dictionary</a><a class="chip" href="https://github.com/yashaswyakella/EMS/blob/main/papers/01_exploring_the_field/d_katsikeas_et_al_2016/generate.py" target="_blank" rel="noopener">generate.py</a><a class="chip" href="https://github.com/yashaswyakella/EMS/tree/main/papers/01_exploring_the_field/d_katsikeas_et_al_2016" target="_blank" rel="noopener">Folder on GitHub</a></p>
@@ -22,12 +22,6 @@
 <p>⚠️ <strong>Synthetic teaching data.</strong> These files mimic the <em>structure</em> of the raw data described in the paper's methodology section. They are not the authors' data, contain no real firms, people or brands, and results from them are not a replication. Do not cite them as evidence.</p>
 </blockquote>
 <div class="table-scroll"><table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td><strong>Reference</strong></td>
@@ -102,7 +96,7 @@
 <li>Table 3: frequency of each measure.</li>
 <li>Appendix B: data collection and research scope.</li>
 <li>Appendix D: correlations between performance measures.</li>
-<li>Figures quoted in the text: 38% of studies use a single measure; 40% more treat performance as latent but do not report correlations between its indicators (p. 12); fewer than 36% report a correlation matrix (p. 13); about one-fifth of studies that give a rationale are internally inconsistent (pp. 7–8).</li>
+<li>Figures quoted in the text: 38% of studies use a single measure; 40% more treat performance as latent but do not report correlations between its indicators (p. 12); fewer than 36% report a correlation matrix (p. 15); about one-fifth of studies that give a rationale are internally inconsistent (pp. 7–8).</li>
 </ul>
 </li>
 </ul>
@@ -171,7 +165,7 @@
 </code></pre>
 <p>Full variable definitions and summary statistics: <a href="#data-dictionary">DATA_DICTIONARY.md</a>.</p>
 <h3 id="raw-data-preview">What the raw files look like</h3>
-<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below.</p>
+<p class="note">The first 8 rows of every file, exactly as stored (hatched cells are missing values). Variable definitions are in the <a href="#data-dictionary">data dictionary</a> below. Keep the files of each paper in a separate folder: other papers use the same file names, and the same firm numbers for different firms.</p>
 <section class="rawfile"><h4><code>screening_log.csv</code></h4><p class="desc">One row per candidate record found in the issue-by-issue search of the 15 journals, with the screener's notes on the eligibility criteria. Eligible articles are coded in the coder files; everything else was screened out. A few articles were logged twice.</p><p class="facts">Mimics: Systematic-review screening log (search of journal tables of contents, 1981-2014 window) · One row = candidate record · 1,270 rows × 13 columns · 0.19 MB · <a href="data/screening_log.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>record_id</th><th>article_id</th><th>journal</th><th>pub_year</th><th>issue</th><th>first_page</th><th>doc_type</th><th>data_type</th><th>perf_role</th><th>perf_unit</th><th>marketing_iv</th><th>choice_model</th><th>outcome_note</th></tr></thead><tbody><tr><td>S00001</td><td>K0001</td><td>Industrial Marketing Management</td><td>1980</td><td>2</td><td>161</td><td>article</td><td>primary</td><td>dependent variable</td><td>firm</td><td>1</td><td>0</td><td>market share</td></tr><tr><td>S00002</td><td>K0002</td><td>Industrial Marketing Management</td><td>1980</td><td>5</td><td>641</td><td>article</td><td>primary</td><td>dependent variable</td><td>firm</td><td>1</td><td>0</td><td>sales growth</td></tr><tr><td>S00003</td><td>K0003</td><td>Industrial Marketing Management</td><td>1982</td><td>3</td><td>321</td><td>meta-analysis</td><td>secondary</td><td>dependent variable</td><td>firm</td><td>1</td><td>0</td><td>meta-analytic effect sizes</td></tr><tr><td>S00004</td><td>K0004</td><td>Industrial Marketing Management</td><td>1983</td><td>2</td><td>161</td><td>article</td><td>primary</td><td>dependent variable</td><td>salesperson</td><td>1</td><td>0</td><td>salesperson performance</td></tr><tr><td>S00005</td><td>K0005</td><td>Industrial Marketing Management</td><td>1983</td><td>4</td><td>481</td><td>article</td><td>none</td><td>dependent variable</td><td>firm</td><td>1</td><td>0</td><td>conceptual framework; no data</td></tr><tr><td>S00006</td><td>K0006</td><td>Industrial Marketing Management</td><td>1984</td><td>5</td><td>641</td><td>article</td><td>primary</td><td>independent variable only</td><td>firm</td><td>1</td><td>0</td><td>market share</td></tr><tr><td>S00007</td><td>K0007</td><td>Industrial Marketing Management</td><td>1987</td><td>3</td><td>321</td><td>meta-analysis</td><td>secondary</td><td>dependent variable</td><td>firm</td><td>1</td><td>0</td><td>meta-analytic effect sizes</td></tr><tr><td>S00008</td><td>K0008</td><td>Industrial Marketing Management</td><td>1988</td><td>3</td><td>321</td><td>article</td><td>primary</td><td>dependent variable</td><td>salesperson</td><td>1</td><td>0</td><td>salesperson performance</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>indicator_protocol.csv</code></h4><p class="desc">Part 1 of the coding protocol: the 59 performance indicators in 14 groups (each group has an 'other' slot) plus the miscellaneous code, with the aspect each belongs to.</p><p class="facts">Mimics: Coding protocol / codebook of a content analysis · One row = performance indicator · 60 rows × 8 columns · 7 KB · <a href="data/indicator_protocol.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>indicator_code</th><th>indicator_label</th><th>protocol_group</th><th>protocol_group_label</th><th>aspect</th><th>table3_subheading</th><th>is_other_slot</th><th>example_wording</th></tr></thead><tbody><tr><td>CM_SAT</td><td>Satisfaction</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>0</td><td>customer satisfaction index (third-party survey)</td></tr><tr><td>CM_PQ</td><td>Perceived quality</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>0</td><td>product quality rating (independent tests)</td></tr><tr><td>CM_PV</td><td>Perceived value</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>0</td><td>perceived value</td></tr><tr><td>CM_AL</td><td>Attitudinal loyalty</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>0</td><td>attitudinal loyalty</td></tr><tr><td>CM_BE</td><td>Brand equity</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>0</td><td>brand value estimate (third-party valuation)</td></tr><tr><td>CM_OTH</td><td>Other customer mindset</td><td>CM</td><td>customer mindset</td><td>Customer mindset</td><td>Customer mindset</td><td>1</td><td>brand awareness</td></tr><tr><td>CB_ACQ</td><td>Acquisition</td><td>CB</td><td>customer behavior</td><td>Customer behavior</td><td>Customer behavior</td><td>0</td><td>new customers acquired (company records)</td></tr><tr><td>CB_RET</td><td>Retention</td><td>CB</td><td>customer behavior</td><td>Customer behavior</td><td>Customer behavior</td><td>0</td><td>customer retention rate (company records)</td></tr></tbody></table></div></section>
 <section class="rawfile"><h4><code>coder_article_codes.csv</code></h4><p class="desc">Article-level coding forms (parts 2-4 of the protocol): one row per eligible article and coder (C1, C2), plus the lead investigator's re-coding (LEAD) of 30 random articles.</p><p class="facts">Mimics: Content-analysis coding sheets, two independent coders + check coder · One row = article x coder · 2,026 rows × 21 columns · 0.23 MB · <a href="data/coder_article_codes.csv" download>Download CSV</a></p><div class="table-scroll"><table class="preview"><thead><tr><th>article_id</th><th>coder</th><th>theo_rationale</th><th>concept_approach</th><th>method_approach</th><th>ref_absolute</th><th>ref_temporal</th><th>ref_inputs</th><th>ref_competition</th><th>ref_goals</th><th>ref_stockmarket</th><th>hor_historical</th><th>hor_current</th><th>hor_future</th><th>market_context</th><th>time_frame</th><th>data_source</th><th>assess_mode</th><th>reports_corr_matrix</th><th>drivers_text</th><th>coder_note</th></tr></thead><tbody><tr><td>K0009</td><td>C1</td><td>N</td><td>SEP</td><td>SEP</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>ND</td><td>LONG</td><td>SECONDARY</td><td>OBJECTIVE</td><td>0</td><td>Channel relationship quality; Marketing program standardization; Marketing capabilities</td><td class="na"></td></tr><tr><td>K0009</td><td>C2</td><td>N</td><td>SEP</td><td>SEP</td><td class="na"></td><td class="na"></td><td>1</td><td class="na"></td><td class="na"></td><td class="na"></td><td>1</td><td class="na"></td><td class="na"></td><td>ND</td><td>LONG</td><td>SECONDARY</td><td>OBJECTIVE</td><td>0</td><td>channel relationship quality, marketing program standardization, mktg capabilities</td><td class="na"></td></tr><tr><td>K0010</td><td>C1</td><td>N</td><td>LAT</td><td>LAT</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>BOTH</td><td>SHORT</td><td>PRIMARY</td><td>SUBJECTIVE</td><td>0</td><td>Sales force control system; R&amp;D intensity</td><td class="na"></td></tr><tr><td>K0010</td><td>C2</td><td>N</td><td>LAT</td><td>LAT</td><td class="na"></td><td class="na"></td><td>1</td><td>1</td><td class="na"></td><td class="na"></td><td class="na"></td><td>1</td><td class="na"></td><td>BOTH</td><td>SHORT</td><td>PRIMARY</td><td>SUBJECTIVE</td><td>0</td><td>sales force control system, r&amp;d int.</td><td class="na"></td></tr><tr><td>K0011</td><td>C1</td><td>N</td><td>LAT</td><td>LAT</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>BOTH</td><td>LONG</td><td>SECONDARY</td><td>OBJECTIVE</td><td>0</td><td>Marketing capabilities</td><td class="na"></td></tr><tr><td>K0011</td><td>C2</td><td>N</td><td>LAT</td><td>LAT</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="na"></td><td>1</td><td class="na"></td><td>1</td><td class="na"></td><td>BOTH</td><td>LONG</td><td>SECONDARY</td><td>OBJECTIVE</td><td>0</td><td>mktg capabilities</td><td class="na"></td></tr><tr><td>K0012</td><td>C1</td><td>N</td><td>LAT</td><td>SEP</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>B2C</td><td>LONG</td><td>PRIMARY</td><td>SUBJECTIVE</td><td>0</td><td>Market orientation</td><td class="na"></td></tr><tr><td>K0012</td><td>C2</td><td>N</td><td>LAT</td><td>SEP</td><td>1</td><td class="na"></td><td>1</td><td>1</td><td class="na"></td><td class="na"></td><td class="na"></td><td>1</td><td class="na"></td><td>B2C</td><td>LONG</td><td>PRIMARY</td><td>SUBJECTIVE</td><td>0</td><td>mo</td><td class="na"></td></tr></tbody></table></div></section>
@@ -266,11 +260,11 @@
 </table></div>
 <h2 id="4-raw-data-quirks-you-will-have-to-handle">4. Raw-data quirks you will have to handle</h2>
 <ul>
-<li><strong>Journal names are typed inconsistently.</strong> Expect abbreviations, capitals and trailing spaces. Also, &quot;Journal of Marketing&quot; is a prefix of &quot;Journal of Marketing Research&quot;, so match exact cleaned names rather than using <code>str.contains</code>.</li>
+<li><strong>Journal names are typed inconsistently.</strong> Five records use an abbreviation and one is in capitals; all six are the duplicate records below. Also, &quot;Journal of Marketing&quot; is a prefix of &quot;Journal of Marketing Research&quot;, so match exact cleaned names rather than using <code>str.contains</code>.</li>
 <li><strong>Duplicate records.</strong> Six articles were logged twice. The second record sits at the end of the log, has a different <code>article_id</code> and the journal typed differently. De-duplicate on the bibliographic key.</li>
 <li><strong>Look-alike records outside the window.</strong> Some records otherwise look eligible but fall outside the window (1979–80 or 2015). <em>JCR</em> records appear in the log but none is eligible.</li>
 <li><strong>Blank tick boxes.</strong> Coder C2 left unticked referent and time-horizon boxes blank; C1 and LEAD wrote 0. Blank means &quot;not ticked&quot;, not &quot;missing&quot;.</li>
-<li><strong><code>ND</code> means &quot;not determinable&quot;.</strong> Market context is ND for 54 articles and time frame for 37. One article is ND on conceptual approach and on data source. The paper's percentages only work if these articles are left out of the denominators. For example, the market-context shares for 2005–14 are based on 655 articles, not 665. Work out the implied bases yourself and compare.</li>
+<li><strong><code>ND</code> means &quot;not determinable&quot;.</strong> Market context is ND for 54 articles and time frame for 37. One article is ND on conceptual approach and on data source. The paper does not mention such articles; <code>ND</code> is our device, because some Appendix B percentages cannot be obtained from the column sizes. For example, the time-frame shares of the top three journals in 1981–94 fit 33 articles, not the 43 in the column heading. In other cells several bases fit, and the files use one of them. Decide how to treat <code>ND</code> when you compute shares (exercise 3).</li>
 <li><strong>Agreement percentage.</strong> Count the article whose conceptual and methodological approaches are both <code>ND</code> as agreeing; that reproduces 83.2%.</li>
 <li><strong>The measure list is a multi-response item in long format.</strong>
 <ul>
@@ -279,9 +273,10 @@
 </ul>
 </li>
 <li><strong>The resolution log stores measure lists as sorted strings joined by <code>;</code>.</strong> The disagreements behind them are of three kinds: omissions, neighbouring codes (e.g. profit vs. profit margin) and control variables wrongly coded as outcomes.</li>
-<li><strong>Drivers are free text.</strong> Coders used their own spellings and abbreviations, and C2 sometimes added a control variable. The paper did not precode drivers, so no agreement figure exists for them.</li>
+<li><strong>Drivers are free text.</strong> Coders used their own spellings and abbreviations. C2 sometimes added a control variable or left out the last driver. The paper did not precode drivers, so no agreement figure exists for them.</li>
 <li><strong>LEAD rows sit in the same files as C1 and C2.</strong> Exclude them before computing C1–C2 agreement.</li>
-<li><strong>Table 3 has a small internal inconsistency.</strong> Revenue premium in 2005–14 is .5%, which is more than its own &quot;Brand related&quot; heading (.3%). The synthetic data follow the heading, so revenue premium comes out at .3%.</li>
+<li><strong>A reported matrix is not always in the correlations file.</strong> <code>reports_corr_matrix</code> is 1 for 176 articles with two or more measures, but only 101 of them have rows in <code>reported_correlations.csv</code>. For the other 75, assume that the matrix shows a composite or only one of the measures. Use the flag for the 40% figure (Section 3) and the file for Appendix D.</li>
+<li><strong>Table 3 has small internal inconsistencies.</strong> Revenue premium in 2005–14 is .5%, which is more than its own &quot;Brand related&quot; heading (.3%). The synthetic data follow the heading, so revenue premium comes out at .3%. Two cells of the Total column also disagree with the three period columns: Satisfaction is printed as 10.8%, but the periods imply 10.5%; Product related is printed as 9.0%, but the periods imply 9.2%. The files follow the periods.</li>
 </ul>
 <h2 id="5-how-the-synthetic-data-were-calibrated">5. How the synthetic data were calibrated</h2>
 <ul>
@@ -290,8 +285,7 @@
 <li>Exact or to rounding:
 <ul>
 <li>journal × period counts (Appendix A, exact);</li>
-<li>every percentage in Table 2, Table 3 and Appendix B, for each period, for all journals and for the top three. The largest deviation is 0.1 point, caused by rounding or by small inconsistencies in the published cells; the exception is revenue premium, as noted in Section 4;</li>
-<li>the implied denominators (conceptual approach and data source 2005–14: 664; market context and time frame as described in Section 4);</li>
+<li>every percentage in Table 2, Table 3 and Appendix B, for each period, for all journals and for the top three. The largest deviation is 0.1 point, caused by rounding or by small inconsistencies in the published cells; the exceptions are revenue premium and two cells of the Total column in Table 3, as noted in Section 4;</li>
 <li>Appendix D panel A: the number of articles (35 / 62 / 8) and correlations (93 / 131 / 12), the means (.25 / .46 / .29) and the extreme values (.98, .99, .88; −.50, −.51; .01, .05; −.01).</li>
 <li>Appendix D panel B: the eight cells with at least 5 correlations and their means (.11, .13, .27, −.04, .33, .34, .07, .11). Every other aspect pair has fewer than 5 correlations.</li>
 </ul>
@@ -317,8 +311,8 @@
 <li>Journals tilt as expected:
 <ul>
 <li><em>JPIM</em> towards product measures;</li>
-<li><em>IMM</em> and <em>JPSSM</em> towards B2B;</li>
-<li><em>JR</em>, <em>JA</em> and <em>JAR</em> towards B2C;</li>
+<li><em>IMM</em> towards B2B;</li>
+<li><em>JR</em> towards B2C;</li>
 <li><em>JIBS</em> towards export ventures.</li>
 </ul>
 </li>
@@ -332,7 +326,10 @@
 <li>Who deviated from the consensus, and the kinds of measure-list disagreement, are assumed.</li>
 <li>The driver texts are invented.</li>
 <li>Whether each measure is objective or subjective is assumed.</li>
-<li>The causes of <code>ND</code> codes are our reading of the denominators the paper's percentages imply.</li>
+<li>The two approach codes were drawn to match Table 2, not derived from the measure lists. In 54 of the 322 articles whose only measure is a specific one (e.g. market share), <code>method_approach</code> is <code>LAT</code>, where Appendix C (p. 18) would give <code>SEP</code>. Use the codes as given.</li>
+<li>The paper's form also has boxes for the six aspects of performance (part 3, p. 7). The files leave them out; aspects follow from the measure codes (Section 3).</li>
+<li>Financial-market measures go mostly, not always, with secondary data: 32 of the 150 articles that use one (e.g. abnormal returns, Tobin's q, beta) are coded <code>PRIMARY</code>, although real studies take such measures from archival data.</li>
+<li>The <code>ND</code> codes: how many there are and which articles carry them. We chose bases that fit the printed percentages (664 for conceptual approach and data source in 2005–14, smaller ones for market context and time frame); the paper gives only the column sizes.</li>
 <li>Not included: the 25-article training set, the 20-article pre-test, and the five Baumgartner–Pieters journals the judges dropped.</li>
 </ul>
 </li>
@@ -356,7 +353,7 @@
 <ul>
 <li>Compute intercoder agreement for each field and compare it with the paper's 89–100%. Check the lead investigator's 30 articles.</li>
 <li>Reproduce Table 2, Table 3 and Appendix B.</li>
-<li>Compute the Appendix B shares with <code>ND</code> included in the denominators and with it excluded. Which version gives the published numbers, and what does that tell you about how the table was built?</li>
+<li>Compute the Appendix B shares with <code>ND</code> included in the denominators and with it excluded. Which version gives the published numbers? The <code>ND</code> codes are ours, so test the idea on the paper itself: which whole numbers of articles can produce the printed 1981–94 shares for the top three journals?</li>
 </ul>
 </li>
 <li><strong>Estimate the main comparisons.</strong> The paper's results are descriptive.
@@ -368,22 +365,22 @@
 <li><strong>Push further.</strong>
 <ul>
 <li>Is disagreement between concept and operationalisation more common among articles that give a rationale (the &quot;one-fifth&quot; claim on pp. 7–8)?</li>
-<li>Use Appendix D to discuss common-method variance: why might subjective–subjective correlations (.46) be higher than objective–objective ones (.25)?</li>
-<li>Code the open-ended drivers into marketing <em>resources</em> and <em>actions</em>, and compute Cohen's κ between C1's and C2's driver texts after cleaning.</li>
+<li>Use Appendix D to discuss common-method variance: why might subjective–subjective correlations (.46) be higher than objective–objective ones (.25)? Then compare the two kinds within the same pair of aspects. In these files the gap disappears there: the weak financial-market pairs are all objective, and the strong pairs with company measures are mostly subjective. That mix is our assumption; the paper does not report it.</li>
+<li>Code the open-ended drivers into marketing <em>resources</em> and <em>actions</em>, once from C1's text and once from C2's. Give each article one code per coder (resources only, actions only, or both) and compute Cohen's κ. The two texts differ only in spelling, added controls and omitted drivers: what does a high κ show here, and what does it not show?</li>
 </ul>
 </li>
 <li><strong>Boxes and arrows.</strong>
 <ul>
 <li>Redraw Figure 1, the chain from marketing to performance outcomes.</li>
-<li>Place every <code>indicator_code</code> from <code>indicator_protocol.csv</code> in its box.</li>
-<li>Label each arrow between boxes with the mean Appendix D correlation you computed, or &quot;fewer than 5 correlations&quot;.</li>
+<li>Place every <code>indicator_code</code> that belongs to one of the six aspects in its box (see <code>aspect</code> in <code>indicator_protocol.csv</code>). Where, if anywhere, would you put the four company codes and the miscellaneous code?</li>
+<li>Label each arrow between two of the six performance boxes with the mean Appendix D correlation you computed, or &quot;fewer than 5 correlations&quot;. The files hold no correlations with marketing variables, so leave the other arrows blank. Which links of the chain does the evidence cover?</li>
 </ul>
 </li>
 </ol>
 <h2 id="7-reproduce-the-files">7. Reproduce the files</h2>
 <pre><code class="language-bash">python generate.py
 </code></pre>
-<p>Seeded and deterministic; requires <code>numpy</code> and <code>pandas</code> (see the repository root).</p>
+<p>Seeded and deterministic; requires <code>numpy</code>, <code>pandas</code> and a copy of the whole repository, because it imports <code>common/msdata.py</code>. It overwrites <code>data/</code> and <code>DATA_DICTIONARY.md</code>.</p>
 <h2 id="data-dictionary">Data dictionary</h2>
 <p class="note">Every variable in every file, with summary statistics. Also available as <a href="data/codebook.csv" download>data/codebook.csv</a>.</p>
 <details class="dict-file"><summary><code>screening_log.csv</code></summary><div class="inner">
@@ -424,7 +421,7 @@
 </tr>
 <tr>
 <td><code>journal</code></td>
-<td>Journal as typed by the screener (mostly the full title; some abbreviations, capitalisation variants and trailing spaces)</td>
+<td>Journal as typed by the screener (mostly the full title; five abbreviations and one name in capitals)</td>
 <td>15 journals</td>
 <td>text</td>
 <td>0</td>
@@ -436,7 +433,7 @@
 <td>year</td>
 <td>integer</td>
 <td>0</td>
-<td>mean 2,003.6, sd 9.051, range [1,979, 2,015]</td>
+<td>1979 to 2015</td>
 </tr>
 <tr>
 <td><code>issue</code></td>
@@ -1019,7 +1016,7 @@
 </tr>
 </tbody>
 </table></div>
-</div></details><nav class="pager">
+</div></details><nav class="pager" aria-label="Previous and next paper">
 <a href="../c_gielens_steenkamp_2026/index.html"><span class="label">← Previous</span>Gielens &amp; Steenkamp (2026)</a>
 <a href="../e_chandy_johar_moorman_roberts_2021/index.html" style="text-align:right"><span class="label">Next →</span>Chandy, Johar, Moorman &amp; Roberts (2021)</a>
 </nav>
