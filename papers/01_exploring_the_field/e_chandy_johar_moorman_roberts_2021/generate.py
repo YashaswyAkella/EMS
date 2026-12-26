@@ -3,22 +3,24 @@ Synthetic raw data for:
     Chandy, R. K., Johar, G. V., Moorman, C., & Roberts, J. H. (2021), "Better Marketing for a Better
     World" (editorial), Journal of Marketing, 85(3), 1-9.
 
-What the editorial analyses (paraphrased; page numbers refer to the accepted manuscript in the
-LBS Research Online repository, which is paginated differently from the journal):
+What the editorial analyses (paraphrased; the article's web page has no page numbers, so we point
+to its headings, notes, Figure 1 and web appendices):
     - a February 2021 survey of the journal's Associate Editors and Advisory Board members:
-      44 respondents, three 7-point questions (p. 2); the export also holds two partial
-      records and one preview run                                  -> data/jm_board_survey.csv
-    - a text analysis comparing the words in the 239 manuscripts submitted to the special issue
-      (count: p. 3) with a random sample of 184 UN reports on the Sustainable Development Goals
-      and with a marketing-management textbook; word2vec vectors for the 250 most frequent words,
-      a two-factor principal components solution and k-means clustering (pp. 11-12, footnote 5).
+      44 respondents, three 7-point questions (opening section); the export also holds two
+      partial records and one preview run                          -> data/jm_board_survey.csv
+    - a text analysis comparing the words in the manuscripts submitted to the special issue with
+      a random sample of 184 UN reports on the Sustainable Development Goals and with a
+      marketing-management textbook ("How can BMBW Topics Be Studied?", first assumption, notes
+      2 and 3); word2vec vectors for the 250 most frequent words, a two-factor principal
+      components solution and k-means clustering (Web Appendix 2). The special issue received 239
+      submissions (opening section); how many of them were analysed is not stated, we use all.
       The register below has 240 submission rows: one withdrawn earlier version of a
       resubmitted manuscript is still listed.
                                                                    -> data/documents.csv,
                                                                       data/document_term_counts.csv,
                                                                       data/term_vectors.csv,
                                                                       data/term_coding.csv
-    - Table 1: a 2x2 framework (good for the marketer x good for society). The editorial does not
+    - Figure 1: a 2x2 framework (good for the firm x good for the world). The editorial does not
       code any documents with it; data/submission_coding.csv is an operationalisation extension.
 Answer key (not part of any real delivery): data/answer_key_documents.csv.
 
@@ -53,17 +55,17 @@ PAPER_DIR, DATA_DIR = ms.paths(__file__)
 # --------------------------------------------------------------------------- #
 # 1. Design constants
 # --------------------------------------------------------------------------- #
-N_SUBMISSIONS = 239      # p. 3: record number of submissions to the special issue
-N_UN = 184               # p. 11: random sample of UN reports on the SDGs
+N_SUBMISSIONS = 239      # opening section: record number of submissions to the special issue
+N_UN = 184               # text analysis: random sample of UN reports on the SDGs
 N_CHAPTERS = 22          # assumed: the textbook is delivered chapter by chapter
-EMB_DIM = 100            # footnote 5: 100 latent dimensions
-# Survey (p. 2): 44 respondents; Q1 mean 6.34 with more than 60% at 7; over 80% at 4 or below on
-# Q2 and Q3. Exact answer distributions below are assumed but reproduce those statistics.
+EMB_DIM = 100            # Web Appendix 2: 100 latent dimensions
+# Survey (opening section): 44 respondents; Q1 mean 6.34 with more than 60% at 7; over 80% at 4 or
+# below on Q2 and Q3. Exact answer distributions below are assumed but reproduce those statistics.
 Q1_COUNTS = {7: 27, 6: 9, 5: 5, 4: 2, 3: 1}
 Q2_COUNTS = {1: 2, 2: 9, 3: 15, 4: 11, 5: 5, 6: 2}
 Q3_COUNTS = {1: 1, 2: 7, 3: 16, 4: 12, 5: 6, 6: 2}
 
-# Text DGP (assumed, calibrated so that the pipeline in README Section 3 gives footnote 5's numbers)
+# Text DGP (assumed, calibrated so that the pipeline in README Section 3 gives Web Appendix 2's numbers)
 CAL = {
     "L": 0.54,               # discourse tilt: submissions at -L, UN reports at +L
     "dtilt_scale": 0.6,      # how much a submission's topic moves its discourse tilt (SUB_TOPICS, 2nd value)
@@ -76,19 +78,20 @@ CAL = {
     "boost": 0.28,           # corpus-specific vocabulary boosts (multiplies BOOSTS)
     "emb_a": 2.0, "emb_b": 2.0, "emb_noise": 0.35,  # stand-in embedding: signal on 2 axes + noise
 }
-BOUNDARY = {"bmbw": 2, "un": 2}   # documents written in the other corpus's register (footnote 5: four misfits)
+BOUNDARY = {"bmbw": 2, "un": 2}   # documents written in the other corpus's register (Web Appendix 2: four misfits)
 
 # Vocabulary: lemma;surface forms (first = main form);class;a;b;base frequency
 #   a = position on the marketing (-1) to development (+1) axis; b = people/health (-1) to
 #   environment/economy (+1) axis. Classes follow the editorial's three-way comparison
-#   (stakeholders, activities, outcomes) plus topic, method, concept and general words.
+#   (stakeholders, activities, outcomes; words sorted in Web Appendix 2 have its class) plus
+#   topic, method, concept and general words.
 VOCAB = """
 consumer;consumer/consumers;stakeholder;-0.95;-0.2;9
 customer;customer/customers;stakeholder;-0.95;0.1;8
 firm;firm/firms;stakeholder;-0.9;0.2;7
 business;business/businesses;stakeholder;-0.75;0.3;6
 company;company/companies;stakeholder;-0.8;0.2;5
-brand;brand/brands;stakeholder;-0.95;0.1;5
+brand;brand/brands;activity;-0.95;0.1;5
 retailer;retailer/retailers;stakeholder;-0.9;0.2;3
 manager;manager/managers;stakeholder;-0.85;0.1;3
 marketer;marketer/marketers;stakeholder;-0.95;0.0;3
@@ -124,14 +127,14 @@ decision;decision/decisions;activity;-0.9;0.0;6
 control;control;activity;-0.85;0.0;5
 price;price/prices;activity;-0.85;0.3;6
 pricing;pricing;activity;-0.95;0.3;2
-purchase;purchase/purchases;activity;-0.9;0.1;4
-choice;choice/choices;activity;-0.9;-0.1;4
+purchase;purchase/purchases;outcome;-0.9;0.1;4
+choice;choice/choices;outcome;-0.9;-0.1;4
 advertising;advertising;activity;-0.95;0.0;3
 promotion;promotion/promotions;activity;-0.8;0.0;2
 product;product/products;activity;-0.9;0.2;7
 sell;selling/sell;activity;-0.8;0.2;2
 buy;buying/buy;activity;-0.8;0.1;2
-consumption;consumption;activity;-0.4;0.3;4
+consumption;consumption;outcome;-0.4;0.3;4
 spending;spending;activity;-0.6;0.2;2
 offer;offer/offers;activity;-0.7;0.1;2
 design;design;activity;-0.5;0.2;2
@@ -172,7 +175,7 @@ indicator;indicators/indicator;activity;0.9;0.2;4
 programme;program/programme;activity;0.7;0.0;4
 initiative;initiative/initiatives;activity;0.7;0.1;3
 investment;investment/investments;activity;0.4;0.5;4
-finance;financing/finance;activity;0.6;0.5;3
+finance;financing/finance;outcome;0.6;0.5;3
 regulation;regulation/regulations;activity;0.3;0.2;2
 advocacy;advocacy;activity;0.9;-0.1;1.5
 effect;effect/effects;outcome;-0.9;0.0;9
@@ -196,7 +199,7 @@ behavior;behavior/behaviour;outcome;-0.6;-0.3;5
 engagement;engagement;outcome;0.7;-0.1;5
 education;education;outcome;0.85;-0.3;5
 growth;growth;outcome;0.75;0.5;5
-access;access;outcome;0.8;0.1;5
+access;access;activity;0.8;0.1;5
 inclusion;inclusion;outcome;0.9;-0.2;3
 resilience;resilience;outcome;0.95;0.5;3
 empowerment;empowerment;outcome;0.95;-0.5;2
@@ -348,9 +351,9 @@ BOOSTS = {
     "un": {"method": -2.0, "concept": -1.5, "boilerplate": 1.0},
     "textbook": {"method": -1.0, "concept": 1.5, "boilerplate": -1.5},
 }
-SUB_TOPICS = {  # primary topic -> (topic tilt, discourse tilt); first four topics named on AM p. 16, rest assumed
+SUB_TOPICS = {  # primary topic -> (topic tilt, discourse tilt); first four topics as in "An Invitation", rest assumed
     "Sustainability and climate": (1.0, 0.1), "Health and well-being": (-1.0, 0.0),
-    "Poverty and development": (-0.1, 0.35), "Prosocial behavior and giving": (-0.6, -0.1),
+    "Economic and social empowerment": (-0.1, 0.35), "Prosocial behavior and giving": (-0.6, -0.1),
     "Consumer protection and privacy": (-0.3, -0.1), "Discrimination and inclusion": (-0.5, 0.15),
     "Education and financial literacy": (-0.3, 0.1), "Other": (0.0, 0.0),
 }
@@ -368,7 +371,7 @@ def parse_vocab() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-COMMENT_CODES = {  # comment echoes one of the editorial's "assumptions" (AM pp. 11-15); shares assumed
+COMMENT_CODES = {  # one code per assumption under "How can BMBW Topics Be Studied?"; shares assumed
     "comment_mapping": 0.25, "comment_value_laden": 0.20, "comment_rigor": 0.30,
     "comment_difficult_junior": 0.35, "comment_niche_journals": 0.45,
 }
@@ -448,7 +451,7 @@ def build(r: np.random.Generator, cal: dict | None = None) -> dict[str, pd.DataF
     # about consumer markets written in plain business language (no corpus-specific register)
     register = corpus.copy()
     bnd = np.zeros(D, dtype=int)
-    bi = r.choice(np.flatnonzero(topic == "Poverty and development"), BOUNDARY["bmbw"], replace=False)
+    bi = r.choice(np.flatnonzero(topic == "Economic and social empowerment"), BOUNDARY["bmbw"], replace=False)
     ui = nb + r.choice(np.flatnonzero(np.isin(sdg, [12, 8, 3])), BOUNDARY["un"], replace=False)
     lam[bi] = P["L"] * P["bnd_pos"] + r.normal(0, 0.05, len(bi))
     lam[ui] = -P["L"] * P["bnd_pos"] + r.normal(0, 0.05, len(ui))
@@ -518,6 +521,8 @@ def build(r: np.random.Generator, cal: dict | None = None) -> dict[str, pd.DataF
         "value": form_vec.ravel(),
     }).sort_values(["term", "dim"]).reset_index(drop=True)
     coding = pd.DataFrame({"term": terms, "word_class": cls[lemma_of]}).sort_values("term").reset_index(drop=True)
+    # "branding" is drawn as a textbook concept above, but the article counts it among the activities
+    coding.loc[coding["term"] == "branding", "word_class"] = "activity"
 
     # ---- document metadata ------------------------------------------------------------------------
     n_clean = (n_tok / r.uniform(0.40, 0.50, D)).astype(int)  # the 390 retained forms cover 40-50% of tokens
@@ -530,7 +535,7 @@ def build(r: np.random.Generator, cal: dict | None = None) -> dict[str, pd.DataF
         "primary_method": np.r_[method, np.full(nu + nt, None)],
         "context_region": np.r_[region, np.full(nu + nt, None)],
         "sdg_goal": pd.array(np.r_[np.full(nb, -1), np.where(sdg == 18, -1, sdg), np.full(nt, -1)], dtype="Int64"),
-        "publication_year": pd.array(np.r_[np.full(nb, -1), r.integers(2016, 2021, nu), np.full(nt, 2012)], dtype="Int64"),
+        "publication_year": pd.array(np.r_[np.full(nb, -1), r.integers(2016, 2021, nu), np.full(nt, 2011)], dtype="Int64"),
         "chapter_number": pd.array(np.r_[np.full(nb + nu, -1), ch], dtype="Int64"),
         "pages": pd.array(pages, dtype="Int64"),
         "n_tokens_clean": n_clean,
@@ -539,7 +544,7 @@ def build(r: np.random.Generator, cal: dict | None = None) -> dict[str, pd.DataF
         docs.loc[docs[c_] == -1, c_] = pd.NA
     docs["sdg_scope"] = np.r_[np.full(nb, None), np.where(sdg == 18, "several goals", "single goal"), np.full(nt, None)]
 
-    # ---- Table 1 coding of submissions (operationalisation extension) ---------------------------
+    # ---- Figure 1 coding of submissions (operationalisation extension) --------------------------
     cell_p = {"Win-Win": 0.50, "Lose-Win": 0.22, "Win-Lose": 0.18, "Lose-Lose": 0.10}
     true_cell = r.choice(list(cell_p), nb, p=list(cell_p.values())).astype(object)
     true_cell[dup_w] = None  # the withdrawn version is not coded
@@ -554,13 +559,13 @@ def build(r: np.random.Generator, cal: dict | None = None) -> dict[str, pd.DataF
             for tv in (firm_true[i], soc_true[i]):
                 u = r.random()
                 out.append(("good" if tv else "bad") if u < 0.90 else (("bad" if tv else "good") if u < 0.96 else "unclear"))
-            crow.append({"doc_id": doc_ids[i], "coder": coder, "marketer_outcome": out[0], "society_outcome": out[1]})
+            crow.append({"doc_id": doc_ids[i], "coder": coder, "firm_outcome": out[0], "world_outcome": out[1]})
     sub_coding = pd.DataFrame(crow).sort_values(["doc_id", "coder"]).reset_index(drop=True)
 
     key = pd.DataFrame({
         "doc_id": doc_ids, "discourse_tilt": lam, "topic_tilt": mu, "boundary_document": bnd,
         "resubmitted_as": np.where(np.arange(D) == dup_w, doc_ids[dup_v], None),
-        "true_table1_cell": np.r_[true_cell, np.full(nu + nt, None)],
+        "true_figure1_cell": np.r_[true_cell, np.full(nu + nt, None)],
     })
     return {
         "jm_board_survey.csv": survey(r),
@@ -644,7 +649,7 @@ CODEBOOK = {
     },
     "term_coding.csv": {
         "description": "One row per term: the analyst's coding of words into the classes used to compare corpora.",
-        "mimics": "Research assistant's coding sheet (Web Appendix 2 style comparison of stakeholders, activities, outcomes)",
+        "mimics": "Research assistant's coding sheet (assumed: Web Appendix 2 prints only the top five words per class and source)",
         "unit": "term",
         "key": ["term"],
         "columns": {
@@ -654,15 +659,15 @@ CODEBOOK = {
     },
     "submission_coding.csv": {
         "description": "OPERATIONALISATION EXTENSION (not in the editorial): two coders place each submission in "
-                       "the editorial's Table 1 (good for the marketer x good for society).",
+                       "the editorial's Figure 1 (good for the firm x good for the world).",
         "mimics": "Double-coded content-analysis sheet",
         "unit": "submission-coder",
         "key": ["doc_id", "coder"],
         "columns": {
             "doc_id": "Submission identifier (links documents.csv)",
             "coder": {"desc": "Coder", "values": "A / B"},
-            "marketer_outcome": {"desc": "Long-run outcome of the studied marketing action for the marketer", "values": "good / bad / unclear"},
-            "society_outcome": {"desc": "Long-run outcome of the studied marketing action for society", "values": "good / bad / unclear"},
+            "firm_outcome": {"desc": "Long-run outcome of the studied marketing action for the firm", "values": "good / bad / unclear"},
+            "world_outcome": {"desc": "Long-run outcome of the studied marketing action for the world", "values": "good / bad / unclear"},
         },
     },
     "answer_key_documents.csv": {
@@ -676,7 +681,7 @@ CODEBOOK = {
             "topic_tilt": "Latent position from people/health (negative) to environment/economy (positive) topics",
             "boundary_document": {"desc": "Written in the other corpus's register on purpose", "values": "0/1"},
             "resubmitted_as": "For the withdrawn earlier version: the manuscript it was resubmitted as",
-            "true_table1_cell": {"desc": "True Table 1 cell (submissions only)", "values": "Win-Win / Win-Lose / Lose-Win / Lose-Lose"},
+            "true_figure1_cell": {"desc": "True Figure 1 cell (submissions only; the firm's side comes first)", "values": "Win-Win / Win-Lose / Lose-Win / Lose-Lose"},
         },
     },
 }
@@ -686,7 +691,11 @@ def main() -> None:
     r = ms.rng(SEED)
     for name, df in build(r).items():
         ms.save_csv(df, DATA_DIR, name, decimals=4)
-    ms.write_documentation(PAPER_DIR, DATA_DIR, CODEBOOK, TITLE)
+    ms.write_documentation(
+        PAPER_DIR, DATA_DIR, CODEBOOK, TITLE,
+        purpose="mimic the *structure* of the raw data"
+                " behind the editorial's two small analyses (a board survey and a text analysis)",
+    )
 
 
 if __name__ == "__main__":
