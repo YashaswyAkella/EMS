@@ -64,7 +64,7 @@ Release date of each sector's scores in each ACSI year.
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
 | `sector` | ACSI-style economic sector |  | identifier/code | 0 | 6 distinct (Finance & Insurance … Transportation, Communications & Utilities) |
-| `acsi_year` | Year label of the scores (column yYYYY in acsi_scores_wide.csv) |  | integer | 0 | mean 2,000, sd 3.766, range [1,994, 2,006] |
+| `acsi_year` | Year label of the scores (column yYYYY in acsi_scores_wide.csv) |  | integer | 0 | 1994 to 2006 |
 | `release_date` | Date the sector's scores were published |  | date | 0 | 1994-11-18 to 2006-11-19 |
 
 ### `crsp_daily.csv`
@@ -78,7 +78,7 @@ Daily holding-period returns for the securities of ACSI firms, extracted only ar
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `permno` | Synthetic CRSP-style permanent security number |  | identifier/code | 0 | 173 distinct (90,001 … 90,180) |
+| `permno` | Synthetic CRSP-style permanent security number |  | identifier/code | 0 | 173 distinct (90001 … 90180) |
 | `date` | Trading date (weekdays; holidays are not removed) |  | date | 0 | 1993-10-01 to 2006-12-29 |
 | `ret` | Holding-period return including dividends; missing on a few days | decimal (0.01 = 1%) | float | 0.0% | mean 0.000639, sd 0.024, range [-0.561, 0.612] |
 
@@ -93,14 +93,14 @@ Name/exchange history of each security; one row per period with constant attribu
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `permno` | Synthetic CRSP-style permanent security number |  | identifier/code | 0 | 173 distinct (90,001 … 90,180) |
-| `namedt` | First date the row is valid |  | identifier/code | 0 | 27 distinct (1993-01-04 … 2002-09-26) |
+| `permno` | Synthetic CRSP-style permanent security number |  | identifier/code | 0 | 173 distinct (90001 … 90180) |
+| `namedt` | First date the row is valid |  | date | 0 | 1993-01-04 to 2002-09-26 |
 | `nameenddt` | Last date the row is valid |  | date | 0 | 1995-04-20 to 2007-06-29 |
 | `comnam` | Company name on CRSP |  | text | 0 | 170 distinct; most common: FIRM 0105 INDUSTRIES INC (2), FIRM 0132 CORP (2), FIRM 0151 INDUSTRIES INC (2) |
 | `shrcls` | Share class (A/B) for firms with two listed classes; blank otherwise |  | text | 96.8% | 2 distinct; most common: A (3), B (3) |
-| `exchcd` | Exchange code | 1 = NYSE, 2 = AMEX, 3 = NASDAQ | integer | 0 | mean 1.654, sd 0.853, range [1, 3] |
-| `shrcd` | Share code | 10/11 = ordinary common shares, 31 = ADR | integer | 0 | mean 11, sd 2.137, range [10, 31] |
-| `siccd` | SIC code according to CRSP (can differ from Compustat's) |  | integer | 0 | mean 4,413.3, sd 1,585.9, range [100, 9,997] |
+| `exchcd` | Exchange code | 1 = NYSE, 2 = AMEX, 3 = NASDAQ | identifier/code | 0 | 3 distinct (1 … 3) |
+| `shrcd` | Share code | 10/11 = ordinary common shares, 31 = ADR | identifier/code | 0 | 3 distinct (10 … 31) |
+| `siccd` | SIC code according to CRSP (can differ from Compustat's) |  | identifier/code | 0 | 55 distinct (100 … 9997) |
 
 ### `ccm_link.csv`
 
@@ -113,11 +113,11 @@ Links between Compustat gvkeys and CRSP permnos with validity dates.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 170 distinct (900,001 … 900,170) |
-| `lpermno` | Linked CRSP permno (blank for 'NR' rows) |  | integer | 7.5% | mean 90,090.9, sd 52.056, range [90,001, 90,180] |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 170 distinct (900001 … 900170) |
+| `lpermno` | Linked CRSP permno (blank for 'NR' rows) |  | identifier/code | 7.5% | 173 distinct (90001 … 90180) |
 | `linktype` | Link type | LC/LU = usable links, NR = no CRSP security in that period | text | 0 | 3 distinct; most common: LC (106), LU (67), NR (14) |
-| `linkprim` | Primary-link flag | P = primary, C = primary (Compustat), J = secondary class | identifier/code | 0 | 3 distinct (C … P) |
-| `linkdt` | First date of the link |  | identifier/code | 0 | 16 distinct (1990-01-01 … 2002-09-26) |
+| `linkprim` | Primary-link flag | P = primary (identified by Compustat), C = primary (assigned by CRSP), J = joiner or secondary share class | identifier/code | 0 | 3 distinct (C … P) |
+| `linkdt` | First date of the link |  | date | 0 | 1990-01-01 to 2002-09-26 |
 | `linkenddt` | Last date of the link (blank = still active at the end of the data) |  | date | 39.0% | 1995-04-20 to 2006-06-30 |
 
 ### `compustat_company.csv`
@@ -131,9 +131,9 @@ Header information for every Compustat firm in the extract (ACSI firms and other
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 1,076 distinct (900,001 … 901,126) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 1,076 distinct (900001 … 901126) |
 | `conm` | Company name (Compustat spelling, upper case) |  | text | 0 | 1076 distinct; most common: FIRM 0059 GROUP INC (1), FIRM 2554 CORP (1), FIRM 2540 INDUSTRIES INC (1) |
-| `sic` | Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100) |  | identifier/code | 0 | 55 distinct (100 … 9,997) |
+| `sic` | Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100) |  | identifier/code | 0 | 55 distinct (100 … 9997) |
 | `fic` | Country of incorporation (ISO-3) |  | text | 0 | 3 distinct; most common: USA (1074), DEU (1), JPN (1) |
 
 ### `compustat_quarterly.csv`
@@ -147,9 +147,9 @@ Fiscal-quarter accounting items for ACSI firms and all other firms in their SIC4
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 1,076 distinct (900,001 … 901,126) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 1,076 distinct (900001 … 901126) |
 | `datadate` | Fiscal quarter-end date |  | date | 0 | 1993-01-31 to 2006-12-31 |
-| `fyearq` | Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year) |  | integer | 0 | mean 1,999.6, sd 3.957, range [1,992, 2,007] |
+| `fyearq` | Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year) |  | integer | 0 | 1992 to 2007 |
 | `fqtr` | Fiscal quarter | 1-4 | integer | 0 | mean 2.5, sd 1.118, range [1, 4] |
 | `fyr` | Fiscal year-end month | 1-12 | integer | 0 | mean 9.497, sd 3.97, range [1, 12] |
 | `datacqtr` | Calendar quarter the fiscal quarter is assigned to (synthetic rule: the quarter holding most of its months) |  | text | 0 | 57 distinct; most common: 2003Q2 (824), 2003Q4 (823), 2003Q3 (823) |
