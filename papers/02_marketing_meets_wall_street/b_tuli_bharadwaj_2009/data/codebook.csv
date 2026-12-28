@@ -18,32 +18,32 @@ acsi_scores_wide.csv,y2005,"Published score for 2005 (released in the sector qua
 acsi_scores_wide.csv,y2006,"Published score for 2006 (released in the sector quarter, see acsi_release_schedule.csv); 'NM' = listed but not measured; blank = not covered","integer 0-100 stored as text, or NM",text,223,143,,,,,"28 distinct; most common: 77 (8), 75 (8), 83 (6)"
 acsi_scores_wide.csv,prev_year_pct_change,Published % change 2005 to 2006 (derived column on the web table),percent,float,223,150,-0.09589041095890416,3.048516868730523,-6.2,8.4,"mean -0.096, sd 3.049, range [-6.2, 8.4]"
 acsi_release_schedule.csv,sector,ACSI-style economic sector,,identifier/code,78,0,,,,,"6 distinct (Finance & Insurance … Transportation, Communications & Utilities)"
-acsi_release_schedule.csv,acsi_year,Year label of the scores (column yYYYY in acsi_scores_wide.csv),,integer,78,0,2000.0,3.765875486765087,1994.0,2006.0,"mean 2,000, sd 3.766, range [1,994, 2,006]"
+acsi_release_schedule.csv,acsi_year,Year label of the scores (column yYYYY in acsi_scores_wide.csv),,integer,78,0,2000.0,3.765875486765087,1994.0,2006.0,1994 to 2006
 acsi_release_schedule.csv,release_date,Date the sector's scores were published,,date,78,0,,,,,1994-11-18 to 2006-11-19
-crsp_daily.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,358232,0,,,,,"173 distinct (90,001 … 90,180)"
+crsp_daily.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,358232,0,,,,,173 distinct (90001 … 90180)
 crsp_daily.csv,date,Trading date (weekdays; holidays are not removed),,date,358232,0,,,,,1993-10-01 to 2006-12-29
 crsp_daily.csv,ret,Holding-period return including dividends; missing on a few days,decimal (0.01 = 1%),float,358232,131,0.0006392387343235568,0.02353157321469567,-0.56085,0.61155,"mean 0.000639, sd 0.024, range [-0.561, 0.612]"
-crsp_stocknames.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,185,0,,,,,"173 distinct (90,001 … 90,180)"
-crsp_stocknames.csv,namedt,First date the row is valid,,identifier/code,185,0,,,,,27 distinct (1993-01-04 … 2002-09-26)
+crsp_stocknames.csv,permno,Synthetic CRSP-style permanent security number,,identifier/code,185,0,,,,,173 distinct (90001 … 90180)
+crsp_stocknames.csv,namedt,First date the row is valid,,date,185,0,,,,,1993-01-04 to 2002-09-26
 crsp_stocknames.csv,nameenddt,Last date the row is valid,,date,185,0,,,,,1995-04-20 to 2007-06-29
 crsp_stocknames.csv,comnam,Company name on CRSP,,text,185,0,,,,,"170 distinct; most common: FIRM 0105 INDUSTRIES INC (2), FIRM 0132 CORP (2), FIRM 0151 INDUSTRIES INC (2)"
 crsp_stocknames.csv,shrcls,Share class (A/B) for firms with two listed classes; blank otherwise,,text,185,179,,,,,"2 distinct; most common: A (3), B (3)"
-crsp_stocknames.csv,exchcd,Exchange code,"1 = NYSE, 2 = AMEX, 3 = NASDAQ",integer,185,0,1.654054054054054,0.8529343833377044,1.0,3.0,"mean 1.654, sd 0.853, range [1, 3]"
-crsp_stocknames.csv,shrcd,Share code,"10/11 = ordinary common shares, 31 = ADR",integer,185,0,11.0,2.1366369348357592,10.0,31.0,"mean 11, sd 2.137, range [10, 31]"
-crsp_stocknames.csv,siccd,SIC code according to CRSP (can differ from Compustat's),,integer,185,0,4413.3297297297295,1585.874109001238,100.0,9997.0,"mean 4,413.3, sd 1,585.9, range [100, 9,997]"
-ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,187,0,,,,,"170 distinct (900,001 … 900,170)"
-ccm_link.csv,lpermno,Linked CRSP permno (blank for 'NR' rows),,integer,187,14,90090.92485549134,52.055986359130856,90001.0,90180.0,"mean 90,090.9, sd 52.056, range [90,001, 90,180]"
+crsp_stocknames.csv,exchcd,Exchange code,"1 = NYSE, 2 = AMEX, 3 = NASDAQ",identifier/code,185,0,,,,,3 distinct (1 … 3)
+crsp_stocknames.csv,shrcd,Share code,"10/11 = ordinary common shares, 31 = ADR",identifier/code,185,0,,,,,3 distinct (10 … 31)
+crsp_stocknames.csv,siccd,SIC code according to CRSP (can differ from Compustat's),,identifier/code,185,0,,,,,55 distinct (100 … 9997)
+ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,187,0,,,,,170 distinct (900001 … 900170)
+ccm_link.csv,lpermno,Linked CRSP permno (blank for 'NR' rows),,identifier/code,187,14,,,,,173 distinct (90001 … 90180)
 ccm_link.csv,linktype,Link type,"LC/LU = usable links, NR = no CRSP security in that period",text,187,0,,,,,"3 distinct; most common: LC (106), LU (67), NR (14)"
-ccm_link.csv,linkprim,Primary-link flag,"P = primary, C = primary (Compustat), J = secondary class",identifier/code,187,0,,,,,3 distinct (C … P)
-ccm_link.csv,linkdt,First date of the link,,identifier/code,187,0,,,,,16 distinct (1990-01-01 … 2002-09-26)
+ccm_link.csv,linkprim,Primary-link flag,"P = primary (identified by Compustat), C = primary (assigned by CRSP), J = joiner or secondary share class",identifier/code,187,0,,,,,3 distinct (C … P)
+ccm_link.csv,linkdt,First date of the link,,date,187,0,,,,,1990-01-01 to 2002-09-26
 ccm_link.csv,linkenddt,Last date of the link (blank = still active at the end of the data),,date,187,73,,,,,1995-04-20 to 2006-06-30
-compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1076,0,,,,,"1,076 distinct (900,001 … 901,126)"
+compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1076,0,,,,,"1,076 distinct (900001 … 901126)"
 compustat_company.csv,conm,"Company name (Compustat spelling, upper case)",,text,1076,0,,,,,"1076 distinct; most common: FIRM 0059 GROUP INC (1), FIRM 2554 CORP (1), FIRM 2540 INDUSTRIES INC (1)"
-compustat_company.csv,sic,"Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100)",,identifier/code,1076,0,,,,,"55 distinct (100 … 9,997)"
+compustat_company.csv,sic,"Four-digit SIC code stored as a number (leading zeros are lost, e.g. 100 = 0100)",,identifier/code,1076,0,,,,,55 distinct (100 … 9997)
 compustat_company.csv,fic,Country of incorporation (ISO-3),,text,1076,0,,,,,"3 distinct; most common: USA (1074), DEU (1), JPN (1)"
-compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,43242,0,,,,,"1,076 distinct (900,001 … 901,126)"
+compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,43242,0,,,,,"1,076 distinct (900001 … 901126)"
 compustat_quarterly.csv,datadate,Fiscal quarter-end date,,date,43242,0,,,,,1993-01-31 to 2006-12-31
-compustat_quarterly.csv,fyearq,Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year),,integer,43242,0,1999.5688913556264,3.956977277121652,1992.0,2007.0,"mean 1,999.6, sd 3.957, range [1,992, 2,007]"
+compustat_quarterly.csv,fyearq,Fiscal year (Compustat convention: fiscal years ending Jan-May belong to the previous year),,integer,43242,0,1999.5688913556264,3.956977277121652,1992.0,2007.0,1992 to 2007
 compustat_quarterly.csv,fqtr,Fiscal quarter,1-4,integer,43242,0,2.5000925026594514,1.11835713668876,1.0,4.0,"mean 2.5, sd 1.118, range [1, 4]"
 compustat_quarterly.csv,fyr,Fiscal year-end month,1-12,integer,43242,0,9.49701678923269,3.9704107695667754,1.0,12.0,"mean 9.497, sd 3.97, range [1, 12]"
 compustat_quarterly.csv,datacqtr,Calendar quarter the fiscal quarter is assigned to (synthetic rule: the quarter holding most of its months),,text,43242,0,,,,,"57 distinct; most common: 2003Q2 (824), 2003Q4 (823), 2003Q3 (823)"
