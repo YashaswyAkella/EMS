@@ -791,7 +791,7 @@ CODEBOOK = {
             "gvkey": "Synthetic Compustat-style firm key",
             "lpermno": "Linked CRSP permno (blank for 'NR' rows)",
             "linktype": {"desc": "Link type", "values": "LC/LU = usable links, NR = no CRSP security in that period"},
-            "linkprim": {"desc": "Primary-link flag", "values": "P = primary, C = primary (Compustat), J = secondary class"},
+            "linkprim": {"desc": "Primary-link flag", "values": "P = primary (identified by Compustat), C = primary (assigned by CRSP), J = joiner or secondary share class"},
             "linkdt": "First date of the link",
             "linkenddt": "Last date of the link (blank = still active at the end of the data)",
         },
