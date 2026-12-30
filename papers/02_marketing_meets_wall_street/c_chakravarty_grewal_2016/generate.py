@@ -785,7 +785,8 @@ CODEBOOK = {
             "permno": "Synthetic CRSP permno",
             "sdate": "First date of the match",
             "edate": "Last date of the match",
-            "score": {"desc": "Match quality", "values": "1 = best (identifiers and names agree), 2 = good"},
+            "score": {"desc": "Match quality", "values": "1 = best (identifiers and names agree), 2 = good (simplified; "
+                                                          "the real WRDS link table runs from 0 = best to 6)"},
         },
     },
     "ccm_link.csv": {
