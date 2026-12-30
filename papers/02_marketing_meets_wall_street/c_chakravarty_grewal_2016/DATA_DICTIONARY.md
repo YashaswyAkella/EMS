@@ -37,9 +37,9 @@ Header record of every firm in the extract (technology manufacturers plus some f
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900,001 … 900,649) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900001 … 900649) |
 | `conm` | Company name (Compustat spelling) |  | text | 0 | 649 distinct; most common: FIRM 0140 INC (1), FIRM 0390 CORP (1), FIRM 0037 LTD (1) |
-| `sic` | Header four-digit SIC code |  | identifier/code | 0 | 34 distinct (3,559 … 3,845) |
+| `sic` | Header four-digit SIC code |  | identifier/code | 0 | 34 distinct (3559 … 3845) |
 | `ipodate` | IPO date (blank if listed before the extract starts) |  | date | 82.1% | 2000-01-01 to 2006-04-01 |
 
 ### `compustat_quarterly.csv`
@@ -53,9 +53,9 @@ Fiscal-quarter income-statement and balance-sheet items, fiscal years 2000-2009.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900,001 … 900,649) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900001 … 900649) |
 | `datadate` | Fiscal quarter-end date |  | date | 0 | 1999-09-30 to 2010-04-30 |
-| `fyearq` | Fiscal year (fiscal years ending January-May belong to the previous calendar year) |  | integer | 0 | mean 2,004.5, sd 2.799, range [2,000, 2,009] |
+| `fyearq` | Fiscal year (fiscal years ending January-May belong to the previous calendar year) |  | integer | 0 | 2000 to 2009 |
 | `fqtr` | Fiscal quarter | 1-4 | integer | 0 | mean 2.501, sd 1.118, range [1, 4] |
 | `fyr` | Fiscal year-end month | 1-12 | integer | 0 | mean 9.861, sd 3.418, range [1, 12] |
 | `rdq` | Report date of quarterly earnings |  | date | 0 | 1999-10-20 to 2010-06-13 |
@@ -86,12 +86,12 @@ Business and geographic segments reported in each annual report.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900,001 … 900,649) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900001 … 900649) |
 | `datadate` | Fiscal year-end date |  | date | 0 | 2000-06-30 to 2010-04-30 |
 | `stype` | Segment type | BUSSEG = business segment, GEOSEG = geographic segment | identifier/code | 0 | 2 distinct (BUSSEG … GEOSEG) |
 | `sid` | Segment identifier within firm, year and type |  | identifier/code | 0 | 4 distinct (1 … 4) |
 | `snms` | Segment name |  | text | 0 | 6 distinct; most common: Segment 1 (5988), United States (5988), Foreign (5988) |
-| `sics1` | Primary SIC code of the business segment (blank for geographic segments) |  | integer | 51.1% | mean 3,806.4, sd 721.5, range [3,559, 8,711] |
+| `sics1` | Primary SIC code of the business segment (blank for geographic segments) |  | identifier/code | 51.1% | 40 distinct (3559 … 8711) |
 | `sales` | Segment sales (business segments can include intersegment sales) | USD millions | float | 0 | mean 582.1, sd 3,663.5, range [0.08, 82,183.9] |
 
 ### `ibes_detail.csv`
@@ -109,8 +109,8 @@ Every individual quarterly EPS forecast: one row per analyst, target quarter, fo
 | `estimator` | Brokerage code |  | text | 0 | 211 distinct; most common: B0072 (1138), B0086 (1125), B0089 (1110) |
 | `analys` | Analyst code |  | identifier/code | 0 | 4,987 distinct (A00007 … A07383) |
 | `fpi` | Forecast period indicator | 6 = next quarter to be reported, 7 = the quarter after | identifier/code | 0 | 2 distinct (6 … 7) |
-| `fpedats` | End date of the fiscal quarter being forecast |  | identifier/code | 0 | 83 distinct (1999-12-31 … 2010-04-30) |
-| `anndats` | Date the forecast was issued |  | identifier/code | 0 | 3,816 distinct (1999-10-21 … 2010-06-06) |
+| `fpedats` | End date of the fiscal quarter being forecast |  | date | 0 | 1999-12-31 to 2010-04-30 |
+| `anndats` | Date the forecast was issued |  | date | 0 | 1999-10-21 to 2010-06-06 |
 | `value` | Forecast EPS | USD per share | float | 0 | mean 0.117, sd 0.378, range [-6, 4.27] |
 
 ### `ibes_actuals.csv`
@@ -125,7 +125,7 @@ Actual quarterly EPS on the I/B/E/S ('street') basis with the announcement date.
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
 | `ticker` | Synthetic I/B/E/S ticker |  | identifier/code | 0 | 649 distinct (T0001 … T0649) |
-| `pends` | Fiscal period end date |  | identifier/code | 0 | 85 distinct (1999-09-30 … 2010-04-30) |
+| `pends` | Fiscal period end date |  | date | 0 | 1999-09-30 to 2010-04-30 |
 | `pdicity` | Periodicity | QTR | text | 0 | 1 distinct; most common: QTR (23939) |
 | `anndats` | Announcement date of the actual (can differ by a day from Compustat rdq) |  | date | 0 | 1999-10-20 to 2010-06-13 |
 | `value` | Actual EPS on the street basis (excludes some special items, so can differ from Compustat GAAP EPS) | USD per share | float | 0 | mean 0.101, sd 0.421, range [-7.14, 4.5] |
@@ -142,10 +142,10 @@ Map from I/B/E/S tickers to CRSP permnos with a match-quality score.
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
 | `ticker` | Synthetic I/B/E/S ticker |  | identifier/code | 0 | 649 distinct (T0001 … T0649) |
-| `permno` | Synthetic CRSP permno |  | identifier/code | 0 | 649 distinct (90,001 … 90,649) |
+| `permno` | Synthetic CRSP permno |  | identifier/code | 0 | 649 distinct (90001 … 90649) |
 | `sdate` | First date of the match |  | date | 0 | 1998-01-31 to 2006-04-30 |
 | `edate` | Last date of the match |  | date | 0 | 2002-10-31 to 2010-04-30 |
-| `score` | Match quality | 1 = best (identifiers and names agree), 2 = good | integer | 0 | mean 1.076, sd 0.264, range [1, 2] |
+| `score` | Match quality | 1 = best (identifiers and names agree), 2 = good (simplified; the real WRDS link table runs from 0 = best to 6) | integer | 0 | mean 1.076, sd 0.264, range [1, 2] |
 
 ### `ccm_link.csv`
 
@@ -158,8 +158,8 @@ Links between Compustat gvkeys and CRSP permnos.
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900,001 … 900,649) |
-| `lpermno` | Linked CRSP permno |  | identifier/code | 0 | 649 distinct (90,001 … 90,649) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900001 … 900649) |
+| `lpermno` | Linked CRSP permno |  | identifier/code | 0 | 649 distinct (90001 … 90649) |
 | `linktype` | Link type | LC, LU | text | 0 | 2 distinct; most common: LC (520), LU (129) |
 | `linkprim` | Primary-link flag | P | text | 0 | 1 distinct; most common: P (649) |
 | `linkdt` | First date of the link |  | date | 0 | 1990-01-01 to 2006-04-01 |
@@ -176,7 +176,7 @@ Monthly returns, prices and shares outstanding, 1998-2010 (monthly instead of th
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `permno` | Synthetic CRSP permno |  | identifier/code | 0 | 649 distinct (90,001 … 90,649) |
+| `permno` | Synthetic CRSP permno |  | identifier/code | 0 | 649 distinct (90001 … 90649) |
 | `date` | Month-end date |  | date | 0 | 1998-01-31 to 2010-04-30 |
 | `ret` | Monthly holding-period return | decimal | float | 0.3% | mean 0.017, sd 0.197, range [-0.8, 2.266] |
 | `prc` | Month-end price; NEGATIVE when it is a bid/ask midpoint | USD | float | 0 | mean 18.789, sd 21.21, range [-641.3, 625.6] |
@@ -211,8 +211,8 @@ Annual pay of the five highest-paid executives of firms covered by ExecuComp; th
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 275 distinct (900,002 … 900,649) |
-| `year` | Fiscal year |  | integer | 0 | mean 2,004.5, sd 2.809, range [2,000, 2,009] |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 275 distinct (900002 … 900649) |
+| `year` | Fiscal year |  | integer | 0 | 2000 to 2009 |
 | `execid` | Synthetic executive identifier (CEOs match ceo_bios.ceo_id) |  | identifier/code | 0 | 1,639 distinct (X00002 … X0906493) |
 | `ceoann` | 'CEO' for the executive who was CEO at fiscal year end, blank otherwise |  | text | 80.0% | 1 distinct; most common: CEO (2589) |
 | `title` | Generic job title |  | text | 0 | 6 distinct; most common: Chief Executive Officer (2589), Senior Vice President, Operations (2315), Executive Vice President (2163) |
@@ -236,8 +236,8 @@ CEO pay hand-collected from proxy statements for firms that ExecuComp does not c
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 374 distinct (900,001 … 900,648) |
-| `fiscal_year` | Fiscal year |  | integer | 0 | mean 2,004.5, sd 2.799, range [2,000, 2,009] |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 374 distinct (900001 … 900648) |
+| `fiscal_year` | Fiscal year |  | integer | 0 | 2000 to 2009 |
 | `ceo_id` | Synthetic CEO identifier (matches ceo_bios.ceo_id) |  | identifier/code | 0 | 747 distinct (H00011 … H01703) |
 | `salary_usd` | Salary | USD (not thousands) | integer | 0 | mean 417,236.7, sd 141,943.0, range [143,500, 1,236,700] |
 | `bonus_usd` | Cash bonus including performance-based cash pay | USD | integer | 0 | mean 384,607.1, sd 351,622.2, range [0, 2,591,400] |
@@ -257,7 +257,7 @@ One row per CEO spell active in 2000-2009, with a synthetic biography to be keyw
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
 | `ceo_id` | Synthetic CEO identifier (X... = firm covered by ExecuComp, H... = hand-collected) |  | identifier/code | 0 | 1,389 distinct (H00011 … X01701) |
-| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900,001 … 900,649) |
+| `gvkey` | Synthetic Compustat-style firm key |  | identifier/code | 0 | 649 distinct (900001 … 900649) |
 | `ceo_start` | Date the executive became CEO |  | date | 0 | 1986-02-01 to 2009-12-01 |
 | `ceo_end` | Last day as CEO (blank = still CEO at the end of the data) |  | date | 46.7% | 2000-01-31 to 2009-11-30 |
 | `bio_source` | Where the biography was found |  | text | 0 | 3 distinct; most common: DEF 14A (691), 10-K (361), Capital IQ (337) |
