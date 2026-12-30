@@ -1,7 +1,7 @@
 file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
 recruitment_survey.csv,recruit_id,"Survey ID, numbered in the order the surveys were taken",,identifier/code,2168,0,,,,,"2,168 distinct (R0001 … R2168)"
 recruitment_survey.csv,survey_date,Date of the visit,YYYY-MM-DD,date,2168,0,,,,,2012-07-02 to 2012-09-07
-recruitment_survey.csv,ra_id,Research assistant who took the survey (12 RAs),,identifier/code,2168,0,,,,,12 distinct (RA01 … RA12)
+recruitment_survey.csv,ra_id,Research administrator who took the survey (12 RAs),,identifier/code,2168,0,,,,,12 distinct (RA01 … RA12)
 recruitment_survey.csv,area_code,Neighbourhood cluster visited (synthetic code),,identifier/code,2168,0,,,,,24 distinct (A01 … A24)
 recruitment_survey.csv,contact_key,Scrambled contact number of the business; the same business visited twice has the same key,,identifier/code,2168,0,,,,,"2,128 distinct (C1004491 … C9997495)"
 recruitment_survey.csv,respondent_role,Who answered,Owner / Co-owner / Employee / Relative of owner,text,2168,0,,,,,"4 distinct; most common: Owner (1812), Co-owner (330), Employee (13)"
@@ -21,21 +21,21 @@ recruitment_survey.csv,ra_literacy,RA impression: owner's literacy,1 (low) - 5 (
 recruitment_survey.csv,ra_numeracy,RA impression: owner's numeracy,1 (low) - 5 (high),integer,2168,3,3.486836027713626,1.1013507978148604,1.0,5.0,"mean 3.487, sd 1.101, range [1, 5]"
 invitation_log.csv,recruit_id,Recruiting-survey ID (first visit of the business),,identifier/code,1500,0,,,,,"1,500 distinct (R0001 … R2168)"
 invitation_log.csv,invite_rank,Rank on the screening composite (1 = best),,integer,1500,0,750.5,433.15701541127095,1.0,1500.0,"mean 750.5, sd 433.2, range [1, 1,500]"
-invitation_log.csv,call_date,Date of the notification call,YYYY-MM-DD,date,1500,0,,,,,2012-09-03 to 2012-09-14
+invitation_log.csv,call_date,Date of the notification call,YYYY-MM-DD,date,1500,0,,,,,2012-09-10 to 2012-09-21
 invitation_log.csv,call_outcome,Result of the notification call,,text,1500,0,,,,,"3 distinct; most common: Reached (1238), Number not in service (146), Message left (116)"
 invitation_log.csv,session_id,Registration session attended (blank if none),,identifier/code,1500,625,,,,,5 distinct (REG01 … REG05)
-invitation_log.csv,session_date,Date of that session,YYYY-MM-DD,date,1500,625,,,,,2012-09-10 to 2012-09-18
+invitation_log.csv,session_date,Date of that session,YYYY-MM-DD,date,1500,625,,,,,2012-09-17 to 2012-09-25
 invitation_log.csv,attended_registration,Came to a registration session,"1 = yes, 0 = no",binary 0/1,1500,0,,,,,share = 1: 0.583
 invitation_log.csv,baseline_complete,Completed the whole baseline form,"1 = yes, 0 = no",binary 0/1,1500,0,,,,,share = 1: 0.568
 baseline_survey.csv,firm_id,Study ID of the business (links all experiment files),,identifier/code,852,0,,,,,852 distinct (F001 … F852)
 baseline_survey.csv,recruit_id,Recruiting-survey ID of the business,,identifier/code,852,0,,,,,852 distinct (R0003 … R2168)
 baseline_survey.csv,session_id,Registration session at which the form was completed,,identifier/code,852,0,,,,,5 distinct (REG01 … REG05)
-baseline_survey.csv,baseline_date,Date of the baseline,YYYY-MM-DD,date,852,0,,,,,2012-09-10 to 2012-09-18
+baseline_survey.csv,baseline_date,Date of the baseline,YYYY-MM-DD,date,852,0,,,,,2012-09-17 to 2012-09-25
 baseline_survey.csv,owner_gender,Owner's gender,Female / Male,text,852,0,,,,,"2 distinct; most common: Male (467), Female (385)"
 baseline_survey.csv,race,Owner's population group as reported,,text,852,0,,,,,"5 distinct; most common: Black African (550), Coloured (225), White (42)"
 baseline_survey.csv,nationality,Owner's country of citizenship,,text,852,0,,,,,"8 distinct; most common: South Africa (766), Zimbabwe (32), Malawi (12)"
 baseline_survey.csv,education,Owner's highest education level (6 categories),,text,852,0,,,,,"5 distinct; most common: Matric (Grade 12) (330), Some secondary (254), Post-matric certificate or diploma (185)"
-baseline_survey.csv,birth_year,Owner's year of birth,year,integer,852,0,1973.9471830985915,9.567044838002893,1944.0,1993.0,"mean 1,973.9, sd 9.567, range [1,944, 1,993]"
+baseline_survey.csv,birth_year,Owner's year of birth,year,integer,852,0,1973.9471830985915,9.567044838002893,1944.0,1993.0,1944 to 1993
 baseline_survey.csv,n_children,Number of children,count,integer,852,0,1.8873239436619718,1.5758097534516962,0.0,9.0,"mean 1.887, sd 1.576, range [0, 9]"
 baseline_survey.csv,n_prev_salaried_jobs,Salaried jobs held before running this business,count,integer,852,0,1.6971830985915493,2.1820421981367906,0.0,15.0,"mean 1.697, sd 2.182, range [0, 15]"
 baseline_survey.csv,longest_job_firm_size,Employees at the firm of the longest-held salaried job,size bracket,text,852,0,,,,,"9 distinct; most common: Never employed (310), 100-249 (94), 50-99 (93)"
@@ -43,9 +43,9 @@ baseline_survey.csv,longest_job_n_products,Products or product lines sold by tha
 baseline_survey.csv,years_outside_province,Years lived outside the current province,years,float,852,0,7.124295774647887,9.763128019040552,0.0,53.0,"mean 7.124, sd 9.763, range [0, 53]"
 baseline_survey.csv,n_languages_fluent,Languages spoken fluently,count,integer,852,0,2.6795774647887325,1.439547457895655,1.0,8.0,"mean 2.68, sd 1.44, range [1, 8]"
 baseline_survey.csv,industry,Industry of the business (16 categories),,text,852,0,,,,,"16 distinct; most common: Grocery and convenience retail (147), Hair and beauty salon (85), Takeaway food and restaurant (85)"
-baseline_survey.csv,structure_type,Type of premises,,text,852,0,,,,,"4 distinct; most common: Independent commercial store (349), Structure at home (191), Shared premises or market stall (168)"
+baseline_survey.csv,structure_type,Type of premises,,text,852,0,,,,,"4 distinct; most common: Independent commercial store (349), Workshop or other fixed structure (191), Shared premises (168)"
 baseline_survey.csv,registered,Business formally registered,Yes / No,text,852,0,,,,,"2 distinct; most common: No (494), Yes (358)"
-baseline_survey.csv,start_year,Year the business started,year,integer,852,0,2007.5199530516431,5.416024966456139,1931.0,2012.0,"mean 2,007.5, sd 5.416, range [1,931, 2,012]"
+baseline_survey.csv,start_year,Year the business started,year,integer,852,0,2007.5199530516431,5.416024966456139,1931.0,2012.0,1931 to 2012
 baseline_survey.csv,start_month,Month the business started,1-12,integer,852,0,6.530516431924883,3.548920587418783,1.0,12.0,"mean 6.531, sd 3.549, range [1, 12]"
 baseline_survey.csv,n_fulltime,Full-time workers (excluding the owner),count,integer,852,0,1.4518779342723005,2.8315469347755333,0.0,27.0,"mean 1.452, sd 2.832, range [0, 27]"
 baseline_survey.csv,n_parttime,Part-time workers,count,integer,852,0,0.9471830985915493,2.0305027768886545,0.0,27.0,"mean 0.947, sd 2.031, range [0, 27]"
