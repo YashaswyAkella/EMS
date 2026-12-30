@@ -1,11 +1,11 @@
 file,variable,description,units_or_values,type,n_rows,n_missing,mean,sd,min,max,summary
-compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_company.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,649 distinct (900001 … 900649)
 compustat_company.csv,conm,Company name (Compustat spelling),,text,649,0,,,,,"649 distinct; most common: FIRM 0140 INC (1), FIRM 0390 CORP (1), FIRM 0037 LTD (1)"
-compustat_company.csv,sic,Header four-digit SIC code,,identifier/code,649,0,,,,,"34 distinct (3,559 … 3,845)"
+compustat_company.csv,sic,Header four-digit SIC code,,identifier/code,649,0,,,,,34 distinct (3559 … 3845)
 compustat_company.csv,ipodate,IPO date (blank if listed before the extract starts),,date,649,533,,,,,2000-01-01 to 2006-04-01
-compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23939,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_quarterly.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23939,0,,,,,649 distinct (900001 … 900649)
 compustat_quarterly.csv,datadate,Fiscal quarter-end date,,date,23939,0,,,,,1999-09-30 to 2010-04-30
-compustat_quarterly.csv,fyearq,Fiscal year (fiscal years ending January-May belong to the previous calendar year),,integer,23939,0,2004.5083336814403,2.7990238519515627,2000.0,2009.0,"mean 2,004.5, sd 2.799, range [2,000, 2,009]"
+compustat_quarterly.csv,fyearq,Fiscal year (fiscal years ending January-May belong to the previous calendar year),,integer,23939,0,2004.5083336814403,2.7990238519515627,2000.0,2009.0,2000 to 2009
 compustat_quarterly.csv,fqtr,Fiscal quarter,1-4,integer,23939,0,2.5005639333305485,1.1180011522548015,1.0,4.0,"mean 2.501, sd 1.118, range [1, 4]"
 compustat_quarterly.csv,fyr,Fiscal year-end month,1-12,integer,23939,0,9.860938217970675,3.418055097370738,1.0,12.0,"mean 9.861, sd 3.418, range [1, 12]"
 compustat_quarterly.csv,rdq,Report date of quarterly earnings,,date,23939,0,,,,,1999-10-20 to 2010-06-13
@@ -24,37 +24,37 @@ compustat_quarterly.csv,dlttq,Long-term debt,USD millions,float,23939,0,169.5716
 compustat_quarterly.csv,dlcq,Debt in current liabilities,USD millions,float,23939,1191,33.21792337787937,228.95325615474286,0.001,5315.007,"mean 33.218, sd 229.0, range [0.001, 5,315.0]"
 compustat_quarterly.csv,ceqq,Common equity,USD millions,float,23939,0,770.7013485107982,4482.326676853711,0.245,75058.182,"mean 770.7, sd 4,482.3, range [0.245, 75,058.2]"
 compustat_quarterly.csv,oancfy,"Net cash flow from operating activities (cash-flow statement), YEAR-TO-DATE",USD millions,float,23939,467,104.13838957055216,956.0931632258403,-1983.066,28507.035,"mean 104.1, sd 956.1, range [-1,983.1, 28,507.0]"
-compustat_segments.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23438,0,,,,,"649 distinct (900,001 … 900,649)"
+compustat_segments.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,23438,0,,,,,649 distinct (900001 … 900649)
 compustat_segments.csv,datadate,Fiscal year-end date,,date,23438,0,,,,,2000-06-30 to 2010-04-30
 compustat_segments.csv,stype,Segment type,"BUSSEG = business segment, GEOSEG = geographic segment",identifier/code,23438,0,,,,,2 distinct (BUSSEG … GEOSEG)
 compustat_segments.csv,sid,"Segment identifier within firm, year and type",,identifier/code,23438,0,,,,,4 distinct (1 … 4)
 compustat_segments.csv,snms,Segment name,,text,23438,0,,,,,"6 distinct; most common: Segment 1 (5988), United States (5988), Foreign (5988)"
-compustat_segments.csv,sics1,Primary SIC code of the business segment (blank for geographic segments),,integer,23438,11976,3806.42305007852,721.4843634698843,3559.0,8711.0,"mean 3,806.4, sd 721.5, range [3,559, 8,711]"
+compustat_segments.csv,sics1,Primary SIC code of the business segment (blank for geographic segments),,identifier/code,23438,11976,,,,,40 distinct (3559 … 8711)
 compustat_segments.csv,sales,Segment sales (business segments can include intersegment sales),USD millions,float,23438,0,582.1400682652104,3663.546775006723,0.08,82183.88,"mean 582.1, sd 3,663.5, range [0.08, 82,183.9]"
 ibes_detail.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,187515,0,,,,,649 distinct (T0001 … T0649)
 ibes_detail.csv,estimator,Brokerage code,,text,187515,0,,,,,"211 distinct; most common: B0072 (1138), B0086 (1125), B0089 (1110)"
 ibes_detail.csv,analys,Analyst code,,identifier/code,187515,0,,,,,"4,987 distinct (A00007 … A07383)"
 ibes_detail.csv,fpi,Forecast period indicator,"6 = next quarter to be reported, 7 = the quarter after",identifier/code,187515,0,,,,,2 distinct (6 … 7)
-ibes_detail.csv,fpedats,End date of the fiscal quarter being forecast,,identifier/code,187515,0,,,,,83 distinct (1999-12-31 … 2010-04-30)
-ibes_detail.csv,anndats,Date the forecast was issued,,identifier/code,187515,0,,,,,"3,816 distinct (1999-10-21 … 2010-06-06)"
+ibes_detail.csv,fpedats,End date of the fiscal quarter being forecast,,date,187515,0,,,,,1999-12-31 to 2010-04-30
+ibes_detail.csv,anndats,Date the forecast was issued,,date,187515,0,,,,,1999-10-21 to 2010-06-06
 ibes_detail.csv,value,Forecast EPS,USD per share,float,187515,0,0.11694248460123191,0.3780927249740859,-6.0,4.27,"mean 0.117, sd 0.378, range [-6, 4.27]"
 ibes_actuals.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,23939,0,,,,,649 distinct (T0001 … T0649)
-ibes_actuals.csv,pends,Fiscal period end date,,identifier/code,23939,0,,,,,85 distinct (1999-09-30 … 2010-04-30)
+ibes_actuals.csv,pends,Fiscal period end date,,date,23939,0,,,,,1999-09-30 to 2010-04-30
 ibes_actuals.csv,pdicity,Periodicity,QTR,text,23939,0,,,,,1 distinct; most common: QTR (23939)
 ibes_actuals.csv,anndats,Announcement date of the actual (can differ by a day from Compustat rdq),,date,23939,0,,,,,1999-10-20 to 2010-06-13
 ibes_actuals.csv,value,"Actual EPS on the street basis (excludes some special items, so can differ from Compustat GAAP EPS)",USD per share,float,23939,0,0.10106061238982414,0.42140259551668385,-7.14,4.5,"mean 0.101, sd 0.421, range [-7.14, 4.5]"
 ibes_crsp_link.csv,ticker,Synthetic I/B/E/S ticker,,identifier/code,649,0,,,,,649 distinct (T0001 … T0649)
-ibes_crsp_link.csv,permno,Synthetic CRSP permno,,identifier/code,649,0,,,,,"649 distinct (90,001 … 90,649)"
+ibes_crsp_link.csv,permno,Synthetic CRSP permno,,identifier/code,649,0,,,,,649 distinct (90001 … 90649)
 ibes_crsp_link.csv,sdate,First date of the match,,date,649,0,,,,,1998-01-31 to 2006-04-30
 ibes_crsp_link.csv,edate,Last date of the match,,date,649,0,,,,,2002-10-31 to 2010-04-30
-ibes_crsp_link.csv,score,Match quality,"1 = best (identifiers and names agree), 2 = good",integer,649,0,1.0755007704160247,0.2644014386412807,1.0,2.0,"mean 1.076, sd 0.264, range [1, 2]"
-ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,"649 distinct (900,001 … 900,649)"
-ccm_link.csv,lpermno,Linked CRSP permno,,identifier/code,649,0,,,,,"649 distinct (90,001 … 90,649)"
+ibes_crsp_link.csv,score,Match quality,"1 = best (identifiers and names agree), 2 = good (simplified; the real WRDS link table runs from 0 = best to 6)",integer,649,0,1.0755007704160247,0.2644014386412807,1.0,2.0,"mean 1.076, sd 0.264, range [1, 2]"
+ccm_link.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,649,0,,,,,649 distinct (900001 … 900649)
+ccm_link.csv,lpermno,Linked CRSP permno,,identifier/code,649,0,,,,,649 distinct (90001 … 90649)
 ccm_link.csv,linktype,Link type,"LC, LU",text,649,0,,,,,"2 distinct; most common: LC (520), LU (129)"
 ccm_link.csv,linkprim,Primary-link flag,P,text,649,0,,,,,1 distinct; most common: P (649)
 ccm_link.csv,linkdt,First date of the link,,date,649,0,,,,,1990-01-01 to 2006-04-01
 ccm_link.csv,linkenddt,Last date of the link (blank = still active at the end of the data),,date,649,542,,,,,2002-10-31 to 2009-10-31
-crsp_monthly.csv,permno,Synthetic CRSP permno,,identifier/code,84279,0,,,,,"649 distinct (90,001 … 90,649)"
+crsp_monthly.csv,permno,Synthetic CRSP permno,,identifier/code,84279,0,,,,,649 distinct (90001 … 90649)
 crsp_monthly.csv,date,Month-end date,,date,84279,0,,,,,1998-01-31 to 2010-04-30
 crsp_monthly.csv,ret,Monthly holding-period return,decimal,float,84279,255,0.017466473269542034,0.19716397219466938,-0.8,2.26602,"mean 0.017, sd 0.197, range [-0.8, 2.266]"
 crsp_monthly.csv,prc,Month-end price; NEGATIVE when it is a bid/ask midpoint,USD,float,84279,0,18.788769112115713,21.21016493495896,-641.282,625.606,"mean 18.789, sd 21.21, range [-641.3, 625.6]"
@@ -65,8 +65,8 @@ ff_factors_monthly.csv,smb,Size factor,percent,float,156,0,0.6538717948717948,2.
 ff_factors_monthly.csv,hml,Value factor,percent,float,156,0,0.5610961538461539,3.09666419435984,-8.282,7.82,"mean 0.561, sd 3.097, range [-8.282, 7.82]"
 ff_factors_monthly.csv,rf,One-month T-bill return,percent,float,156,0,0.23623076923076922,0.15947356323142414,0.008,0.492,"mean 0.236, sd 0.159, range [0.008, 0.492]"
 ff_factors_monthly.csv,umd,Momentum factor,percent,float,156,0,0.27628846153846154,4.428609296031686,-10.794,11.666,"mean 0.276, sd 4.429, range [-10.794, 11.666]"
-execucomp_annual.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,12945,0,,,,,"275 distinct (900,002 … 900,649)"
-execucomp_annual.csv,year,Fiscal year,,integer,12945,0,2004.509076863654,2.8094234782823775,2000.0,2009.0,"mean 2,004.5, sd 2.809, range [2,000, 2,009]"
+execucomp_annual.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,12945,0,,,,,275 distinct (900002 … 900649)
+execucomp_annual.csv,year,Fiscal year,,integer,12945,0,2004.509076863654,2.8094234782823775,2000.0,2009.0,2000 to 2009
 execucomp_annual.csv,execid,Synthetic executive identifier (CEOs match ceo_bios.ceo_id),,identifier/code,12945,0,,,,,"1,639 distinct (X00002 … X0906493)"
 execucomp_annual.csv,ceoann,"'CEO' for the executive who was CEO at fiscal year end, blank otherwise",,text,12945,10356,,,,,1 distinct; most common: CEO (2589)
 execucomp_annual.csv,title,Generic job title,,text,12945,0,,,,,"6 distinct; most common: Chief Executive Officer (2589), Senior Vice President, Operations (2315), Executive Vice President (2163)"
@@ -78,8 +78,8 @@ execucomp_annual.csv,option_awards_blk_value,"Options granted, Black-Scholes val
 execucomp_annual.csv,stock_awards_fv,"Stock awards, grant-date fair value (2006 onward only)",USD thousands,float,12945,7835,493.84424657534237,494.695280614968,0.0,5551.2,"mean 493.8, sd 494.7, range [0, 5,551.2]"
 execucomp_annual.csv,option_awards_fv,"Option awards, grant-date fair value (2006 onward only)",USD thousands,float,12945,7835,404.0545401174168,404.7504045607688,0.0,4541.9,"mean 404.1, sd 404.8, range [0, 4,541.9]"
 execucomp_annual.csv,tdc1,Total compensation,USD thousands,float,12945,0,1470.4663731170335,1100.3008834490142,106.2,12879.4,"mean 1,470.5, sd 1,100.3, range [106.2, 12,879.4]"
-proxy_comp_handcollected.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,3482,0,,,,,"374 distinct (900,001 … 900,648)"
-proxy_comp_handcollected.csv,fiscal_year,Fiscal year,,integer,3482,0,2004.5008615738082,2.7993565054093685,2000.0,2009.0,"mean 2,004.5, sd 2.799, range [2,000, 2,009]"
+proxy_comp_handcollected.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,3482,0,,,,,374 distinct (900001 … 900648)
+proxy_comp_handcollected.csv,fiscal_year,Fiscal year,,integer,3482,0,2004.5008615738082,2.7993565054093685,2000.0,2009.0,2000 to 2009
 proxy_comp_handcollected.csv,ceo_id,Synthetic CEO identifier (matches ceo_bios.ceo_id),,identifier/code,3482,0,,,,,747 distinct (H00011 … H01703)
 proxy_comp_handcollected.csv,salary_usd,Salary,USD (not thousands),integer,3482,0,417236.6743251005,141942.97913890672,143500.0,1236700.0,"mean 417,236.7, sd 141,943.0, range [143,500, 1,236,700]"
 proxy_comp_handcollected.csv,bonus_usd,Cash bonus including performance-based cash pay,USD,integer,3482,0,384607.0936243538,351622.1718254901,0.0,2591400.0,"mean 384,607.1, sd 351,622.2, range [0, 2,591,400]"
@@ -87,7 +87,7 @@ proxy_comp_handcollected.csv,stock_awards_usd,Stock awards,USD,integer,3482,0,29
 proxy_comp_handcollected.csv,option_awards_usd,Option awards,USD,integer,3482,0,582554.9684089604,485378.47627789853,0.0,5564800.0,"mean 582,555.0, sd 485,378.5, range [0, 5,564,800]"
 proxy_comp_handcollected.csv,filing_date,Proxy filing date,,date,3482,0,,,,,2000-09-01 to 2010-08-27
 ceo_bios.csv,ceo_id,"Synthetic CEO identifier (X... = firm covered by ExecuComp, H... = hand-collected)",,identifier/code,1389,0,,,,,"1,389 distinct (H00011 … X01701)"
-ceo_bios.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1389,0,,,,,"649 distinct (900,001 … 900,649)"
+ceo_bios.csv,gvkey,Synthetic Compustat-style firm key,,identifier/code,1389,0,,,,,649 distinct (900001 … 900649)
 ceo_bios.csv,ceo_start,Date the executive became CEO,,date,1389,0,,,,,1986-02-01 to 2009-12-01
 ceo_bios.csv,ceo_end,Last day as CEO (blank = still CEO at the end of the data),,date,1389,649,,,,,2000-01-31 to 2009-11-30
 ceo_bios.csv,bio_source,Where the biography was found,,text,1389,0,,,,,"3 distinct; most common: DEF 14A (691), 10-K (361), Capital IQ (337)"
