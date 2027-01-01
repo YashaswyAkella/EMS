@@ -42,7 +42,7 @@ One row per discount code in the firm's code system, exported before any filteri
 | `code_type` | Type of code | influencer / internal test | text | 0 | 2 distinct; most common: influencer (2963), internal test (12) |
 | `created_date` | Date the code was created in the shop system | YYYY-MM-DD | date | 0 | 2018-01-02 to 2022-03-14 |
 | `discount_pct` | Discount the code gives on the order | percent | integer | 0 | mean 20.509, sd 4.088, range [15, 50] |
-| `campaign_area` | Market area the campaign was booked for (empty for internal codes) | Benelux / DACH / Mediterranean / Nordic / Other | text | 0.4% | 5 distinct; most common: DACH (1167), Benelux (583), Mediterranean (463) |
+| `campaign_area` | Market area the campaign was booked for (empty for internal codes) | Benelux / DACH / Mediterranean / Nordic / Other | text | 0.4% | 5 distinct; most common: DACH (1195), Benelux (596), Mediterranean (477) |
 | `post_id` | Sponsored feed posting that shared the code (join to instagram_posts); empty if never posted |  | identifier/code | 4.1% | 2,853 distinct (P000001 … P002853) |
 
 ### `influencer_crm.csv`
@@ -61,7 +61,7 @@ One row per influencer in the firm's influencer-relations system, including infl
 | `onboarding_date` | Date the influencer was registered | YYYY-MM-DD | date | 0 | 2017-12-09 to 2022-02-27 |
 | `handled_by` | Who manages the relationship | account manager / platform (automated) | text | 0 | 2 distinct; most common: platform (automated) (1482), account manager (292) |
 | `followers_at_onboarding` | Followers recorded at registration and never updated | count | integer | 0 | mean 43,757.8, sd 97,964.4, range [900, 1,343,788] |
-| `beauty_score_profile` | Facial-attractiveness score of the profile photo from an image model (Table 2 'beauty score') | score, about 1.2-3.4; higher = more attractive | float | 0 | mean 2.171, sd 0.328, range [1.213, 3.258] |
+| `beauty_score_profile` | Facial-attractiveness score from an image model (Table 2, 'beauty score'). In the paper the authors trained the model themselves; storing the score in the CRM and scoring the profile photo are assumptions | score, about 1.2-3.4; higher = more attractive | float | 0 | mean 2.171, sd 0.328, range [1.213, 3.258] |
 
 ### `shop_sales_daily.csv`
 
@@ -143,7 +143,7 @@ One row per focal posting: follower demographics and activity from the latest au
 | `share_home_country` | Share of followers living in the influencer's home country | 0-1 | float | 0 | mean 0.393, sd 0.168, range [0, 0.936] |
 | `fashion_interest_rank` | Rank of fashion among the followers' interests | 1 = top interest, 10 = lowest | integer | 0 | mean 1.523, sd 0.856, range [1, 8] |
 | `geo_concentration_gini` | Geographic concentration of the followers around the influencer | Gini, 0 = spread out, 1 = concentrated | float | 0 | mean 0.468, sd 0.104, range [0.102, 0.725] |
-| `follower_activity_score` | Provider's score of how active the followers are (liking, commenting, time on platform) | 0-1 | float | 0 | mean 0.666, sd 0.157, range [0.12, 0.96] |
+| `follower_activity_score` | Score of how active the followers are (liking, commenting, time on platform); in the paper it comes from the Instagram API (Table 2) | 0-1 | float | 0 | mean 0.666, sd 0.157, range [0.12, 0.96] |
 
 ### `image_features.csv`
 
@@ -206,7 +206,7 @@ One row per follower bracket of an industry benchmark report: typical reach shar
 
 | Variable | Description | Units / values | Type | Missing | Summary |
 |---|---|---|---|---|---|
-| `followers_from` | Lower bound of the bracket | followers | identifier/code | 0 | 10 distinct (1,000 … 1,000,000) |
+| `followers_from` | Lower bound of the bracket | followers | identifier/code | 0 | 10 distinct (1000 … 1000000) |
 | `followers_to` | Upper bound of the bracket | followers | integer | 0 | mean 394,249, sd 647,338.6, range [2,499, 1,999,999] |
 | `reach_share_feed_post` | Typical share of followers who see a feed posting | 0-1 | float | 0 | mean 0.248, sd 0.068, range [0.16, 0.362] |
 | `price_per_1000_followers_eur` | Typical fee for one feed posting per 1,000 followers | EUR | float | 0 | mean 10.207, sd 3.495, range [5.85, 16.22] |
@@ -268,7 +268,7 @@ One row per order placed through a field-study tracking code or link.
 | `order_id` | Order ID (synthetic) |  | identifier/code | 0 | 60 distinct (FO0001 … FO0060) |
 | `study` | Field study | 1, 2, 3 | integer | 0 | mean 1.967, sd 0.758, range [1, 3] |
 | `tracking_id` | Tracking code or link used (join to field_campaign) |  | identifier/code | 0 | 56 distinct (3W3KQ1 … lnk-yhpx3) |
-| `order_date` | Date of the order | YYYY-MM-DD | date | 0 | 2020-06-11 to 2021-06-15 |
+| `order_date` | Date of the order | YYYY-MM-DD | date | 0 | 2020-06-11 to 2021-06-24 |
 | `units` | Items in the order | count | integer | 0 | mean 1.85, sd 0.936, range [1, 4] |
 | `revenue` | Order revenue | units of `currency` | float | 0 | mean 40.802, sd 14.849, range [19.12, 72.72] |
 | `currency` | Currency | EUR / GBP | text | 0 | 2 distinct; most common: EUR (44), GBP (16) |
