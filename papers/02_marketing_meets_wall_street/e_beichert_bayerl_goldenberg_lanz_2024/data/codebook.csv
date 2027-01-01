@@ -5,14 +5,14 @@ code_registry.csv,influencer_id,Influencer the code was issued to (empty for int
 code_registry.csv,code_type,Type of code,influencer / internal test,text,2975,0,,,,,"2 distinct; most common: influencer (2963), internal test (12)"
 code_registry.csv,created_date,Date the code was created in the shop system,YYYY-MM-DD,date,2975,0,,,,,2018-01-02 to 2022-03-14
 code_registry.csv,discount_pct,Discount the code gives on the order,percent,integer,2975,0,20.509243697478993,4.088113882601778,15.0,50.0,"mean 20.509, sd 4.088, range [15, 50]"
-code_registry.csv,campaign_area,Market area the campaign was booked for (empty for internal codes),Benelux / DACH / Mediterranean / Nordic / Other,text,2975,12,,,,,"5 distinct; most common: DACH (1167), Benelux (583), Mediterranean (463)"
+code_registry.csv,campaign_area,Market area the campaign was booked for (empty for internal codes),Benelux / DACH / Mediterranean / Nordic / Other,text,2975,12,,,,,"5 distinct; most common: DACH (1195), Benelux (596), Mediterranean (477)"
 code_registry.csv,post_id,Sponsored feed posting that shared the code (join to instagram_posts); empty if never posted,,identifier/code,2975,122,,,,,"2,853 distinct (P000001 … P002853)"
 influencer_crm.csv,influencer_id,Synthetic influencer ID,,identifier/code,1774,0,,,,,"1,774 distinct (INF0001 … INF1774)"
 influencer_crm.csv,home_country,Country the influencer lives in,ISO 3166-1 alpha-2,text,1774,0,,,,,"20 distinct; most common: DE (499), NL (210), BE (138)"
 influencer_crm.csv,onboarding_date,Date the influencer was registered,YYYY-MM-DD,date,1774,0,,,,,2017-12-09 to 2022-02-27
 influencer_crm.csv,handled_by,Who manages the relationship,account manager / platform (automated),text,1774,0,,,,,"2 distinct; most common: platform (automated) (1482), account manager (292)"
 influencer_crm.csv,followers_at_onboarding,Followers recorded at registration and never updated,count,integer,1774,0,43757.75140924464,97964.39598179268,900.0,1343788.0,"mean 43,757.8, sd 97,964.4, range [900, 1,343,788]"
-influencer_crm.csv,beauty_score_profile,Facial-attractiveness score of the profile photo from an image model (Table 2 'beauty score'),"score, about 1.2-3.4; higher = more attractive",float,1774,0,2.1712717023675308,0.328264946917525,1.213,3.258,"mean 2.171, sd 0.328, range [1.213, 3.258]"
+influencer_crm.csv,beauty_score_profile,"Facial-attractiveness score from an image model (Table 2, 'beauty score'). In the paper the authors trained the model themselves; storing the score in the CRM and scoring the profile photo are assumptions","score, about 1.2-3.4; higher = more attractive",float,1774,0,2.1712717023675308,0.328264946917525,1.213,3.258,"mean 2.171, sd 0.328, range [1.213, 3.258]"
 shop_sales_daily.csv,code,Discount code entered at checkout (join to code_registry.code),,identifier/code,17523,0,,,,,"2,901 distinct (22HKT20 … ZZ3Q220)"
 shop_sales_daily.csv,order_date,Date the orders were placed,YYYY-MM-DD,date,17523,0,,,,,2018-01-02 to 2023-01-02
 shop_sales_daily.csv,orders,Orders placed with the code that day,count,integer,17523,0,4.235918507104948,18.093967576140724,1.0,977.0,"mean 4.236, sd 18.094, range [1, 977]"
@@ -46,7 +46,7 @@ audience_reports.csv,share_caucasian,Share of followers classified as Caucasian,
 audience_reports.csv,share_home_country,Share of followers living in the influencer's home country,0-1,float,2853,0,0.3931033999298983,0.16786896990766736,0.0,0.936,"mean 0.393, sd 0.168, range [0, 0.936]"
 audience_reports.csv,fashion_interest_rank,Rank of fashion among the followers' interests,"1 = top interest, 10 = lowest",integer,2853,0,1.5226077812828602,0.8555961722656075,1.0,8.0,"mean 1.523, sd 0.856, range [1, 8]"
 audience_reports.csv,geo_concentration_gini,Geographic concentration of the followers around the influencer,"Gini, 0 = spread out, 1 = concentrated",float,2853,0,0.46765930599369093,0.10443151531219762,0.102,0.725,"mean 0.468, sd 0.104, range [0.102, 0.725]"
-audience_reports.csv,follower_activity_score,"Provider's score of how active the followers are (liking, commenting, time on platform)",0-1,float,2853,0,0.6664332281808621,0.1574824023762454,0.12,0.96,"mean 0.666, sd 0.157, range [0.12, 0.96]"
+audience_reports.csv,follower_activity_score,"Score of how active the followers are (liking, commenting, time on platform); in the paper it comes from the Instagram API (Table 2)",0-1,float,2853,0,0.6664332281808621,0.1574824023762454,0.12,0.96,"mean 0.666, sd 0.157, range [0.12, 0.96]"
 image_features.csv,post_id,Focal posting the image belongs to,,identifier/code,2853,0,,,,,"2,853 distinct (P000001 … P002853)"
 image_features.csv,file_size_kb,"Size of the image file, the paper's proxy for visual complexity",kilobytes,float,2853,0,203.87974062390467,92.9286111503848,52.1,818.7,"mean 203.9, sd 92.929, range [52.1, 818.7]"
 image_features.csv,visual_balance,Symmetry-based balance measure (Euclidean distance),index,float,2853,0,114.76877672625305,21.152752192713777,32.0,177.0,"mean 114.8, sd 21.153, range [32, 177]"
@@ -73,7 +73,7 @@ comment_liwc.csv,adverb,Adverbs (function word),% of words (median over texts),f
 comment_liwc.csv,conj,Conjunctions (function word),% of words (median over texts),float,34046,0,2.84972537155613,1.3929758449356475,0.23,36.61,"mean 2.85, sd 1.393, range [0.23, 36.61]"
 comment_liwc.csv,ipron,Impersonal pronouns (function word),% of words (median over texts),float,34046,0,2.524038653586324,1.2940740074070818,0.13,42.95,"mean 2.524, sd 1.294, range [0.13, 42.95]"
 comment_liwc.csv,negate,Negations (function word),% of words (median over texts),float,34046,0,0.7615805087234918,0.3585078675699952,0.1,9.09,"mean 0.762, sd 0.359, range [0.1, 9.09]"
-industry_benchmarks.csv,followers_from,Lower bound of the bracket,followers,identifier/code,10,0,,,,,"10 distinct (1,000 … 1,000,000)"
+industry_benchmarks.csv,followers_from,Lower bound of the bracket,followers,identifier/code,10,0,,,,,10 distinct (1000 … 1000000)
 industry_benchmarks.csv,followers_to,Upper bound of the bracket,followers,integer,10,0,394249.0,647338.6221033522,2499.0,1999999.0,"mean 394,249, sd 647,338.6, range [2,499, 1,999,999]"
 industry_benchmarks.csv,reach_share_feed_post,Typical share of followers who see a feed posting,0-1,float,10,0,0.24760000000000004,0.06815863848405425,0.16,0.362,"mean 0.248, sd 0.068, range [0.16, 0.362]"
 industry_benchmarks.csv,price_per_1000_followers_eur,"Typical fee for one feed posting per 1,000 followers",EUR,float,10,0,10.206999999999999,3.4950951346136487,5.85,16.22,"mean 10.207, sd 3.495, range [5.85, 16.22]"
@@ -99,7 +99,7 @@ field_campaign.csv,commission_pct,Commission on revenue through the link (Study 
 field_orders.csv,order_id,Order ID (synthetic),,identifier/code,60,0,,,,,60 distinct (FO0001 … FO0060)
 field_orders.csv,study,Field study,"1, 2, 3",integer,60,0,1.9666666666666666,0.7583806715217979,1.0,3.0,"mean 1.967, sd 0.758, range [1, 3]"
 field_orders.csv,tracking_id,Tracking code or link used (join to field_campaign),,identifier/code,60,0,,,,,56 distinct (3W3KQ1 … lnk-yhpx3)
-field_orders.csv,order_date,Date of the order,YYYY-MM-DD,date,60,0,,,,,2020-06-11 to 2021-06-15
+field_orders.csv,order_date,Date of the order,YYYY-MM-DD,date,60,0,,,,,2020-06-11 to 2021-06-24
 field_orders.csv,units,Items in the order,count,integer,60,0,1.85,0.9356408118576058,1.0,4.0,"mean 1.85, sd 0.936, range [1, 4]"
 field_orders.csv,revenue,Order revenue,units of `currency`,float,60,0,40.801833333333335,14.848635786411968,19.12,72.72,"mean 40.802, sd 14.849, range [19.12, 72.72]"
 field_orders.csv,currency,Currency,EUR / GBP,text,60,0,,,,,"2 distinct; most common: EUR (44), GBP (16)"
