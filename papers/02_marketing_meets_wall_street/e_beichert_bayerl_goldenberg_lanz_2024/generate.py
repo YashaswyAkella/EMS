@@ -391,6 +391,8 @@ def build(r: np.random.Generator) -> dict[str, pd.DataFrame]:
     onboard = np.array([first_code_day.get(i, lo) for i in range(n_crm)]) - r.integers(5, 60, n_crm)
     L_crm = np.r_[L0, _split_normal(r, N_UNPOSTED_ONLY, L_MODE, SIG_LO, SIG_HI)] - r.normal(0.08, 0.10, n_crm)
     crm_area = np.r_[inf_area, r.choice(len(AREAS), N_UNPOSTED_ONLY, p=AREA_P)]
+    never = dict(zip(inf_id[n_inf_all:n_crm], np.array(AREAS, dtype=object)[crm_area[n_inf_all:]]))
+    reg["campaign_area"] = reg["influencer_id"].map(never).fillna(reg["campaign_area"])  # influencers who never posted
     crm_home = np.r_[home, np.array([r.choice(AREA_COUNTRIES[AREAS[a]][0]) for a in crm_area[n_inf_all:]], dtype=object)]
     crm = pd.DataFrame({
         "influencer_id": inf_id[:n_crm],
@@ -542,7 +544,8 @@ def build(r: np.random.Generator) -> dict[str, pd.DataFrame]:
             ins = np.zeros(len(acc_idx), bool)
             ins[r.choice(np.where(posted)[0], n_ins, replace=False)] = True
             tday0, tday1 = _days(p0), _days(p1)
-            stamp = _stamp(r.uniform(tday0, tday1 + 0.99, len(acc_idx)))
+            story_day = r.uniform(tday0, tday1 + 0.99, len(acc_idx))
+            stamp = _stamp(story_day)
             f_post = np.round(fol[acc_idx] * np.exp(r.normal(0.005, 0.01, len(acc_idx)))).astype(int)
             views = np.round(f_post * _clip(np.exp(r.normal(np.log(0.20 if tier == "low" else 0.07), 0.35, len(acc_idx))), 0.01, 0.9)).astype(int)
             if s == 1:
@@ -564,7 +567,9 @@ def build(r: np.random.Generator) -> dict[str, pd.DataFrame]:
             first = r.choice(pidx, min(len(pidx), int(round(order_n[s][tier] * 0.92))), replace=False, p=w / w.sum())
             buyers = np.r_[first, r.choice(first, order_n[s][tier] - len(first))]
             for b in buyers:
-                odate = _days(p0) + r.integers(0, 3 if s == 1 else 6)
+                # hours from the story to the order (assumed; Study 1 codes were valid for two days, p. 54)
+                lag_h = ((1, 8, 24) if s == 1 else (1, 3, 8, 16, 24, 48))[r.integers(0, 3 if s == 1 else 6)]
+                odate = np.floor(min(story_day[b] + lag_h / 24, tday1 + 0.99))  # not after the posting window
                 aov_f = 27.0 if s == 3 else (40.0 if tier == "low" else 45.0)
                 ord_rows.append({"study": s, "tracking_id": track[b], "order_date": _date([odate])[0],
                                  "units": int(1 + r.poisson(0.5 if s < 3 else 1.6)),
@@ -629,7 +634,8 @@ CODEBOOK = {
             "onboarding_date": ("Date the influencer was registered", DATE),
             "handled_by": ("Who manages the relationship", "account manager / platform (automated)"),
             "followers_at_onboarding": ("Followers recorded at registration and never updated", "count"),
-            "beauty_score_profile": ("Facial-attractiveness score of the profile photo from an image model (Table 2 'beauty score')",
+            "beauty_score_profile": ("Facial-attractiveness score from an image model (Table 2, 'beauty score'). In the paper the authors "
+                                     "trained the model themselves; storing the score in the CRM and scoring the profile photo are assumptions",
                                      "score, about 1.2-3.4; higher = more attractive"),
         },
     },
@@ -701,7 +707,8 @@ CODEBOOK = {
             "fashion_interest_rank": ("Rank of fashion among the followers' interests", "1 = top interest, 10 = lowest"),
             "geo_concentration_gini": ("Geographic concentration of the followers around the influencer",
                                        "Gini, 0 = spread out, 1 = concentrated"),
-            "follower_activity_score": ("Provider's score of how active the followers are (liking, commenting, time on platform)", "0-1"),
+            "follower_activity_score": ("Score of how active the followers are (liking, commenting, time on platform); in the paper it "
+                                        "comes from the Instagram API (Table 2)", "0-1"),
         },
     },
     "image_features.csv": {
